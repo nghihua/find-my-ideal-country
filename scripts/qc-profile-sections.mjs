@@ -80,7 +80,9 @@ for (const f of FILES) {
     continue;
   }
   // Key order + duplicates within the literal source
-  const srcKeys = [...src.matchAll(/^  "((?:[^"\\]|\\.)*)": \{/gm)].map((m) => m[1]);
+  const srcKeys = [
+    ...src.matchAll(/^  (?:"((?:[^"\\]|\\.)*)"|'([^']+)'|([A-Za-z][A-Za-z ]*)): \{/gm),
+  ].map((m) => m[1] ?? m[2] ?? m[3]);
   const dup = srcKeys.filter((k, i) => srcKeys.indexOf(k) !== i);
   if (dup.length) err(f, `duplicate keys in file: ${dup.join(', ')}`);
 
