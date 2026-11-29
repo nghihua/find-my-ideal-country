@@ -295,6 +295,55 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     ],
   },
   {
+    id: 'socialRights',
+    multiSelect: true,
+    stage: 1,
+    stageName: 'Điều kiện tiên quyết',
+    question: 'Những quyền xã hội nào là điều kiện bắt buộc với bạn?',
+    subtitle:
+      'Chọn những quyền quan trọng — các nước hạn chế nghiêm trọng một quyền được chọn sẽ bị loại. Điểm số tính trung bình mọi quyền bạn chọn, nên mạnh về quyền này không bù được yếu ở quyền khác.',
+    category: 'rights',
+    options: [
+      {
+        label: 'Bình đẳng giới',
+        desc: 'Địa vị pháp lý bình đẳng, quyền tại nơi làm việc và an toàn cho phụ nữ.',
+        value: 'gender',
+        icon: 'fa-solid fa-venus-mars',
+      },
+      {
+        label: 'Tự do ngôn luận',
+        desc: 'Báo chí, ngôn luận và tụ tập tự do mà không sợ bị truy tố.',
+        value: 'expression',
+        icon: 'fa-solid fa-bullhorn',
+      },
+      {
+        label: 'Tự do tôn giáo',
+        desc: 'Theo bất kỳ tôn giáo nào — hoặc không theo — một cách công khai và an toàn.',
+        value: 'religious',
+        icon: 'fa-solid fa-hands-praying',
+      },
+      {
+        label: 'Bình đẳng chủng tộc & dân tộc',
+        desc: 'Luật chống phân biệt đối xử và an toàn cho các nhóm thiểu số.',
+        value: 'racialEthnic',
+        icon: 'fa-solid fa-people-arrows',
+      },
+      {
+        label: 'Quyền sức khỏe sinh sản',
+        desc: 'Tiếp cận biện pháp tránh thai và dịch vụ chăm sóc sinh sản.',
+        value: 'reproductive',
+        icon: 'fa-solid fa-baby',
+      },
+      {
+        label: 'Sao cũng được',
+        desc: 'Tôi không quan trọng yếu tố này',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
     id: 'lgbtq',
     multiSelect: true,
     stage: 1,

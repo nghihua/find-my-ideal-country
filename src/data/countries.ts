@@ -19,6 +19,16 @@ export interface CountrySocialWarmth {
 export type TransitArchetype = 'walkable-rail' | 'motorbike-active' | 'car-dependent' | 'mixed-transit';
 export type WeekendRhythm = 'vibrant-24-7' | 'standard' | 'quiet-sunday';
 export type ReligionRole = 'secular' | 'cultural-tradition' | 'moderate' | 'prominent';
+export type SocialRightsKey = 'lgbtq' | 'gender' | 'expression' | 'religious' | 'racialEthnic' | 'reproductive';
+/**
+ * Social-rights tiers, staged rollout. Scale matches lgbtqTier:
+ * 1 (severely restricted/criminalized), 2 (restricted), 3 (partial/uneven),
+ * 4 (strong protections), 5 (full protection, world-leading).
+ * 'lgbtq' is not stored here — it always resolves to the ever-present lgbtqTier.
+ * Missing keys mean "not yet sourced"; consumers must treat them as unknown,
+ * never as low scores.
+ */
+export type SocialRightsScores = Partial<Record<SocialRightsKey, 1 | 2 | 3 | 4 | 5>>;
 
 export interface LifestyleDimensions {
   costIndex: number; // 1 (<$1.2k), 2 ($1.2k-1.8k), 3 ($1.8k-2.8k), 4 ($2.8k-4k), 5 ($4k+)
@@ -28,6 +38,7 @@ export interface LifestyleDimensions {
   weekendRhythm: WeekendRhythm; // vibrant-24-7, standard, quiet-sunday
   natureScore: number; // 1-5 outdoor & nature accessibility
   lgbtqTier: number; // 1 (criminalized/hostile), 2 (restricted), 3 (moderate/tolerated), 4 (protected/welcoming), 5 (world leader)
+  socialRights?: SocialRightsScores;
   religionRole: ReligionRole;
   foreignerOpenness: number; // 1-5 expat ease / English / friendliness
   paceScore: number; // 1 (slow/rural/aging) to 5 (energetic/youthful/hustle)
@@ -139,6 +150,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 4,
       lgbtqTier: 3,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 4,
+        religious: 4,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'secular',
       foreignerOpenness: 3,
       paceScore: 4,
@@ -161,6 +179,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 4,
       lgbtqTier: 3,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 1,
+        religious: 2,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'secular',
       foreignerOpenness: 4,
       paceScore: 5,
@@ -183,6 +208,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'standard',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 4,
+        expression: 5,
+        religious: 5,
+        racialEthnic: 4,
+        reproductive: 5,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 5,
       paceScore: 2,
@@ -205,6 +237,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'standard',
       natureScore: 3,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 5,
+        expression: 5,
+        religious: 5,
+        racialEthnic: 4,
+        reproductive: 5,
+      },
       religionRole: 'secular',
       foreignerOpenness: 5,
       paceScore: 3,
@@ -227,6 +266,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 4,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 3,
+        religious: 4,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 5,
       paceScore: 4,
@@ -249,6 +295,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'quiet-sunday',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 5,
+        expression: 5,
+        religious: 5,
+        racialEthnic: 4,
+        reproductive: 5,
+      },
       religionRole: 'secular',
       foreignerOpenness: 4,
       paceScore: 2,
@@ -271,6 +324,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 5,
+        expression: 5,
+        religious: 4,
+        racialEthnic: 4,
+        reproductive: 5,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 4,
       paceScore: 3,
@@ -293,6 +353,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 4,
       lgbtqTier: 2,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 4,
+        religious: 5,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'moderate',
       foreignerOpenness: 3,
       paceScore: 5,
@@ -315,6 +382,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'standard',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 5,
+        expression: 5,
+        religious: 5,
+        racialEthnic: 4,
+        reproductive: 5,
+      },
       religionRole: 'secular',
       foreignerOpenness: 5,
       paceScore: 3,
@@ -337,6 +411,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 3,
+        religious: 3,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 5,
       paceScore: 4,
@@ -359,6 +440,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'quiet-sunday',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 5,
+        expression: 5,
+        religious: 5,
+        racialEthnic: 4,
+        reproductive: 5,
+      },
       religionRole: 'secular',
       foreignerOpenness: 5,
       paceScore: 2,
@@ -381,6 +469,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'quiet-sunday',
       natureScore: 4,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 4,
+        expression: 5,
+        religious: 4,
+        racialEthnic: 4,
+        reproductive: 4,
+      },
       religionRole: 'secular',
       foreignerOpenness: 4,
       paceScore: 3,
@@ -403,6 +498,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 4,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 4,
+        religious: 4,
+        racialEthnic: 3,
+        reproductive: 3,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 4,
       paceScore: 3,
@@ -425,6 +527,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'standard',
       natureScore: 4,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 4,
+        expression: 5,
+        religious: 3,
+        racialEthnic: 3,
+        reproductive: 5,
+      },
       religionRole: 'secular',
       foreignerOpenness: 4,
       paceScore: 3,
@@ -447,6 +556,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'standard',
       natureScore: 4,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 4,
+        expression: 5,
+        religious: 4,
+        racialEthnic: 4,
+        reproductive: 4,
+      },
       religionRole: 'secular',
       foreignerOpenness: 5,
       paceScore: 4,
@@ -469,6 +585,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'standard',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 4,
+        expression: 5,
+        religious: 4,
+        racialEthnic: 4,
+        reproductive: 4,
+      },
       religionRole: 'secular',
       foreignerOpenness: 5,
       paceScore: 3,
@@ -491,6 +614,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'quiet-sunday',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 4,
+        expression: 5,
+        religious: 4,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'secular',
       foreignerOpenness: 4,
       paceScore: 2,
@@ -513,6 +643,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'standard',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 4,
+        expression: 5,
+        religious: 3,
+        racialEthnic: 3,
+        reproductive: 3,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 5,
       paceScore: 2,
@@ -535,6 +672,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 4,
+        religious: 3,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 5,
       paceScore: 2,
@@ -557,6 +701,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 5,
+      socialRights: { // first-batch sourced tiers
+        gender: 5,
+        expression: 5,
+        religious: 5,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 5,
       paceScore: 4,
@@ -579,6 +730,13 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 4,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 3,
+        religious: 4,
+        racialEthnic: 3,
+        reproductive: 4,
+      },
       religionRole: 'cultural-tradition',
       foreignerOpenness: 5,
       paceScore: 4,
@@ -601,12 +759,26 @@ export const COUNTRY_DATABASE: Record<string, FlagshipCountryMetadata> = {
       weekendRhythm: 'vibrant-24-7',
       natureScore: 5,
       lgbtqTier: 2,
+      socialRights: { // first-batch sourced tiers
+        gender: 3,
+        expression: 2,
+        religious: 2,
+        racialEthnic: 3,
+        reproductive: 3,
+      },
       religionRole: 'prominent',
       foreignerOpenness: 5,
       paceScore: 3,
     },
   }
 };
+
+/** Resolve a social-rights tier; 'lgbtq' falls back to the always-present lgbtqTier. */
+export function getSocialRightScore(dim: LifestyleDimensions | undefined, key: SocialRightsKey): 1 | 2 | 3 | 4 | 5 | undefined {
+  if (!dim) return undefined;
+  if (key === 'lgbtq') return dim.lgbtqTier as 1 | 2 | 3 | 4 | 5;
+  return dim.socialRights?.[key];
+}
 
 export const REGIONAL_TEMPLATES: Record<string, RegionalTemplate> = {
   "Europe": {
@@ -750,7 +922,7 @@ export interface QuizQuestion {
   stageName: string;
   question: string;
   subtitle: string;
-  category: 'budget' | 'lgbtq' | 'transit' | 'convenience' | 'weekend' | 'climate' | 'temperature' | 'humidity' | 'rainfall' | 'snowfall' | 'religion' | 'openness' | 'density' | 'career' | 'priority';
+  category: 'budget' | 'lgbtq' | 'rights' | 'transit' | 'convenience' | 'weekend' | 'climate' | 'temperature' | 'humidity' | 'rainfall' | 'snowfall' | 'religion' | 'openness' | 'density' | 'career' | 'priority';
   /** Multi-select questions toggle options, require Continue, and use best-match scoring. */
   multiSelect?: boolean;
   options: QuizOption[];

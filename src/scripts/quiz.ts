@@ -1,4 +1,5 @@
-import type { CountryData, QuizQuestion } from '../data/countries';
+import type { CountryData, QuizQuestion, SocialRightsKey } from '../data/countries';
+import { getSocialRightScore } from '../data/countries';
 import { getAllGlobalCountries } from '../data/globalCountries';
 import { describeClimateProfile } from '../data/climateProfiles';
 import { setMatchColors } from './map';
@@ -174,6 +175,7 @@ interface ScoredCountry {
   reasons: string[];
   profileEvidence: ProfileEvidence[];
   realityCheck: string;
+  rightsFlags?: { key: SocialRightsKey; tier: 1 | 2 }[];
 }
 
 function calculateQuizResult() {
@@ -202,6 +204,13 @@ function calculateQuizResult() {
       if (!meetsSelectedLgbtq) return false;
     }
 
+
+    // Social Rights must-haves are NOT a silent exclusion: countries that fail
+    // are scored anyway, kept out of the recommendation slots, and surfaced in
+    // the results as flagged near-misses when they would otherwise rank top-3
+    // overall (see flaggedTop in renderResultsView). Coverage is complete for
+    // all catalog countries (enforced by scripts/qc-social-rights.mjs).
+
     // Budget Ceiling Filter — a country stays eligible if it fits ANY selected
     // budget tier; the most generous selection sets the effective ceiling.
     const budgetSelection = selectedValues('budget');
@@ -222,6 +231,23 @@ function calculateQuizResult() {
   });
 
   // Fallback if filters were too restrictive
+  // Rights must-have flagging: a failing country is scored but tagged, so it
+  // can be reported as a near-miss instead of silently disappearing.
+  const rightsSelection = selectedValues('socialRights');
+  const rightsFlags = new Map<string, { key: SocialRightsKey; tier: 1 | 2 }[]>();
+  if (rightsSelection.length) {
+    for (const c of eligibleCountries) {
+      const cdim = c.dimensions;
+      if (!cdim) continue;
+      const fails: { key: SocialRightsKey; tier: 1 | 2 }[] = [];
+      for (const key of rightsSelection) {
+        if (key === 'no-preference') continue;
+        const tier = getSocialRightScore(cdim, key as SocialRightsKey);
+        if (tier !== undefined && tier < 3) fails.push({ key: key as SocialRightsKey, tier: tier as 1 | 2 });
+      }
+      if (fails.length) rightsFlags.set(c.name, fails);
+    }
+  }
   const candidates = eligibleCountries;
 
   // 2. Phase 2: Multi-Dimensional Soft Scoring
@@ -282,6 +308,23 @@ function calculateQuizResult() {
       }
       totalScore += bestScore;
       reasons.push(...bestReasons);
+    }
+
+    // Dimension: Social Rights Priorities — scored as the mean across all
+    // selected rights, so strength on one right cannot mask weakness on
+    // another. Coverage is complete (enforced by scripts/qc-social-rights.mjs).
+    const rightsAnswers = selectedValues('socialRights').filter(v => v !== 'no-preference');
+    if (rightsAnswers.length) {
+      maxPossible += 10;
+      const rs: string[] = [];
+      let sum = 0;
+      for (const key of rightsAnswers) {
+        const tier = getSocialRightScore(dim, key as SocialRightsKey) ?? 3;
+        sum += tier >= 5 ? 10 : tier === 4 ? 8 : tier === 3 ? 5 : tier === 2 ? 2 : 0;
+        if (tier >= 4) rs.push(t(`reason.rights.${key}` as Parameters<typeof t>[0]));
+      }
+      totalScore += Math.round(sum / rightsAnswers.length);
+      reasons.push(...new Set(rs));
     }
 
     // Dimension 3: Transit (best-match across selected styles)
@@ -686,7 +729,8 @@ function calculateQuizResult() {
       matchPercent,
       reasons: reasons.slice(0, 3),
       profileEvidence: profileEvidence.filter(e => e.text).slice(0, 3),
-      realityCheck: country.realityCheck || t('quiz.realityCheckFallback')
+      realityCheck: country.realityCheck || t('quiz.realityCheckFallback'),
+      rightsFlags: rightsFlags.get(country.name)
     });
   });
 
@@ -701,11 +745,16 @@ function calculateQuizResult() {
     return;
   }
 
-  const bestMatch = scoredCountries[0];
-  const runnerUp = scoredCountries[1] || bestMatch;
-  const wildcard = scoredCountries.find((item, idx) => idx > 1 && item.country.region !== bestMatch.country.region) || scoredCountries[2] || runnerUp;
+  // Recommendation slots come only from countries that satisfy every selected
+  // rights must-have; flagged countries stay visible via flaggedTop.
+  const passing = scoredCountries.filter(s => !s.rightsFlags?.length);
+  const ranked = passing.length ? passing : scoredCountries;
+  const bestMatch = ranked[0];
+  const runnerUp = ranked[1] || bestMatch;
+  const wildcard = ranked.find((item, idx) => idx > 1 && item.country.region !== bestMatch.country.region) || ranked[2] || runnerUp;
+  const flaggedTop = scoredCountries.slice(0, 3).filter(s => s.rightsFlags?.length && s.country.name !== bestMatch.country.name);
 
-  renderResultsView(bestMatch, runnerUp, wildcard);
+  renderResultsView(bestMatch, runnerUp, wildcard, flaggedTop);
 }
 
 function firstSentence(text?: string): string | undefined {
@@ -746,7 +795,7 @@ function summarizeTradeoff(a: CountryData, b: CountryData): string {
   return `${costNote}. ${transitNote}.`;
 }
 
-function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry) {
+function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry, flaggedTop: ScoredCountry[] = []) {
   const c = best.country;
   const dim = c.dimensions;
   const weatherSummary = describeClimateProfile(c.climateProfile);
@@ -856,6 +905,22 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
           ${best.realityCheck}
         </p>
       </div>
+
+      ${flaggedTop.length ? `
+      <!-- Rights Near-Miss Report -->
+      <div class="bg-[#fce8e6] border border-[#f6aea9] rounded-2xl p-3.5 space-y-1.5">
+        <div class="text-xs font-semibold uppercase tracking-wider text-[#c5221f] flex items-center gap-1.5">
+          <i class="fa-solid fa-ban text-[#ea4335]"></i> ${t('quiz.rightsFlaggedTitle')}
+        </div>
+        ${flaggedTop.map(f => `
+        <div class="text-xs text-[#3c4043] flex flex-wrap items-center gap-x-2 gap-y-0.5">
+          <i class="${f.country.icon} text-[#5f6368]"></i>
+          <span class="font-medium">${getLocalizedName(f.country.name, getLocale())}</span>
+          <span class="text-[#5f6368]">— ${f.rightsFlags!.map(({ key, tier }) =>
+            `${t(`dossier.rights.${key}`)}: ${t((`badge.rights.tier${tier}`) as Parameters<typeof t>[0])}`).join(' · ')}</span>
+        </div>`).join('')}
+      </div>
+      `.trim() : ''}
 
       <!-- Action Buttons -->
       <div class="space-y-2.5 pt-1">

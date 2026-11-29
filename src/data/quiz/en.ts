@@ -287,6 +287,55 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
     ],
   },
   {
+    id: 'socialRights',
+    multiSelect: true,
+    stage: 1,
+    stageName: 'Essentials & Dealbreakers',
+    question: 'Which social rights are must-haves where you live?',
+    subtitle:
+      'Select any that matter — countries that severely restrict a chosen right are excluded. Matches weight every right you pick, so strength on one cannot offset weakness on another.',
+    category: 'rights',
+    options: [
+      {
+        label: 'Gender Equality',
+        desc: 'Equal legal status, workplace rights, and safety for women.',
+        value: 'gender',
+        icon: 'fa-solid fa-venus-mars',
+      },
+      {
+        label: 'Freedom of Expression',
+        desc: 'Free press, speech, and assembly without fear of prosecution.',
+        value: 'expression',
+        icon: 'fa-solid fa-bullhorn',
+      },
+      {
+        label: 'Religious Freedom',
+        desc: 'Any faith — or none — practiced openly and safely.',
+        value: 'religious',
+        icon: 'fa-solid fa-hands-praying',
+      },
+      {
+        label: 'Racial & Ethnic Equality',
+        desc: 'Anti-discrimination protections and safety for minorities.',
+        value: 'racialEthnic',
+        icon: 'fa-solid fa-people-arrows',
+      },
+      {
+        label: 'Reproductive Rights',
+        desc: 'Access to contraception and reproductive healthcare.',
+        value: 'reproductive',
+        icon: 'fa-solid fa-baby',
+      },
+      {
+        label: 'No Preference / Not a Personal Priority',
+        desc: 'Do not filter countries based on these rights.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
     id: 'lgbtq',
     multiSelect: true,
     stage: 1,

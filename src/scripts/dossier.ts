@@ -1,4 +1,5 @@
-import type { CountryData } from '../data/countries';
+import type { CountryData, SocialRightsKey } from '../data/countries';
+import { getSocialRightScore } from '../data/countries';
 import { describeClimateProfilePoints } from '../data/climateProfiles';
 import { socialWarmthBandLabel } from '../data/socialWarmth';
 import type { Locale } from '../i18n';
@@ -176,12 +177,68 @@ function getConvenienceBadge(c?: number) {
   return { label: t('badge.convenience.low'), icon: 'fa-solid fa-screwdriver-wrench' };
 }
 
-function getLgbtqBadge(tier?: number) {
-  if (!tier || tier >= 5) return { label: t('badge.lgbtq.tier5'), icon: 'fa-solid fa-rainbow', color: 'text-[#137333]' };
-  if (tier === 4) return { label: t('badge.lgbtq.tier4'), icon: 'fa-solid fa-shield-heart', color: 'text-[#1a73e8]' };
-  if (tier === 3) return { label: t('badge.lgbtq.tier3'), icon: 'fa-solid fa-hand-holding-heart', color: 'text-[#3c4043]' };
-  if (tier === 2) return { label: t('badge.lgbtq.tier2'), icon: 'fa-solid fa-scale-unbalanced', color: 'text-[#b06000]' };
-  return { label: t('badge.lgbtq.tier1'), icon: 'fa-solid fa-triangle-exclamation', color: 'text-[#c5221f]' };
+
+const RIGHTS_ORDER: SocialRightsKey[] = ['lgbtq', 'gender', 'expression', 'religious', 'racialEthnic', 'reproductive'];
+const RIGHTS_ICONS: Record<SocialRightsKey, string> = {
+  lgbtq: 'fa-solid fa-rainbow',
+  gender: 'fa-solid fa-venus-mars',
+  expression: 'fa-solid fa-bullhorn',
+  religious: 'fa-solid fa-hands-praying',
+  racialEthnic: 'fa-solid fa-people-arrows',
+  reproductive: 'fa-solid fa-baby',
+};
+const RIGHTS_TIER_COLORS: Record<number, string> = {
+  5: 'text-[#137333]',
+  4: 'text-[#1a73e8]',
+  3: 'text-[#3c4043]',
+  2: 'text-[#b06000]',
+  1: 'text-[#c5221f]',
+};
+
+/** Full "Social Rights & Safety" section: composite overall band + one row per sourced right. */
+function renderSocialRightsSection(dim: CountryData['dimensions']): string {
+  if (!dim) return '';
+  const allTiers = RIGHTS_ORDER
+    .map(key => getSocialRightScore(dim, key))
+    .filter((t): t is 1 | 2 | 3 | 4 | 5 => t !== undefined);
+  if (!allTiers.length) return '';
+  const overall = Math.round(allTiers.reduce((a, b) => a + b, 0) / allTiers.length);
+  return `
+        <div class="sm:col-span-2 p-3 rounded-xl bg-[#f8f9fa] border border-[#f1f3f4]">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="text-[10px] text-[#5f6368] uppercase font-medium">${t('dossier.socialRights')}</div>
+            <span class="text-[10px] font-medium ${RIGHTS_TIER_COLORS[overall]}">${t('dossier.rightsOverall')}: ${t(('badge.rights.tier' + overall) as Parameters<typeof t>[0])}</span>
+          </div>
+          <div class="space-y-2">
+${renderSocialRightsRows(dim)}
+          </div>
+          <p class="mt-2 text-[9px] text-[#80868b] leading-relaxed">${t('dossier.rightsDisclaimer')}</p>
+        </div>`.trim();
+}
+
+function renderSocialRightsRows(dim: CountryData['dimensions']): string {
+  if (!dim) return '';
+  const rows = RIGHTS_ORDER
+    .map(key => ({ key, tier: getSocialRightScore(dim, key) }))
+    .filter((r): r is { key: SocialRightsKey; tier: 1 | 2 | 3 | 4 | 5 } => r.tier !== undefined);
+  if (!rows.length) return '';
+  return rows.map(({ key, tier }) => `
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="w-6 h-6 rounded-full bg-[#f1f3f4] text-[#3c4043] flex items-center justify-center shrink-0 text-[10px]">
+                <i class="${RIGHTS_ICONS[key]}"></i>
+              </span>
+              <span class="text-[10px] text-[#5f6368] truncate">${t(`dossier.rights.${key}`)}</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span class="flex items-center gap-0.5" aria-hidden="true">
+                ${[1, 2, 3, 4, 5].map(n => `<span class="w-1.5 h-1.5 rounded-full ${n <= tier ? 'bg-current' : 'bg-[#bdc1c6]'}"></span>`).join('')}
+              </span>
+              <span class="text-[10px] font-medium ${RIGHTS_TIER_COLORS[tier]} truncate">
+                ${t(`badge.rights.tier${tier}`)}
+              </span>
+            </div>
+          </div>`).join('');
 }
 
 function getClimateBadge(cl?: string) {
@@ -208,7 +265,7 @@ function buildDossierHTML(data: CountryData): string {
   const dim = data.dimensions;
   const transit = getTransitBadge(dim?.transit);
   const convenience = getConvenienceBadge(dim?.convenienceScore);
-  const lgbtq = getLgbtqBadge(dim?.lgbtqTier);
+  const socialRightsRows = renderSocialRightsSection(dim);
   const climate = getClimateBadge(dim?.climate);
   const weekend = getWeekendBadge(dim?.weekendRhythm);
   const practical = data.practical;
@@ -274,15 +331,7 @@ function buildDossierHTML(data: CountryData): string {
           </div>
         </div>
 
-        <div class="sm:col-span-2 flex items-center gap-2.5 p-2.5 rounded-xl bg-[#f8f9fa] border border-[#f1f3f4]">
-          <span class="w-8 h-8 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center shrink-0 text-xs">
-            <i class="${lgbtq.icon}"></i>
-          </span>
-          <div class="min-w-0">
-            <div class="text-[10px] text-[#5f6368] uppercase font-medium">${t('dossier.socialRights')}</div>
-            <div class="font-medium ${lgbtq.color} truncate">${lgbtq.label}</div>
-          </div>
-        </div>
+        ${socialRightsRows}
       </div>
     </section>
 
