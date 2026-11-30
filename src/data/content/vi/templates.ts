@@ -12,7 +12,7 @@ import type { RegionalTemplate } from '../../countries';
 
 export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
   Europe: {
-    cost: '$1,900 – $2,900/mo',
+    cost: '$1,250 – $1,500/mo',
     wlb: '8.5 / 10',
     safety: '8.7 / 10',
     culture:
@@ -36,7 +36,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
       'Mùa đông ở vĩ độ phương Bắc âm u kéo dài.',
     ],
     dimensions: {
-      costIndex: 3,
+      costIndex: 4,
       climate: 'four-seasons',
       transit: 'walkable-rail',
       convenienceScore: 3,
@@ -51,7 +51,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
       'Thủ tục hành chính thường rất chậm, nhà cũ thường thiếu máy lạnh hiện đại, và ban ngày vào mùa đông ngắn dần một cách đáng kể.',
   },
   Asia: {
-    cost: '$1,100 – $2,000/mo',
+    cost: '$700 – $850/mo',
     wlb: '7.4 / 10',
     safety: '8.6 / 10',
     culture:
@@ -75,7 +75,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
       'Kẹt xe dày đặc ở các siêu đô thị.',
     ],
     dimensions: {
-      costIndex: 2,
+      costIndex: 1,
       climate: 'tropical',
       transit: 'mixed-transit',
       convenienceScore: 5,
@@ -90,7 +90,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
       'Độ ẩm nhiệt đới hay mùa mưa gió mùa cần thời gian làm quen, và ngoài hành lang du lịch thì thường phải biết tiếng địa phương.',
   },
   Americas: {
-    cost: '$1,400 – $2,600/mo',
+    cost: '$900 – $1,050/mo',
     wlb: '7.8 / 10',
     safety: '7.2 / 10',
     culture:
@@ -128,7 +128,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
       'Giao thông công cộng hạn chế ngoài vùng đô thị trung tâm nên bắt buộc phải lái xe, và mức độ an toàn chênh nhau rõ rệt giữa các khu phố.',
   },
   Africa: {
-    cost: '$950 – $1,800/mo',
+    cost: '$600 – $750/mo',
     wlb: '8.0 / 10',
     safety: '6.8 / 10',
     culture:
@@ -167,7 +167,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
       'Hạ tầng công cộng (giao thông và lưới điện) có thể gián đoạn định kỳ, và lời dẫn đường của người địa phương là thứ không thể thiếu.',
   },
   Oceania: {
-    cost: '$2,300 – $3,400/mo',
+    cost: '$800 – $1,050/mo',
     wlb: '9.0 / 10',
     safety: '9.0 / 10',
     culture:
@@ -190,7 +190,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
       'Tiếp xúc tia UV rất mạnh.',
     ],
     dimensions: {
-      costIndex: 4,
+      costIndex: 2,
       climate: 'mild-coastal',
       transit: 'mixed-transit',
       convenienceScore: 3,

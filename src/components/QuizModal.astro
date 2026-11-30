@@ -51,7 +51,10 @@ const t = tFor(Astro.currentLocale);
         </div>
 
         <!-- Quiz Body -->
-        <div id="quiz-body" class="p-5 sm:p-6 sm:px-8 overflow-y-auto flex-1 bg-white">
+        <!-- No padding here: the sticky quiz footer (quiz.ts) must pin flush to
+             this scroller's bottom edge, so each rendered view wraps its own
+             px-5 sm:px-8 py-5 sm:py-6 padding instead. -->
+        <div id="quiz-body" class="overflow-y-auto flex-1 bg-white">
             <!-- Question or Result dynamically rendered here -->
         </div>
     </div>

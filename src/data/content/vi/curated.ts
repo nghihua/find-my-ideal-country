@@ -276,7 +276,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       "Lịch sự, kín đáo và sẵn lòng giúp đỡ khi được hỏi, nhưng để xây dựng tình bạn thân thiết với người bản địa, người nước ngoài thường cần nhiều thời gian và nỗ lực học tiếng. Người Nhật coi trọng sự khiêm tốn, đúng giờ và khả năng 'kuuki wo yomu' — đọc được bầu không khí để ứng xử phù hợp.",
     costOfLiving:
-      'Chi phí sinh hoạt dễ chịu hơn nhiều người tưởng nếu bạn tránh những khu vực đắt đỏ ở trung tâm Tokyo. Một tô ramen ngon có giá khoảng 150–200 nghìn ₫; căn hộ 1K hiện đại ở Tokyo hoặc Osaka có giá thuê khoảng 17–28 triệu ₫/tháng. Bảo hiểm y tế quốc dân có chi phí thấp và phạm vi chi trả rộng. Ngược lại, trái cây nhập khẩu và phí đường cao tốc khá đắt.',
+      'Chi phí sinh hoạt dễ chịu hơn nhiều người tưởng nếu bạn tránh những khu vực đắt đỏ ở trung tâm Tokyo. Một tô ramen ngon có giá khoảng 150–200 nghìn ₫; căn hộ 1K khiêm tốn ở Tokyo hoặc Osaka có giá thuê khoảng 9–14 triệu ₫/tháng. Bảo hiểm y tế quốc dân có chi phí thấp và phạm vi chi trả rộng. Ngược lại, trái cây nhập khẩu và phí đường cao tốc khá đắt.',
     workday:
       "Ngày làm việc bắt đầu với những chuyến tàu gần như không bao giờ trễ giờ. Trên tàu, nhân viên văn phòng thường tranh thủ chợp mắt hoặc đọc sách trong im lặng. Văn hóa doanh nghiệp truyền thống vẫn có tình trạng làm việc kéo dài và những buổi 'nomikai' — đi uống cùng đồng nghiệp sau giờ làm — dù các công ty công nghệ và hình thức làm việc từ xa đang dần thay đổi điều đó. Giờ nghỉ trưa được coi trọng; nhiều người chọn hộp cơm bento ở cửa hàng tiện lợi (konbini) hoặc các suất cơm teishoku đầy đủ món.",
     evening:
@@ -302,7 +302,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       'Người Việt thường thân thiện, cởi mở, ham tìm hiểu và chịu khó làm ăn. Họ coi trọng gia đình, sẵn lòng trò chuyện bằng tiếng Anh hoặc mời người mới quen dùng bữa, uống trà đá. Sự hiếu khách cũng rất tự nhiên: thay vì xã giao bằng danh thiếp, người ta có thể đơn giản kéo thêm chiếc ghế nhựa bên đường để mời bạn ngồi.',
     costOfLiving:
-      'Ở Việt Nam, bạn có thể sống khá thoải mái mà không cần chi tiêu quá nhiều. Tại TP. Hồ Chí Minh hoặc Đà Nẵng, một căn hộ hiện đại trong tòa nhà có hồ bơi có giá thuê khoảng 12–19 triệu ₫/tháng. Một tô phở hay ổ bánh mì chỉ khoảng 40–80 nghìn ₫, còn một chuyến Grab đi xuyên thành phố khoảng 50 nghìn ₫.',
+      'Ở Việt Nam, bạn có thể sống khá thoải mái mà không cần chi tiêu quá nhiều. Tại TP. Hồ Chí Minh hoặc Đà Nẵng, một căn hộ một phòng ngủ gọn gàng có giá thuê khoảng 5,5–10 triệu ₫/tháng. Một tô phở hay ổ bánh mì chỉ khoảng 40–80 nghìn ₫, còn một chuyến Grab đi xuyên thành phố khoảng 50 nghìn ₫.',
     workday:
       'Ngày làm việc thường bắt đầu sớm, khoảng 7:30–8:00 sáng, để tránh cái nóng ban ngày. Cà phê sữa đá là thức uống quen thuộc giúp nhiều người tỉnh táo bắt đầu ngày mới. Nhiều văn phòng và cửa hàng vẫn nghỉ trưa từ 12:00 đến 1:30 để ăn uống và chợp mắt.',
     evening:
@@ -354,7 +354,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       'Vô cùng nhã nhặn, luôn tươi cười và tôn trọng người khác. Người Thái thường cố gắng hết sức để khách cảm thấy được chào đón. Khi xảy ra bất đồng, họ thường tìm cách xoa dịu tình hình bằng nụ cười thay vì đối đầu trực diện. Vì vậy, lớn tiếng hay thể hiện sự bực bội nơi công cộng thường phản tác dụng, trong khi thái độ bình tĩnh và kiên nhẫn dễ đạt được kết quả hơn.',
     costOfLiving:
-      'Chi phí sinh hoạt thấp so với chất lượng cuộc sống nhận được. Pad Thai và Tom Yum ở các quầy hàng ăn đêm có giá 40–80 nghìn ₫, còn căn hộ cao cấp trong các tòa nhà có hồ bơi trên sân thượng cho thuê khoảng 13–22 triệu ₫/tháng. Bangkok và các đảo du lịch đắt đỏ hơn Chiang Mai và vùng Đông Bắc, nơi chi phí sinh hoạt hằng ngày thấp hơn đáng kể.',
+      'Chi phí sinh hoạt thấp so với chất lượng cuộc sống nhận được. Pad Thai và Tom Yum ở các quầy hàng ăn đêm có giá 40–80 nghìn ₫, còn căn hộ một phòng ngủ cho thuê khoảng 7–13 triệu ₫/tháng. Bangkok và các đảo du lịch đắt đỏ hơn Chiang Mai và vùng Đông Bắc, nơi chi phí sinh hoạt hằng ngày thấp hơn đáng kể.',
     workday:
       'Ngày làm việc thường bắt đầu sớm để tránh thời điểm nắng nóng gay gắt nhất, với những ly trà sữa Thái đá và đồ ăn đường phố làm món ăn nhẹ. Môi trường công sở nhìn chung khá thoải mái và lịch sự.',
     evening:
@@ -406,7 +406,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       "Nhã nhặn, tươi cười và coi trọng cộng đồng theo tinh thần 'gotong royong'. Sự tôn trọng dành cho người lớn tuổi, khách phương xa và truyền thống ăn sâu trong đời sống. Người dân thường ưu tiên giữ hòa khí hơn là nói thẳng, vì vậy bất đồng thường được diễn đạt một cách nhẹ nhàng. Kiên nhẫn và khéo léo thường mang lại kết quả tốt hơn đối đầu trực diện.",
     costOfLiving:
-      'Chi phí sinh hoạt thực sự phải chăng. Biệt thự riêng có hồ bơi ở Bali cho thuê khoảng 18–31 triệu ₫/tháng, còn một bữa nasi goreng tại quán ăn địa phương (warung) chỉ tốn 40–80 nghìn ₫. Jakarta và Surabaya có chi phí thấp hơn những khu du lịch nổi tiếng, dù tình trạng kẹt xe và thời gian đi lại có thể làm giảm đáng kể khoản tiết kiệm.',
+      'Chi phí sinh hoạt thực sự phải chăng. Một căn hộ một phòng ngủ đơn giản ở Bali cho thuê khoảng 4,5–7 triệu ₫/tháng, còn một bữa nasi goreng tại quán ăn địa phương (warung) chỉ tốn 40–80 nghìn ₫. Jakarta và Surabaya có chi phí thấp hơn những khu du lịch nổi tiếng, dù tình trạng kẹt xe và thời gian đi lại có thể làm giảm đáng kể khoản tiết kiệm.',
     workday:
       'Nhịp làm việc khá thư thả theo phong cách nhiệt đới, đặc biệt tại những điểm đến ven biển và cộng đồng làm việc từ xa như Canggu và Ubud, giữa khung cảnh những cánh đồng lúa xanh mướt.',
     evening:
@@ -432,7 +432,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       'Ấm áp, cởi mở, hào phóng và tự hào về truyền thống phong phú của mình. Lòng hiếu khách là một giá trị nền tảng; người nước ngoài thường dễ dàng được mời tham gia những cuộc trò chuyện và dịp tụ họp. Một lời chào trước khi đưa ra yêu cầu, cùng sự cởi mở khi trò chuyện về gia đình, ẩm thực và quê hương, thường giúp tạo thiện cảm tốt hơn là chỉ chăm chăm vào sự nhanh gọn.',
     costOfLiving:
-      'Chất lượng sống rất tốt so với chi phí, đặc biệt bên ngoài những khu du lịch cao cấp. Taco đường phố ngon có giá khoảng 25–40 nghìn ₫, nông sản tại các khu chợ tianguis địa phương rất rẻ, còn căn hộ đẹp theo phong cách thuộc địa hoặc hiện đại có giá thuê khoảng 15–28 triệu ₫/tháng.',
+      'Chất lượng sống rất tốt so với chi phí, đặc biệt bên ngoài những khu du lịch cao cấp. Taco đường phố ngon có giá khoảng 25–40 nghìn ₫, nông sản tại các khu chợ tianguis địa phương rất rẻ, còn căn hộ đẹp theo phong cách thuộc địa hoặc hiện đại có giá thuê khoảng 9,5–15,5 triệu ₫/tháng.',
     workday:
       "Môi trường làm việc sôi động và coi trọng các mối quan hệ cá nhân. Ngày làm việc thường có những bữa sáng muộn ('desayunos') và bữa trưa ngồi ăn cùng đồng nghiệp ('comidas') vào khoảng 2:00–4:00 chiều.",
     evening:
@@ -510,7 +510,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       'Ấm áp, lịch thiệp và vui vẻ. Người Colombia nổi tiếng thích trò chuyện và tự hào khi giới thiệu những đổi thay của đất nước mình. Lời chào thường được trao đổi khá đầy đủ và không vội vàng; bắt đầu một câu hỏi mà không chào trước có thể bị xem là lạnh lùng, thiếu thân thiện.',
     costOfLiving:
-      'Chi phí sinh hoạt rất phải chăng. Một bữa ăn ngon tại nhà hàng ở Medellín hoặc Bogotá chỉ tốn một phần nhỏ so với mức giá ở Bắc Mỹ, còn căn hộ hiện đại trong các tòa nhà cao tầng có giá thuê khoảng 13–21 triệu ₫/tháng. Thực phẩm và phương tiện đi lại tương đối rẻ, trong khi đồ điện tử và ô tô nhập khẩu phải chịu mức thuế cao.',
+      'Chi phí sinh hoạt rất phải chăng. Một bữa ăn ngon tại nhà hàng ở Medellín hoặc Bogotá chỉ tốn một phần nhỏ so với mức giá ở Bắc Mỹ, còn căn hộ hiện đại trong các tòa nhà cao tầng có giá thuê khoảng 7,5–11 triệu ₫/tháng. Thực phẩm và phương tiện đi lại tương đối rẻ, trong khi đồ điện tử và ô tô nhập khẩu phải chịu mức thuế cao.',
     workday:
       'Ngày làm việc thường bắt đầu sớm với một ly cà phê đen đậm gọi là tinto. Việc xây dựng quan hệ cá nhân thân thiết thường được ưu tiên trước khi đi vào các giao dịch và thỏa thuận công việc.',
     evening:

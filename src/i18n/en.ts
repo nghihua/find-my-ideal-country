@@ -25,7 +25,8 @@ export const en = {
   'panel.metricCost': 'Cost (1 person)',
   'panel.metricWorkLife': 'Work-Life',
   'panel.metricSafety': 'Safety',
-  'panel.metricCostBasis': 'Estimate for one person: furnished one-bedroom apartment, eating out daily, local transport.',
+  'panel.metricCostBasis': 'Estimate for one person: modest one-bedroom outside the centre, local food, public transport.',
+  'panel.metricCostNote': 'Solo renter · modest 1BR · local food',
 
   // Quiz
   'quiz.fab': 'Find My Ideal Country',
@@ -89,7 +90,7 @@ export const en = {
   'quiz.retake': 'Retake Quiz with Different Preferences',
 
   // Quiz scoring reasons (shown under "Why X fits your lifestyle")
-  'reason.budget.lean': 'Exceptional value (<$1,400/mo) allowing comfortable living',
+  'reason.budget.lean': 'Exceptional value (<$800/mo) allowing comfortable living',
   'reason.budget.moderate': 'Comfortable mid-range living expenses ({cost})',
   'reason.budget.premium': 'World-class public services and high-standard infrastructure',
   'reason.rights.lgbtq': 'Strong legal protections and social acceptance for LGBTQ+ people',

@@ -6,7 +6,7 @@ export const CURATED: Record<string, CountryDossierProse> = {
     realityCheck: "Rigid administrative bureaucracy (hanko stamps and in-person paperwork), a steep language barrier outside major hubs, and intense unspoken social etiquettes.",
     culture: "Built on 'wa' (social harmony), deep respect for craft, seasonality, and public consideration. While traditions like tea ceremonies and neighborhood matsuri festivals thrive, daily modern life is sleek, punctual, and deeply rooted in mutual non-interference.",
     people: "Polite, reserved, and extraordinarily helpful when approached, though forming deep personal friendships as an outsider takes patience and language effort. Locals value humility, punctuality, and reading the air ('kuuki wo yomu').",
-    costOfLiving: "Surprisingly affordable outside central Tokyo luxury wards. A great bowl of ramen is $6–$8, rent for a modern 1K apartment in Tokyo or Osaka runs $650–$1,100, and national health insurance is inexpensive and comprehensive. Imported fruits and domestic highway tolls are pricey.",
+    costOfLiving: "Surprisingly affordable outside central Tokyo luxury wards. A great bowl of ramen is $6–$8, rent for a modest 1K apartment in Tokyo or Osaka runs $350–$525, and national health insurance is inexpensive and comprehensive. Imported fruits and domestic highway tolls are pricey.",
     workday: "Starts with ultra-punctual trains where commuters nap or read quietly. Traditional corporate culture still features long hours and 'nomikai' (after-work drinks), though tech startups and remote roles are rapidly modernizing. Lunch breaks are sacred—convenience store ('konbini') bento boxes or quick teishoku set meals dominate.",
     evening: "Safe at 3 AM anywhere. Evenings involve grabbing yakitori and highballs under glowing lanterns in narrow alleys (yokocho), soaking in a local neighborhood sento (bathhouse), or unwinding at home after a stop at 7-Eleven for fresh snacks.",
     upsides: [
@@ -25,7 +25,7 @@ export const CURATED: Record<string, CountryDossierProse> = {
     realityCheck: "Chaotic motorbike traffic and horn noise, seasonal tropical humidity/air quality dips in big cities, and evolving visa policies.",
     culture: "A dynamic blend of Confucian family values, French colonial architecture, and rapid modern optimism. Life happens outdoors on sidewalks—from morning tai chi in parks to plastic-stool street food feasts. Ancestor veneration, Tết reunions, and motorbike school runs keep family at the center, while young workers push a fast-moving cafe and startup scene.",
     people: "Warm, curious, resilient, and famously hospitable. Locals are entrepreneurial and family-oriented, often eager to practice English or invite newcomers to share food and iced tea (trà đá). Hospitality tends to be informal rather than formal: you are more likely to be handed a stool on the pavement than a business card.",
-    costOfLiving: "One of the highest value-for-money lifestyles on Earth. A modern high-rise apartment with a pool in Ho Chi Minh City or Da Nang costs $450–$750/mo. Street meals like Phở or Bánh Mì cost $1.50–$3, and Grab rides across town are $2.",
+    costOfLiving: "One of the highest value-for-money lifestyles on Earth. A modest one-bedroom apartment in Ho Chi Minh City or Da Nang costs $215–$385/mo. Street meals like Phở or Bánh Mì cost $1.50–$3, and Grab rides across town are $2.",
     workday: "Starts early (7:30–8:00 AM) to beat the tropical heat, fueled by strong Vietnamese iced milk coffee (Cà phê sữa đá). Many offices and shops still observe a midday lunch and nap break between 12:00 PM and 1:30 PM.",
     evening: "As temperatures drop, cities come alive. Families ride motorbikes along riverfronts, young people pack aesthetic specialty cafes until 11 PM, and friends gather at lively 'nhậu' street eateries for grilled seafood and cold beer.",
     upsides: [
@@ -82,7 +82,7 @@ export const CURATED: Record<string, CountryDossierProse> = {
     realityCheck: "Safety varies significantly by neighborhood and region requiring local vigilance, and municipal tap water is not potable.",
     culture: "An intoxicating blend of ancient Mesoamerican civilizations and Spanish baroque heritage. Family, art, music (mariachi, son jarocho), and celebrations are at the core of everyday existence. Día de Muertos altars, street-corner tianguis, and long Sunday lunches keep communal life visible, while regional identities from Oaxaca to the Yucatán remain distinct rather than blended into one national story.",
     people: "Warm, expressive, generous, and proud of their rich traditions. Hospitality is a foundational virtue—foreigners are welcomed into conversations and festivities effortlessly. Politeness carries weight: a greeting before any request, and a willingness to chat about family, food, and place, will open more doors than efficiency.",
-    costOfLiving: "Exceptional lifestyle value outside luxury tourist strips. Delicious street tacos are $1–$1.50, vibrant local tianguis produce markets are ultra-cheap, and stylish colonial or modern apartments cost $600–$1,100/mo.",
+    costOfLiving: "Exceptional lifestyle value outside luxury tourist strips. Delicious street tacos are $1–$1.50, vibrant local tianguis produce markets are ultra-cheap, and stylish colonial or modern apartments cost $370–$600/mo.",
     workday: "Vibrant and relationship-driven. Working days feature lively mid-morning breakfasts ('desayunos') and late sit-down lunches ('comidas') with colleagues around 2:00–4:00 PM.",
     evening: "Plazas (zocalos) come alive with children playing, couples dancing, street churro vendors, and neighborhood mezcalerias serving craft cocktails late into the night.",
     upsides: [
@@ -177,7 +177,7 @@ export const CURATED: Record<string, CountryDossierProse> = {
     realityCheck: "Intense tropical midday heat and humidity, seasonal agricultural smoke in the north, and complex long-term visa renewals.",
     culture: "Guided by 'Sabai-Sabai' (contentment and ease) and 'Sanuk' (fun in daily life). Theravada Buddhism deeply informs respectful social etiquette and temple festivals. Monks on morning alms rounds, spirit houses outside shops, and strict conventions around the monarchy and the head and feet sit quietly beneath the tourist-facing surface.",
     people: "Incredibly gracious, smiling, and respectful. Locals go out of their way to make guests feel at home. Conflict is usually deflected with a smile rather than confronted directly, so raised voices and public frustration tend to close doors that calm persistence would open.",
-    costOfLiving: "Remarkably high lifestyle value. Pad Thai and Tom Yum at night stalls cost $1.50–$3, high-rise luxury condos with rooftop pools rent for $500–$850/mo. Bangkok and the islands run higher than Chiang Mai and the northeast, where daily costs drop sharply.",
+    costOfLiving: "Remarkably high lifestyle value. Pad Thai and Tom Yum at night stalls cost $1.50–$3, one-bedroom condos rent for $265–$520/mo. Bangkok and the islands run higher than Chiang Mai and the northeast, where daily costs drop sharply.",
     workday: "Begins early before the heat peaks, punctuated by iced Thai milk tea and street food snacks. A relaxed, polite workplace environment.",
     evening: "Street food night markets come alive with aromas of lemongrass and chili, rooftop sky bars buzz with travelers, and beach towns enjoy acoustic fire shows.",
     upsides: [
@@ -386,7 +386,7 @@ export const CURATED: Record<string, CountryDossierProse> = {
     realityCheck: "Urban safety requires constant street smarts and situational awareness, domestic flights are needed to cross mountain ranges, and traffic congestion is heavy.",
     culture: "Musical, expressive, and regionally distinct. From Caribbean salsa in Cali to Andean coffee culture in the Eje Cafetero, life is lived with rhythm and resilience. Cumbia, vallenato, and champeta each carry their own geography, and Sunday ciclovías turn city streets into bike lanes and impromptu dance floors.",
     people: "Epitome of warmth, politeness, and joy. Colombians are famously conversational and take pride in showcasing their country's transformation. Greetings are elaborate and unhurried, and skipping the hello before a question reads as cold.",
-    costOfLiving: "Very affordable. Fine dining in Medellín or Bogotá costs a fraction of North American prices, and modern high-rise apartments rent for $500–$800/mo. Groceries and transport stay cheap, while imported electronics and cars carry heavy taxes.",
+    costOfLiving: "Very affordable. Fine dining in Medellín or Bogotá costs a fraction of North American prices, and modern high-rise apartments rent for $300–$435/mo. Groceries and transport stay cheap, while imported electronics and cars carry heavy taxes.",
     workday: "Starts early fueled by strong tinto coffee. Warm interpersonal relationships precede business transactions.",
     evening: "Lively salsa clubs, craft coffee shops in El Poblado, and outdoor plazas buzzing with live music and street snacks.",
     upsides: [
@@ -405,7 +405,7 @@ export const CURATED: Record<string, CountryDossierProse> = {
     realityCheck: "Motorbike traffic bottlenecks in tourist areas, conservative legal reforms at the national level, and heavy tropical monsoon downpours.",
     culture: "An archipelago of over 17,000 islands with profound diversity—from Balinese Hindu temple rituals to Javanese arts and coastal seafaring traditions. Gotong royong (mutual aid), communal prayers, and village ceremonies make collective life visible, and religious and regional calendars differ sharply from island to island.",
     people: "Gracious, smiling, and community-minded (Gotong Royong). Respect for elders, visitors, and traditions runs deep. Harmony is prized over directness, so disagreement is often softened, and a patient, indirect approach gets further than confrontation.",
-    costOfLiving: "Genuinely affordable. Private villas with pools in Bali rent for $700–$1,200/mo, local warung meals (Nasi Goreng) cost $1.50–$3. Jakarta and Surabaya run cheaper than the main tourist enclaves, though traffic and commuting eat into the savings.",
+    costOfLiving: "Genuinely affordable. A simple one-bedroom in Bali rents for $170–$280/mo, local warung meals (Nasi Goreng) cost $1.50–$3. Jakarta and Surabaya run cheaper than the main tourist enclaves, though traffic and commuting eat into the savings.",
     workday: "Relaxed tropical pace, especially in coastal and nomad hubs like Canggu and Ubud, surrounded by lush rice terraces.",
     evening: "Watching fiery Indian Ocean sunsets at beach clubs, fresh seafood beach barbecues, and yoga or acoustic sessions.",
     upsides: [

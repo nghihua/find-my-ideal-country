@@ -24,7 +24,8 @@ export const vi: UIStrings = {
   'panel.metricCost': 'Chi phí (1 người)',
   'panel.metricWorkLife': 'Cân bằng công việc và cuộc sống',
   'panel.metricSafety': 'Mức độ an toàn',
-  'panel.metricCostBasis': 'Ước tính cho một người: căn hộ một phòng ngủ tiện nghi, ăn ngoài hằng ngày, đi lại trong thành phố.',
+  'panel.metricCostBasis': 'Ước tính cho một người: căn hộ một phòng ngủ khiêm tốn ngoài trung tâm, đồ ăn địa phương, giao thông công cộng.',
+  'panel.metricCostNote': 'Ở một mình · 1PN · ăn uống bình dân',
   'quiz.fab': 'Tìm quốc gia phù hợp với bạn',
   'quiz.modalTitle': 'Trắc nghiệm tìm nơi sống phù hợp',
   'quiz.modalSubtitle': 'Khám phá nơi sống lý tưởng trong hơn 170 điểm đến',
@@ -92,7 +93,7 @@ export const vi: UIStrings = {
   'quiz.jewelleryLink': 'Hikaru Kako trên Instagram',
   'quiz.retake': 'Làm lại trắc nghiệm',
   'reason.budget.lean':
-    'Chi phí rất phải chăng (dưới 36 triệu ₫/tháng), sống thoải mái',
+    'Chi phí rất phải chăng (dưới 21 triệu ₫/tháng), sống thoải mái',
   'reason.budget.moderate': 'Chi phí sinh hoạt vừa phải ({cost})',
   'reason.budget.premium': 'Dịch vụ công chất lượng cao, hạ tầng hiện đại',
   'reason.rights.lgbtq': 'Pháp luật bảo vệ và xã hội cởi mở với người LGBTQ+',

@@ -55,7 +55,7 @@ function renderQuizStep() {
   const currentSelection = userAnswers[q.id];
 
   document.getElementById('quiz-body')!.innerHTML = `
-    <div class="space-y-5">
+    <div class="space-y-5 px-5 py-5 sm:px-8 sm:py-6">
       <div class="flex items-start justify-between gap-4">
         <div>
           <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium tracking-wide bg-[#e8f0fe] text-[#1a73e8] mb-2">
@@ -106,15 +106,22 @@ function renderQuizStep() {
         }).join('')}
       </div>
 
-      ${currentQuizStep > 0 ? `
-        <div class="pt-2 flex justify-start">
-          <button id="prev-quiz-btn" class="text-xs font-medium text-[#5f6368] hover:text-[#1a73e8] flex items-center gap-1.5 transition-colors">
-            <i class="fa-solid fa-arrow-left"></i> ${t('quiz.prevQuestion')}
-          </button>
-        </div>
-      ` : ''}
-      ${q.multiSelect ? `<div class="space-y-2"><button id="continue-selection-btn" class="w-full py-3 rounded-full bg-[#1a73e8] text-white hover:bg-[#1557b0] transition-colors">${t('quiz.continueSelections')}</button>${q.id === 'continent' ? `<button id="skip-practical-btn" class="w-full py-2 text-xs text-[#5f6368] hover:text-[#1a73e8]">${t('quiz.skipPractical')}</button>` : ''}</div>` : ''}
     </div>
+
+    ${currentQuizStep > 0 || q.multiSelect ? `
+    <!-- Sticky footer: #quiz-body has no padding, so this pins flush to the
+         scroller's bottom edge and options scroll behind the opaque bar. -->
+    <div class="sticky bottom-0 z-10 mt-4 px-5 sm:px-8 pt-3 pb-4 sm:pb-5 bg-white border-t border-[#dadce0]">
+      ${currentQuizStep > 0 ? `
+      <div class="flex justify-start">
+        <button id="prev-quiz-btn" class="text-xs font-medium text-[#5f6368] hover:text-[#1a73e8] flex items-center gap-1.5 transition-colors">
+          <i class="fa-solid fa-arrow-left"></i> ${t('quiz.prevQuestion')}
+        </button>
+      </div>
+      ` : ''}
+      ${q.multiSelect ? `<div class="space-y-2 ${currentQuizStep > 0 ? 'mt-2' : ''}"><button id="continue-selection-btn" class="w-full py-3 rounded-full bg-[#1a73e8] text-white hover:bg-[#1557b0] transition-colors">${t('quiz.continueSelections')}</button>${q.id === 'continent' ? `<button id="skip-practical-btn" class="w-full py-2 text-xs text-[#5f6368] hover:text-[#1a73e8]">${t('quiz.skipPractical')}</button>` : ''}</div>` : ''}
+    </div>
+    ` : ''}
   `;
 
   // Attach option click listeners
@@ -206,7 +213,7 @@ function calculateQuizResult() {
     const budgetSelection = selectedValues('budget');
     if (budgetSelection.length) {
       const fitsSelectedBudget = budgetSelection.some(ans =>
-        ans === 'premium' || (ans === 'moderate' && dim.costIndex <= 3) || (ans === 'lean' && dim.costIndex <= 2));
+        ans === 'premium' || (ans === 'moderate' && dim.costIndex <= 3) || (ans === 'lean' && dim.costIndex <= 1));
       if (!fitsSelectedBudget) return false;
     }
 
@@ -710,7 +717,7 @@ function calculateQuizResult() {
   scoredCountries.forEach((item, index) => colors.set(item.country.name, index < 5 ? '#d9f2e3' : item.matchPercent >= 80 ? '#fff0c2' : '#f1f3f4'));
   setMatchColors(colors);
   if (!scoredCountries.length) {
-    document.getElementById('quiz-body')!.innerHTML = `<p>${t('quiz.emptyFilters')}</p>`;
+    document.getElementById('quiz-body')!.innerHTML = `<p class="px-5 py-5 sm:px-8 sm:py-6">${t('quiz.emptyFilters')}</p>`;
     return;
   }
 
@@ -778,7 +785,7 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
   };
 
   document.getElementById('quiz-body')!.innerHTML = `
-    <div class="space-y-5">
+    <div class="space-y-5 px-5 py-5 sm:px-8 sm:py-6">
       <!-- Match Header Banner (Google Flights / Travel Styled Summary) -->
       <div class="text-center space-y-2.5">
         <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#e6f4ea] text-[#137333] border border-[#ceead6] text-xs font-semibold">

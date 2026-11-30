@@ -11,13 +11,6 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
       'Select any continents you would consider. Leave everything unselected to include all regions.',
     category: 'openness',
     options: [
-      {
-        label: 'Anywhere',
-        desc: 'Keep every region in the results.',
-        value: 'all',
-        icon: 'fa-solid fa-earth-americas',
-        isNoPreference: true,
-      },
       ...[
         'Europe',
         'Asia',
@@ -38,6 +31,13 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
           'fa-solid fa-water',
         ][i],
       })),
+      {
+        label: 'Anywhere',
+        desc: 'Keep every region in the results.',
+        value: 'all',
+        icon: 'fa-solid fa-earth-americas',
+        isNoPreference: true,
+      },
     ],
   },
   {
@@ -50,13 +50,6 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
       'A broad timezone-region filter; countries can span multiple time zones.',
     category: 'openness',
     options: [
-      {
-        label: 'No timezone constraint',
-        desc: 'Keep all destinations.',
-        value: 'all',
-        icon: 'fa-solid fa-clock',
-        isNoPreference: true,
-      },
       {
         label: 'Americas',
         desc: 'Prefer overlap with the Americas.',
@@ -74,6 +67,13 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
         desc: 'Prefer overlap with Asia or Oceania.',
         value: 'Asia/Oceania',
         icon: 'fa-solid fa-clock',
+      },
+      {
+        label: 'No timezone constraint',
+        desc: 'Keep all destinations.',
+        value: 'all',
+        icon: 'fa-solid fa-clock',
+        isNoPreference: true,
       },
     ],
   },
@@ -256,23 +256,23 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
     stageName: 'Essentials & Dealbreakers',
     question: 'What is your monthly budget ceiling?',
     subtitle:
-      'Includes rent for a comfortable 1-bedroom flat, daily meals out, and transit.',
+      'Includes a modest one-bedroom outside the centre, local food, and public transport.',
     category: 'budget',
     options: [
       {
-        label: 'Lean & High-Value (<$1,500/mo)',
-        desc: 'Dine out daily, live in a modern flat, stretch every dollar.',
+        label: 'Lean & High-Value (<$800/mo)',
+        desc: 'Cook local staples, rent modestly, stretch every dollar.',
         value: 'lean',
         icon: 'fa-solid fa-wallet',
       },
       {
-        label: 'Comfortable Mid-Range ($1,500 – $2,800/mo)',
+        label: 'Comfortable Mid-Range ($800 – $1,250/mo)',
         desc: 'Solid European or Asian living standard, quality healthcare, dining freedom.',
         value: 'moderate',
         icon: 'fa-solid fa-scale-balanced',
       },
       {
-        label: 'Premium & High-Income ($2,800+/mo)',
+        label: 'Premium & High-Income ($1,250+/mo)',
         desc: 'Spotless infrastructure, world-class public services, top salaries.',
         value: 'premium',
         icon: 'fa-solid fa-landmark',

@@ -19,13 +19,6 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     subtitle: 'Chọn các châu lục bạn sẵn sàng đến ở.',
     category: 'openness',
     options: [
-      {
-        label: 'Sao cũng được',
-        desc: 'Tôi không quan trọng yếu tố này',
-        value: 'all',
-        icon: 'fa-solid fa-asterisk',
-        isNoPreference: true,
-      },
       ...[
         'Europe',
         'Asia',
@@ -46,6 +39,13 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
           'fa-solid fa-water',
         ][i],
       })),
+      {
+        label: 'Sao cũng được',
+        desc: 'Tôi không quan trọng yếu tố này',
+        value: 'all',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
     ],
   },
   {
@@ -58,13 +58,6 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
       'Nếu bạn làm việc từ xa hoặc muốn dễ gọi cho bạn bè người thân, có thể ưu tiên múi giờ giống họ.',
     category: 'openness',
     options: [
-      {
-        label: 'Sao cũng được',
-        desc: 'Tôi không quan trọng yếu tố này',
-        value: 'all',
-        icon: 'fa-solid fa-asterisk',
-        isNoPreference: true,
-      },
       {
         label: 'Châu Mỹ',
         desc: 'Ưu tiên múi giờ trùng với châu Mỹ.',
@@ -83,6 +76,13 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
         value: 'Asia/Oceania',
         icon: 'fa-solid fa-clock',
       },
+      {
+        label: 'Sao cũng được',
+        desc: 'Tôi không quan trọng yếu tố này',
+        value: 'all',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
     ],
   },
   {
@@ -92,7 +92,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     stageName: 'Vị trí & thực tế',
     question: 'Chế độ y tế thế nào hợp với bạn?',
     subtitle:
-      'Chỉ xét ở cấp độ quốc gia; phạm vi bảo hiểm và chi phí tùy thuộc điều kiện tham gia và nơi bạn sinh sống.',
+      'Chỉ xét chính sách chung của cả nước; quyền lợi thực tế có thể tùy thuộc điều kiện tham gia.',
     category: 'openness',
     options: [
       {
@@ -129,7 +129,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     stageName: 'Vị trí & thực tế',
     question: 'Bạn muốn đến nơi có hệ thống thuế như thế nào?',
     subtitle:
-      'Thuế phụ thuộc vào tình trạng cư trú, nguồn thu nhập và hoàn cảnh cá nhân.',
+      'Chỉ xét chính sách chung của cả nước; thuế thực tế còn phụ thuộc vào tình trạng cư trú, nguồn thu nhập và hoàn cảnh cá nhân.',
     category: 'openness',
     options: [
       {
@@ -191,7 +191,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     stageName: 'Điều kiện tiên quyết',
     question: 'Con đường định cư nào khả thi đối với bạn?',
     subtitle:
-      'Ước lượng thôi. Điều kiện tham gia tùy thuộc hộ chiếu, tuổi, thu nhập và tình hình việc làm của bạn.',
+      'Bạn có thể thông qua hình thức nào sau đây để đến ở lâu dài tại quốc gia đó?',
     category: 'career',
     options: [
       {
@@ -263,25 +263,24 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     stage: 1,
     stageName: 'Điều kiện tiên quyết',
     question: 'Mức chi tiêu tối đa hằng tháng của bạn là bao nhiêu',
-    subtitle:
-      'Gồm tiền thuê căn hộ một phòng ngủ tiện nghi, ăn ngoài hằng ngày và chi phí đi lại.',
+    subtitle: 'Tiền thuê nhà, ăn uống và di chuyển.',
     category: 'budget',
     options: [
       {
-        label: 'Tiết kiệm & chi phí thấp (dưới 39 triệu ₫/tháng)',
-        desc: 'Ăn ngoài mỗi ngày, ở căn hộ hiện đại, tối ưu từng đồng tiêu.',
+        label: 'Tiết kiệm (dưới 21 triệu ₫/tháng)',
+        desc: 'Tự nấu ăn, thuê nhà bình dân, tiết kiệm từng đồng.',
         value: 'lean',
         icon: 'fa-solid fa-wallet',
       },
       {
-        label: 'Dư dả tầm trung (39–72 triệu ₫/tháng)',
-        desc: 'Mức sống ổn ở châu Âu hoặc châu Á, y tế chất lượng, thoải mái ăn uống.',
+        label: 'Trung lưu (21–32 triệu ₫/tháng)',
+        desc: 'Mức sống trung lưu ở châu Âu hoặc châu Á, y tế chất lượng, thoải mái ăn uống.',
         value: 'moderate',
         icon: 'fa-solid fa-scale-balanced',
       },
       {
-        label: 'Cao cấp & thu nhập cao (từ 72 triệu ₫/tháng trở lên)',
-        desc: 'Hạ tầng hoàn hảo, dịch vụ công đẳng cấp thế giới, mức lương top.',
+        label: 'Cao (từ 32 triệu ₫/tháng trở lên)',
+        desc: 'Cơ sở hạ tầng tốt, dịch vụ công hàng đầu thế giới, mức lương top.',
         value: 'premium',
         icon: 'fa-solid fa-landmark',
       },
@@ -538,7 +537,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     stageName: 'Khí hậu & thời tiết',
     question: 'Bạn thích nơi có độ ẩm thế nào?',
     subtitle:
-      'Xét trung bình toàn quốc gia; ven biển, vùng núi và các mùa có thể khác hẳn nhau.',
+      'Chỉ xét khí hậu nhìn chung của cả nước; ven biển, vùng núi và các mùa có thể khác hẳn nhau.',
     category: 'humidity',
     options: [
       {
@@ -611,7 +610,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     stageName: 'Khí hậu & thời tiết',
     question: 'Bạn thích tuyết không?',
     subtitle:
-      'Đây là mô tả chung cho cả nước; độ cao và vùng miền ảnh hưởng rất nhiều.',
+      'Chỉ xét khí hậu nhìn chung của cả nước; độ cao và vùng miền ảnh hưởng rất nhiều.',
     category: 'snowfall',
     options: [
       {
