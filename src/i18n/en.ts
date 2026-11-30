@@ -22,9 +22,10 @@ export const en = {
   'panel.titleFallback': 'Country Name',
   'panel.taglineFallback': 'A brief summary of the vibe.',
   'panel.closeTitle': 'Close panel',
-  'panel.metricCost': 'Monthly Cost',
+  'panel.metricCost': 'Cost (1 person)',
   'panel.metricWorkLife': 'Work-Life',
   'panel.metricSafety': 'Safety',
+  'panel.metricCostBasis': 'Estimate for one person: furnished one-bedroom apartment, eating out daily, local transport.',
 
   // Quiz
   'quiz.fab': 'Find My Ideal Country',

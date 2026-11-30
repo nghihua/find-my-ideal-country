@@ -314,7 +314,7 @@ The QC locale gate from Phase 0 is a precondition for 1F. Steps 1A–1E are inde
 | :--- | :--- |
 | **Root URL (`/`)** | Redirect `/` to `/en/` initially; evaluate auto-redirect via `Accept-Language` headers later. |
 | **Mixed Content Fallback** | Silent fallback to English per string; seamlessly supported by `CONTENT['vi'][name]?.tagline ?? CONTENT['en'][name].tagline`. |
-| **Cost Notation** | Keep USD range notation (`$1,600 – $2,400/mo`) initially; review Vietnamese currency display in Phase 2. |
+| **Cost Notation** | English shows the USD range (`$1,600 – $2,400/mo`). Vietnamese replaces it with VND only — `≈ 41–59 triệu ₫/tháng`, whole triệu, no dollar line — converted by the assembler's `localizeCost` via the static, dated rate in `src/data/currency.ts` (`USD_TO_VND_RATE = 25,682`, SBV central reference 2026-11-30); the rate is shown in the dossier cost tooltip. No live FX call: prerendered pages stay cacheable and deterministic. Structured ranges (metadata, templates, fallback prompts, quiz budget labels/reasons) use the helper; Vietnamese `costOfLiving` prose uses hand-written VND amounts at the same rate. Unparsable ranges fall back to the USD range with `/tháng`. |
 | **Country Exonyms** | Use established Vietnamese exonyms for ~45 countries (Pháp, Đức, Ý, Nhật Bản, Hàn Quốc, Úc, Mỹ, v.v.); keep international names for countries without standard Vietnamese exonyms. |
 | **Translation Drafting** | Machine-translation (LLM/Google Translate) drafted via structured handoff sheets, human-reviewed for banned tokens and quotes. |
 

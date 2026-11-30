@@ -268,19 +268,19 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     category: 'budget',
     options: [
       {
-        label: 'Tiết kiệm & chi phí thấp (<1.500 USD/tháng)',
+        label: 'Tiết kiệm & chi phí thấp (dưới 39 triệu ₫/tháng)',
         desc: 'Ăn ngoài mỗi ngày, ở căn hộ hiện đại, tối ưu từng đồng tiêu.',
         value: 'lean',
         icon: 'fa-solid fa-wallet',
       },
       {
-        label: 'Dư dả tầm trung (1.500 – 2.800 USD/tháng)',
+        label: 'Dư dả tầm trung (39–72 triệu ₫/tháng)',
         desc: 'Mức sống ổn ở châu Âu hoặc châu Á, y tế chất lượng, thoải mái ăn uống.',
         value: 'moderate',
         icon: 'fa-solid fa-scale-balanced',
       },
       {
-        label: 'Cao cấp & thu nhập cao (từ 2.800 USD/tháng trở lên)',
+        label: 'Cao cấp & thu nhập cao (từ 72 triệu ₫/tháng trở lên)',
         desc: 'Hạ tầng hoàn hảo, dịch vụ công đẳng cấp thế giới, mức lương top.',
         value: 'premium',
         icon: 'fa-solid fa-landmark',

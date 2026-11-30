@@ -1,6 +1,7 @@
 import type { CountryData, SocialRightsKey } from '../data/countries';
 import { getSocialRightScore } from '../data/countries';
 import { describeClimateProfilePoints } from '../data/climateProfiles';
+import { USD_TO_VND_NOTE } from '../data/currency';
 import { socialWarmthBandLabel } from '../data/socialWarmth';
 import type { Locale } from '../i18n';
 import { t, getLocale } from '../i18n';
@@ -58,7 +59,10 @@ export function renderCountryDossier(data: CountryData) {
   document.getElementById('panel-region')!.textContent = localizedRegionLabel(data.region);
   document.getElementById('panel-title')!.textContent = getLocalizedName(data.name, getLocale());
   document.getElementById('panel-tagline')!.textContent = `"${data.tagline}"`;
-  document.getElementById('metric-cost')!.textContent = data.cost;
+  const costEl = document.getElementById('metric-cost')!;
+  costEl.textContent = data.cost;
+  const costBasis = t('panel.metricCostBasis');
+  costEl.title = getLocale() === 'vi' ? `${costBasis}\n${USD_TO_VND_NOTE}` : costBasis;
   document.getElementById('metric-wlb')!.textContent = data.wlb;
   document.getElementById('metric-safety')!.textContent = data.safety;
 

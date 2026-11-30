@@ -6,10 +6,13 @@ import type { UIStrings } from './en';
 // build time).
 
 export const vi: UIStrings = {
-  'layout.title': 'Tìm quốc gia phù hợp với bạn — Bản đồ tương tác khám phá lối sống và định cư khắp thế giới',
-  'layout.description': 'So sánh 200 quốc gia để tìm nơi sống phù hợp với bạn. Khám phá bản đồ thế giới tương tác, làm trắc nghiệm lối sống và tìm hiểu thông tin thực tế về cuộc sống và định cư tại từng điểm đến.',
+  'layout.title':
+    'Tìm quốc gia phù hợp với bạn — Bản đồ tương tác khám phá lối sống và định cư khắp thế giới',
+  'layout.description':
+    'So sánh 200 quốc gia để tìm nơi sống phù hợp với bạn. Khám phá bản đồ thế giới tương tác, làm trắc nghiệm lối sống và tìm hiểu thông tin thực tế về cuộc sống và định cư tại từng điểm đến.',
   'header.brand.title': 'Tìm quốc gia phù hợp với bạn',
-  'header.brand.subtitle': 'Khám phá cuộc sống và cơ hội định cư trên khắp thế giới',
+  'header.brand.subtitle':
+    'Khám phá cuộc sống và cơ hội định cư trên khắp thế giới',
   'header.resetZoom': 'Đặt lại mức thu phóng bản đồ',
   'header.searchLabel': 'Tìm quốc gia hoặc điểm đến',
   'header.searchPlaceholder': 'Nhập tên quốc gia...',
@@ -18,9 +21,10 @@ export const vi: UIStrings = {
   'panel.titleFallback': 'Tên quốc gia',
   'panel.taglineFallback': 'Đôi nét về cuộc sống ở đây',
   'panel.closeTitle': 'Đóng bảng thông tin',
-  'panel.metricCost': 'Chi phí sinh hoạt hàng tháng',
+  'panel.metricCost': 'Chi phí (1 người)',
   'panel.metricWorkLife': 'Cân bằng công việc và cuộc sống',
   'panel.metricSafety': 'Mức độ an toàn',
+  'panel.metricCostBasis': 'Ước tính cho một người: căn hộ một phòng ngủ tiện nghi, ăn ngoài hằng ngày, đi lại trong thành phố.',
   'quiz.fab': 'Tìm quốc gia phù hợp với bạn',
   'quiz.modalTitle': 'Trắc nghiệm tìm nơi sống phù hợp',
   'quiz.modalSubtitle': 'Khám phá nơi sống lý tưởng trong hơn 170 điểm đến',
@@ -31,30 +35,35 @@ export const vi: UIStrings = {
   'quiz.continueSelections': 'Tiếp tục',
   'quiz.skipPractical': 'Bỏ qua các tiêu chí thực tế',
   'quiz.resultSubtitle': 'Những điểm đến phù hợp với bạn',
-  'quiz.emptyFilters': 'Không tìm thấy điểm đến nào phù hợp với các tiêu chí bạn đã chọn. Hãy làm lại trắc nghiệm và nới lỏng một vài điều kiện loại trừ.',
+  'quiz.emptyFilters':
+    'Không tìm thấy điểm đến nào phù hợp với các tiêu chí bạn đã chọn. Hãy làm lại trắc nghiệm và nới lỏng một vài điều kiện loại trừ.',
   'quiz.matchPercent': 'Mức độ phù hợp: {percent}%',
   'quiz.youShouldLiveIn': 'Có vẻ {name} là nơi dành cho bạn!',
   'quiz.monthlyBudget': 'Ngân sách hàng tháng',
   'quiz.workLife': 'Cân bằng công việc và cuộc sống',
   'quiz.safetyScore': 'Điểm an toàn',
   'quiz.weatherIn': 'Thời tiết điển hình tại {name}',
-  'quiz.weatherNote': 'Khoảng nhiệt độ theo mùa chỉ mang tính ước tính; thời tiết thực tế thay đổi tùy khu vực, độ cao và mùa.',
+  'quiz.weatherNote':
+    'Khoảng nhiệt độ theo mùa chỉ mang tính ước tính; thời tiết thực tế thay đổi tùy khu vực, độ cao và mùa.',
   'quiz.whyFits': 'Vì sao {name} phù hợp với bạn:',
-  'quiz.balancedFallback': 'Chất lượng sống cân bằng, đáp ứng những ưu tiên của bạn',
+  'quiz.balancedFallback':
+    'Chất lượng sống cân bằng, đáp ứng những ưu tiên của bạn',
   'quiz.fromProfile': 'Thông tin từ hồ sơ {name}:',
   'quiz.profileHighlights': 'Những điểm nổi bật',
   'quiz.realityCheckTitle': 'Điều cần cân nhắc:',
-  'quiz.realityCheckFallback': 'Biết tiếng địa phương và kiên nhẫn khi làm thủ tục giấy tờ sẽ là lợi thế.',
+  'quiz.realityCheckFallback':
+    'Biết tiếng địa phương và kiên nhẫn khi làm thủ tục giấy tờ sẽ là lợi thế.',
   'quiz.exploreOnMap': 'Xem {name} trên bản đồ',
   'quiz.runnerUp': 'Lựa chọn thứ hai: {name} ({percent}%)',
   'quiz.wildcard': 'Ứng viên bất ngờ: {name} ({percent}%)',
-  'quiz.rightsFlaggedTitle': 'Cũng rất phù hợp — nhưng không đạt tiêu chuẩn quyền bạn yêu cầu',
+  'quiz.rightsFlaggedTitle':
+    'Cũng rất phù hợp — nhưng không đạt tiêu chuẩn quyền bạn yêu cầu',
   'quiz.compareTopTwo': 'So sánh hai lựa chọn hàng đầu',
   'quiz.downloadCard': 'Tải thẻ hồ sơ cá nhân',
   'quiz.exploreAllMatches': 'Xem tất cả điểm đến phù hợp trên bản đồ',
   'quiz.comparisonTitle': '{a} và {b}',
   'quiz.comparisonFactor': 'Tiêu chí',
-  'quiz.rowMonthlyCost': 'Chi phí sinh hoạt hàng tháng',
+  'quiz.rowMonthlyCost': 'Chi phí sinh hoạt',
   'quiz.rowTransit': 'Giao thông công cộng',
   'quiz.rowSundayRhythm': 'Nhịp sống ngày Chủ nhật',
   'quiz.rowTypicalWeather': 'Thời tiết điển hình',
@@ -66,7 +75,8 @@ export const vi: UIStrings = {
   'quiz.rowNaturalHazards': 'Rủi ro thiên tai',
   'quiz.rowTradeOff': 'Điểm phải đánh đổi',
   'quiz.rowRealityCheck': 'Điều cần biết trước khi chuyển đến',
-  'quiz.comparisonNote': 'Thông tin chỉ mang tính tham khảo ở cấp quốc gia. Điều kiện xin visa, chính sách thuế, khả năng tiếp cận dịch vụ y tế và các yếu tố môi trường còn tùy thuộc vào hoàn cảnh cá nhân và địa điểm cụ thể. Hãy kiểm tra thông tin mới nhất cho trường hợp của bạn và nơi bạn định đến.',
+  'quiz.comparisonNote':
+    'Thông tin chỉ mang tính tham khảo ở cấp quốc gia. Điều kiện xin visa, chính sách thuế, khả năng tiếp cận dịch vụ y tế và các yếu tố môi trường còn tùy thuộc vào hoàn cảnh cá nhân và địa điểm cụ thể. Hãy kiểm tra thông tin mới nhất cho trường hợp của bạn và nơi bạn định đến.',
   'quiz.sourceN': 'Nguồn {n}',
   'quiz.visaResidency': 'Đã có quyền cư trú (không tính điểm)',
   'quiz.visaNotAnswered': 'Chưa trả lời',
@@ -77,50 +87,78 @@ export const vi: UIStrings = {
   'quiz.persona.carFree': 'Người sống ở thành phố không cần ô tô',
   'quiz.persona.streetLife': 'Người thích khám phá nhịp sống đường phố',
   'quiz.persona.globalCitizen': 'Công dân toàn cầu',
-  'quiz.jewelleryNote': 'Bạn đang tìm những món trang sức vintage xinh xắn? Ghé xem',
+  'quiz.jewelleryNote':
+    'Bạn đang tìm những món trang sức vintage xinh xắn? Ghé xem',
   'quiz.jewelleryLink': 'Hikaru Kako trên Instagram',
   'quiz.retake': 'Làm lại trắc nghiệm',
-  'reason.budget.lean': 'Chi phí rất phải chăng (dưới 1.400 USD/tháng), sống thoải mái',
+  'reason.budget.lean':
+    'Chi phí rất phải chăng (dưới 36 triệu ₫/tháng), sống thoải mái',
   'reason.budget.moderate': 'Chi phí sinh hoạt vừa phải ({cost})',
   'reason.budget.premium': 'Dịch vụ công chất lượng cao, hạ tầng hiện đại',
   'reason.rights.lgbtq': 'Pháp luật bảo vệ và xã hội cởi mở với người LGBTQ+',
   'reason.rights.gender': 'Bảo vệ bình đẳng giới chặt chẽ theo pháp luật',
   'reason.rights.expression': 'Bảo vệ mạnh mẽ cho tự do ngôn luận và báo chí',
-  'reason.rights.religious': 'Tự do đầy đủ theo bất kỳ tôn giáo nào hoặc không theo',
-  'reason.rights.racialEthnic': 'Luật chống phân biệt đối xử mạnh mẽ cho nhóm thiểu số',
-  'reason.rights.reproductive': 'Tiếp cận đầy đủ dịch vụ chăm sóc sức khỏe sinh sản',
-  'reason.transit.walkableRail': 'Giao thông công cộng phát triển, đi bộ thuận tiện',
+  'reason.rights.religious':
+    'Tự do đầy đủ theo bất kỳ tôn giáo nào hoặc không theo',
+  'reason.rights.racialEthnic':
+    'Luật chống phân biệt đối xử mạnh mẽ cho nhóm thiểu số',
+  'reason.rights.reproductive':
+    'Tiếp cận đầy đủ dịch vụ chăm sóc sức khỏe sinh sản',
+  'reason.transit.walkableRail':
+    'Giao thông công cộng phát triển, đi bộ thuận tiện',
   'reason.transit.motorbike': 'Xe máy phổ biến, di chuyển linh hoạt',
   'reason.transit.car': 'Đường cao tốc rộng rãi, thuận tiện đi ô tô',
-  'reason.convenience.high': 'Cửa hàng mở cửa 24/7, giao hàng nhanh, dịch vụ giá hợp lý',
-  'reason.convenience.diy': 'Văn hóa tự phục vụ, tôn trọng thời gian nghỉ ngơi của nhân viên',
+  'reason.convenience.high':
+    'Cửa hàng mở cửa 24/7, giao hàng nhanh, dịch vụ giá hợp lý',
+  'reason.convenience.diy':
+    'Văn hóa tự phục vụ, tôn trọng thời gian nghỉ ngơi của nhân viên',
   'reason.weekend.vibrant': 'Mua sắm, ăn uống và vui chơi nhộn nhịp suốt tuần',
   'reason.weekend.quiet': 'Cuối tuần yên tĩnh, buổi tối thanh bình',
-  'reason.climate.tropical': 'Nắng ấm quanh năm, thích hợp với lối sống ngoài trời',
-  'reason.climate.fourSeasons': 'Bốn mùa rõ rệt, mùa thu se lạnh, mùa đông có tuyết',
+  'reason.climate.tropical':
+    'Nắng ấm quanh năm, thích hợp với lối sống ngoài trời',
+  'reason.climate.fourSeasons':
+    'Bốn mùa rõ rệt, mùa thu se lạnh, mùa đông có tuyết',
   'reason.climate.mildCoastal': 'Khí hậu ven biển ôn hòa, gió biển mát mẻ',
   'reason.religion.secular': 'Xã hội thế tục, ít áp lực tôn giáo',
-  'reason.religion.tradition': 'Truyền thống văn hóa phong phú, nhiều lễ hội, ít ràng buộc tôn giáo',
-  'reason.religion.prominent': 'Đời sống tâm linh sôi động, nhiều cơ sở tôn giáo',
-  'reason.openness.cosmopolitan': 'Xã hội đa văn hóa, tiếng Anh phổ biến, dễ hòa nhập',
-  'reason.openness.reserved': 'Dễ trải nghiệm đời sống bản địa, nhưng ít tiện ích dành cho người nước ngoài',
-  'reason.fabric.woven5': 'Cộng đồng gắn bó, người dân thân thiện và hiếu khách',
+  'reason.religion.tradition':
+    'Truyền thống văn hóa phong phú, nhiều lễ hội, ít ràng buộc tôn giáo',
+  'reason.religion.prominent':
+    'Đời sống tâm linh sôi động, nhiều cơ sở tôn giáo',
+  'reason.openness.cosmopolitan':
+    'Xã hội đa văn hóa, tiếng Anh phổ biến, dễ hòa nhập',
+  'reason.openness.reserved':
+    'Dễ trải nghiệm đời sống bản địa, nhưng ít tiện ích dành cho người nước ngoài',
+  'reason.fabric.woven5':
+    'Cộng đồng gắn bó, người dân thân thiện và hiếu khách',
   'reason.fabric.woven4': 'Môi trường thân thiện, dễ kết nối với hàng xóm',
-  'reason.fabric.balanced3': 'Cư xử lịch sự, thân thiện vừa phải và tôn trọng riêng tư',
+  'reason.fabric.balanced3':
+    'Cư xử lịch sự, thân thiện vừa phải và tôn trọng riêng tư',
   'reason.fabric.private1': 'Văn hóa coi trọng không gian riêng và sự riêng tư',
-  'reason.fabric.private2': 'Người dân lịch sự, kín đáo, ít hỏi chuyện riêng tư',
-  'reason.density.bustling': 'Đô thị đông đúc, nhộn nhịp, đường phố đầy sức sống',
-  'reason.density.spacious': 'Không gian rộng rãi, ít đông đúc, nhiều cảnh quan yên bình',
-  'reason.career.nomadRemote': 'Có visa dành cho người làm việc từ xa; vẫn cần đáp ứng điều kiện',
-  'reason.career.nomadLimited': 'Có visa làm việc từ xa nhưng điều kiện hạn chế; cần kiểm tra yêu cầu thu nhập và thời gian lưu trú',
-  'reason.career.corporate': 'Trung tâm của các tập đoàn quốc tế, nhiều cơ hội việc làm lương cao',
-  'reason.priority.safety': 'Mức độ an toàn cá nhân hàng đầu thế giới (Điểm an toàn: {value})',
-  'reason.priority.foodie': 'Ẩm thực phong phú, nổi tiếng với nhiều món ăn đặc sắc',
-  'reason.priority.wlb': 'Cân bằng công việc và cuộc sống tốt, thời gian nghỉ ngơi được bảo đảm ({value})',
-  'reason.priority.nature': 'Dễ dàng tiếp cận núi non, bờ biển và vườn quốc gia tuyệt đẹp',
+  'reason.fabric.private2':
+    'Người dân lịch sự, kín đáo, ít hỏi chuyện riêng tư',
+  'reason.density.bustling':
+    'Đô thị đông đúc, nhộn nhịp, đường phố đầy sức sống',
+  'reason.density.spacious':
+    'Không gian rộng rãi, ít đông đúc, nhiều cảnh quan yên bình',
+  'reason.career.nomadRemote':
+    'Có visa dành cho người làm việc từ xa; vẫn cần đáp ứng điều kiện',
+  'reason.career.nomadLimited':
+    'Có visa làm việc từ xa nhưng điều kiện hạn chế; cần kiểm tra yêu cầu thu nhập và thời gian lưu trú',
+  'reason.career.corporate':
+    'Trung tâm của các tập đoàn quốc tế, nhiều cơ hội việc làm lương cao',
+  'reason.priority.safety':
+    'Mức độ an toàn cá nhân hàng đầu thế giới (Điểm an toàn: {value})',
+  'reason.priority.foodie':
+    'Ẩm thực phong phú, nổi tiếng với nhiều món ăn đặc sắc',
+  'reason.priority.wlb':
+    'Cân bằng công việc và cuộc sống tốt, thời gian nghỉ ngơi được bảo đảm ({value})',
+  'reason.priority.nature':
+    'Dễ dàng tiếp cận núi non, bờ biển và vườn quốc gia tuyệt đẹp',
   'reason.priority.warmth': 'Cộng đồng gắn bó, hàng xóm dễ trở thành bạn bè',
-  'reason.visa.available': 'Có diện visa phù hợp với mục đích định cư này; vẫn cần đáp ứng điều kiện',
-  'reason.visa.limited': 'Visa chỉ dành cho một số đối tượng; cần kiểm tra yêu cầu về quốc tịch, tuổi, thu nhập và người bảo lãnh',
+  'reason.visa.available':
+    'Có diện visa phù hợp với mục đích định cư này; vẫn cần đáp ứng điều kiện',
+  'reason.visa.limited':
+    'Visa chỉ dành cho một số đối tượng; cần kiểm tra yêu cầu về quốc tịch, tuổi, thu nhập và người bảo lãnh',
   'evidence.costOfLiving': 'Chi phí sinh hoạt',
   'evidence.eveningRhythm': 'Nhịp sống buổi tối',
   'evidence.people': 'Con người',
@@ -165,12 +203,14 @@ export const vi: UIStrings = {
   'dossier.rights.religious': 'Tự do tôn giáo',
   'dossier.rights.racialEthnic': 'Bình đẳng chủng tộc & dân tộc',
   'dossier.rights.reproductive': 'Quyền sức khỏe sinh sản',
-  'dossier.rightsDisclaimer': 'Mức phân bậc phản ánh địa vị pháp lý và các chỉ số quyền lớn; không phải tư vấn pháp lý.',
+  'dossier.rightsDisclaimer':
+    'Mức phân bậc phản ánh địa vị pháp lý và các chỉ số quyền lớn; không phải tư vấn pháp lý.',
   'dossier.rightsOverall': 'Tổng thể',
   'dossier.practicalTitle': 'Các yếu tố khi định cư',
   'dossier.checked': 'Cập nhật: {date}',
   'dossier.dataNeedsSourcing': 'Dữ liệu cần bổ sung nguồn',
-  'dossier.practicalDisclaimer': 'Thông tin chỉ mang tính tham khảo ở cấp quốc gia. Điều kiện định cư, chi phí, dịch vụ và môi trường có thể khác nhau tùy hoàn cảnh và địa điểm. Hãy kiểm tra thông tin mới nhất cho trường hợp của bạn.',
+  'dossier.practicalDisclaimer':
+    'Thông tin chỉ mang tính tham khảo ở cấp quốc gia. Điều kiện định cư, chi phí, dịch vụ và môi trường có thể khác nhau tùy hoàn cảnh và địa điểm. Hãy kiểm tra thông tin mới nhất cho trường hợp của bạn.',
   'dossier.visaRoutes': 'Các diện visa',
   'dossier.healthcare': 'Dịch vụ y tế',
   'dossier.englishIndependence': 'Khả năng sinh hoạt bằng tiếng Anh',
@@ -180,7 +220,8 @@ export const vi: UIStrings = {
   'dossier.taxProfile': 'Chính sách thuế',
   'dossier.sourceN': 'Nguồn {n}',
   'dossier.realityCheckTitle': 'Điều cần cân nhắc',
-  'dossier.realityCheckFallback': 'Thủ tục giấy tờ, việc học ngôn ngữ và làm quen với văn hóa địa phương đều cần thời gian và sự kiên nhẫn.',
+  'dossier.realityCheckFallback':
+    'Thủ tục giấy tờ, việc học ngôn ngữ và làm quen với văn hóa địa phương đều cần thời gian và sự kiên nhẫn.',
   'dossier.upsidesTitle': 'Điểm cộng',
   'dossier.downsidesTitle': 'Điểm trừ',
   'dossier.workdayTitle': 'Một ngày thường',
@@ -219,7 +260,8 @@ export const vi: UIStrings = {
   'author.copy': 'Sao chép',
   'author.openMailTitle': 'Mở ứng dụng email',
   'author.feedbackHeading': 'Có góp ý hoặc đề xuất?',
-  'author.feedbackBody': 'Bạn có thể đề xuất điểm đến mới, cập nhật dữ liệu chi phí sinh hoạt hoặc chia sẻ trải nghiệm định cư của mình. Mọi góp ý đều được chào đón!',
+  'author.feedbackBody':
+    'Bạn có thể đề xuất điểm đến mới, cập nhật dữ liệu chi phí sinh hoạt hoặc chia sẻ trải nghiệm định cư của mình. Mọi góp ý đều được chào đón!',
   'author.copiedToast': 'Đã sao chép email!',
   'author.emailFallbackToast': 'Email: {email}',
   'toast.default': 'Thông báo',

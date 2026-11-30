@@ -4,6 +4,7 @@ import { COUNTRY_CLIMATE_PROFILES, estimateClimateProfile } from './climateProfi
 import { COUNTRY_SOCIAL_WARMTH, estimateSocialWarmth } from './socialWarmth';
 import { PRACTICAL_FACTORS } from './practicalFactors';
 import { getContentRegistry, getRegionalTemplateRegistry, getRegionalFallbackSentences, getLocalizedPracticalNotes, getLocalizedSocialWarmthNotes } from './content';
+import { costToVndRange } from './currency';
 
 export interface CountryMetadata {
   name: string;
@@ -1028,6 +1029,18 @@ export const GLOBAL_COUNTRY_METADATA: Record<string, CountryMetadata> = {
 };
 
 /**
+ * Localize the machine cost range for display. Metadata and templates keep the
+ * canonical English USD range ("$850 – $1,400/mo"); English shows it verbatim,
+ * Vietnamese shows the VND approximation only ("≈ 22–36 triệu ₫/tháng"). If a
+ * range cannot be parsed, vi falls back to the USD range with the unit
+ * translated so no cost figure is lost.
+ */
+function localizeCost(cost: string, locale: string): string {
+  if (locale !== 'vi' || typeof cost !== 'string') return cost;
+  return costToVndRange(cost) ?? cost.replace(/\/mo\b/g, '/tháng');
+}
+
+/**
  * Returns a complete CountryData object for any country on Earth.
  */
 export function getCompleteCountryProfile(
@@ -1057,7 +1070,7 @@ export function getCompleteCountryProfile(
       icon: meta.icon,
       region: meta.region,
       tagline: localized?.tagline ?? content?.tagline ?? "",
-      cost: meta.cost,
+      cost: localizeCost(meta.cost, locale),
       wlb: meta.wlb,
       safety: meta.safety,
       culture: localized?.culture ?? content?.culture ?? "",
@@ -1091,7 +1104,7 @@ export function getCompleteCountryProfile(
       icon: meta.icon,
       region: meta.region,
       tagline: localized?.tagline ?? content?.tagline ?? `Everyday rhythms, local traditions, and real-world living insights in ${meta.name}.`,
-      cost: meta.cost,
+      cost: localizeCost(meta.cost, locale),
       wlb: meta.wlb,
       safety: meta.safety,
       culture: localized?.culture ?? content?.culture ?? `Living in ${meta.name} offers immersion into ${meta.region}'s rich social traditions.`,
@@ -1133,6 +1146,10 @@ export function getCompleteCountryProfile(
   else if (Math.abs(lat) > 50) estClimate = 'cold-winter';
   else if (Math.abs(lat) > 23.5 && Math.abs(lat) <= 38) estClimate = 'warm-sun';
   const estimatedWeather = estimateClimateProfile(estClimate, lon !== 0 || lat !== 0 ? lat : undefined);
+  const displayCost = localizeCost(tpl.cost, locale);
+  // Fallback scaffolds already say "dao động quanh/averages", so drop the
+  // leading "≈" to avoid "quanh ≈ ...".
+  const proseCost = displayCost.startsWith('≈ ') ? displayCost.slice(2) : displayCost;
 
   return {
     id: name.toLowerCase().replace(/[^a-z0-9]/g, '-'),
@@ -1140,12 +1157,12 @@ export function getCompleteCountryProfile(
     icon: "fa-solid fa-location-dot",
     region: fallbackRegion,
     tagline: localized?.tagline ?? content?.tagline ?? (fb ? fb.tagline(name) : `Everyday rhythms, local traditions, and real-world living insights in ${name}.`),
-    cost: tpl.cost,
+    cost: displayCost,
     wlb: tpl.wlb,
     safety: tpl.safety,
     culture: localized?.culture ?? content?.culture ?? (fb ? fb.culture(name, fallbackRegion, tpl.culture) : `Living in ${name} offers an authentic immersion into ${fallbackRegion}'s cultural fabric. ${tpl.culture}`),
     people: localized?.people ?? content?.people ?? (fb ? fb.people(name, tpl.people) : `Residents of ${name} take strong pride in their heritage and local hospitality. ${tpl.people}`),
-    costOfLiving: localized?.costOfLiving ?? content?.costOfLiving ?? (fb ? fb.costOfLiving(name, tpl.cost, tpl.costOfLiving) : `In ${name}, day-to-day affordability averages ${tpl.cost}. ${tpl.costOfLiving}`),
+    costOfLiving: localized?.costOfLiving ?? content?.costOfLiving ?? (fb ? fb.costOfLiving(name, proseCost, tpl.costOfLiving) : `In ${name}, day-to-day affordability averages ${proseCost}. ${tpl.costOfLiving}`),
     workday: localized?.workday ?? content?.workday
       ?? (fb ? fb.workday(name, tpl.workday) : `A typical weekday in ${name} blends local business customs with modern routines. ${tpl.workday}`),
     evening: localized?.evening ?? content?.evening
