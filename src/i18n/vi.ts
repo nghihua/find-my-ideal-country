@@ -85,8 +85,6 @@ export const vi: UIStrings = {
   'quiz.visaResidency': 'Đã có quyền cư trú (không tính điểm)',
   'quiz.visaNotAnswered': 'Chưa trả lời',
   'quiz.shareHeading': 'ĐIỂM ĐẾN PHÙ HỢP VỚI TÔI',
-  'quiz.shareMyTitle': 'Điểm đến phù hợp với tôi: {name}',
-  'quiz.shareText': '{percent}% phù hợp — {name}',
   'quiz.sharePersonaLine': 'Phong cách sống: {persona}',
   'quiz.persona.carFree': 'Người sống ở thành phố không cần ô tô',
   'quiz.persona.streetLife': 'Người thích khám phá nhịp sống đường phố',

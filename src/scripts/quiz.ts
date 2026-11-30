@@ -782,6 +782,71 @@ function summarizeTradeoff(a: CountryData, b: CountryData): string {
   return `${costNote}. ${transitNote}.`;
 }
 
+function svgEscape(value: string): string {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+}
+
+/** Word-wraps text into at most maxLines chunks of maxChars, ellipsising the
+ *  final line when content is cut. Char-count approximation is fine at Arial
+ *  rendering sizes where 70 chars ≈ 840px of a 1080px text column. */
+function svgWrap(text: string, maxChars: number, maxLines: number): string[] {
+  const words = text.split(/\s+/).filter(Boolean);
+  const lines: string[] = [];
+  let current = '';
+  for (const word of words) {
+    const candidate = current ? `${current} ${word}` : word;
+    if (candidate.length <= maxChars || !current) current = candidate;
+    else { lines.push(current); current = word; }
+  }
+  if (current) lines.push(current);
+  if (lines.length > maxLines) {
+    const kept = lines.slice(0, maxLines);
+    kept[maxLines - 1] = kept[maxLines - 1].replace(/\s+\S*$/, '') + '…';
+    return kept;
+  }
+  return lines;
+}
+
+/** Builds the downloadable/shareable persona card: match result, persona,
+ *  why-it-fits reasons, reality check, and the runner-up/wildcard picks. */
+function buildShareCard(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry, persona: string): string {
+  const c = best.country;
+  const W = 1200;
+  const H = 760;
+  const M = 60;
+  const parts: string[] = [];
+  const text = (x: number, y: number, size: number, fill: string, content: string, weight = 'normal', spacing = '0') =>
+    parts.push(`<text x="${x}" y="${y}" font-size="${size}" font-family="Arial, sans-serif" fill="${fill}" font-weight="${weight}" letter-spacing="${spacing}">${svgEscape(content)}</text>`);
+
+  text(M, 84, 26, '#5f6368', t('quiz.shareHeading'), 'bold', '3');
+  text(M, 158, 58, '#202124', `${getLocalizedName(c.name, getLocale())} · ${best.matchPercent}%`, 'bold');
+  text(M, 202, 28, '#1a73e8', t('quiz.sharePersonaLine', { persona }));
+  parts.push(`<line x1="${M}" y1="240" x2="${W - M}" y2="240" stroke="#dadce0" stroke-width="2"/>`);
+
+  let y = 286;
+  text(M, y, 22, '#5f6368', t('quiz.whyFits', { name: getLocalizedName(c.name, getLocale()) }), 'bold');
+  y += 40;
+  for (const reason of (best.reasons.length ? best.reasons : c.upsides).slice(0, 3)) {
+    for (const line of svgWrap(reason, 88, 2)) {
+      text(M + 22, y, 24, '#3c4043', line);
+      y += 30;
+    }
+    y += 14;
+  }
+
+  y += 20;
+  text(M, y, 22, '#b06000', t('quiz.realityCheckTitle'), 'bold');
+  y += 30;
+  for (const line of svgWrap(best.realityCheck, 88, 2)) {
+    text(M, y, 24, '#3c4043', line);
+    y += 30;
+  }
+
+  text(M, H - 44, 20, '#5f6368', `${t('quiz.runnerUp', { name: getLocalizedName(runner.country.name, getLocale()), percent: runner.matchPercent })}  ·  ${t('quiz.wildcard', { name: getLocalizedName(wildcard.country.name, getLocale()), percent: wildcard.matchPercent })}`);
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="#e8f0fe"/><rect x="24" y="24" width="${W - 48}" height="${H - 48}" rx="24" fill="#ffffff"/>${parts.join('')}</svg>`;
+}
+
 function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry, flaggedTop: ScoredCountry[] = []) {
   const c = best.country;
   const dim = c.dimensions;
@@ -978,15 +1043,10 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
   document.getElementById('compare-btn')!.addEventListener('click', () => document.getElementById('comparison-card')!.classList.toggle('hidden'));
   document.getElementById('share-card-btn')!.addEventListener('click', async () => {
     const persona = c.dimensions.transit === 'walkable-rail' ? t('quiz.persona.carFree') : c.dimensions.transit === 'motorbike-active' ? t('quiz.persona.streetLife') : t('quiz.persona.globalCitizen');
-    const svgCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="100%" height="100%" fill="#e8f0fe"/><text x="70" y="150" font-size="34" font-family="Arial" fill="#5f6368">${t('quiz.shareHeading')}</text><text x="70" y="280" font-size="72" font-family="Arial" font-weight="bold" fill="#202124">${c.name} · ${best.matchPercent}%</text><text x="70" y="370" font-size="32" font-family="Arial" fill="#1a73e8">${t('quiz.sharePersonaLine', { persona })}</text></svg>`;
+    const svgCard = buildShareCard(best, runner, wildcard, persona);
     const file = new File([svgCard], 'global-match.svg', { type: 'image/svg+xml' });
-    const browser = navigator as any;
-    if (browser.share && browser.canShare?.({ files: [file] })) {
-      await browser.share({ title: t('quiz.shareMyTitle', { name: getLocalizedName(c.name, getLocale()) }), text: t('quiz.shareText', { percent: best.matchPercent, name: getLocalizedName(c.name, getLocale()) }), files: [file] });
-    } else {
-      const link = document.createElement('a'); link.href = URL.createObjectURL(file); link.download = file.name; link.click();
-      window.setTimeout(() => URL.revokeObjectURL(link.href), 1000);
-    }
+    const link = document.createElement('a'); link.href = URL.createObjectURL(file); link.download = file.name; link.click();
+    window.setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   });
   document.getElementById('retake-quiz-btn')!.addEventListener('click', openQuiz);
 }

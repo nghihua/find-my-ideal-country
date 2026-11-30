@@ -81,8 +81,6 @@ export const en = {
   'quiz.visaResidency': 'Right of residence already held (not scored)',
   'quiz.visaNotAnswered': 'Not answered',
   'quiz.shareHeading': 'MY GLOBAL MATCH',
-  'quiz.shareMyTitle': 'My global match: {name}',
-  'quiz.shareText': '{percent}% match — {name}',
   'quiz.sharePersonaLine': 'The {persona} profile',
   'quiz.persona.carFree': 'Car-Free Urbanite',
   'quiz.persona.streetLife': 'Street-Life Explorer',
