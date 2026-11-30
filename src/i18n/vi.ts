@@ -27,7 +27,7 @@ export const vi: UIStrings = {
   'panel.metricCostBasis':
     'Ước tính cho một người: căn hộ một phòng ngủ khiêm tốn ngoài trung tâm, đồ ăn địa phương, giao thông công cộng.',
   'panel.metricCostNote': 'Ở một mình · 1PN · ăn uống bình dân',
-  'quiz.fab': 'Tui hợp ở đâu?',
+  'quiz.fab': 'Trắc nghiệp xem tui hợp ở đâu?',
   'quiz.modalTitle': 'Tui hợp ở đâu?',
   'quiz.modalSubtitle': 'Khám phá nơi sống lý tưởng trong hơn 170 điểm đến',
   'quiz.closeTitle': 'Đóng',
