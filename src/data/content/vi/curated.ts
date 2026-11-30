@@ -10,572 +10,572 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     tagline:
       'Bờ biển Đại Tây Dương ngập nắng, con người thân thiện, gần gũi và nhịp sống thư thái bậc nhất châu Âu.',
     realityCheck:
-      'Quy trình hành chính nhà nước (giấy tờ nhập cư AIMA, điện nước, ngân hàng) chậm đến mức nhức nhối, và các căn hộ cũ phần lớn không có lò sưởi trung tâm nên mùa đông ẩm rất khó chịu.',
+      'Các thủ tục hành chính (nhập cư AIMA, điện nước, ngân hàng) có thể kéo dài đến mức nản lòng. Nhiều căn hộ cũ không có hệ thống sưởi trung tâm, khiến mùa đông ẩm thấp càng khó chịu.',
     culture:
-      "Hồn Bồ Đào Nha nằm trong 'saudade' — nỗi nhớ da diết mà chính người bản xứ cũng khó gọi tên — cùng di sản chài lưới ven biển và những góc cà phê ngoài trời thơm mùi pastéis de nata, ly bica nhỏ mà đậm. Cuộc sống chảy chậm và rất 'người': giờ nghỉ trưa được tôn trọng thật sự, không ai vội vàng chỉ để tỏ ra bận rộn. Đường lát đá calçada, gạch azulejo men xanh, và thói quen cuối tuần về quê thăm họ hàng giữ nhịp sống xưa vẫn đè lên bên cạnh nền kinh tế công nghệ và du lịch đang lớn dần.",
+      "Văn hóa Bồ Đào Nha gắn liền với 'saudade' — nỗi hoài niệm man mác khó diễn tả — cùng truyền thống đánh cá ven biển và những quán cà phê có bàn ngoài trời, nơi người ta nhâm nhi espresso (bica) và bánh trứng pastéis de nata. Cuộc sống diễn ra chậm rãi, coi trọng những điều bình dị: giờ nghỉ trưa thực sự được tôn trọng. Những con đường lát đá calçada, gạch men azulejo và thói quen cuối tuần về quê thăm gia đình vẫn gìn giữ nhịp sống truyền thống giữa nền kinh tế công nghệ và du lịch đang phát triển.",
     people:
-      'Ai tới Bồ Đào Nha cũng thấy người bản xứ nói nhỏ nhẹ, khiêm tốn và hiếu khách đến bất ngờ. Trình độ tiếng Anh thuộc hàng cao nhất Nam Âu, và họ kiên nhẫn, ấm áp thật lòng với những vị khách biết tôn trọng. Câu chuyện nào cũng mở đầu bằng gia đình và bóng đá, mà một khi đã được mời ăn trưa chủ nhật, bàn ăn thường đầy người suốt mấy tiếng.',
+      'Người Bồ Đào Nha thường cởi mở, nói năng nhẹ nhàng và khiêm tốn hơn nhiều người tưởng. Trình độ tiếng Anh thuộc hàng cao nhất Nam Âu, và người dân thường kiên nhẫn, chân thành, thân thiện với những vị khách biết tôn trọng văn hóa địa phương. Câu chuyện thường bắt đầu bằng gia đình và bóng đá. Một khi được mời đến ăn trưa Chủ nhật, bạn có thể ngồi bên bàn ăn đông vui suốt nhiều giờ.',
     costOfLiving:
-      'So với Tây Âu thì chi phí sinh hoạt ở Bồ vừa phải, dù giá thuê nhà ở Lisbon và Porto đã tăng vọt. Các thị trấn ven biển nhỏ như Nazaré, Ericeira hay dải Silver Coast vẫn cực kỳ đáng tiền: một bữa hải sản tươi 10–14 USD, rượu vang địa phương dưới 4 USD.',
+      'Chi phí sinh hoạt ở mức vừa phải so với Tây Âu, dù giá thuê nhà tại Lisbon và Porto đã tăng mạnh. Những thị trấn ven biển nhỏ như Nazaré, Ericeira hay vùng Silver Coast vẫn có mức sống khá dễ chịu: một bữa hải sản tươi khoảng 10–14 USD, còn rượu vang địa phương có giá dưới 4 USD.',
     workday:
-      'Sáng bắt đầu thong thả từ 9:00 đến 9:30; buổi chiều có nghỉ trưa 1–2 tiếng, thường ăn cùng đồng nghiệp ngoài quán. Văn hoá hối hả gồng gánh bị coi là khó chịu; người ta tin vào sự bền bỉ đều đặn hơn là chạy đua.',
+      'Buổi sáng thường bắt đầu thong thả trong khoảng 9:00–9:30. Buổi chiều có giờ nghỉ trưa kéo dài 1–2 tiếng, thường được dành để ăn uống cùng đồng nghiệp bên ngoài văn phòng. Văn hóa làm việc quá hối hả không được đánh giá cao; sự đều đặn và bền bỉ được coi trọng hơn việc lúc nào cũng tỏ ra bận rộn.',
     evening:
-      "Chiều xuống, dân bản xứ tụ ở các 'miradouro' — quảng trường ngắm cảnh — tay cầm bia lạnh xem hoàng hôn chìm xuống biển, rồi tiếp bằng cá mòi nướng, canh caldo verde và chuyện trò đến tận nửa đêm.",
+      "Người dân thường tụ tập tại các 'miradouro' — quảng trường hoặc điểm ngắm cảnh — nhâm nhi bia lạnh và ngắm mặt trời lặn trên biển. Sau đó là cá mòi nướng, súp caldo verde và những câu chuyện kéo dài đến tận nửa đêm.",
     upsides: [
-      'Hơn 300 ngày nắng mỗi năm và bờ biển lướt sóng thuộc hàng tuyệt hảo.',
+      'Hơn 300 ngày nắng mỗi năm và những bờ biển có điều kiện lướt sóng tuyệt vời.',
       'Luôn nằm trong nhóm 5 quốc gia an toàn nhất thế giới.',
-      'Người dân ở đây nói tiếng Anh tốt và môi trường xã hội rất thân thiện với người nước ngoài.',
+      'Người dân sử dụng tiếng Anh thành thạo và môi trường xã hội rất thân thiện với người nước ngoài.',
     ],
     downsides: [
-      'Quy trình hành chính nhà nước (giấy tờ nhập cư AIMA, điện nước, ngân hàng) chậm đến mức nhức nhối, và các căn hộ cũ phần lớn không có lò sưởi trung tâm nên mùa đông ẩm rất khó chịu.',
-      'Lương địa phương thấp so với giá nhà đang vọt lên ở trung tâm Lisbon.',
-      'Vùng nội địa thường xuyên đối mặt với cháy rừng và thiếu nước vào mùa hè.',
+      'Các thủ tục hành chính (nhập cư AIMA, điện nước, ngân hàng) có thể kéo dài đến mức nản lòng. Nhiều căn hộ cũ không có hệ thống sưởi trung tâm, khiến mùa đông ẩm thấp càng khó chịu.',
+      'Mức lương trong nước khá thấp so với giá nhà đang tăng nhanh tại khu vực trung tâm Lisbon.',
+      'Các vùng nội địa thường xuyên đối mặt với nguy cơ cháy rừng và thiếu nước vào mùa hè.',
     ],
   },
   Netherlands: {
     tagline:
       'Xã hội bình đẳng, xe đạp là phương tiện di chuyển phổ biến, lối giao tiếp thẳng thắn và quy hoạch đô thị tinh tế.',
     realityCheck:
-      'Cả nước đang khát nhà trầm trọng nên việc tìm một chỗ thuê là cuộc chiến thật sự, cộng thêm mùa đông xám xịt và gió lộng không ngày nào dứt.',
+      'Tình trạng thiếu nhà ở nghiêm trọng trên toàn quốc khiến việc tìm thuê nhà trở nên vô cùng cạnh tranh, trong khi mùa đông thường âm u và nhiều gió.',
     culture:
-      "Xe đạp được ưu tiên hơn ô tô trong mọi quyết định quy hoạch, và đó chỉ là phần nổi của một xã hội bình đẳng đến tận gốc: cấu trúc tổ chức phẳng, mọi việc xử bằng đồng thuận ('mô hình polder'), còn 'gezelligheid' — cái ấm cúng thân tình — là thước đo cho một buổi tối thành công. Dân chủ trực tiếp hiện diện trong từng chi tiết: dân được mời góp ý về quy hoạch phố phường, văn hoá tình nguyện rất mạnh, và ai cũng đạp xe băng qua gió mưa mà không than vãn.",
+      "Văn hóa Hà Lan đề cao 'gezelligheid' — cảm giác ấm cúng, thân tình khi ở bên nhau — cùng môi trường làm việc ít thứ bậc và cách ra quyết định dựa trên đồng thuận, thường được gọi là 'mô hình polder'. Trong quy hoạch đô thị, xe đạp và người đi bộ được ưu tiên hơn ô tô. Tinh thần dân chủ trực tiếp thể hiện qua những buổi tham vấn quy hoạch ở cấp khu phố, phong trào tình nguyện rộng khắp và thói quen đạp xe bất kể mưa gió.",
     people:
-      'Thẳng thắn, sòng phẳng và bình đẳng đến tận xương. Lời nói thẳng của người Hà Lan không phải vô duyên — với họ, không phí thời gian của ai mới là tôn trọng. Gần như ai cũng nói tiếng Anh lưu loát, nên vài tháng đầu cực dễ, nhưng cũng chính điều đó khiến bạn chậm học tiếng Hà Lan: đồng nghiệp chuyển sang tiếng Anh ngay khi bạn ngập ngừng.',
+      'Người Hà Lan thẳng thắn, diễn đạt rõ ràng và đặc biệt coi trọng sự bình đẳng. Với họ, nói thật không đồng nghĩa với thô lỗ; không làm mất thời gian của người khác mới là biểu hiện của sự tôn trọng. Hầu như ai cũng nói tiếng Anh lưu loát, giúp người mới đến dễ hòa nhập ban đầu. Tuy nhiên, điều này cũng có thể khiến bạn chậm học tiếng Hà Lan, vì đồng nghiệp thường chuyển ngay sang tiếng Anh khi thấy bạn ngập ngừng.',
     costOfLiving:
-      'Ở Hà Lan, cái đắt nhất là tiền nhà vùng Randstad (Amsterdam, Utrecht, Rotterdam), nơi một phòng trọ nhỏ cũng ngất ngưởng. Bù lại bạn hầu như không cần ô tô, đi lại bằng xe đạp hay tàu gần như không tốn mấy, y tế công cộng chất lượng hàng đầu, và đồ tươi ở Albert Heijn vẫn giá phải chăng.',
+      'Chi phí sinh hoạt khá cao, chủ yếu do tình trạng thiếu nhà nghiêm trọng tại vùng Randstad, bao gồm Amsterdam, Utrecht và Rotterdam. Bù lại, bạn hầu như không cần sở hữu ô tô, hệ thống y tế có chất lượng hàng đầu, còn thực phẩm tươi tại siêu thị Albert Heijn có giá tương đối hợp lý.',
     workday:
-      'Đây là chuẩn mực của cân bằng giữa công việc và cuộc sống. Hơn 50% dân số đi làm làm việc bán thời gian (32–36 giờ/tuần), và rời văn phòng đúng 5 giờ chiều là chuyện bình thường.',
+      'Hà Lan được xem là hình mẫu về cân bằng công việc và cuộc sống. Hơn 50% người lao động làm việc bán thời gian, thường khoảng 32–36 giờ mỗi tuần. Rời văn phòng đúng 17:00 là chuyện hoàn toàn bình thường.',
     evening:
-      "Khi tan làm, phố đầy tiếng chuông xe đạp leng keng đổ về nhà. Buổi tối dành cho mâm 'borrel' — bia, bitterballen và phô mai — ở những quán cafe nâu cổ kính, picnic bên kênh đào mùa hè, hay một bữa cơm nhà ấm áp.",
+      "Đến giờ tan làm, đường phố đông kín xe đạp và tiếng chuông leng keng của những người đang trên đường về nhà. Buổi tối thường dành cho những buổi 'borrel' — gặp gỡ bạn bè bên bia, phô mai và bánh thịt chiên bitterballen — tại các quán cà phê nâu truyền thống, những buổi picnic ven kênh vào mùa hè hoặc bữa tối ấm cúng ở nhà.",
     upsides: [
-      'Hạ tầng xe đạp và quy hoạch đô thị tốt nhất hành tinh.',
-      'Đỉnh cao cân bằng công việc — cuộc sống, với giờ làm linh hoạt được luật bảo vệ.',
-      'Gần như ai cũng giỏi tiếng Anh nên việc chuyển tới định cư cực mượt.',
+      'Hệ thống đường dành cho xe đạp và quy hoạch đô thị thuộc hàng tốt nhất thế giới.',
+      'Cân bằng công việc – cuộc sống vượt trội, cùng quyền làm việc linh hoạt được pháp luật bảo vệ.',
+      'Tiếng Anh được sử dụng gần như phổ biến, giúp việc chuyển đến sinh sống ban đầu dễ dàng hơn nhiều.',
     ],
     downsides: [
-      'Cả nước đang khát nhà trầm trọng nên việc tìm một chỗ thuê là cuộc chiến thật sự, cộng thêm mùa đông xám xịt và gió lộng không ngày nào dứt.',
-      'Bảo hiểm y tế bắt buộc tính riêng, cộng thêm một khoản cố định mỗi tháng.',
-      'Sự thẳng thắn kiểu Hà Lan nghe rất gai với người mới, đặc biệt là góp ý ở chỗ làm.',
+      'Tình trạng thiếu nhà ở nghiêm trọng trên toàn quốc khiến việc tìm thuê nhà trở nên vô cùng cạnh tranh, trong khi mùa đông thường âm u và nhiều gió.',
+      'Bảo hiểm y tế cơ bản là bắt buộc và phải thanh toán riêng, tạo thêm một khoản chi cố định hằng tháng.',
+      'Lối giao tiếp thẳng thắn của người Hà Lan có thể khiến người mới đến cảm thấy họ quá lạnh lùng hoặc gay gắt, đặc biệt khi nhận góp ý tại nơi làm việc.',
     ],
   },
   Norway: {
     tagline:
       'Những vịnh hẹp hùng vĩ, mặt trời lúc nửa đêm, xã hội công bằng với niềm tin cộng đồng cao và người dân đặc biệt yêu thích hoạt động ngoài trời.',
     realityCheck:
-      'Ăn ngoài và uống rượu đắt đến nghẹt thở, văn hoá tự lực cánh sinh gắt gao đến mức gần như không có dịch vụ rẻ tiền nào thuê được người, cùng những tháng mùa đông tối om và rét dưới 0°C.',
+      'Ăn uống bên ngoài và đồ uống có cồn cực kỳ đắt đỏ. Văn hóa tự làm mọi thứ khiến dịch vụ thuê ngoài có chi phí cao, trong khi mùa đông vừa tối kéo dài vừa lạnh dưới 0°C.',
     culture:
-      "Phong cách sống xoay quanh 'friluftsliv' — sống ngoài trời — và 'kos', cái ấm cúng kiểu Bắc Âu. Thiên nhiên không phải điểm hẹn cuối tuần mà là một quyền thiêng liêng, được 'allemannsretten' bảo hộ: quyền tự do đi khắp mọi miền hoang dã. Cuối tuần lên cabin, ván trượt tuyết băng đồng dựng sẵn ở cửa, và một xã hội gần như không có thứ bậc thấy được — tất cả khiến văn hoá Na Uy bớt cứng nhắc so với tiếng tăm.",
+      "Lối sống Na Uy xoay quanh 'friluftsliv' — tận hưởng cuộc sống ngoài trời — và 'kos', cảm giác ấm cúng đặc trưng vùng Bắc Âu. Thiên nhiên không chỉ là nơi để đi chơi cuối tuần mà gần như được xem là một phần thiết yếu của cuộc sống, với 'allemannsretten' bảo đảm quyền tự do đi lại và cắm trại ở nhiều khu vực hoang dã. Những kỳ nghỉ cuối tuần tại cabin, đôi ván trượt tuyết băng đồng luôn sẵn bên cửa và xã hội ít phân cấp khiến văn hóa Na Uy trên thực tế bớt trang trọng hơn nhiều so với hình dung của người ngoài.",
     people:
-      'Dân Na Uy bình đẳng, khiêm tốn — sinh ra từ luật Jante nổi tiếng — tôn trọng không gian riêng tư và mê thể thao ngoài trời như một phần cuộc sống. Chuyện kết thân không tự nảy mà cần điểm neo: một câu lạc bộ thể thao hay nhóm sở thích nào đó. Nhưng một khi đã là bạn thì tình bạn ấy là trọn đời.',
+      'Người Na Uy đề cao bình đẳng, sống khiêm tốn theo tinh thần luật Jante, tôn trọng không gian riêng tư và rất yêu thích các hoạt động ngoài trời. Để xây dựng tình bạn thân thiết ban đầu, bạn thường cần tham gia câu lạc bộ thể thao hoặc nhóm sở thích. Nhưng một khi đã trở thành bạn bè, các mối quan hệ thường rất bền chặt.',
     costOfLiving:
-      'Giá sinh hoạt ở Na Uy thuộc nhóm đắt nhất thế giới: đi ăn ngoài, gọi rượu, hay đơn giản là đầy túi rau củ quả đều giá gắt. Nhưng với người bản xứ, lương cao, đại học miễn học phí và an sinh xã hội phủ kín cân bằng lại phần lớn chi phí đó, nên đời sống thường nhật vẫn ổn. Du khách ngắn hạn thì tự chịu phần chênh ấy.',
+      'Na Uy thuộc nhóm quốc gia có chi phí sinh hoạt cao nhất thế giới. Ăn nhà hàng, mua đồ uống có cồn và ngay cả thực phẩm tươi sống đều rất đắt. Tuy nhiên, mức lương cao, học phí đại học miễn phí và hệ thống an sinh xã hội toàn diện giúp người sinh sống lâu dài cân đối được phần nào chi phí này.',
     workday:
-      'Mỗi tuần làm đúng 37,5 giờ, giờ giấc được giữ nghiêm ngặt. Ai cũng rời văn phòng trước 4 giờ chiều để về với gia đình, đi leo núi, trượt tuyết hay đơn giản là ở bên nhau. Niềm tin giữa sếp và nhân viên gần như tuyệt đối.',
+      'Tuần làm việc tiêu chuẩn là 37,5 giờ và giờ giấc được tuân thủ nghiêm túc. Rời văn phòng trước 16:00 là điều phổ biến, để mọi người có thời gian đi bộ đường dài, trượt tuyết hoặc ở bên gia đình. Mối quan hệ giữa quản lý và nhân viên dựa trên mức độ tin tưởng rất cao.',
     evening:
-      'Hè thì mặt trời gần như không lặn, người ta chèo kayak và tắm biển lúc 10 giờ đêm. Còn đông, buổi tối chuyển sang ấm cúng kiểu khác: lò củi, chăn len, bữa tối ánh nến và những đường trượt tuyết băng đồng thắp đèn.',
+      'Mùa hè, mặt trời gần như không lặn và người ta vẫn chèo kayak hay đi bơi lúc 22:00. Đến mùa đông, buổi tối trở nên ấm cúng với lò sưởi củi, chăn len, bữa tối dưới ánh nến và những cung đường trượt tuyết băng đồng được thắp sáng.',
     upsides: [
-      'Fjord, thác nước và thiên nhiên hoang sơ tuyệt đẹp ngay ngoài cửa.',
-      'Lưới an sinh xã hội, bình đẳng giới và niềm tin cộng đồng ở đỉnh cao.',
-      'Tiếng Anh lưu loát gần như của bản xứ, ở khắp nơi.',
+      'Những vịnh hẹp, thác nước ngoạn mục và thiên nhiên hoang sơ rộng lớn.',
+      'Hệ thống an sinh xã hội hàng đầu, bình đẳng giới cao và niềm tin cộng đồng vững chắc.',
+      'Hầu như ai cũng sử dụng tiếng Anh thành thạo, nhiều người nói gần như người bản xứ.',
     ],
     downsides: [
-      'Ăn ngoài và uống rượu đắt đến nghẹt thở, văn hoá tự lực cánh sinh gắt gao đến mức gần như không có dịch vụ rẻ tiền nào thuê được người, cùng những tháng mùa đông tối om và rét dưới 0°C.',
-      'Thuế thu nhập và VAT cao, và cả tài sản cũng bị đánh thuế theo cách nhiều người mới đến không ngờ tới.',
-      'Xã hội dè dặt dễ khiến người hướng ngoại thấy cô đơn trong thời gian đầu.',
+      'Ăn uống bên ngoài và đồ uống có cồn cực kỳ đắt đỏ. Văn hóa tự làm mọi thứ khiến dịch vụ thuê ngoài có chi phí cao, trong khi mùa đông vừa tối kéo dài vừa lạnh dưới 0°C.',
+      'Thuế thu nhập và VAT cao; thuế đánh trên tài sản cũng có thể khiến người mới đến bất ngờ.',
+      'Văn hóa giao tiếp dè dặt có thể khiến người hướng ngoại cảm thấy cô đơn trong thời gian đầu.',
     ],
   },
   Spain: {
     tagline:
       'Những quảng trường náo nhiệt về đêm, văn hóa tapas sôi động, hơi ấm Địa Trung Hải và cuộc sống chủ yếu diễn ra ngoài trời.',
     realityCheck:
-      'Việc làm tại chỗ khan hiếm dai dẳng với tỉ lệ thất nghiệp trong nước vẫn cao, các đợt nắng nóng cực đoan hoành hành ở vùng nội địa mỗi mùa hè, và giấy tờ hành chính chậm thì nổi tiếng.',
+      'Tỷ lệ thất nghiệp trong nước vẫn cao, khiến việc tìm việc tại địa phương không dễ dàng. Các vùng nội địa phải hứng chịu những đợt nắng nóng cực đoan vào mùa hè, còn thủ tục hành chính nổi tiếng là chậm chạp.',
     culture:
-      'Bàn ăn là sự kiện xã hội kéo dài hàng giờ, gia đình là trung tâm và cuộc sống diễn ra ngoài trời. Quảng trường là phòng khách của mỗi thị trấn. Bản sắc vùng miền vẫn rất mạnh: tiếng Catalan, tiếng Galicia và tiếng Basque song hành cùng tiếng Castilian, còn những lễ hội địa phương từ fallas đến ferias có thể đảo lộn cả lịch của một thị trấn.',
+      'Văn hóa Tây Ban Nha giàu cảm xúc, coi trọng gia đình và hướng về cuộc sống ngoài trời. Bữa ăn là dịp giao lưu có thể kéo dài hàng giờ, còn quảng trường là phòng khách chung của mỗi thị trấn. Bản sắc vùng miền vẫn rất mạnh: tiếng Catalan, Galicia và Basque cùng tồn tại với tiếng Tây Ban Nha Castilian. Các lễ hội địa phương, từ fallas đến ferias, đôi khi có thể làm thay đổi toàn bộ lịch sinh hoạt của một thị trấn.',
     people:
-      'Nhiệt tình, hướng ngoại và cởi mở. Đi chơi là chuyện cả nhiều thế hệ cùng tham gia, và cuộc sống xoay quanh bạn bè, đồ ăn, lễ hội. Kế hoạch hẹn hò thường lỏng lẻo và được xác nhận giờ chót, nên kiên nhẫn với sự xê dịch giờ giấc quan trọng hơn đòi hỏi đúng giờ.',
+      'Người Tây Ban Nha thường cởi mở, nhiệt tình và thích giao lưu. Việc tụ tập cùng bạn bè và gia đình nhiều thế hệ là chuyện thường ngày; cuộc sống xoay quanh bạn bè, ẩm thực và lễ hội. Các cuộc hẹn thường không quá cứng nhắc và đôi khi chỉ được xác nhận vào phút chót, vì vậy khả năng thích nghi với giờ giấc thay đổi quan trọng hơn việc luôn đúng giờ tuyệt đối.',
     costOfLiving:
-      'Đồ ăn tươi vùng miền tuyệt vời, rượu vang chỉ 3–6 USD và y tế giá rẻ, nên sinh hoạt hàng ngày dễ chịu hơn hẳn chuẩn Bắc Âu. Riêng tiền nhà là chuyện ngặt: Madrid, Barcelona và các thành phố ven biển tăng giá thuê nhanh nhất, trong khi các thị trấn nội địa và thủ phủ vùng nhỏ vẫn đáng tiền hơn hẳn.',
+      'Chi phí sinh hoạt tương đối phải chăng so với Bắc Âu. Nông sản tươi ngon, rượu vang địa phương giá khoảng 3–6 USD và dịch vụ y tế có chi phí hợp lý giúp cuộc sống hằng ngày khá dễ chịu. Giá thuê nhà tăng nhanh nhất tại Madrid, Barcelona và các thành phố ven biển, trong khi những thị trấn nội địa và thủ phủ vùng nhỏ vẫn có mức sống dễ chịu hơn đáng kể.',
     workday:
-      'Truyền thống ở đây là chia ngày làm đôi với bữa trưa muộn (14:00–16:00), dù các văn phòng doanh nghiệp hiện đại đã chạy theo khung 9–6, kèm quyền ngắt kết nối ngoài giờ được luật bảo vệ.',
+      'Theo truyền thống, ngày làm việc được chia thành hai ca, với giờ nghỉ trưa muộn khoảng 14:00–16:00. Tuy nhiên, nhiều văn phòng doanh nghiệp hiện đại đã chuyển sang lịch làm việc 9:00–18:00, đồng thời áp dụng quyền ngắt kết nối ngoài giờ được pháp luật bảo vệ.',
     evening:
-      "Đêm bắt đầu thật muộn — 21:30 hay 22:00 mới là giờ ăn tối chuẩn. Người ta tapear, tức vừa đi vừa nhắm tapas qua các con phố cổ sầm uất, rồi ăn kem và đi dạo — thứ gọi là 'paseo' — cho tới khuya.",
+      "Buổi tối bắt đầu khá muộn: người Tây Ban Nha hiếm khi ăn tối trước 21:30 hoặc 22:00. Mọi người thường đi 'tapear' — ghé nhiều quán để thưởng thức tapas — dọc những con phố cổ nhộn nhịp, rồi ăn kem và đi dạo, một hoạt động được gọi là 'paseo'.",
     upsides: [
-      'Nắng quanh năm và khí hậu Địa Trung Hải tuyệt vời.',
-      'Y tế công chất lượng cao và những thành phố cổ an toàn, dễ đi bộ.',
-      'Kho tàng văn hoá phong phú từ Andalusia đến xứ Basque.',
+      'Khí hậu Địa Trung Hải dễ chịu với số ngày nắng dồi dào mỗi năm.',
+      'Hệ thống y tế công chất lượng cao cùng những thành phố cổ an toàn, thuận tiện cho việc đi bộ.',
+      'Di sản văn hóa phong phú và đa dạng, trải dài từ Andalusia đến xứ Basque.',
     ],
     downsides: [
-      'Việc làm tại chỗ khan hiếm dai dẳng với tỉ lệ thất nghiệp trong nước vẫn cao, các đợt nắng nóng cực đoan hoành hành ở vùng nội địa mỗi mùa hè, và giấy tờ hành chính chậm thì nổi tiếng.',
-      'Giá thuê ở Madrid, Barcelona và các thành phố ven biển tăng nhanh hơn hẳn mặt bằng lương địa phương.',
-      'Tiếng nói vùng miền và chính trị bản sắc chi phối đời sống hằng ngày; vùng Catalonia hay Basque chạy một phần bằng ngôn ngữ riêng.',
+      'Tỷ lệ thất nghiệp trong nước vẫn cao, khiến việc tìm việc tại địa phương không dễ dàng. Các vùng nội địa phải hứng chịu những đợt nắng nóng cực đoan vào mùa hè, còn thủ tục hành chính nổi tiếng là chậm chạp.',
+      'Giá thuê nhà tại Madrid, Barcelona và các thành phố ven biển tăng nhanh hơn nhiều so với mức lương địa phương.',
+      'Ngôn ngữ và chính trị bản sắc vùng miền ảnh hưởng rõ rệt đến đời sống hằng ngày; tại Catalonia và xứ Basque, ngôn ngữ địa phương được sử dụng rộng rãi bên cạnh tiếng Tây Ban Nha.',
     ],
   },
   Germany: {
     tagline:
       'Mọi thứ vận hành chính xác, hiệu quả, không gian xanh rộng khắp, sự coi trọng cân bằng công việc – cuộc sống và bề dày lịch sử.',
     realityCheck:
-      'Chủ nhật cửa hàng đóng kín tuyệt đối (siêu thị cũng thế), thủ tục hành chính vẫn cày bằng giấy tờ vật lý (Anmeldung), và văn hoá tự làm mọi thứ khiến dịch vụ trong nhà cực đắt.',
+      'Cửa hàng đóng cửa nghiêm ngặt vào Chủ nhật, kể cả siêu thị. Thủ tục hành chính vẫn phụ thuộc nhiều vào giấy tờ và quy trình trực tiếp (như đăng ký cư trú Anmeldung), trong khi dịch vụ thuê người làm việc nhà thường khá đắt.',
     culture:
-      'Trật tự, đúng giờ và ý thức môi trường là ba chữ được đề cao nhất. Đời sống xã hội nở rộ ở vườn bia, công viên thành phố và các trung tâm văn hoá. Vereinsleben — mạng lưới câu lạc bộ dày đặc cho đủ mọi thứ, từ hợp xướng đến bóng đá — là cách nhiều người Đức dựng xây cộng đồng, và giờ yên tĩnh ngày chủ nhật vẫn chi phối nhịp tuần.',
+      "Người Đức coi trọng sự đáng tin cậy, đúng giờ và ý thức bảo vệ môi trường. Đời sống cộng đồng diễn ra sôi nổi tại các vườn bia, công viên và trung tâm văn hóa. 'Vereinsleben' — mạng lưới câu lạc bộ đa dạng từ hợp xướng đến bóng đá — là nơi nhiều người xây dựng quan hệ xã hội. Những khoảng thời gian yên tĩnh vào Chủ nhật cũng là một phần quen thuộc trong nhịp sống hằng tuần.",
     people:
-      'Lời nói của người Đức thẳng, trật tự và tôn trọng luật chung. Ban đầu có vẻ khép kín, nhưng một khi tin cậy đã có, tình bạn của họ chân thành và đáng dựa. Chuyện phiếm chỉ để phục vụ mục đích chứ không xu nịnh, và việc chỉ ra sai sót của người khác thường là ý giúp chứ không phải chê bai.',
+      'Người Đức thường giao tiếp thẳng thắn, có nguyên tắc và tôn trọng quy định chung. Ban đầu họ có thể khá dè dặt, nhưng khi đã có sự tin tưởng, tình bạn thường chân thành và đáng tin cậy. Những câu chuyện phiếm thường ngắn gọn, không quá xã giao; việc chỉ ra lỗi sai của người khác nhiều khi xuất phát từ ý muốn giúp đỡ chứ không phải để chỉ trích.',
     costOfLiving:
-      'Kể cả so với London hay Paris thì sinh hoạt ở Đức vẫn hợp lý: siêu thị Aldi, Lidl rẻ bất ngờ, phương tiện công được trợ giá mạnh và y tế bao phủ toàn diện. Nhưng giá thuê ở Berlin, Munich, Frankfurt đã nhảy vọt, và tiền đặt cọc cộng bếp lắp sẵn có thể tạo một khoản chi trước mắt không nhỏ.',
+      'Chi phí sinh hoạt tương đối hợp lý nếu so với London hay Paris. Thực phẩm tại các siêu thị Aldi và Lidl khá rẻ, giao thông công cộng được trợ giá đáng kể và hệ thống y tế có phạm vi bảo hiểm toàn diện. Tuy nhiên, giá thuê nhà tại Berlin, Munich và Frankfurt đã tăng mạnh. Tiền đặt cọc cùng chi phí mua hoặc lắp đặt bếp có thể khiến khoản tiền cần chuẩn bị ban đầu khá lớn.',
     workday:
-      'Công việc rất tập trung và hiệu quả: tuần làm 35–38 giờ được giữ đúng mực, cộng 30 ngày nghỉ phép có lương hào phóng mỗi năm.',
+      'Môi trường làm việc tập trung và hiệu quả. Tuần làm việc 35–38 giờ được tuân thủ khá nghiêm túc, cùng chế độ nghỉ phép có lương hào phóng, thường lên đến 30 ngày mỗi năm.',
     evening:
-      'Hoàng hôn buông xuống là khu phố lặng đi; mùa hè người ta kéo ra vườn bia (Biergarten) ngồi tới tối muộn, còn cuối tuần thì đi tàu rời thành phố vào rừng.',
+      'Buổi tối tại các khu dân cư thường yên tĩnh. Vào mùa hè, người dân dành hàng giờ tại những vườn bia (Biergarten) trong khu phố; cuối tuần, nhiều người đi tàu đến các khu rừng để nghỉ ngơi và đi bộ.',
     upsides: [
-      'Tàu cao tốc và mạng lưới giao thông công cộng trải khắp châu Âu.',
-      'Quyền lợi người lao động hào phóng và ranh giới công — tư được tôn trọng tuyệt đối.',
-      'Đời sống nghệ thuật, âm nhạc và văn hoá club sôi động ở những thành phố như Berlin.',
+      'Mạng lưới giao thông công cộng rộng khắp cùng hệ thống tàu cao tốc kết nối thuận tiện với nhiều nước châu Âu.',
+      'Quyền lợi người lao động hào phóng và ranh giới giữa công việc với đời sống cá nhân được tôn trọng.',
+      'Đời sống nghệ thuật, âm nhạc và văn hóa câu lạc bộ sôi động tại những thành phố như Berlin.',
     ],
     downsides: [
-      'Chủ nhật cửa hàng đóng kín tuyệt đối (siêu thị cũng thế), thủ tục hành chính vẫn cày bằng giấy tờ vật lý (Anmeldung), và văn hoá tự làm mọi thứ khiến dịch vụ trong nhà cực đắt.',
-      'Các khoản thuế và bảo hiểm xã hội rút một phần lớn lương gộp, và số lương ròng làm nhiều người mới đến ngạc nhiên.',
-      'Muốn hoà nhập sâu về xã hội và sự nghiệp thì bắt buộc phải học tiếng Đức.',
+      'Cửa hàng đóng cửa nghiêm ngặt vào Chủ nhật, kể cả siêu thị. Thủ tục hành chính vẫn phụ thuộc nhiều vào giấy tờ và quy trình trực tiếp (như đăng ký cư trú Anmeldung), trong khi dịch vụ thuê người làm việc nhà thường khá đắt.',
+      'Thuế và các khoản đóng bảo hiểm xã hội chiếm tỷ trọng lớn trong lương trước thuế, khiến mức lương thực nhận có thể thấp hơn nhiều so với kỳ vọng của người mới đến.',
+      'Muốn hòa nhập sâu vào đời sống xã hội và phát triển sự nghiệp lâu dài, bạn thường cần học tiếng Đức.',
     ],
   },
   Italy: {
     tagline:
       'Nghệ thuật hiện diện khắp phố phường, niềm đam mê ẩm thực, những quảng trường lịch sử và nghệ thuật tận hưởng cuộc sống dolce far niente.',
     realityCheck:
-      'Bộ máy hành chính rối rắm và chậm nổi tiếng, cơ hội thăng tiến hạn chế nếu không ở trong các trung tâm đa quốc gia, còn rào cản ngôn ngữ thì rõ nét ở ngoài vùng đô thị.',
+      'Bộ máy hành chính rườm rà và nổi tiếng chậm chạp, cơ hội phát triển sự nghiệp tại địa phương hạn chế nếu không ở các trung tâm có nhiều công ty đa quốc gia, còn rào cản ngôn ngữ thể hiện rõ khi ra khỏi các thành phố lớn.',
     culture:
-      'Văn hoá nơi đây gắn chặt với lịch sử, sự đam mê và tình cảm gia đình. Đời thường xoay quanh chất lượng món ăn, chợ địa phương, vẻ đẹp kiến trúc và niềm vui tận hưởng khoảnh khắc. Ly espresso buổi sáng, bữa trưa Chủ nhật kéo dài và buổi đi dạo chiều (passeggiata) là những tục lệ xã hội thiêng liêng, và mỗi thị trấn đều canh giữ công thức riêng cùng thánh bảo hộ với cả sự nghiêm túc.',
+      'Văn hóa Italy gắn bó sâu sắc với lịch sử, cảm xúc và gia đình. Cuộc sống thường nhật xoay quanh chất lượng món ăn, những khu chợ địa phương, vẻ đẹp kiến trúc và nghệ thuật tận hưởng từng khoảnh khắc. Ly espresso buổi sáng, bữa trưa Chủ nhật kéo dài và buổi đi dạo chiều (passeggiata) đều là những nét sinh hoạt quan trọng. Mỗi thị trấn đều gìn giữ công thức món ăn riêng và tôn kính vị thánh bảo trợ của mình.',
     people:
-      'Người Ý ấm áp, sống cảm xúc và biểu cảm rõ trên mặt, đồng thời mang niềm tự hào sâu sắc về quê hương (campanilismo). Câu chuyện và tình thân dễ nảy nở bên ly cà phê hay ly vang. Buộc phải giữ phép tắc trong lần gặp đầu — xưng hô, chào hỏi, ăn mặc — nhưng khi đã thân rồi thì sự nồng nhiệt và cả đùa cợt đều đến rất tự nhiên.',
+      "Người Italy thường ấm áp, giàu cảm xúc, biểu cảm và rất tự hào về quê hương mình — một nét văn hóa gọi là 'campanilismo'. Những cuộc trò chuyện và mối quan hệ thân tình thường bắt đầu bên ly cà phê hoặc rượu vang. Trong lần gặp đầu, phép lịch sự và hình thức rất quan trọng: từ cách xưng hô, chào hỏi đến trang phục. Khi đã thân thiết, sự nồng nhiệt và những lời trêu đùa sẽ đến rất tự nhiên.",
     costOfLiving:
-      'Chi phí sinh hoạt ở mức trung bình. Nguyên liệu tươi từ chợ, ly espresso ($1.20) và ăn tại quán địa phương rẻ bất ngờ nếu tránh những con hẻm du lịch. Milan và trung tâm Rome đắt nhất, còn miền Nam và các thị trấn trên đồi cho thuê nhà rẻ hơn nhưng việc làm lương tốt cũng ít theo.',
+      'Chi phí sinh hoạt ở mức trung bình. Nguyên liệu tươi tại chợ, một ly espresso (khoảng 1,20 USD) và các bữa ăn tại quán địa phương có giá khá phải chăng nếu tránh những khu phố tập trung đông khách du lịch. Milan và khu vực trung tâm Rome đắt đỏ nhất, trong khi miền Nam và các thị trấn nhỏ trên đồi có giá thuê nhà thấp hơn nhưng cũng ít việc làm lương cao hơn.',
     workday:
-      'Buổi sáng bắt đầu bằng ly espresso nhanh gọn ở quán đầu phố. Ngày làm việc hòa quyện niềm tự hào nghề nghiệp với kết nối xã hội, kèm những giờ nghỉ trưa ăn uống đàng hoàng.',
+      'Buổi sáng thường bắt đầu bằng một ly espresso nhanh tại quán cà phê quen thuộc gần nhà. Công việc kết hợp giữa niềm tự hào nghề nghiệp và các mối quan hệ đồng nghiệp, với những giờ nghỉ trưa tử tế để ăn uống và nghỉ ngơi.',
     evening:
-      'Tối về là giờ aperitivo từ 18:30 với spritz và đồ nhắm, rồi cả phố đi dạo trên nền đá cuội (passeggiata) trước khi vào bữa tối lúc 20:30–21:30.',
+      'Từ khoảng 18:30 là giờ aperitivo: mọi người gặp gỡ bên ly spritz và vài món ăn nhẹ. Sau đó là những buổi đi dạo chiều tối (passeggiata) trên các con phố lát đá trước khi dùng bữa tối vào khoảng 20:30–21:30.',
     upsides: [
-      'Di sản văn hoá, bảo tàng và vẻ đẹp lịch sử mà khó nơi nào sánh được.',
-      'Ẩm thực đạt chuẩn quốc tế với sự cuồng tín về nguyên liệu tươi.',
-      'Cảnh quan đa dạng từ dãy Dolomites đến bờ biển Amalfi.',
+      'Di sản văn hóa, bảo tàng và kiến trúc lịch sử có sức hấp dẫn khó nơi nào sánh được.',
+      'Nền ẩm thực đẳng cấp thế giới, đặc biệt coi trọng chất lượng và độ tươi của nguyên liệu.',
+      'Cảnh quan đa dạng, từ dãy Dolomites đến bờ biển Amalfi.',
     ],
     downsides: [
-      'Bộ máy hành chính rối rắm và chậm nổi tiếng, cơ hội thăng tiến hạn chế nếu không ở trong các trung tâm đa quốc gia, còn rào cản ngôn ngữ thì rõ nét ở ngoài vùng đô thị.',
-      'Thất nghiệp thanh niên vẫn cao, và hợp đồng dài hạn thì khó xin lắm.',
-      'Giao thông công cộng ngoài các hành trình tàu chính thường thất thường.',
+      'Bộ máy hành chính rườm rà và nổi tiếng chậm chạp, cơ hội phát triển sự nghiệp tại địa phương hạn chế nếu không ở các trung tâm có nhiều công ty đa quốc gia, còn rào cản ngôn ngữ thể hiện rõ khi ra khỏi các thành phố lớn.',
+      'Tỷ lệ thất nghiệp ở người trẻ vẫn cao, trong khi việc tìm được hợp đồng lao động dài hạn và ổn định không hề dễ dàng.',
+      'Giao thông công cộng bên ngoài các tuyến đường sắt chính có thể hoạt động thiếu ổn định.',
     ],
   },
   France: {
     tagline:
       'Di sản ẩm thực phong phú, quán cà phê đậm chất văn chương, tuần làm việc 35 giờ và niềm say mê mãnh liệt với nghệ thuật sống.',
     realityCheck:
-      'Muốn sinh sống và làm giấy tờ, tiếng Pháp phải thông thạo thật sự, còn các đợt đình công giao thông hay lao động tái diễn nhiều khi làm đảo lộn cả thói quen thường ngày.',
+      'Tiếng Pháp gần như là điều kiện bắt buộc để sinh hoạt và xử lý thủ tục hành chính. Các đợt đình công trong ngành giao thông và lao động diễn ra định kỳ, đôi khi làm đảo lộn lịch trình thường ngày.',
     culture:
-      'Nền văn hoá tôn vinh l’art de vivre — niềm vui của văn chương, rượu vang, tranh biện trí tuệ và ẩm thực. Người dân tự hào về lưới an sinh xã hội và khoản đầu tư cho văn hoá. Chợ, phiên đồ cổ brocante và bữa trưa Chủ nhật dài dằng neo cả tuần lễ, còn lịch học với kỳ nghỉ tháng Tám trứ danh vẫn quyết định nhịp sống của cả nước.',
+      'Văn hóa Pháp tôn vinh l’art de vivre — nghệ thuật tận hưởng cuộc sống thông qua văn chương, rượu vang, tranh luận trí tuệ và ẩm thực. Người dân có niềm tự hào mạnh mẽ về hệ thống an sinh xã hội và chính sách hỗ trợ văn hóa. Những khu chợ, phiên chợ đồ cũ và đồ cổ (brocante), cùng các bữa trưa Chủ nhật kéo dài tạo nên nhịp sinh hoạt quen thuộc. Lịch học, đặc biệt là kỳ nghỉ tháng Tám khi nhiều người rời thành phố đi nghỉ, cũng ảnh hưởng lớn đến nhịp sống cả nước.',
     people:
-      "Cách giao tiếp nơi đây trang nhã và giàu chất trí thức. Những công thức lịch sự (nhất định phải chào 'Bonjour madame/monsieur') là chìa khoá xã hội không thể bỏ qua. Tình bạn đến chậm và có chọn lọc, nhưng một khi đã được chấp nhận, bạn sẽ thấy lòng hiếu khách rộng lượng và những cuộc tranh luận sôi nổi.",
+      "Người Pháp thường có hiểu biết văn hóa, diễn đạt tốt và coi trọng phép lịch sự. Những lời chào đúng mực, chẳng hạn luôn nói 'Bonjour madame/monsieur', là điều rất quan trọng khi giao tiếp. Tình bạn thường hình thành chậm và có chọn lọc, nhưng một khi đã thân thiết, bạn sẽ nhận được sự hiếu khách rộng lượng cùng những cuộc tranh luận đầy nhiệt huyết.",
     costOfLiving:
-      'Ngoài Paris, các thành phố vùng như Lyon, Bordeaux hay Montpellier có chi phí vừa phải, còn trung tâm thủ đô thì đắt đỏ kinh khủng. Giao thông công cộng xuất sắc và các sự kiện văn hoá được trợ giá. Đồ ăn và chi phí y tế rẻ hơn ở Anh hay Mỹ, nhưng hoá đơn nhà hàng và giá thuê nhà Paris thì trả phần bù cao ngất.',
+      'Các thành phố vùng như Lyon, Bordeaux và Montpellier có chi phí sinh hoạt ở mức vừa phải, trong khi khu vực trung tâm Paris cực kỳ đắt đỏ. Giao thông công cộng phát triển tốt và nhiều sự kiện văn hóa được trợ giá. Thực phẩm và dịch vụ y tế thường rẻ hơn so với Anh hoặc Mỹ, nhưng chi phí ăn nhà hàng và thuê nhà tại Paris thuộc nhóm cao.',
     workday:
-      'Tuần làm việc 35 giờ được luật bảo vệ nghiêm ngặt, và hai tiếng nghỉ trưa với bữa ăn nóng là điều mọi người tôn trọng như một văn hoá.',
+      'Tuần làm việc 35 giờ được pháp luật bảo vệ. Giờ nghỉ trưa kéo dài, đôi khi đến hai tiếng và có bữa ăn nóng, vẫn được coi trọng trong văn hóa công sở.',
     evening:
-      'Mỗi tối, các bistro trên sân vườn đầy rượu vang và tháp charcuterie, người dân đi dạo dọc bờ sông, còn rạp hát lẫn rạp chiếu phim lúc nào cũng nhộn nhịp.',
+      'Các quán bistro với bàn ngoài trời thường đông khách nhâm nhi rượu vang và thưởng thức những đĩa thịt nguội, phô mai. Người dân đi dạo dọc bờ sông, trong khi các nhà hát và rạp chiếu phim mang đến đời sống văn hóa sôi động.',
     upsides: [
-      'Đồ ăn, rượu vang, bánh mì và phô mai thuộc hàng tuyệt hảo của thế giới.',
-      'Đường sắt cao tốc TGV nối các thành phố nhanh và êm như đi dạo.',
-      'Nghỉ phép hằng năm hào phóng (tối thiểu 5 tuần) cùng luật lao động bảo vệ người làm.',
+      'Ẩm thực, rượu vang, tiệm bánh và văn hóa phô mai thuộc hàng xuất sắc nhất thế giới.',
+      'Mạng lưới tàu cao tốc TGV kết nối các thành phố nhanh chóng và thuận tiện.',
+      'Chế độ nghỉ phép hằng năm hào phóng (tối thiểu 5 tuần) cùng các quyền lợi lao động được bảo vệ tốt.',
     ],
     downsides: [
-      'Muốn sinh sống và làm giấy tờ, tiếng Pháp phải thông thạo thật sự, còn các đợt đình công giao thông hay lao động tái diễn nhiều khi làm đảo lộn cả thói quen thường ngày.',
-      'Nhà ở trung tâm Paris khan hiếm và đắt đỏ, nhiều hợp đồng thuê còn đòi người bảo lãnh quốc tịch Pháp.',
-      'Hệ thống thuế phức tạp cùng núi giấy tờ hành chính khiến ai cũng phải còng lưng.',
+      'Tiếng Pháp gần như là điều kiện bắt buộc để sinh hoạt và xử lý thủ tục hành chính. Các đợt đình công trong ngành giao thông và lao động diễn ra định kỳ, đôi khi làm đảo lộn lịch trình thường ngày.',
+      'Nhà ở tại trung tâm Paris vừa khan hiếm vừa đắt đỏ; nhiều hợp đồng thuê nhà yêu cầu người bảo lãnh cư trú tại Pháp.',
+      'Hệ thống thuế phức tạp và thủ tục hành chính rườm rà khiến việc giải quyết giấy tờ mất nhiều thời gian.',
     ],
   },
   'United Kingdom': {
     tagline:
       'Văn hóa quán pub ấm cúng, miền quê giàu dấu ấn lịch sử, óc hài hước sắc sảo và nhịp sống quốc tế sôi động.',
     realityCheck:
-      'Thời tiết xám xịt và âm u dai dẳng suốt thu đông, giá tàu hỏa lẫn nhà cửa cao vọt, còn hệ thống y tế công thì hàng chờ dài lê thê.',
+      'Thời tiết xám xịt, âm u kéo dài suốt mùa thu và mùa đông; chi phí tàu hỏa và nhà ở cao; thời gian chờ khám chữa bệnh trong hệ thống y tế công thường rất lâu.',
     culture:
-      'Cuộc sống nơi đây là sự pha trộn đậm đặc giữa truyền thống hàng trăm năm và nghệ thuật, hài kịch, âm nhạc đương đại tầm cỡ thế giới. Quán pub địa phương là trái tim của đời sống cộng đồng. Giai cấp, giọng nói và vùng miền vẫn âm thầm định hình cơ hội, trong khi lịch trình dày đặc các lễ hội, bóng đá và phiên chợ vui làng giúp bản sắc địa phương luôn hiện diện.',
+      'Văn hóa Anh là sự kết hợp giữa những truyền thống hàng trăm năm và nghệ thuật, hài kịch, âm nhạc đương đại có tầm ảnh hưởng toàn cầu. Quán pub địa phương là trung tâm của đời sống cộng đồng. Giai cấp xã hội, giọng nói và vùng miền vẫn âm thầm ảnh hưởng đến cơ hội của mỗi người, trong khi lịch trình dày đặc các lễ hội, trận bóng đá và hội làng giúp bản sắc địa phương luôn hiện diện.',
     people:
-      'Thái độ chung là lịch thiệp, hay tự trào và đầy chất hài. Xếp hàng trật tự và trò đấu khẩu qua lại là nền tảng văn hoá thường nhật. Sự dè dặt thực ra là một phép lịch sự: ý kiến mạnh thường được gói trong câu nói khiêm nhường, còn lời mời ra quán pub thường mới là khởi đầu thật của tình bạn.',
+      'Người Anh thường lịch thiệp, thích tự trào và có khiếu hài hước. Văn hóa xếp hàng và những màn đối đáp trêu đùa (banter) là nét đặc trưng trong giao tiếp. Sự dè dặt cũng được xem là một phép lịch sự: những ý kiến mạnh mẽ thường được diễn đạt một cách kín đáo, còn lời mời đến pub đôi khi mới là khởi đầu thực sự của một tình bạn.',
     costOfLiving:
-      'London và vùng Đông Nam đắt đỏ rõ rệt, nhưng Scotland, Wales hay Bắc nước Anh rẻ hơn hẳn một nhịp. Tiền nhà ngốn phần lớn thu nhập, giá vé tàu thuộc hàng đắt nhất châu Âu, còn đồ ăn và hoá đơn điện nước mấy năm gần đây tăng nhanh hơn cả mức lương.',
+      'London và vùng Đông Nam nước Anh có chi phí sinh hoạt cao, trong khi Scotland, Wales và miền Bắc nước Anh dễ sống hơn đáng kể. Tiền nhà chiếm phần lớn thu nhập, giá vé tàu thuộc hàng cao nhất châu Âu, còn thực phẩm và hóa đơn năng lượng trong những năm gần đây tăng nhanh hơn tiền lương.',
     workday:
-      'Giờ làm việc từ 9h đến 17h30, và chiều thứ Sáu tụ tập nhau ở pub là truyền thống bền bỉ trong đủ mọi ngành nghề.',
+      'Giờ làm việc phổ biến là từ 9:00 đến 17:30. Những buổi tụ tập tại pub vào chiều thứ Sáu vẫn là một truyền thống lâu đời ở nhiều ngành nghề.',
     evening:
-      'Buổi tối dành cho việc rủ nhau nhắm vài cốc bia, đêm cà ri ấm cúng, xem kịch West End hay đá bóng giao hữu khu phố.',
+      'Buổi tối thường dành cho những buổi gặp bạn bè bên vài cốc bia ale, những bữa cà ri ấm cúng, các buổi diễn tại khu nhà hát West End hoặc những trận bóng đá giao hữu trong khu phố.',
     upsides: [
-      'Khung cảnh văn hoá tầm cỡ thủ đô thế giới ở London, với các bảo tàng quốc gia miễn phí.',
-      'Môi trường nói tiếng Anh khiến giao tiếp ngay ngày đầu tiên chẳng chút khó khăn.',
-      'Các thị trấn đi bộ thuận tiện cùng những lối mòn nông thôn (public footpaths) đẹp như tranh.',
+      'London là một trong những trung tâm văn hóa hàng đầu thế giới, với nhiều bảo tàng quốc gia miễn phí vé vào cửa.',
+      'Môi trường sử dụng tiếng Anh giúp việc giao tiếp thuận lợi ngay từ ngày đầu tiên.',
+      'Nhiều thị trấn có thể khám phá dễ dàng bằng cách đi bộ, cùng những lối đi bộ xuyên vùng nông thôn đẹp như tranh (public footpaths).',
     ],
     downsides: [
-      'Thời tiết xám xịt và âm u dai dẳng suốt thu đông, giá tàu hỏa lẫn nhà cửa cao vọt, còn hệ thống y tế công thì hàng chờ dài lê thê.',
-      'Bất bình đẳng vùng miền rất rõ, cơ hội dồn về London và Đông Nam gần như tuyệt đối.',
-      'Văn hoá rượu bia vẫn chi phối các buổi giao lưu sau giờ làm, đôi khi khiến người không uống thấy mình bị bỏ rơi.',
+      'Thời tiết xám xịt, âm u kéo dài suốt mùa thu và mùa đông; chi phí tàu hỏa và nhà ở cao; thời gian chờ khám chữa bệnh trong hệ thống y tế công thường rất lâu.',
+      'Bất bình đẳng giữa các vùng rất rõ rệt, khi cơ hội việc làm và phát triển tập trung phần lớn tại London và vùng Đông Nam.',
+      'Văn hóa uống rượu bia vẫn chi phối nhiều hoạt động giao lưu sau giờ làm, khiến người không uống đôi khi cảm thấy bị đứng ngoài.',
     ],
   },
   Switzerland: {
     tagline:
       'Sự chuẩn xác đặc trưng vùng Alps, hồ nước trong vắt, không gian công cộng sạch đẹp, trật tự và mức sống thịnh vượng hàng đầu.',
     realityCheck:
-      'Chi phí sinh hoạt đắt nhuôi (bảo hiểm y tế tư nhân bắt buộc, bữa ăn bình dân cũng trên 30 USD), giờ nghỉ yên tĩnh (Ruhezeit) thi hành nghiêm, và ngày Chủ nhật cửa hàng đóng cửa toàn bộ.',
+      'Chi phí sinh hoạt cực kỳ đắt đỏ: bảo hiểm y tế tư nhân là bắt buộc, một bữa ăn bình dân cũng có thể tốn hơn 30 USD. Giờ yên tĩnh (Ruhezeit) được thực thi nghiêm ngặt và các cửa hàng đóng cửa hoàn toàn vào Chủ nhật.',
     culture:
-      'Xây trên nền tảng dân chủ trực tiếp, trung lập, sự tôn trọng công cộng kín đáo và nghề thủ công tỉ mỉ. Yên tĩnh, sạch sẽ và đúng giờ trị vì trên hết. Câu lạc bộ địa phương, phiên chợ theo mùa và quân đội dân binh giúp việc tham gia xã hội trở nên cụ thể, đến mức các thị trấn nhỏ cũng vận hành bằng tình nguyện viên và những cuộc bỏ phiếu liên tục.',
+      'Xã hội Thụy Sĩ được xây dựng trên nền tảng dân chủ trực tiếp, chính sách trung lập, ý thức tôn trọng cộng đồng và sự tỉ mỉ trong nghề thủ công. Hòa bình, sạch sẽ và đúng giờ là những giá trị được đặt lên hàng đầu. Các câu lạc bộ địa phương, phiên chợ theo mùa và hệ thống nghĩa vụ quân sự dân quân tạo điều kiện để người dân tham gia vào đời sống cộng đồng. Ngay cả những thị trấn nhỏ cũng dựa nhiều vào hoạt động tình nguyện và các cuộc trưng cầu dân ý.',
     people:
-      'Tính cách nơi đây trầm tĩnh, lịch sự và tôn trọng luật chơi chung. Tình bạn được đắp qua các hoạt động cùng nhau như leo núi hay trượt tuyết. Láng giềng thì lịch sự nhưng có chừng mực, và muốn từ người quen tiến lên bạn bè thật sự, cách chuẩn nhất là gia nhập một câu lạc bộ.',
+      'Người Thụy Sĩ thường kín đáo, lịch thiệp và tôn trọng quy định chung. Tình bạn hình thành chậm, thường thông qua những hoạt động chung như đi bộ đường dài hay trượt tuyết. Quan hệ láng giềng thân thiện nhưng vẫn có ranh giới riêng tư rõ ràng. Tham gia một câu lạc bộ là cách phổ biến để biến những mối quen biết ban đầu thành tình bạn thực sự.',
     costOfLiving:
-      'Sống ở Thụy Sĩ tốn kém nhất châu Âu, đổi lại mức lương dẫn đầu thế giới, thuế thu nhập khá thấp và hạ tầng công cộng sạch không một vết. Bảo hiểm y tế là bắt buộc và mua tư nhân, còn tiền gửi trẻ em ở vài bang có khi còn cao hơn tiền thuê nhà.',
+      'Thụy Sĩ có chi phí sinh hoạt cao nhất châu Âu. Bù lại, mức lương thuộc hàng dẫn đầu thế giới, thuế thu nhập tương đối thấp và hạ tầng công cộng được duy trì ở chất lượng xuất sắc. Bảo hiểm y tế là bắt buộc nhưng phải tự mua từ các công ty bảo hiểm tư nhân. Tại một số bang, chi phí gửi trẻ thậm chí còn cao hơn tiền thuê nhà.',
     workday:
-      'Làm việc 40–42 giờ mỗi tuần với sự đúng giờ tuyệt đối. Tàu đi làm trên tuyến SBB chạy chuẩn như đồng hồ Thụy Sĩ.',
+      'Tuần làm việc thường kéo dài 40–42 giờ và sự đúng giờ được coi trọng tuyệt đối. Các chuyến tàu của Đường sắt Liên bang Thụy Sĩ (SBB) vận hành chính xác đến từng phút, như thể được điều khiển bằng đồng hồ.',
     evening:
-      'Mùa hè thì bơi trên dòng sông trong vắt (như Aare ở Bern), tối tối ăn fondue, còn cuối tuần lại leo lên các cung đường núi Alps.',
+      'Mùa hè, người dân thường bơi trên những dòng sông trong vắt như sông Aare ở Bern. Những buổi tối mùa lạnh dành cho bữa fondue ấm cúng, còn cuối tuần là dịp đi bộ đường dài trên các cung đường núi Alps.',
     upsides: [
-      'Mức sống, an ninh công cộng và hạ tầng thuộc hàng số một châu Âu.',
-      'Những đỉnh núi, hồ nước hùng vĩ cùng bầu không khí núi trong lành hiếm có.',
-      'Mạng giao thông công cộng tin cậy, đúng giờ và sạch sẽ đến khó tin.',
+      'Mức sống, an ninh công cộng và chất lượng hạ tầng thuộc hàng cao nhất châu Âu.',
+      'Những đỉnh núi Alps hùng vĩ, hồ nước tuyệt đẹp và không khí núi rừng trong lành.',
+      'Mạng lưới giao thông công cộng sạch sẽ, đáng tin cậy và cực kỳ đúng giờ.',
     ],
     downsides: [
-      'Chi phí sinh hoạt đắt nhuôi (bảo hiểm y tế tư nhân bắt buộc, bữa ăn bình dân cũng trên 30 USD), giờ nghỉ yên tĩnh (Ruhezeit) thi hành nghiêm, và ngày Chủ nhật cửa hàng đóng cửa toàn bộ.',
-      'Tìm căn hộ thuê là cả một cuộc cạnh tranh, nhiều hợp đồng đòi người bảo lãnh người Thụy Sĩ cùng tiền đặt cọc.',
-      'Không biết tiếng Đức hay tiếng Pháp thì khó lòng hoà nhập cho sâu.',
+      'Chi phí sinh hoạt cực kỳ đắt đỏ: bảo hiểm y tế tư nhân là bắt buộc, một bữa ăn bình dân cũng có thể tốn hơn 30 USD. Giờ yên tĩnh (Ruhezeit) được thực thi nghiêm ngặt và các cửa hàng đóng cửa hoàn toàn vào Chủ nhật.',
+      'Thị trường thuê nhà cạnh tranh gay gắt; nhiều hợp đồng yêu cầu người bảo lãnh tại Thụy Sĩ và một khoản tiền đặt cọc lớn.',
+      'Nếu không biết tiếng Đức hoặc tiếng Pháp, việc hòa nhập sâu vào đời sống xã hội sẽ khó khăn hơn nhiều.',
     ],
   },
   Greece: {
     tagline:
       'Biển Aegean xanh ngọc, cội nguồn triết học cổ đại, ẩm thực Địa Trung Hải và bầu trời xanh ngút ngàn.',
     realityCheck:
-      'Giấy tờ hành chính nhà nước chậm chạp và rắc rối, mùa hè nắng nóng gay gắt kèm cảnh chen chán khách du lịch vào cao điểm, còn mức lương nội địa thì khiêm tốn.',
+      'Thủ tục hành chính nhà nước chậm chạp và phức tạp, mùa hè nắng nóng gay gắt cùng tình trạng quá tải khách du lịch vào mùa cao điểm, trong khi mức lương trong nước khá khiêm tốn.',
     culture:
-      'Đời sống nơi đây đam mê, giàu chất triết lý và cực kỳ xã giao. Mọi thứ diễn ra ngoài trời — bên bàn taverna, trên triền biển, ở quảng trường đảo. Lễ Phục sinh Chính thống, ngày tên thánh và những đêm hè dài dằng định hình cả lịch năm, còn lòng hiếu khách được xem là danh dự chứ không phải một loại dịch vụ.',
+      'Người Hy Lạp sống giàu cảm xúc, thích suy ngẫm và đặc biệt coi trọng các mối quan hệ xã hội. Cuộc sống diễn ra ngoài trời — quanh bàn ăn tại các quán taverna, dọc lối đi ven biển và trên quảng trường các hòn đảo. Lễ Phục sinh Chính thống giáo, ngày lễ mừng thánh bổn mạng và những đêm hè dài định hình nhịp sinh hoạt trong năm. Lòng hiếu khách được xem là danh dự của mỗi gia đình, chứ không đơn thuần là một dịch vụ dành cho khách.',
     people:
-      'Sự hiếu khách (Philoxenia) ở đây thật lòng đến mức khách đến được tiếp như người nhà. Trò chuyện sôi nổi và đầy cảm xúc, câu hỏi cá nhân đến sớm và không hề xin lỗi, còn từ chối món ăn hay ly cà phê thường bị hiểu là một lời khước từ nhẹ nhàng mà rõ ràng.',
+      "Lòng hiếu khách chân thành, được gọi là 'Philoxenia', là một nét đặc trưng của người Hy Lạp. Những cuộc trò chuyện thường sôi nổi và giàu cảm xúc; khách đến nhà được tiếp đón như người thân. Người dân có thể hỏi chuyện cá nhân ngay từ lần đầu gặp mà không ngại ngần. Từ chối đồ ăn hoặc cà phê đôi khi bị xem như một cách khước từ sự hiếu khách của họ.",
     costOfLiving:
-      'Đây là một trong những nước Tây/Nam châu Âu dễ sống nhất. Ô live tươi, phô mai feta, hải sản và giá thuê nhà trên đảo đều hời. Riêng Athens tiền nhà đã leo thang nhanh, còn các đảo theo mùa thì đung đưa giữa mùa đông rẻ mạt và mùa hè đắt đỏ đông nghịt.',
+      'Hy Lạp là một trong những quốc gia có chi phí sinh hoạt phải chăng nhất ở Tây và Nam Âu. Ô liu, phô mai feta, hải sản tươi và nhà thuê trên các đảo có thể mang lại giá trị rất tốt. Tuy nhiên, giá thuê nhà tại Athens tăng nhanh, còn các đảo du lịch có sự chênh lệch lớn giữa mùa đông vắng khách, giá rẻ và mùa hè đông đúc, đắt đỏ.',
     workday:
-      'Một ngày bắt đầu nhàn nhã, nghỉ trưa tránh cái nắng hè, rồi làm việc hiệu quả vào buổi chiều.',
+      'Buổi sáng thường bắt đầu thong thả. Vào mùa hè, nhiều nơi nghỉ giữa trưa để tránh nắng nóng, sau đó tiếp tục làm việc vào buổi chiều khi thời tiết dịu hơn.',
     evening:
-      'Bữa tối muộn lúc 21:30 dưới giàn hoa giấy, nhắm bạch tuộc nướng, tzatziki và vang địa phương cùng tiếng rembetiko sống.',
+      'Bữa tối thường bắt đầu muộn, khoảng 21:30, dưới những giàn hoa giấy. Người ta thong thả thưởng thức bạch tuộc nướng, sốt tzatziki và rượu vang địa phương trong tiếng nhạc rembetiko vang lên trực tiếp tại quán.',
     upsides: [
-      'Hàng nghìn hòn đảo tuyệt đẹp nổi trên vùng biển Aegean và Ionian trong xanh.',
-      'Chi phí sinh hoạt thấp cộng với di sản lịch sử đồ sộ.',
-      'Khí hậu Địa Trung Hải ấm áp nắng nhuôm trên 250 ngày mỗi năm.',
+      'Hàng nghìn hòn đảo tuyệt đẹp cùng làn nước trong xanh của biển Aegean và Ionian.',
+      'Chi phí sinh hoạt phải chăng và di sản lịch sử phong phú.',
+      'Khí hậu Địa Trung Hải ấm áp, nhiều nắng với hơn 250 ngày nắng mỗi năm.',
     ],
     downsides: [
-      'Giấy tờ hành chính nhà nước chậm chạp và rắc rối, mùa hè nắng nóng gay gắt kèm cảnh chen chán khách du lịch vào cao điểm, còn mức lương nội địa thì khiêm tốn.',
-      'Đời sống đảo theo mùa rõ rệt, nhiều cửa hàng và tuyến phà ngừng máy hoặc đóng cửa khi đông về.',
-      'Cháy rừng và thiếu nước đã trở thành rủi ro lặp lại mỗi mùa hè.',
+      'Thủ tục hành chính nhà nước chậm chạp và phức tạp, mùa hè nắng nóng gay gắt cùng tình trạng quá tải khách du lịch vào mùa cao điểm, trong khi mức lương trong nước khá khiêm tốn.',
+      'Cuộc sống trên các đảo phụ thuộc nhiều vào mùa du lịch; nhiều cửa hàng và tuyến phà hoạt động cầm chừng hoặc ngừng hoạt động vào mùa đông.',
+      'Cháy rừng và thiếu nước ngày càng trở thành những rủi ro thường trực vào mỗi mùa hè.',
     ],
   },
   Japan: {
     tagline:
       'Mọi thứ vận hành cực kỳ hiệu quả, phép lịch sự sâu sắc, sự ấm áp kín đáo và những quy tắc ứng xử ngầm không thành văn.',
     realityCheck:
-      'Cục hành chính cứng nhắc (con dấu hanko và mọi giấy tờ phải xử lý trực tiếp), rào cản ngôn ngữ dốc ở ngoài các trung tâm lớn, cùng những phép tắc xã hội vô hình nhưng khắt khe.',
+      'Bộ máy hành chính cứng nhắc (vẫn cần con dấu hanko và nhiều thủ tục giấy tờ trực tiếp), rào cản ngôn ngữ lớn bên ngoài các trung tâm đô thị và những quy tắc ứng xử ngầm khá khắt khe.',
     culture:
-      "Trụ cột là 'wa' — sự hòa hợp xã hội — cùng sự tôn trọng sâu sắc dành cho nghề thủ công, cho từng mùa trong năm và cho người xung quanh. Các truyền thống như trà đạo hay lễ hội matsuri khu phố vẫn sống khỏe, nhưng đời thường ở đây hiện đại, đúng giờ đến từng phút, và dựa trên một nguyên tắc ngầm: đừng làm phiền người khác.",
+      "Đời sống xã hội xoay quanh 'wa' — sự hòa hợp cộng đồng — cùng sự trân trọng dành cho nghề thủ công, tính thời vụ và ý thức giữ gìn không gian chung. Những truyền thống như trà đạo và lễ hội matsuri ở khu dân cư vẫn được duy trì, song cuộc sống hiện đại cũng rất tiện nghi, đúng giờ và đề cao việc không làm phiền người khác.",
     people:
-      "Lịch sự, kín đáo, và giúp đỡ tận tình đến bất ngờ khi được hỏi, nhưng để kết thân sâu sắc với người bản địa, một người nước ngoài cần cả kiên nhẫn lẫn công sức học tiếng. Người Nhật coi trọng sự khiêm tốn, đúng giờ, và 'kuuki wo yomu' — biết đọc không khí trước khi mở miệng.",
+      "Lịch sự, kín đáo và sẵn lòng giúp đỡ khi được hỏi, nhưng để xây dựng tình bạn thân thiết với người bản địa, người nước ngoài thường cần nhiều thời gian và nỗ lực học tiếng. Người Nhật coi trọng sự khiêm tốn, đúng giờ và khả năng 'kuuki wo yomu' — đọc được bầu không khí để ứng xử phù hợp.",
     costOfLiving:
-      'Rẻ bất ngờ nếu bạn tránh các phường trung tâm xa xỉ của Tokyo. Một bát ramen ngon hết $6–$8, thuê căn 1K hiện đại ở Tokyo hay Osaka khoảng $650–$1,100, còn bảo hiểm y tế quốc gia vừa rẻ vừa bao phủ tốt. Trái cây nhập khẩu và phí cao tốc trong nước thì đắt.',
+      'Chi phí sinh hoạt dễ chịu hơn nhiều người tưởng nếu bạn tránh những khu vực đắt đỏ ở trung tâm Tokyo. Một tô ramen ngon có giá $6–$8; căn hộ 1K hiện đại ở Tokyo hoặc Osaka có giá thuê khoảng $650–$1,100/tháng. Bảo hiểm y tế quốc dân có chi phí thấp và phạm vi chi trả rộng. Ngược lại, trái cây nhập khẩu và phí đường cao tốc khá đắt.',
     workday:
-      "Mọi ngày bắt đầu bằng những chuyến tàu đúng giờ đến từng giây, trên đó dân văn phòng chợp mắt hoặc lặng lẽ đọc sách. Văn hoá công ty truyền thống vẫn kéo dài giờ làm kèm 'nomikai' — nhậu cùng đồng nghiệp sau giờ hành chính — dù các startup công nghệ và việc remote đang thay đổi rất nhanh. Giờ nghỉ trưa gần như thiêng liêng: hộp bento từ konbini hay suất teishoku nhanh gọn thống trị.",
+      "Ngày làm việc bắt đầu với những chuyến tàu gần như không bao giờ trễ giờ. Trên tàu, nhân viên văn phòng thường tranh thủ chợp mắt hoặc đọc sách trong im lặng. Văn hóa doanh nghiệp truyền thống vẫn có tình trạng làm việc kéo dài và những buổi 'nomikai' — đi uống cùng đồng nghiệp sau giờ làm — dù các công ty công nghệ và hình thức làm việc từ xa đang dần thay đổi điều đó. Giờ nghỉ trưa được coi trọng; nhiều người chọn hộp cơm bento ở cửa hàng tiện lợi (konbini) hoặc các suất cơm teishoku đầy đủ món.",
     evening:
-      'An toàn tuyệt đối, kể cả 3 giờ sáng. Buổi tối có thể là xiên yakitori với ly highball dưới ánh đèn lồng trong những con hẻm nhỏ (yokocho), một lần ngâm mình ở sento gần nhà, hay đơn giản là về nhà thư giãn sau khi ghé 7-Eleven mua vài món ăn tươi.',
+      'Đường phố nhìn chung vẫn an toàn ngay cả lúc 3 giờ sáng. Buổi tối, bạn có thể ăn yakitori và uống highball dưới ánh đèn lồng ở những con hẻm nhỏ (yokocho), ghé nhà tắm công cộng sento trong khu phố hoặc về nhà nghỉ ngơi sau khi mua ít đồ ăn ở 7-Eleven.',
     upsides: [
-      'Giao thông công cộng, sự sạch sẽ và an ninh đường phố thuộc hàng tốt nhất thế giới.',
-      'Chất lượng đồ ăn xuất sắc ở mọi tầm giá, từ suất ăn $5 trong cửa hàng tiện lợi đến nhà hàng Michelin.',
-      'Bốn mùa rõ rệt với thiên nhiên ngoạn mục, chạm tới được chỉ bằng tàu điện.',
+      'An ninh đường phố, vệ sinh công cộng và hệ thống giao thông công cộng thuộc hàng tốt nhất thế giới.',
+      'Chất lượng ẩm thực xuất sắc ở mọi mức giá, từ suất ăn tiện lợi $5 đến nhà hàng đạt sao Michelin.',
+      'Bốn mùa rõ rệt, cùng nhiều cảnh quan thiên nhiên tuyệt đẹp có thể dễ dàng tiếp cận bằng tàu.',
     ],
     downsides: [
-      'Cục hành chính cứng nhắc (con dấu hanko và mọi giấy tờ phải xử lý trực tiếp), rào cản ngôn ngữ dốc ở ngoài các trung tâm lớn, cùng những phép tắc xã hội vô hình nhưng khắt khe.',
-      'Căn hộ khá chật, và số tiền thuê trung tâm Tokyo đổi lại không gian ít hơn giá gợi ý nhiều.',
-      'Người nước ngoài không nói được tiếng Nhật hội thoại dễ rơi vào cô đơn xã hội kéo dài.',
+      'Bộ máy hành chính cứng nhắc (vẫn cần con dấu hanko và nhiều thủ tục giấy tờ trực tiếp), rào cản ngôn ngữ lớn bên ngoài các trung tâm đô thị và những quy tắc ứng xử ngầm khá khắt khe.',
+      'Nhà ở thường có diện tích nhỏ; với giá thuê tại trung tâm Tokyo, bạn chỉ nhận được không gian sống khá hạn chế.',
+      'Người nước ngoài không giao tiếp được bằng tiếng Nhật thường dễ rơi vào tình trạng cô lập xã hội.',
     ],
   },
   Vietnam: {
     tagline:
       'Nhịp sống đường phố sôi động, văn hóa cà phê trứ danh và tinh thần tự kinh doanh, xoay xở mưu sinh đầy nhiệt huyết nhưng gần gũi.',
     realityCheck:
-      'Xe máy rối như tơ gà và còi xe vang trời, độ ẩm nhiệt đới và chất lượng không khí ở thành phố lớn sụt giảm theo mùa, cùng chính sách visa vẫn đang dần thay đổi.',
+      'Giao thông xe máy hỗn loạn và tiếng còi xe liên tục, độ ẩm nhiệt đới cùng chất lượng không khí suy giảm theo mùa ở các thành phố lớn, và chính sách thị thực thường xuyên thay đổi.',
     culture:
-      'Đằng sau cái hối hả là các giá trị gia đình kiểu Nho giáo, những dãy phố mang dấu ấn Pháp, và một cái nhìn lạc quan phóng tốc về tương lai. Đời sống diễn ra ngay trên vỉa hè: từ đi thái cực quyền buổi sáng trong công viên đến bữa tiệc ẩm thực trên những chiếc ghế nhựa thấp tè. Thờ cúng tổ tiên, đoàn viên ngày Tết, và những chuyến đưa đón con đi học bằng xe máy giữ gia đình luôn ở vị trí trung tâm, trong khi lớp trẻ đẩy nhanh một giới cà phê và startup đang chạy rất nhanh.',
+      'Đời sống Việt Nam là sự kết hợp giữa các giá trị gia đình chịu ảnh hưởng Nho giáo, kiến trúc thời Pháp thuộc và tinh thần lạc quan hướng tới tương lai. Sinh hoạt thường diễn ra ngay trên vỉa hè, từ những buổi tập thái cực quyền trong công viên lúc sáng sớm đến các bữa ăn quây quần bên những chiếc ghế nhựa thấp. Tín ngưỡng thờ cúng tổ tiên, những dịp đoàn tụ ngày Tết và cảnh cha mẹ đưa đón con đi học bằng xe máy đều cho thấy gia đình giữ vị trí trung tâm. Trong khi đó, thế hệ trẻ đang thúc đẩy sự phát triển nhanh chóng của văn hóa cà phê và hệ sinh thái startup.',
     people:
-      'Ấm áp, tò mò, chịu thương chịu khó, và hiếu khách một cách nổi tiếng. Người dân ở đây mưu sinh giỏi, nặng tình gia đình, hay rủ bạn cùng nhâm nhi ly trà đá hoặc luyện vài câu tiếng Anh. Sự hiếu khách ở đây dân dã hơn là trang trọng: khả năng cao bạn được nhét cho một chiếc ghế nhựa trên vỉa hè chứ không phải một tấm danh thiếp.',
+      'Ấm áp, tò mò, bền bỉ và nổi tiếng hiếu khách. Người Việt thường năng động trong việc làm ăn, coi trọng gia đình, đồng thời sẵn lòng trò chuyện bằng tiếng Anh hoặc mời người mới quen dùng bữa, uống trà đá. Sự hiếu khách thường rất tự nhiên, không câu nệ hình thức: thay vì trao danh thiếp, người ta có thể kéo thêm một chiếc ghế nhựa trên vỉa hè để mời bạn ngồi xuống.',
     costOfLiving:
-      'Một trong những nơi đồng ra tiền nhất thế giới. Chung cư cao cấp có hồ bơi ở TP. Hồ Chí Minh hay Đà Nẵng chỉ mất $450–$750/tháng, tô Phở hay ổ Bánh Mì giá $1.50–$3, còn đi Grab xuyên thành phố hết $2. Ăn ngoài mỗi ngày vẫn rẻ hơn tự nấu ở nhà, và nếu chịu khó ra chợ đầu vía buổi sáng, đồ tươi còn mềm nữa.',
+      'Một trong những nơi có chi phí sinh hoạt tương xứng với chất lượng cuộc sống tốt nhất thế giới. Căn hộ hiện đại trong tòa nhà cao tầng có hồ bơi ở TP. Hồ Chí Minh hoặc Đà Nẵng có giá thuê khoảng $450–$750/tháng. Một tô phở hoặc ổ bánh mì có giá $1.50–$3, còn một chuyến Grab đi xuyên thành phố khoảng $2.',
     workday:
-      'Ngày làm bắt đầu sớm, khoảng 7:30–8:00 sáng, để né cái nóng nhiệt đới, và được đánh thức bằng ly cà phê sữa đá đậm. Nhiều văn phòng và cửa tiệm vẫn giữ nghỉ trưa thật đúng nghĩa — ăn trưa rồi chợp mắt — từ 12:00 đến 1:30 chiều.',
+      'Ngày làm việc thường bắt đầu sớm, khoảng 7:30–8:00 sáng, để tránh cái nóng nhiệt đới. Nhiều người bắt đầu ngày mới bằng một ly cà phê sữa đá đậm đà. Không ít văn phòng và cửa hàng vẫn duy trì giờ nghỉ trưa từ 12:00 đến 1:30, dành thời gian ăn uống và chợp mắt trước khi làm việc trở lại.',
     evening:
-      'Trời dịu xuống là lúc thành phố bừng tỉnh. Gia đình rong xe máy dọc bờ sông, giới trẻ lấp kín các quán cà phê đẹp mắt đến tận 11 giờ đêm, còn tụ bạn ghé hàng nhậu vỉa hè nướng hải sản và chén bia mát.',
+      'Khi trời dịu mát, các thành phố bắt đầu nhộn nhịp hơn. Các gia đình chạy xe máy dọc bờ sông, giới trẻ tụ tập tại những quán cà phê được thiết kế đẹp mắt đến tận 11 giờ đêm, còn bạn bè gặp nhau ở những quán nhậu vỉa hè để thưởng thức hải sản nướng và bia lạnh.',
     upsides: [
-      'Giá sinh hoạt thấp đến mức bạn có thể sống khá giả, ăn ngoài mỗi ngày mà vẫn dư dả.',
-      'Món ăn đỉnh cao và văn hoá cà phê không nơi nào sánh nổi.',
-      'Kinh tế tăng tốc tràn đầy năng lượng, cùng người dân dễ mến.',
+      'Chi phí sinh hoạt thấp, cho phép tận hưởng chất lượng cuộc sống tốt và thường xuyên ăn ngoài mà không tốn kém.',
+      'Ẩm thực đặc sắc và văn hóa cà phê khó nơi nào sánh kịp.',
+      'Kinh tế phát triển nhanh, đời sống đầy năng lượng và người dân thân thiện.',
     ],
     downsides: [
-      'Xe máy rối như tơ gà và còi xe vang trời, độ ẩm nhiệt đới và chất lượng không khí ở thành phố lớn sụt giảm theo mùa, cùng chính sách visa vẫn đang dần thay đổi.',
-      'Khó đi lại bằng tiếng Anh ngoài các khu du lịch và khu expat, và nhiều giấy tờ chính thức vẫn cần tiếng Việt.',
-      'Mùa hè kéo theo mưa lớn, ngập lụt và bão ở miền Trung lẫn miền Bắc.',
+      'Giao thông xe máy hỗn loạn và tiếng còi xe liên tục, độ ẩm nhiệt đới cùng chất lượng không khí suy giảm theo mùa ở các thành phố lớn, và chính sách thị thực thường xuyên thay đổi.',
+      'Tiếng Anh ít phổ biến bên ngoài các khu du lịch và cộng đồng người nước ngoài; nhiều thủ tục hành chính cần sử dụng tiếng Việt.',
+      'Mùa hè thường có mưa lớn, ngập lụt và bão, đặc biệt ở miền Trung và miền Bắc.',
     ],
   },
   'South Korea': {
     tagline:
       'Internet và dịch vụ số phủ khắp đời sống, công nghệ đổi mới thần tốc, cuộc sống về đêm sôi động và niềm tự hào về những cung điện cổ kính.',
     realityCheck:
-      'Áp lực phải khuôn theo chuẩn mực xã hội rất nặng, quan điểm pháp lý bảo thủ với quyền của cộng đồng LGBTQ+, cùng mùa hè ẩm khó chịu nối tiếp ngay mùa đông dưới 0°C.',
+      'Áp lực phải tuân theo các chuẩn mực xã hội rất lớn, quan điểm pháp lý còn bảo thủ đối với quyền LGBTQ+, cùng mùa hè nóng ẩm nối tiếp những tháng mùa đông có nhiệt độ xuống dưới 0°C.',
     culture:
-      "Tốc độ là từ khoá của mọi thứ: 'Ppalli-ppalli' — nhanh, nhanh hơn — cùng làn sóng K-culture cắt cạnh và tôn kính Nho giáo dành cho tuổi tác, học vấn. Từ Tết đến Chuseok, các gia đình vẫn đổ về quê tổ tiên vào đúng mùa lễ, còn trên cùng một dãy phố, phòng học đêm, quán PC bang và cung điện cổ đứng cạnh nhau như một điều hiển nhiên.",
+      "Nhịp sống được định hình bởi tinh thần 'Ppalli-ppalli' — nhanh lên, nhanh hơn nữa — cùng làn sóng văn hóa đại chúng Hàn Quốc và truyền thống Nho giáo đề cao tuổi tác, học vấn. Từ Tết Nguyên đán đến Chuseok, các gia đình vẫn trở về quê tổ tiên để sum họp. Trong cùng một khu phố, những phòng học đêm, quán PC bang và cung điện cổ có thể cùng tồn tại như một phần tự nhiên của đời sống đô thị.",
     people:
-      'Chăm chỉ, nhạy xu hướng, và hào phóng một khi đã xây được tình riêng. Ý thức công cộng cao gần như tuyệt đối về trật tự và an toàn nơi đông người. Tuổi tác và thứ bậc chi phối cả lời nói lẫn chỗ ngồi, nên học vài đại từ kính ngữ và hỏi năm sinh ngay từ đầu là chuyện bình thường, không phải tọc mạch.',
+      'Chăm chỉ, nhạy bén với xu hướng và hào phóng khi đã xây dựng được mối quan hệ thân thiết. Người dân có ý thức cộng đồng cao, đặc biệt coi trọng trật tự và an toàn nơi công cộng. Tuổi tác và thứ bậc xã hội ảnh hưởng đến cách xưng hô lẫn chỗ ngồi, vì vậy học những cách nói kính ngữ cơ bản và hỏi năm sinh của người mới quen ngay từ đầu là chuyện bình thường, không bị xem là tò mò quá mức.',
     costOfLiving:
-      "Nói chung là phải chăng. Giao thông công cộng rẻ, ăn BBQ Hàn Quốc hay các quán canh nóng cũng mềm, nhưng hệ thống đặt cọc nhà 'jeonse' khá rối. Đồ trong nước và hàng nhập khẩu đắt hơn ở Nhật hay Đài Loan một chút, còn hóa đơn sưởi mùa đông thì không nhân nhượng.",
+      "Nhìn chung ở mức hợp lý. Giao thông công cộng có giá phải chăng, ăn uống tại các quán thịt nướng Hàn Quốc hay quán canh cũng không quá đắt. Tuy nhiên, hệ thống thuê nhà đặt cọc lớn 'jeonse' khá phức tạp. Thực phẩm và hàng nhập khẩu thường đắt hơn ở Nhật Bản hoặc Đài Loan, còn hóa đơn sưởi ấm có thể tăng đáng kể vào mùa đông.",
     workday:
-      'Khẩn trương và rộn ràng. Cáp quang tốc độ cao phủ khắp nơi, các khu kinh doanh nhộn nhịp, và cơm trưa cả nhóm thường đặt giao tận văn phòng.',
+      'Nhịp làm việc nhanh và năng động, với internet cáp quang tốc độ cao phổ biến, các khu văn phòng luôn nhộn nhịp và những bữa trưa thường được đặt giao tận nơi cho cả nhóm.',
     evening:
-      "Các thành phố không biết ngủ. Tối là gà rán kiểu Hàn với bia ('chimaek'), hàng ăn trong lều pojangmacha, quán PC bang, karaoke 'noraebang' bỏ xu, và những quán cà phê mở 24/7.",
+      "Các thành phố gần như không ngủ. Buổi tối thường xoay quanh gà rán Hàn Quốc ăn cùng bia ('chimaek'), các quán ăn đường phố trong lều 'pojangmacha', quán PC bang, phòng karaoke tính tiền theo lượt ('noraebang') và những quán cà phê mở cửa suốt ngày đêm.",
     upsides: [
-      'Internet cực nhanh, giao thông hiện đại, và an toàn cá nhân xuất sắc.',
-      'Tiện nghi 24/7 với giao hàng tên lửa cho gần như mọi thứ.',
-      'Lịch sử dày đặc sống êm ru cạnh công nghệ của tương lai.',
+      'Internet tốc độ cao, hệ thống giao thông hiện đại và mức độ an toàn cá nhân rất cao.',
+      'Dịch vụ tiện lợi suốt ngày đêm, với dịch vụ giao hàng siêu tốc cho gần như mọi mặt hàng.',
+      'Di sản lịch sử phong phú cùng tồn tại hài hòa với công nghệ hiện đại.',
     ],
     downsides: [
-      'Áp lực phải khuôn theo chuẩn mực xã hội rất nặng, quan điểm pháp lý bảo thủ với quyền của cộng đồng LGBTQ+, cùng mùa hè ẩm khó chịu nối tiếp ngay mùa đông dưới 0°C.',
-      'Chất lượng không khí sụt mạnh vào mùa xuân khi bụi vàng và bụi mịn tràn từ phía Tây.',
-      'Giờ làm dài và văn hoá công ty bảo thủ ở các công ty nội địa.',
+      'Áp lực phải tuân theo các chuẩn mực xã hội rất lớn, quan điểm pháp lý còn bảo thủ đối với quyền LGBTQ+, cùng mùa hè nóng ẩm nối tiếp những tháng mùa đông có nhiệt độ xuống dưới 0°C.',
+      'Chất lượng không khí suy giảm đáng kể vào mùa xuân khi bụi vàng và bụi mịn từ phía tây tràn vào.',
+      'Văn hóa doanh nghiệp ở nhiều công ty trong nước còn bảo thủ, với thời gian làm việc kéo dài.',
     ],
   },
   Thailand: {
     tagline:
       'Những ngôi chùa dát vàng, niềm đam mê ẩm thực trứ danh, những hòn đảo nhiệt đới tuyệt đẹp và xứ sở nụ cười.',
     realityCheck:
-      'Cái nóng và độ ẩm nhiệt đới lúc trưa gần như giày vò, khói đốt ruộng mùa vụ ở miền Bắc theo mùa, cùng các thủ tục gia hạn visa dài hạn phức tạp.',
+      'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn thị thực dài hạn phức tạp.',
     culture:
-      "Chữ 'Sabai-Sabai' — thảnh thơi, dễ chịu — và 'Sanuk' — biến chuyện thường ngày thành niềm vui — dẫn dắt nhịp sống. Phật giáo Nam tông ngấm sâu vào phép tôn trọng xã giao và các lễ hội chùa chiền. Sáng sáng nhà sư đi khất thực, mỗi cửa hàng có một nhà linh vật, cùng những quy ước rất nghiêm về hoàng gia và về phần đầu, phần chân — tất cả nằm lặng lẽ dưới lớp mặt du lịch.",
+      "Nhịp sống chịu ảnh hưởng của 'Sabai-Sabai' — sự thư thái, dễ chịu — và 'Sanuk' — tìm thấy niềm vui trong những điều thường ngày. Phật giáo Nam tông định hình sâu sắc các phép tắc ứng xử và lễ hội tại chùa. Những hình ảnh như nhà sư đi khất thực vào buổi sáng, miếu thờ thần linh trước cửa hàng hay các quy tắc nghiêm ngặt liên quan đến hoàng gia, đầu và chân đều là những nét văn hóa hiện diện phía sau vẻ ngoài du lịch sôi động.",
     people:
-      'Dịu dàng, luôn nở nụ cười, và tôn trọng người đối diện đến khó tin. Người bản địa sẵn sàng xoay xở đủ cách để khách cảm thấy như ở nhà. Mâu thuẫn thường được gạt đi bằng một nụ cười thay vì đối đầu, nên lớn tiếng hay bực bội nơi công cộng chỉ khép cửa, trong khi sự kiên nhẫn nhẹ nhàng lại mở ra mọi thứ.',
+      'Vô cùng nhã nhặn, luôn tươi cười và tôn trọng người khác. Người Thái thường cố gắng hết sức để khách cảm thấy được chào đón. Khi xảy ra bất đồng, họ thường tìm cách xoa dịu tình hình bằng nụ cười thay vì đối đầu trực diện. Vì vậy, lớn tiếng hay thể hiện sự bực bội nơi công cộng thường phản tác dụng, trong khi thái độ bình tĩnh và kiên nhẫn dễ đạt được kết quả hơn.',
     costOfLiving:
-      'Đồng tiền đổi được nhiều giá trị sống ở đây. Pad Thai và Tom Yum ở các sạp đêm $1.50–$3, còn chung cư cao cấp có hồ bơi trên mái chỉ $500–$850/tháng. Bangkok và các đảo đắt hơn Chiang Mai cùng miền Đông Bắc, nơi chi phí ngày thường rơi xuống rất thấp.',
+      'Chi phí sinh hoạt thấp so với chất lượng cuộc sống nhận được. Pad Thai và Tom Yum ở các quầy hàng ăn đêm có giá $1.50–$3, còn căn hộ cao cấp trong các tòa nhà có hồ bơi trên sân thượng cho thuê khoảng $500–$850/tháng. Bangkok và các đảo du lịch đắt đỏ hơn Chiang Mai và vùng Đông Bắc, nơi chi phí sinh hoạt hằng ngày thấp hơn đáng kể.',
     workday:
-      'Bắt đầu sớm trước khi nắng lên đỉnh, điểm xuyết ly trà sữa Thái đá và chút đồ ăn vỉa hè. Môi trường làm việc nhẹ nhàng và lịch sự.',
+      'Ngày làm việc thường bắt đầu sớm để tránh thời điểm nắng nóng gay gắt nhất, với những ly trà sữa Thái đá và đồ ăn đường phố làm món ăn nhẹ. Môi trường công sở nhìn chung khá thoải mái và lịch sự.',
     evening:
-      'Chợ đêm thức giấc với mùi sả và ớt quyện vào nhau, các sky bar trên nóc nhà rộn ràng khách, còn những thị trấn biển thưởng thức màn đốt lửa và tiếng guitar mộc.',
+      'Các khu chợ đêm trở nên nhộn nhịp với hương sả và ớt lan tỏa khắp nơi. Những quán bar trên sân thượng sôi động với khách du lịch, trong khi các thị trấn ven biển thường có những màn biểu diễn múa lửa bên bờ biển cùng nhạc acoustic.',
     upsides: [
-      'Văn hoá ẩm thực mê hoặc, được nhìn nhận là một trong những nền ngon nhất thế giới.',
-      'Sống sang với giá mềm, kèm bệnh viện tư nhân chất lượng cao.',
-      'Cộng đồng expat và digital nomad đông đúc ở Bangkok, Chiang Mai và Phuket.',
+      'Văn hóa ẩm thực đặc sắc, được đánh giá là một trong những nền ẩm thực hàng đầu thế giới.',
+      'Có thể tận hưởng cuộc sống tiện nghi, sang trọng với chi phí hợp lý, cùng hệ thống bệnh viện tư chất lượng cao.',
+      'Cộng đồng người nước ngoài và người làm việc từ xa đông đảo tại Bangkok, Chiang Mai và Phuket.',
     ],
     downsides: [
-      'Cái nóng và độ ẩm nhiệt đới lúc trưa gần như giày vò, khói đốt ruộng mùa vụ ở miền Bắc theo mùa, cùng các thủ tục gia hạn visa dài hạn phức tạp.',
-      'An toàn giao thông kém theo chuẩn khu vực, và đi xe máy mang rủi ro thật sự.',
-      'Ngoài ngành du lịch, tiếng Anh hạn chế, và mọi việc chính thức đều cần tiếng Thái.',
+      'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn thị thực dài hạn phức tạp.',
+      'An toàn giao thông kém hơn nhiều nước trong khu vực; việc di chuyển bằng xe máy tiềm ẩn rủi ro đáng kể.',
+      'Tiếng Anh ít phổ biến bên ngoài ngành du lịch; các thủ tục chính thức thường cần sử dụng tiếng Thái.',
     ],
   },
   Taiwan: {
     tagline:
       'Những khu chợ đêm nổi tiếng, đường sắt xuyên núi ngoạn mục, cộng đồng có mức độ an toàn cao và người dân nổi tiếng thân thiện.',
     realityCheck:
-      'Hè ẩm nực như thiêu đốt kèm nguy cơ bão theo mùa, nhà cũ thiếu cách nhiệt hiện đại và vị thế địa chính trị phức tạp.',
+      'Mùa hè nóng ẩm gay gắt kèm nguy cơ bão theo mùa, nhiều nhà ở cũ thiếu hệ thống cách nhiệt hiện đại và vị thế địa chính trị phức tạp.',
     culture:
-      'Sự dung hợp hài hòa giữa văn hóa bản địa, người Khách Gia, thổ dân và di sản thuộc địa Nhật Bản. Ẩm thực, lòng tốt và ý thức công cộng được đề cao trong đời thường. Lễ hội chùa miếu, bàn thờ tổ tiên và hàng dài chờ ở chợ đêm đứng cạnh nền kinh tế nhanh nhạy do kỹ sư dẫn dắt, còn những phép lịch sự nhỏ như xếp hàng hay đứng thang máy cũng được coi trọng đàng hoàng.',
+      'Văn hóa Đài Loan là sự giao thoa hài hòa giữa truyền thống bản địa, văn hóa người Khách Gia, các cộng đồng thổ dân và di sản thời Nhật Bản cai trị. Ẩm thực, lòng tốt và ý thức trách nhiệm với cộng đồng được coi trọng. Lễ hội ở đền chùa, bàn thờ tổ tiên và những hàng người xếp hàng tại chợ đêm cùng tồn tại với nền kinh tế công nghệ phát triển nhanh, trong đó các phép lịch sự thường ngày như xếp hàng hay đứng đúng vị trí trên thang cuốn đều được thực hiện nghiêm túc.',
     people:
-      'Được mệnh danh là một trong những dân tộc thân thiện và nhiệt tình nhất thế giới, người Đài Loan sẵn sàng đi xa thêm vài dãy phố chỉ để chỉ đường cho bạn. Sự lịch sự ở đây mang tính thực dụng hơn hình thức, và một khi được mời đi ăn, hãy chuẩn bị được đãi no đến khi phải van xin ngừng lại.',
+      'Người Đài Loan thường được xem là một trong những cộng đồng thân thiện và nhiệt tình nhất thế giới. Người lạ có thể sẵn lòng đi bộ thêm vài dãy phố chỉ để chỉ đường cho bạn. Sự lịch sự ở đây thiên về hành động thực tế hơn là nghi thức hình thức. Một khi được mời dùng bữa, bạn nên chuẩn bị tinh thần được chủ nhà tiếp đãi no nê đến khi phải từ chối thêm.',
     costOfLiving:
-      'Mức giá dễ chịu hiếm thấy ở châu Á. Tàu cao tốc giá phải chăng, bữa ăn chợ đêm ngon miệng chỉ $3–$6, và bảo hiểm y tế toàn dân (NHI) nổi tiếng khắp thế giới. Riêng giá thuê lẫn giá mua nhà ở Đài Bắc là ngoại lệ, còn hàng nhập khẩu luôn kèm phần phụ phí đáng kể.',
+      'Chi phí sinh hoạt khá hợp lý so với chất lượng cuộc sống. Tàu cao tốc có giá phải chăng, những bữa ăn ngon ở chợ đêm thường chỉ $3–$6, còn hệ thống bảo hiểm y tế toàn dân (NHI) được đánh giá cao trên thế giới. Ngoại lệ lớn là giá thuê và giá mua nhà tại Đài Bắc; hàng nhập khẩu cũng thường đắt hơn đáng kể.',
     workday:
-      'Chăm chỉ và đậm chất công nghệ, cân bằng bằng những ly trà sữa và quãng nghỉ ở cửa hàng tiện lợi.',
+      'Nhịp làm việc chăm chỉ và tập trung vào công nghệ, xen kẽ với những ly trà sữa trân châu và các quãng nghỉ ngắn tại cửa hàng tiện lợi.',
     evening:
-      'Chợ đêm nhộn nhịp với đậu hũ thối, bánh hành lá và trái cây tươi, rồi khép lại bằng suối nước nóng Beitou.',
+      'Những khu chợ đêm đông đúc bày bán đủ món hấp dẫn như đậu hũ thối, bánh hành lá và trái cây tươi. Sau đó, bạn có thể thư giãn tại các suối nước nóng ở Beitou.',
     upsides: [
-      'Quốc gia đầu tiên ở châu Á hợp pháp hóa hôn nhân đồng giới, với lễ diễu hành Pride lớn bậc nhất khu vực.',
-      'An toàn công cộng vượt trội cùng hệ thống y tế toàn dân hàng đầu thế giới.',
-      'Món ăn đường phố tuyệt vời và núi xanh trong tầm tay ngay từ Đài Bắc.',
+      'Là nơi đầu tiên ở châu Á hợp pháp hóa hôn nhân đồng giới, với một trong những cuộc diễu hành Pride lớn nhất khu vực.',
+      'Mức độ an toàn công cộng rất cao và hệ thống bảo hiểm y tế toàn dân thuộc hàng tốt nhất thế giới.',
+      'Ẩm thực đường phố đặc sắc và cảnh quan núi rừng xanh tươi có thể dễ dàng tiếp cận ngay từ Đài Bắc.',
     ],
     downsides: [
-      'Hè ẩm nực như thiêu đốt kèm nguy cơ bão theo mùa, nhà cũ thiếu cách nhiệt hiện đại và vị thế địa chính trị phức tạp.',
-      'Mua nhà ở trung tâm Đài Bắc chênh cao so với mức lương địa phương.',
-      'Rủi ro động đất là có thật, và mức gia cố chống động của các tòa nhà cũ rất chênh lệch.',
+      'Mùa hè nóng ẩm gay gắt kèm nguy cơ bão theo mùa, nhiều nhà ở cũ thiếu hệ thống cách nhiệt hiện đại và vị thế địa chính trị phức tạp.',
+      'Chi phí nhà ở tại khu vực trung tâm Đài Bắc rất cao so với mức lương địa phương.',
+      'Nguy cơ động đất là điều cần tính đến; khả năng chống chịu động đất của các tòa nhà cũ cũng khác nhau đáng kể.',
     ],
   },
   Indonesia: {
     tagline:
       'Những hòn đảo núi lửa, điểm lướt sóng giữa biển nhiệt đới, truyền thống chăm sóc sức khỏe tinh thần và văn hóa đa dạng giữa các đảo.',
     realityCheck:
-      'Tắc nghẽn xe máy ở các điểm du lịch, xu hướng pháp lý bảo thủ ở cấp quốc gia và mưa gió mùa dữ dội.',
+      'Ùn tắc xe máy tại các khu du lịch, những thay đổi pháp lý mang xu hướng bảo thủ ở cấp quốc gia và các đợt mưa gió mùa nhiệt đới kéo dài, dữ dội.',
     culture:
-      'Cả một quần đảo hơn 17.000 hòn đảo với sự đa dạng sâu sắc — từ nghi lễ Hindu ở đền Bali, nghệ thuật Java đến truyền thống thủy thủ ven biển. Gotong royong (tương trợ cộng đồng), lễ cầu nguyện tập thể và lễ hội làng xã khiến đời sống chung hiện ra rõ mồn một, còn lịch tôn giáo lẫn vùng miền mỗi nơi mỗi khác, chẳng thể gói trong một hình mẫu duy nhất.',
+      "Indonesia là một quần đảo với hơn 17.000 hòn đảo và sự đa dạng văn hóa sâu sắc, từ các nghi lễ Hindu tại đền chùa Bali, nghệ thuật Java đến truyền thống đi biển của những cộng đồng ven bờ. Tinh thần 'gotong royong' — tương trợ lẫn nhau — cùng các buổi cầu nguyện tập thể và nghi lễ làng xã khiến đời sống cộng đồng luôn hiện diện rõ nét. Lịch sinh hoạt tôn giáo và phong tục vùng miền cũng khác nhau đáng kể giữa các đảo.",
     people:
-      'Lịch thiệp, tươi cười và nặng tình cộng đồng theo tinh thần Gotong Royong. Sự tôn trọng với người lớn tuổi, khách phương xa và truyền thống ăn sâu vào gốc rễ. Sự hài hòa được chuộng hơn lời nói thẳng, nên mâu thuẫn thường được làm dịu nhẹ; cách tiếp cận kiên nhẫn, đi đường vòng hiệu quả hơn đối đầu.',
+      "Nhã nhặn, tươi cười và coi trọng cộng đồng theo tinh thần 'gotong royong'. Sự tôn trọng dành cho người lớn tuổi, khách phương xa và truyền thống ăn sâu trong đời sống. Người dân thường ưu tiên giữ hòa khí hơn là nói thẳng, vì vậy bất đồng thường được diễn đạt một cách nhẹ nhàng. Kiên nhẫn và khéo léo thường mang lại kết quả tốt hơn đối đầu trực diện.",
     costOfLiving:
-      'Rẻ một cách thật sự. Villa riêng có hồ bơi ở Bali cho thuê $700–$1,200/tháng, bữa warung (Nasi Goreng) chỉ tốn $1.50–$3. Jakarta và Surabaya mềm hơn các enclave du lịch chính, dù tắc đường và quãng đường đi lại bào mòn dần phần tiết kiệm đó.',
+      'Chi phí sinh hoạt thực sự phải chăng. Biệt thự riêng có hồ bơi ở Bali cho thuê khoảng $700–$1,200/tháng, còn một bữa nasi goreng tại quán ăn địa phương (warung) chỉ tốn $1.50–$3. Jakarta và Surabaya có chi phí thấp hơn những khu du lịch nổi tiếng, dù tình trạng kẹt xe và thời gian đi lại có thể làm giảm đáng kể khoản tiết kiệm.',
     workday:
-      'Nhịp chậm rãi kiểu nhiệt đới, nhất là ở các hub ven biển như Canggu và Ubud, giữa những thửa ruộng bậc thang xanh mượt.',
+      'Nhịp làm việc khá thư thả theo phong cách nhiệt đới, đặc biệt tại những điểm đến ven biển và cộng đồng làm việc từ xa như Canggu và Ubud, giữa khung cảnh những cánh đồng lúa xanh mướt.',
     evening:
-      'Ngắm hoàng hôn cháy đỏ trên Ấn Độ Dương ở beach club, tiệc hải sản nướng tại bãi và những buổi yoga hay guitar mộc.',
+      'Ngắm hoàng hôn rực rỡ trên Ấn Độ Dương tại các câu lạc bộ bãi biển, thưởng thức hải sản nướng bên bờ biển hoặc tham gia những buổi tập yoga và biểu diễn nhạc acoustic.',
     upsides: [
-      'Thiên nhiên nhiệt đới ngoạn mục cùng các điểm lướt sóng và lặn biển đỉnh cao.',
-      'Giá mềm cho phép sống trong villa và chăm chút sức khỏe cá nhân thường xuyên.',
-      'Cộng đồng làm việc từ xa và wellness quy mô lớn hội tụ tại Bali.',
+      'Thiên nhiên nhiệt đới tuyệt đẹp, cùng nhiều địa điểm lướt sóng và lặn biển xuất sắc.',
+      'Chi phí sinh hoạt thấp, cho phép tận hưởng cuộc sống trong biệt thự riêng và đầu tư nhiều hơn cho sức khỏe, tinh thần.',
+      'Cộng đồng người làm việc từ xa và những người theo đuổi lối sống lành mạnh quốc tế đông đảo tại Bali.',
     ],
     downsides: [
-      'Tắc nghẽn xe máy ở các điểm du lịch, xu hướng pháp lý bảo thủ ở cấp quốc gia và mưa gió mùa dữ dội.',
-      'Quản lý rác thải và chất lượng không khí tụt hậu ở các thành phố tăng trưởng nóng.',
-      'Dịch vụ y tế và chăm sóc cấp cứu chênh nhau rất xa giữa các đảo.',
+      'Ùn tắc xe máy tại các khu du lịch, những thay đổi pháp lý mang xu hướng bảo thủ ở cấp quốc gia và các đợt mưa gió mùa nhiệt đới kéo dài, dữ dội.',
+      'Công tác quản lý rác thải và chất lượng không khí chưa theo kịp tốc độ phát triển của các thành phố lớn.',
+      'Chất lượng bảo hiểm y tế và dịch vụ cấp cứu khác nhau đáng kể giữa các đảo.',
     ],
   },
   Mexico: {
     tagline:
       'Sắc màu rực rỡ, lòng hiếu khách nồng hậu, tinh hoa ẩm thực được UNESCO công nhận và niềm vui sống bất tận.',
     realityCheck:
-      'An toàn chênh lệch đáng kể theo từng khu phố và vùng, đòi hỏi luôn tỉnh táo nơi ở, và nước máy đô thị không uống được.',
+      'Mức độ an toàn khác biệt đáng kể giữa các khu phố và vùng miền, đòi hỏi người dân phải luôn cảnh giác và hiểu rõ môi trường xung quanh; nước máy tại các đô thị không an toàn để uống trực tiếp.',
     culture:
-      'Hòa quyện giữa nền văn minh Mesoamerica cổ đại và di sản baroque Tây Ban Nha. Gia đình, nghệ thuật, âm nhạc (mariachi, son jarocho) và các dịp lễ hội là nhịp thở của đời thường. Bàn thờ Día de Muertos, chợ tianguis góc phố và bữa trưa chủ nhật kéo dài khiến đời sống cộng đồng luôn hiện hữu, còn từng vùng từ Oaxaca đến Yucatán vẫn giữ giọng riêng, chưa trộn thành một câu chuyện quốc gia chung.',
+      'Văn hóa Mexico là sự hòa quyện đầy sức sống giữa các nền văn minh Mesoamerica cổ đại và di sản kiến trúc Baroque Tây Ban Nha. Gia đình, nghệ thuật, âm nhạc (mariachi, son jarocho) và các lễ hội giữ vị trí trung tâm trong đời sống. Bàn thờ Día de Muertos, những khu chợ tianguis ở góc phố và các bữa trưa Chủ nhật kéo dài giúp duy trì đời sống cộng đồng. Trong khi đó, bản sắc từng vùng, từ Oaxaca đến Yucatán, vẫn có những nét riêng rõ rệt thay vì hòa thành một bản sắc quốc gia đồng nhất.',
     people:
-      'Ấm áp, cởi mở, hào phóng và tự hào về truyền thống phong phú của mình. Hiếu khách là đức tính gốc — người nước ngoài dễ dàng được kéo vào chuyện trò và tiệc tùng. Một lời chào trước mỗi yêu cầu cùng thiện chí bàn về gia đình, món ăn, quê quán sẽ mở được nhiều cửa hơn bất cứ sự hiệu quả lạnh lùng nào.',
+      'Ấm áp, cởi mở, hào phóng và tự hào về truyền thống phong phú của mình. Lòng hiếu khách là một giá trị nền tảng; người nước ngoài thường dễ dàng được mời tham gia những cuộc trò chuyện và dịp tụ họp. Một lời chào trước khi đưa ra yêu cầu, cùng sự cởi mở khi trò chuyện về gia đình, ẩm thực và quê hương, thường giúp tạo thiện cảm tốt hơn là chỉ chăm chăm vào sự nhanh gọn.',
     costOfLiving:
-      'Cuộc sống thỏa sức với chi phí thấp ngoài các dải du lịch sang trọng. Taco vỉa hè ngon chỉ $1–$1.50, chợ tianguis địa phương rẻ bất ngờ, còn căn hộ đẹp kiểu thuộc địa hay hiện đại cho thuê $600–$1,100/tháng. Các thành phố trung tâm như Guadalajara hay Querétaro càng ưu đãi hơn.',
+      'Chất lượng sống rất tốt so với chi phí, đặc biệt bên ngoài những khu du lịch cao cấp. Taco đường phố ngon có giá $1–$1.50, nông sản tại các khu chợ tianguis địa phương rất rẻ, còn căn hộ đẹp theo phong cách thuộc địa hoặc hiện đại có giá thuê khoảng $600–$1,100/tháng.',
     workday:
-      "Sôi động và đi trên các mối quan hệ. Ngày làm có bữa sáng giữa buổi ('desayunos') và bữa trưa ngồi bàn muộn ('comidas') cùng đồng nghiệp quanh 2:00–4:00 chiều.",
+      "Môi trường làm việc sôi động và coi trọng các mối quan hệ cá nhân. Ngày làm việc thường có những bữa sáng muộn ('desayunos') và bữa trưa ngồi ăn cùng đồng nghiệp ('comidas') vào khoảng 2:00–4:00 chiều.",
     evening:
-      'Quảng trường (zocalo) sống dậy với trẻ em nô đùa, các cặp đôi nhảy múa, hàng churro rong và quán mezcaleria rót cocktail đến khuya.',
+      'Các quảng trường trung tâm (zócalo) trở nên nhộn nhịp với trẻ em vui chơi, các cặp đôi khiêu vũ, xe hàng rong bán churro và những quán mezcalería phục vụ cocktail pha chế đến tận khuya.',
     upsides: [
-      'Nền văn hóa mãnh liệt, đa dạng sinh học phong phú cùng ẩm thực được UNESCO ghi danh.',
-      'Sống thoải mái với chi phí mềm và đi lại nhiều nơi thường xuyên.',
-      'Thời tiết dễ chịu kiểu mùa xuân quanh năm trên cao nguyên trung tâm.',
+      'Nền văn hóa đặc sắc, đa dạng sinh học phong phú và ẩm thực được UNESCO ghi nhận.',
+      'Chi phí sinh hoạt thấp, cho phép tận hưởng cuộc sống thoải mái và thường xuyên đi du lịch.',
+      'Khí hậu dễ chịu quanh năm, đặc biệt tại các vùng cao nguyên trung tâm với thời tiết mát mẻ như mùa xuân.',
     ],
     downsides: [
-      'An toàn chênh lệch đáng kể theo từng khu phố và vùng, đòi hỏi luôn tỉnh táo nơi ở, và nước máy đô thị không uống được.',
-      'Chăm sóc y tế chia cắt gắt giữa bệnh viện tư và phòng khám công đông đúc.',
-      'Giấy tờ hành chính khó đoán và đôi khi gây hao hụt thời gian bất thường.',
+      'Mức độ an toàn khác biệt đáng kể giữa các khu phố và vùng miền, đòi hỏi người dân phải luôn cảnh giác và hiểu rõ môi trường xung quanh; nước máy tại các đô thị không an toàn để uống trực tiếp.',
+      'Khả năng tiếp cận dịch vụ y tế có sự chênh lệch lớn giữa các bệnh viện tư nhân và phòng khám công thường quá tải.',
+      'Thủ tục hành chính đôi khi khó đoán và thiếu nhất quán.',
     ],
   },
   Canada: {
     tagline:
       'Những vùng hoang dã bao la nguyên sơ, niềm tin vào thể chế và tinh thần công dân tiến bộ, sự ấm áp đa văn hóa và không khí núi rừng trong lành.',
     realityCheck:
-      'Mùa đông giá rét dưới 0°C kéo dài dai dẳng, áp lực giá nhà lớn ở các đô thị lớn và vùng ngoại ô phụ thuộc ô tô mênh mông.',
+      'Mùa đông khắc nghiệt kéo dài với nhiệt độ dưới 0°C, áp lực chi phí nhà ở rất lớn tại các thành phố lớn và những khu ngoại ô rộng mênh mông phụ thuộc gần như hoàn toàn vào ô tô.',
     culture:
-      "Lịch sự, đa văn hóa, mê ngoài trời và nặng ý thức công dân. 'Bức tranh khảm' kiểu Canada tôn vinh bản sắc di dân song hành truyền thống thổ dân. Mùa đông định hình lịch sinh hoạt chung — sân băng khúc côn cầu, dốc trượt tuyết, trung tâm cộng đồng — còn mùa hè gói cottage, lễ hội và mùa hiên tưới nắng vào vài tháng sôi động nhất năm.",
+      'Người Canada thường lịch sự, đa văn hóa, yêu thích hoạt động ngoài trời và có ý thức cộng đồng cao. Xã hội đa sắc tộc của Canada tôn vinh bản sắc của các cộng đồng nhập cư song song với những truyền thống của người bản địa. Mùa đông định hình lịch sinh hoạt cộng đồng qua các sân trượt khúc côn cầu, khu trượt tuyết và trung tâm sinh hoạt địa phương. Đến mùa hè, các chuyến nghỉ dưỡng tại nhà gỗ bên hồ, lễ hội và những buổi tụ tập ngoài hiên diễn ra dồn dập trong vài tháng ngắn ngủi.',
     people:
-      'Nổi tiếng thân thiện, chu đáo và hay giúp người. Sự đa dạng được coi là sức mạnh quốc gia, nhất là ở các đô thị lớn. Nhưng lịch sự đôi khi dễ hiểu là xa cách: người lạ lịch lời mà chậm chuyển từ chuyện nhỏ sang tình bạn thật, và phần lớn quan hệ hình thành qua công việc, thể thao hay hàng xóm.',
+      'Nổi tiếng thân thiện, chu đáo và sẵn lòng giúp đỡ. Sự đa dạng được xem là một thế mạnh quốc gia, đặc biệt tại các thành phố lớn. Tuy nhiên, phép lịch sự đôi khi có thể bị hiểu là sự dè dặt: người lạ thường cư xử nhã nhặn nhưng cần thời gian để chuyển từ những cuộc trò chuyện xã giao sang tình bạn thân thiết. Phần lớn các mối quan hệ xã hội được hình thành qua công việc, thể thao hoặc những người hàng xóm.',
     costOfLiving:
-      'Cao, nhất là thị trường nhà ở Vancouver và Toronto. Tiền thực phẩm, vé máy bay nội địa và gói di động đều đắt, bù lại các dịch vụ công ổn định. Thành phố nhỏ và đồng bằng Prairie rẻ hơn, nhưng việc làm ít hơn và mùa đông lại dài hơn.',
+      'Chi phí sinh hoạt cao, đặc biệt là nhà ở tại Vancouver và Toronto. Thực phẩm, vé máy bay nội địa và các gói cước di động đều đắt đỏ, dù các dịch vụ công tương đối ổn định. Những thành phố nhỏ và khu vực Prairie có chi phí thấp hơn, nhưng cơ hội việc làm ít hơn và mùa đông thường kéo dài hơn.',
     workday:
-      'Phối hợp và khuôn mẫu quanh khung giờ 8:30–5:00, kèm linh hoạt làm việc từ xa ngày càng phổ biến. Sức khỏe người lao động luôn được đặt nặng.',
+      'Môi trường làm việc chú trọng hợp tác, với giờ hành chính phổ biến từ 8:30 đến 17:00 và ngày càng linh hoạt hơn nhờ hình thức làm việc kết hợp tại văn phòng và từ xa. Sức khỏe thể chất lẫn tinh thần của nhân viên được quan tâm đáng kể.',
     evening:
-      'Về mùa đông là khúc côn cầu trên băng, nhậu với brewery thủ công và quây quần ở nhà; mùa hè là căn lều bên hồ, ăn ngoài hiên và đi bộ đến khi trời sẫm.',
+      'Mùa đông thường dành cho khúc côn cầu trên băng, những buổi gặp gỡ tại các xưởng bia thủ công và các buổi tụ họp ấm cúng tại nhà. Mùa hè là thời điểm đi nghỉ ở nhà gỗ bên hồ, ăn uống ngoài hiên và đi bộ đường dài đến khi trời chạng vạng.',
     upsides: [
-      'Núi Rocky hùng vĩ, các vườn quốc gia và nguồn nước sạch vô tận.',
-      'Xã hội cởi mở, an toàn và tiến bộ, chào đón người mới đến.',
-      'Giáo dục công và y tế toàn dân duy trì ở chất lượng cao.',
+      'Dãy núi Rocky hùng vĩ, các vườn quốc gia rộng lớn và nguồn nước ngọt dồi dào.',
+      'Xã hội cởi mở, an toàn và tiến bộ, thân thiện với người mới đến.',
+      'Chất lượng giáo dục công lập và hệ thống y tế toàn dân ở mức cao.',
     ],
     downsides: [
-      'Mùa đông giá rét dưới 0°C kéo dài dai dẳng, áp lực giá nhà lớn ở các đô thị lớn và vùng ngoại ô phụ thuộc ô tô mênh mông.',
-      'Thực phẩm, cước di động và vé máy bay nội địa đều vượt xa dự liệu của phần lớn người mới đến.',
-      'Khói cháy rừng ngày càng trùm lên các thành phố phía tây mỗi mùa hè.',
+      'Mùa đông khắc nghiệt kéo dài với nhiệt độ dưới 0°C, áp lực chi phí nhà ở rất lớn tại các thành phố lớn và những khu ngoại ô rộng mênh mông phụ thuộc gần như hoàn toàn vào ô tô.',
+      'Thực phẩm, cước điện thoại di động và vé máy bay nội địa thường đắt hơn nhiều so với dự tính của người mới chuyển đến.',
+      'Khói từ các vụ cháy rừng ngày càng thường xuyên bao phủ những thành phố ở miền tây Canada vào mùa hè.',
     ],
   },
   'Costa Rica': {
     tagline:
       'Lối sống Pura Vida thong thả, hệ sinh thái đa dạng hàng đầu thế giới, những khu rừng mây và thiên đường sinh thái thanh bình.',
     realityCheck:
-      'Cơ sở hạ tầng được bảo trì chậm rãi (đường nông thôn đầy ổ gà), mưa lớn dồn dập trong mùa mưa, và thuế nhập khẩu cao khiến đồ điện tử đắt đỏ.',
+      'Việc bảo trì cơ sở hạ tầng diễn ra chậm chạp (nhiều tuyến đường nông thôn đầy ổ gà), mưa lớn kéo dài trong mùa mưa và thuế nhập khẩu cao khiến đồ điện tử đắt đỏ.',
     culture:
-      'Pura Vida — sống cho đẹp, sống cho nhẹ nhõm — là triết lý thấm vào từng ngày: biết ơn điều mình có, giữ hòa khí và không gấp gáp. Năm 1948, nước này nổi tiếng vì dồn toàn bộ ngân sách quân đội sang y tế và giáo dục. Chủ nhật đá bóng, bữa trưa sum họp nhà và chuyến hành hương thường niên về Cartago giúp bản sắc xứ nhỏ luôn sống động, dù làn sóng du lịch đang dần thay đổi các thị trấn ven biển.',
+      "'Pura Vida' — cuộc sống tươi đẹp — là triết lý đề cao lòng biết ơn, tinh thần cộng đồng và lối sống ít căng thẳng. Costa Rica nổi tiếng vì đã giải thể quân đội vào năm 1948 để dành nguồn lực cho y tế và giáo dục. Những trận bóng đá Chủ nhật, bữa trưa sum họp gia đình và cuộc hành hương thường niên đến Cartago góp phần duy trì bản sắc cộng đồng của một quốc gia nhỏ, dù ngành du lịch đang làm thay đổi nhiều thị trấn ven biển.",
     people:
-      "Hiền lành, chu đáo, yêu sự bình yên và có ý thức về môi trường; hòa khí xã hội được đặt lên trên cả chính kiến cá nhân. Lời từ chối thẳng thừng rất hiếm gặp — một câu 'để xem đã' mơ hồ thường chính là cách nói không, và sự kiên nhẫn với những câu trả lời vòng vo sẽ giúp bạn bớt nhiều phiền phức.",
+      "Ấm áp, yêu chuộng hòa bình và có ý thức bảo vệ môi trường. Người Costa Rica, thường được gọi là Ticos, nhìn chung nhẹ nhàng và tránh đối đầu, luôn coi trọng sự hòa thuận trong các mối quan hệ. Họ hiếm khi từ chối thẳng thừng; một câu trả lời mơ hồ như 'để lúc khác nhé' đôi khi thực chất là lời từ chối. Vì vậy, kiên nhẫn và biết cách tiếp nhận những câu trả lời vòng vo sẽ giúp bạn tránh được nhiều hiểu lầm.",
     costOfLiving:
-      'Mức trung bình: đắt hơn các nước láng giềng Trung Mỹ một chút vì thuế môi trường và sự ổn định chính trị, nhưng vẫn rẻ hơn Bắc Mỹ rất nhiều. Đồ tạp hóa và điện tử đều mang phần giá nhập khẩu, còn tiền thuê nhà ở các thị trấn biển và khu đông người nước ngoài đã vượt xa mặt bằng chung của cả nước.',
+      'Chi phí ở mức trung bình. Đắt hơn các nước Trung Mỹ láng giềng do thuế môi trường và mức độ ổn định cao, nhưng vẫn phải chăng hơn nhiều so với Bắc Mỹ. Thực phẩm và đồ điện tử chịu thêm chi phí do nhập khẩu, còn giá thuê nhà tại các thị trấn biển nổi tiếng và khu tập trung đông người nước ngoài đã tăng cao hơn đáng kể so với mặt bằng chung cả nước.',
     workday:
-      'Cả ngày làm bắt đầu sớm quanh 7 giờ với trái cây nhiệt đới tươi và đĩa Gallo Pinto, rồi khép lại cùng ánh chiều để còn thời gian cho những thú vui ngoài trời.',
+      'Ngày làm việc thường bắt đầu sớm, khoảng 7 giờ sáng, với trái cây nhiệt đới tươi và món Gallo Pinto — cơm rang cùng đậu. Công việc thường kết thúc khi trời vẫn còn sáng, để mọi người có thời gian tham gia các hoạt động ngoài trời.',
     evening:
-      'Ngắm hoàng hôn trên biển Thái Bình Dương, lắng nghe âm thanh của rừng rậm, và ghé quán soda gia đình để ăn tối bình dị.',
+      'Ngắm hoàng hôn trên Thái Bình Dương, lắng nghe âm thanh của động vật trong rừng nhiệt đới và ghé những quán ăn gia đình bình dân gọi là soda.',
     upsides: [
-      'Quá 25% diện tích cả nước là vườn quốc gia được bảo vệ.',
-      'Nền dân chủ ổn định và chỉ số phát triển con người thuộc nhóm cao.',
-      'Lướt sóng đỉnh cao, rừng mưa bạt ngàn và sắc xanh tươi quanh năm.',
+      'Hơn 25% diện tích lãnh thổ được bảo vệ dưới hình thức vườn quốc gia và khu bảo tồn.',
+      'Nền dân chủ ổn định và chỉ số phát triển con người cao.',
+      'Những điểm lướt sóng tuyệt vời, rừng mưa nhiệt đới rộng lớn và cảnh quan xanh tươi quanh năm.',
     ],
     downsides: [
-      'Cơ sở hạ tầng được bảo trì chậm rãi (đường nông thôn đầy ổ gà), mưa lớn dồn dập trong mùa mưa, và thuế nhập khẩu cao khiến đồ điện tử đắt đỏ.',
-      'Y tế công hoạt động được nhưng xếp hàng rất lâu, nên nhiều người trú trụ ở đây vẫn mua thêm bảo hiểm tư nhân.',
-      'Mặt bằng nhà đất và tiền thuê ở các thị trấn biển nổi tiếng đã tăng mạnh theo sức cầu từ khách nước ngoài.',
+      'Việc bảo trì cơ sở hạ tầng diễn ra chậm chạp (nhiều tuyến đường nông thôn đầy ổ gà), mưa lớn kéo dài trong mùa mưa và thuế nhập khẩu cao khiến đồ điện tử đắt đỏ.',
+      'Hệ thống y tế công hoạt động được nhưng thời gian chờ thường rất lâu, nên nhiều người dân mua thêm bảo hiểm y tế tư nhân.',
+      'Giá bất động sản và tiền thuê nhà tại các thị trấn biển nổi tiếng tăng mạnh do nhu cầu từ người nước ngoài.',
     ],
   },
   Colombia: {
     tagline:
       'Khí hậu mùa xuân quanh năm, nhịp điệu salsa sôi động, những đỉnh Andes hùng vĩ và lòng hiếu khách nồng hậu.',
     realityCheck:
-      'Sống ở thành phố đòi hỏi luôn tỉnh táo và tinh ý khi ra đường, muốn vượt qua các dãy núi phải bay nội địa, và kẹt xe thì vô cùng nghiêm trọng.',
+      'Sống ở đô thị đòi hỏi sự cảnh giác và khả năng xử lý tình huống trên đường phố; muốn vượt qua các dãy núi thường phải di chuyển bằng máy bay nội địa, trong khi tình trạng ùn tắc giao thông rất nghiêm trọng.',
     culture:
-      'Sôi động, nhạc tính và mỗi vùng một vẻ riêng. Từ salsa vùng Caribbean ở Cali đến văn hóa cà phê Andes trên cao nguyên Eje Cafetero, cuộc sống trôi theo nhịp điệu và bản lĩnh. Cumbia, vallenato, champeta — mỗi điệu nhạc mang theo một miền đất riêng, còn chủ nhật có ciclovía biến các đại lộ thành làn đạp xe và sàn nhảy tự phát.',
+      'Âm nhạc, cảm xúc và bản sắc vùng miền là những nét đặc trưng của Colombia. Từ salsa vùng Caribbean ở Cali đến văn hóa cà phê vùng Andes tại Eje Cafetero, đời sống nơi đây luôn gắn với âm nhạc và tinh thần bền bỉ. Cumbia, vallenato và champeta đều mang dấu ấn riêng của từng vùng. Vào Chủ nhật, các chương trình ciclovía biến nhiều tuyến đường trong thành phố thành đường dành cho xe đạp và không gian nhảy múa tự phát.',
     people:
-      'Ấm áp, lễ phép và vui vẻ đúng nghĩa. Người Colombia nổi tiếng trò chuyện hay và rất tự hào khi kể về những đổi thay của quê hương mình. Lời chào được đối xử cầu kỳ và không vội vàng — hỏi thẳng một chuyện mà bỏ qua câu chào sẽ bị xem là lạnh nhạt.',
+      'Ấm áp, lịch thiệp và vui vẻ. Người Colombia nổi tiếng thích trò chuyện và tự hào khi giới thiệu những đổi thay của đất nước mình. Lời chào thường được trao đổi khá đầy đủ và không vội vàng; bắt đầu một câu hỏi mà không chào trước có thể bị xem là lạnh lùng, thiếu thân thiện.',
     costOfLiving:
-      'Rẻ đến bất ngờ. Một bữa tối đúng điệu ở Medellín hay Bogotá chỉ bằng một phần nhỏ giá Bắc Mỹ, còn căn hộ cao tầng hiện đại cho thuê khoảng $500–$800/mo. Đi chợ và đi lại rất rẻ, nhưng đồ điện tử và ô tô nhập khẩu thì chịu thuế nặng đủ để khiến bạn phải suy nghĩ.',
+      'Chi phí sinh hoạt rất phải chăng. Một bữa ăn ngon tại nhà hàng ở Medellín hoặc Bogotá chỉ tốn một phần nhỏ so với mức giá ở Bắc Mỹ, còn căn hộ hiện đại trong các tòa nhà cao tầng có giá thuê khoảng $500–$800/tháng. Thực phẩm và phương tiện đi lại tương đối rẻ, trong khi đồ điện tử và ô tô nhập khẩu phải chịu mức thuế cao.',
     workday:
-      'Từ sáng sớm, mọi việc bắt đầu cùng ly tinto đậm đặc. Quan hệ cá nhân ấm áp luôn được đặt trước mọi chuyện thương lượng.',
+      'Ngày làm việc thường bắt đầu sớm với một ly cà phê đen đậm gọi là tinto. Việc xây dựng quan hệ cá nhân thân thiết thường được ưu tiên trước khi đi vào các giao dịch và thỏa thuận công việc.',
     evening:
-      'Sàn nhảy salsa sôi động, các quán cà phê thủ công ở El Poblado, và những quảng trường ngoài trời rộn ràng nhạc sống cùng đồ ăn đường phố.',
+      'Những câu lạc bộ salsa sôi động, quán cà phê rang xay tại El Poblado và các quảng trường ngoài trời nhộn nhịp với nhạc sống cùng đồ ăn đường phố.',
     upsides: [
-      "Medellín ôn hòa quanh năm đúng như danh xưng 'Thành phố mùa xuân vĩnh cửu'.",
-      'Giá cả thấp nhưng chất lượng sống cao, rất đáng với người làm việc từ xa.',
-      'Dân địa phương thân thiện, giúp việc rèn tiếng Tây Ban Nha trở nên tự nhiên.',
+      "Medellín có khí hậu ôn hòa quanh năm, xứng với biệt danh 'Thành phố mùa xuân vĩnh cửu'.",
+      'Chi phí sinh hoạt thấp, cho phép người có thu nhập từ xa tận hưởng chất lượng cuộc sống cao.',
+      'Người dân thân thiện, cởi mở, giúp việc thực hành tiếng Tây Ban Nha trở nên tự nhiên và dễ dàng.',
     ],
     downsides: [
-      'Sống ở thành phố đòi hỏi luôn tỉnh táo và tinh ý khi ra đường, muốn vượt qua các dãy núi phải bay nội địa, và kẹt xe thì vô cùng nghiêm trọng.',
-      'Ồn ào và bụi khí trên những trục giao thông đông đúc của thành phố.',
-      'Thủ tục ngân hàng và xác minh visa giấy tờ rườm rà, mất thời gian.',
+      'Sống ở đô thị đòi hỏi sự cảnh giác và khả năng xử lý tình huống trên đường phố; muốn vượt qua các dãy núi thường phải di chuyển bằng máy bay nội địa, trong khi tình trạng ùn tắc giao thông rất nghiêm trọng.',
+      'Tiếng ồn và ô nhiễm không khí tập trung tại các trục giao thông đông đúc trong đô thị.',
+      'Các thủ tục ngân hàng và xác minh thị thực có thể rườm rà, khó đoán và mất nhiều thời gian.',
     ],
   },
   Australia: {
     tagline:
       'Những bãi biển cát vàng, lối sống năng động ngoài trời, văn hóa cà phê hàng đầu thế giới và tình bạn thân tình, phóng khoáng kiểu Australia.',
     realityCheck:
-      'Địa lý nằm quá xa khiến du lịch quốc tế đắt đỏ, giá nhà ở các thành phố cao, và dịch vụ nhà cửa theo giờ thợ rất đắt nên đa số phải tự tay làm.',
+      'Vị trí địa lý xa xôi khiến việc đi lại quốc tế tốn kém, giá nhà ở các thành phố lớn rất cao và chi phí thuê thợ làm các công việc trong nhà đắt đỏ, khiến nhiều người chọn tự sửa chữa.',
     culture:
-      "Sống ngoài trời như một nghi thức: bãi biển, ván lướt, phòng gym và thể thao cuối tuần. 'No worries' không đơn thuần là câu cửa miệng — đó là triết lý bình đẳng trong cách đối xử. Văn hóa biển, trận đấu cuối tuần và tiệc nướng sân sau là nghi lễ chung của một xã hội đa nguồn gốc, nơi di sản người bản địa và dân đảo Torres Strait ngày càng được nhìn nhận công khai.",
+      "Người Australia đặc biệt yêu thích các hoạt động ngoài trời, từ lướt sóng đến tập thể dục. 'No worries' không chỉ là câu cửa miệng mà còn thể hiện triết lý sống bình đẳng, thoải mái trong cách đối xử. Văn hóa biển, các hoạt động thể thao cuối tuần và tiệc nướng ở sân sau là những sinh hoạt quen thuộc của một xã hội đa dạng về nguồn gốc. Di sản của người Aboriginal và cư dân quần đảo Torres Strait cũng ngày càng được ghi nhận rộng rãi trong đời sống công cộng.",
     people:
-      "Thoải mái, dí dỏm và thẳng thắn. Bạn được đánh giá qua tính cách chứ không qua chức tước hay bộ dạng bề ngoài. 'Tall-poppy syndrome' ở đây có thật: phô trương bản thân thường bị trêu choả, trong khi cách tự trào hóm hỉnh lại đi xa hơn, nhất là ở các thị trấn nhỏ và giới thợ thủ công.",
+      "Thân thiện, thoải mái, hài hước và thẳng thắn. Người Australia thường đánh giá người khác qua tính cách chứ không phải chức danh hay vẻ ngoài hào nhoáng. Hiện tượng 'tall-poppy syndrome' khá phổ biến: những người thể hiện tham vọng hoặc thành công quá nổi bật có thể bị trêu chọc, trong khi khả năng tự giễu bản thân thường được đánh giá cao, đặc biệt ở các thị trấn nhỏ và những cộng đồng có nhiều lao động nghề.",
     costOfLiving:
-      'Đắt, nhất là Sydney và Melbourne, nhưng được bù lại bằng mức lương tối thiểu và lương chuyên môn thuộc hàng cao nhất thế giới. Đi chợ, tiền điện và ăn ngoài đều leo thang, còn giá nhà ở các thành phố lớn ngốn một phần đáng kể của cả những đồng lương khá giả.',
+      'Chi phí sinh hoạt cao, đặc biệt tại Sydney và Melbourne, nhưng được bù đắp phần nào bởi mức lương tối thiểu và lương chuyên môn thuộc hàng cao nhất thế giới. Giá thực phẩm, điện và ăn uống bên ngoài đã tăng mạnh; chi phí nhà ở tại các thành phố lớn chiếm phần đáng kể ngay cả trong những khoản lương khá cao.',
     workday:
-      'Ngày làm khởi động sớm khoảng 8 giờ với ly flat white rang xay, rồi kết thúc đúng 4:30–5:00 chiều để kịp phòng gym, bãi biển hay công viên.',
+      'Ngày làm việc thường bắt đầu sớm, khoảng 8 giờ sáng, với một ly flat white pha từ cà phê rang xay chất lượng cao. Nhiều người kết thúc công việc đúng giờ, khoảng 4:30–5:00 chiều, để đi tập gym, ra biển hoặc ghé công viên.',
     evening:
-      'Đi bộ dọc bờ biển lúc hoàng hôn, tiệc nướng cùng bia thủ công, và những bữa tối giản dị trong các khu phố đa văn hóa.',
+      'Đi dạo ven biển lúc hoàng hôn, tổ chức tiệc nướng cùng bia thủ công và dùng bữa tại những khu phố đa văn hóa.',
     upsides: [
-      'Bãi biển ngoạn mục, nắng vàng và môi trường ngoài trời gần như nguyên sơ.',
-      'Tiền lương cao cùng chất lượng sống tổng thể thuộc nhóm tốt nhất.',
-      'Văn hóa quán cà phê và cà phê đặc sản phát triển cực mạnh.',
+      'Những bãi biển tuyệt đẹp, nhiều nắng và môi trường tự nhiên ngoài trời gần như nguyên sơ.',
+      'Mức lương cao và chất lượng cuộc sống tổng thể thuộc hàng tốt nhất thế giới.',
+      'Văn hóa quán cà phê và cà phê đặc sản phát triển mạnh mẽ.',
     ],
     downsides: [
-      'Địa lý nằm quá xa khiến du lịch quốc tế đắt đỏ, giá nhà ở các thành phố cao, và dịch vụ nhà cửa theo giờ thợ rất đắt nên đa số phải tự tay làm.',
-      'Việc làm ưu tiên kinh nghiệm trong nước, còn visa dựa trên bảo lãnh gắn quyền cư trú vào người sử dụng lao động.',
-      'Nắng gay gắt với chỉ số UV rất cao, buộc phải che chắn da nghiêm túc.',
+      'Vị trí địa lý xa xôi khiến việc đi lại quốc tế tốn kém, giá nhà ở các thành phố lớn rất cao và chi phí thuê thợ làm các công việc trong nhà đắt đỏ, khiến nhiều người chọn tự sửa chữa.',
+      'Thị trường lao động thường ưu tiên ứng viên có kinh nghiệm làm việc tại Australia; những người phụ thuộc vào visa bảo lãnh có tình trạng cư trú gắn với đơn vị tuyển dụng.',
+      'Ánh nắng gay gắt và chỉ số UV cao đòi hỏi phải có biện pháp chống nắng nghiêm túc.',
     ],
   },
   'New Zealand': {
     tagline:
       'Những vùng núi non hoang sơ phủ tuyết ngoạn mục, sự tôn trọng văn hóa Māori, nhịp sống ven biển thong thả và không khí trong lành.',
     realityCheck:
-      'Cách ly địa lý đến mức cực đoan khiến vé máy bay về châu Âu/châu Á rất đắt, đời sống phụ thuộc xe hơi nặng nề, và tia UV gay gắt hơn nhiều người tưởng.',
+      'Vị trí địa lý biệt lập khiến các chuyến bay về châu Âu và châu Á rất đắt đỏ, đời sống phụ thuộc nhiều vào ô tô và mức độ phơi nhiễm tia UV cao.',
     culture:
-      "Bám rễ trong khái niệm 'Kaitiakitanga' của người Māori — nghĩa là làm người gìn giữ thiên nhiên — cùng tinh thần bình đẳng và óc sáng tạo 'sợi dây số 8' nổi tiếng. Đi tramping, câu lạc bộ lướt sóng và vườn rau sau nhà là chuyện bình thường chứ không phải thú chơi của số ít, còn Hiệp ước Waitangi ngày càng chi phối ngôn ngữ, chính sách và tên gọi địa danh.",
+      "Văn hóa New Zealand gắn liền với khái niệm 'Kaitiakitanga' của người Māori — trách nhiệm gìn giữ và bảo vệ thiên nhiên — cùng tinh thần bình đẳng và óc sáng tạo thực tiễn, thường được ví với khả năng ứng biến bằng 'sợi dây số 8'. Đi bộ đường dài, các câu lạc bộ lướt sóng và vườn rau sau nhà là những hoạt động phổ biến, không phải sở thích của riêng một nhóm nhỏ. Hiệp ước Waitangi ngày càng có ảnh hưởng đến ngôn ngữ, chính sách công và cách đặt tên địa danh.",
     people:
-      "Chân thành, thân thiện và không màu mè. Người Kiwi coi trọng sự khiêm tốn, những chuyến phiêu lưu ngoài trời và tinh thần chăm lo cho cộng đồng của mình. 'Tall-poppy syndrome' cũng hiện diện rõ: tham vọng phô trương thường bị trêu vui, còn thực tài thì được nể trọng trong lặng lẽ.",
+      "Chân thành, thân thiện và không phô trương. Người New Zealand, thường được gọi là Kiwi, coi trọng sự khiêm tốn, những chuyến phiêu lưu ngoài trời và tinh thần chăm lo cho cộng đồng. Hiện tượng 'tall-poppy syndrome' cũng khá rõ nét: tham vọng thể hiện quá lộ liễu hay liên tục khoe thành tích thường bị đem ra trêu đùa, trong khi năng lực thực tế được tôn trọng một cách kín đáo.",
     costOfLiving:
-      'Cao vì vị trí đảo quốc và hàng hóa phải nhập khẩu. Tiền đi chợ và xăng dầu đều đắt, nhưng chất lượng sống cùng môi trường trong lành thì khó tìm nơi nào sánh bằng. Nhà cửa ở Auckland và Wellington hút phần lớn ngân sách, còn thuê nhà ngoài các trung tâm chính rẻ hơn nhưng vẫn tăng đều.',
+      'Chi phí sinh hoạt cao do đặc thù địa lý của một quốc đảo và sự phụ thuộc vào hàng nhập khẩu. Thực phẩm và xăng dầu đều đắt, nhưng chất lượng cuộc sống và môi trường trong lành thuộc hàng xuất sắc. Chi phí nhà ở tại Auckland và Wellington chiếm phần lớn ngân sách; tiền thuê nhà ở các khu vực ngoài trung tâm thấp hơn nhưng vẫn đang tăng.',
     workday:
-      'Nhịp làm việc chuẩn giờ từ 8:30 đến 17:00, và tăng ca không được khuyến khích. Sáng thì đồng nghiệp rót cho nhau ly flat white, tan ca là kéo nhau ra ngoài trời ngay.',
+      'Giờ làm việc phổ biến từ 8:30 đến 17:00, và việc tăng ca thường không được khuyến khích. Buổi sáng, đồng nghiệp trò chuyện bên những ly flat white; tan làm, nhiều người nhanh chóng ra ngoài tham gia các hoạt động ngoài trời.',
     evening:
-      'Lướt sóng lúc hoàng hôn, tiệc nướng trong sân sau, đi bộ dọc bờ biển thanh bình, và ngắm sao dưới bầu trời không ô nhiễm ánh sáng.',
+      'Lướt sóng lúc hoàng hôn, tiệc nướng ở sân sau, đi dạo dọc bờ biển yên bình và ngắm sao tại những khu vực ít ô nhiễm ánh sáng.',
     upsides: [
-      'Một trong những cảnh quan hoang sơ ngoạn mục nhất hành tinh.',
-      'An ninh hàng đầu, chính quyền minh bạch và tội phạm thấp.',
-      'Cân bằng công việc–cuộc sống tốt và văn hóa ngoài trời đậm nét.',
+      'Sở hữu một trong những cảnh quan thiên nhiên hoang sơ và ngoạn mục nhất hành tinh.',
+      'Mức độ an toàn cao, chính quyền minh bạch và tỷ lệ tội phạm thấp.',
+      'Cân bằng công việc và cuộc sống tốt, cùng văn hóa hoạt động ngoài trời sâu sắc.',
     ],
     downsides: [
-      'Cách ly địa lý đến mức cực đoan khiến vé máy bay về châu Âu/châu Á rất đắt, đời sống phụ thuộc xe hơi nặng nề, và tia UV gay gắt hơn nhiều người tưởng.',
-      'Thị trường việc làm nhỏ và hẹp, nên muốn chuyển hướng sự nghiệp thường phải rời nước.',
-      'Rủi ro động đất là một phần tất yếu của cuộc sống nơi Vành đai lửa Thái Bình Dương.',
+      'Vị trí địa lý biệt lập khiến các chuyến bay về châu Âu và châu Á rất đắt đỏ, đời sống phụ thuộc nhiều vào ô tô và mức độ phơi nhiễm tia UV cao.',
+      'Thị trường việc làm nhỏ và ít đa dạng, vì vậy muốn chuyển hướng hoặc thăng tiến trong một số ngành nghề có thể phải ra nước ngoài.',
+      'Nguy cơ động đất là một phần thực tế của cuộc sống tại khu vực Vành đai lửa Thái Bình Dương.',
     ],
   },
 };

@@ -9,104 +9,104 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     tagline:
       'Những bãi biển Riviera, thị trấn cổ với kiến trúc đá từ thời Ottoman và sự hiếu khách nồng hậu đặc trưng của vùng Balkan.',
     realityCheck:
-      'Cuộc sống ngoài đô thị vẫn dùng tiền mặt, điện và đường sá bất ổn, còn mưa mùa đông làm chậm mọi chuyến đi.',
+      'Ngoài các thành phố, tiền mặt vẫn là phương thức thanh toán phổ biến; chất lượng điện và đường sá không đồng đều, còn mưa mùa đông có thể khiến việc đi lại chậm trễ.',
     culture:
-      'Nơi đây pha trộn Địa Trung Hải với Balkan, và mâm cơm gia đình đứng trên mọi thiết chế: byrek (bánh lá nhân mặn) là bữa sáng mặc định, phép tắc tiếp khách được coi như điều thiêng liêng, và những thập kỷ tự cô lập mới kết thúc không lâu nên sự cởi mở với người ngoài vẫn còn mới mẻ, chưa chai sạn. Người theo đạo Hồi, Chính thống và Công giáo làm hàng xóm, kết hôn với nhau chẳng ai làm lớn, còn lịch sinh hoạt thuộc về các ngày thánh và những bữa trưa chủ nhật kéo dài.',
+      'Nền văn hóa giao thoa giữa Địa Trung Hải và Balkan, nơi mâm cơm gia đình được coi trọng hơn mọi thiết chế: byrek (bánh filo nhân mặn) là món ăn sáng quen thuộc, phép tắc tiếp khách được xem là điều thiêng liêng, và những thập kỷ tự cô lập chỉ mới kết thúc cách đây không lâu, khiến sự cởi mở với người ngoài vẫn còn nguyên nét chân thành, chưa bị bào mòn. Người Hồi giáo, Chính thống giáo và Công giáo sống cạnh nhau, kết hôn khác đạo một cách tự nhiên; lịch sinh hoạt xoay quanh ngày lễ các thánh và những bữa trưa Chủ nhật kéo dài.',
     people:
-      "Ấm áp đến mức khiến người mới giật mình: bạn sẽ được mời ngồi vào bàn ngay lập tức, được nâng cốc chúc mừng, và trong vòng một giờ nào đó sẽ tìm ra một người họ có thể giải quyết vấn đề bạn mang đến. 'Besa' — bộ luật cổ về giữ lời hứa — vẫn chi phối mọi cam kết giữa người với người. Sự hào phóng mang tính thi đua, còn thù dai thì không phải phong cách của nơi đây.",
+      "Sự nhiệt tình của người dân có thể khiến người mới đến bất ngờ: bạn sẽ được mời ngồi vào bàn ngay lập tức, được nâng ly chúc mừng, và chẳng mấy chốc có thể tìm được một người họ hàng giúp giải quyết vấn đề bạn đang gặp phải. 'Besa' — truyền thống giữ lời hứa lâu đời — vẫn là nền tảng của những cam kết giữa người với người. Ai cũng muốn thể hiện sự hào phóng, còn chuyện ôm thù dai không phải nét thường thấy ở đây.",
     costOfLiving:
-      'Rẻ theo tiêu chuẩn châu Âu: chợ nông sản, bữa ăn quán và cắt tóc chỉ tốn một phần giá phương Tây, còn thuê nhà ngoài trung tâm Tirana cũng dễ chịu. Hàng nhập khẩu và xăng dầu bị đội giá, còn lương nội địa thấp khiến cư dân vẫn cảm thấy căng. Giá thuê ven biển leo theo từng mùa hè.',
+      'Khá rẻ so với mặt bằng châu Âu: nông sản ở chợ, bữa ăn nhà hàng và dịch vụ cắt tóc chỉ bằng một phần nhỏ giá ở Tây Âu; tiền thuê nhà ngoài trung tâm Tirana cũng tương đối dễ chịu. Hàng nhập khẩu và nhiên liệu đắt hơn, trong khi mức lương trong nước thấp khiến người dân vẫn phải chật vật. Giá thuê ven biển tăng mạnh vào mỗi mùa hè.',
     workday:
-      'Buổi sáng mở đầu bằng ly macchiato trên sân thượng — hẹn gì trước 10 giờ cũng là quá lạc quan. Giờ làm chạy 9:00–5:00, bữa trưa là quãng nghỉ đàng hoàng, và vòng cà phê buổi chiều được coi như hạ tầng sống chứ không phải dấu hiệu lười biếng. Ở Tirana, du lịch và doanh nghiệp gia đình định nhịp cho ngày dài.',
+      'Buổi sáng thường bắt đầu bằng một ly macchiato trên sân hiên — lên lịch việc gì trước 10 giờ cũng khá lạc quan. Giờ làm việc thường từ 9:00 đến 17:00, bữa trưa là khoảng nghỉ thực sự, còn buổi cà phê chiều được xem như một phần thiết yếu của nhịp sống chứ không phải biểu hiện lười biếng. Ở Tirana, du lịch và các doanh nghiệp gia đình góp phần định hình nhịp làm việc.',
     evening:
-      "Sau bữa tối, 'xhiro' — phong trào dạo bộ của cả thị trấn — lấp đầy các đại lộ, với những gia đình vòng qua tòa Pyramid và các bàn cà phê ở Blloku. Bữa tối là fergesë (ớt nướng trộn phô mai) hay qofte nướng, thêm một ly raki, và những sân thượng vẫn còn người qua 10 giờ đêm.",
+      "Sau bữa tối, 'xhiro' — thói quen đi dạo buổi tối của cả thị trấn — đưa các gia đình ra khắp đại lộ, vòng qua tòa Pyramid và những bàn cà phê ở Blloku. Bữa tối có thể là fergesë (ớt nướng với phô mai) hoặc qofte nướng, kèm một ly raki; các quán trên sân hiên vẫn đông khách sau 10 giờ đêm.",
     upsides: [
-      'Dãy núi Albanian Alps quanh Theth và Valbona cho những cung đường leo núi nghiêm túc và các nhà nghỉ làng đá chỉ cách bờ biển vài giờ lái xe.',
-      'Đêm phà từ Durrës nối thẳng đến Bari và mạng lưới đường sắt nước Ý.',
-      'Quán cà phê, nhà hàng hay chợ nông sản đều rẻ đến mức một khoản thu nhập khiêm tốn nuôi nổi cả một đời sống xã hội trọn vẹn.',
+      'Dãy Albanian Alps quanh Theth và Valbona có những cung đường trekking đầy thử thách cùng nhà nghỉ trong các ngôi làng đá, chỉ cách bờ biển vài giờ đi đường.',
+      'Phà chạy qua đêm từ Durrës nối thẳng đến Bari, từ đó dễ dàng tiếp cận mạng lưới đường sắt Ý.',
+      'Quán cà phê, nhà hàng và chợ nông sản có giá rất phải chăng, giúp người có thu nhập khiêm tốn vẫn duy trì được đời sống xã hội phong phú.',
     ],
     downsides: [
-      'Cuộc sống ngoài đô thị vẫn dùng tiền mặt, điện và đường sá bất ổn, còn mưa mùa đông làm chậm mọi chuyến đi.',
-      'Chuyện giấy tờ, thủ tục hành chính hầu như phải chạy qua quan hệ cá nhân thay vì quy trình rõ ràng — điều đó rất đáng yêu cho đến khi chính bạn là người cần nó.',
-      "Đường sắt hành khách gần như xóa sổ, nên đi giữa các thành phố nghĩa là lên 'furgon' (minivan ghép khách) trên đường uốn lượn và cái nút thắt giao thông Tirana.",
+      'Ngoài các thành phố, tiền mặt vẫn là phương thức thanh toán phổ biến; chất lượng điện và đường sá không đồng đều, còn mưa mùa đông có thể khiến việc đi lại chậm trễ.',
+      'Các thủ tục chính thức thường cần đến quan hệ cá nhân hơn là những quy trình minh bạch, thuận tiện — điều có thể dễ chịu cho đến khi chính bạn cần giải quyết giấy tờ.',
+      "Đường sắt chở khách rất hạn chế, nên đi lại giữa các thành phố chủ yếu bằng 'furgon' (xe minivan ghép khách) trên những cung đường quanh co, cộng thêm cảnh ùn tắc ở Tirana.",
     ],
   },
   Andorra: {
     tagline:
       'Vi quốc gia miễn thuế nằm giữa dãy Pyrenees, với các khu trượt tuyết, đường mòn đi bộ và nhịp sống miền núi yên bình, ngăn nắp.',
     realityCheck:
-      'Giấy cư trú yêu cầu ký quỹ hoặc chứng minh thu nhập, và mọi thứ đều đổ dồn về hai thị trấn thung lũng.',
+      'Giấy phép cư trú yêu cầu khoản ký quỹ hoặc bằng chứng thu nhập, và phần lớn hoạt động tập trung ở hai thị trấn nằm trong thung lũng.',
     culture:
-      "Hiến pháp của nước này đọc lên như một điều kỳ thú: tổng thống Pháp và một giám mục Catalan cùng làm đồng thân vương, còn đất nước được cai quản qua bảy 'parròquie' (xã) có trước phần lớn các nhà nước hiện đại. Tiếng Catalan là ngôn ngữ chính thức, vang bên cạnh tiếng Tây Ban Nha và tiếng Pháp, và khi tuyết phủ kín các đèo, 'escudella' — món hầm thịt với đậu gà — lại xuất hiện trên bếp các gia đình. Cuộc sống ở đây gọn gàng, do gia đình vận hành và lặng lẽ một cách chủ ý.",
+      "Hiến pháp Andorra có những nét đặc biệt hiếm thấy: tổng thống Pháp và một giám mục Catalan cùng giữ chức đồng thân vương, còn đất nước được chia thành bảy 'parròquies' (đơn vị hành chính tương đương giáo xứ), hình thành từ trước khi phần lớn quốc gia hiện đại ra đời. Tiếng Catalan là ngôn ngữ chính thức, được sử dụng song song với tiếng Tây Ban Nha và tiếng Pháp. Khi tuyết phủ kín các đèo núi, món 'escudella' (món hầm thịt và đậu gà nấu chậm) lại xuất hiện trên bếp gia đình. Cuộc sống ở đây ngăn nắp, gắn với các doanh nghiệp gia đình và yên tĩnh theo chủ ý.",
     people:
-      'Cư dân bản địa ở đây lại là thiểu số ở chính quê mình — người Tây Ban Nha, Bồ Đào Nha và Pháp cộng lại đông hơn — nên xã hội này thuộc bài đón người mới đến một cách hiếm có. Nhã nhặn kiểu miền núi: chào hỏi khi bước vào cửa hàng là điều bắt buộc, còn quan hệ được xây theo mùa chứ không theo tuần. Cư dân thế hệ hai, bất kể gốc gác nào, đơn giản là người Andorra.',
+      'Người Andorra bản địa là thiểu số ngay trên đất nước mình — cộng đồng người Tây Ban Nha, Bồ Đào Nha và Pháp đông hơn họ — nên xã hội đã quen với việc đón nhận người mới đến. Phép lịch sự mang phong thái miền núi: khách bước vào cửa hàng thường được chào hỏi, còn các mối quan hệ cần nhiều mùa để vun đắp chứ không chỉ vài tuần. Những người sinh ra và lớn lên tại đây ở thế hệ thứ hai, dù có nguồn gốc nào, đều được xem đơn giản là người Andorra.',
     costOfLiving:
-      'Giá thấp hơn Pháp và Tây Ban Nha ở điện tử, xăng dầu và mỹ phẩm nhờ nền kinh tế bán lẻ thuế thấp, còn hàng tạp hóa ngang mức Tây Ban Nha. Tiền thuê nhà là điểm nghẽn — quỹ nhà ít và bị định giá theo thị trấn trượt tuyết, nhu cầu theo mùa càng bóp thêm. Vé trượt tuyết cùng trang thiết bị là khoản chi mùa đông mà hầu hết ngân sách quên tính.',
+      'Nhờ chính sách thuế thấp và nền kinh tế bán lẻ phát triển, đồ điện tử, nhiên liệu và mỹ phẩm thường rẻ hơn Pháp và Tây Ban Nha; giá thực phẩm gần với mức ở Tây Ban Nha. Tuy nhiên, nhà ở là vấn đề lớn: nguồn cung ít, giá thuê tại các thị trấn trượt tuyết cao, và nhu cầu theo mùa càng khiến thị trường căng thẳng. Vé cáp treo và thiết bị trượt tuyết cũng là những khoản chi mùa đông dễ bị bỏ sót trong ngân sách.',
     workday:
-      'Một nền kinh tế đi làm thu nhỏ: văn phòng hoạt động khoảng 9:00 đến 6:00 trong môi trường song ngữ Tây Ban Nha–Catalan, với ngân hàng, bán lẻ và ngành trượt tuyết định lịch. Lịch bán lẻ và du lịch uốn quanh cuối tuần và mùa vụ — thứ Bảy vẫn là ngày làm việc với nhiều người.',
+      'Nền kinh tế nhỏ gọn với nhịp đi làm của một quốc gia vùng núi: văn phòng thường hoạt động khoảng 9:00–18:00, trong môi trường sử dụng song ngữ Tây Ban Nha–Catalan; ngân hàng, bán lẻ và ngành trượt tuyết quyết định phần lớn lịch làm việc. Ngành bán lẻ và du lịch điều chỉnh giờ theo cuối tuần và mùa vụ — nhiều người vẫn làm việc vào thứ Bảy.',
     evening:
-      'Với một nước miền núi, đêm ở đây kết thúc sớm: các xã lặng đi từ khoảng 9 giờ và bữa tối gia đình là chuẩn mực. Ngoại lệ là Caldea, tháp thuỷ tinh của tổ hợp suối khoáng ở Escaldes-Engordany, nơi phần lớn đất nước ngâm mình sau khi trời tối suốt mùa đông.',
+      'Đêm thường kết thúc sớm ở đất nước miền núi này: các khu dân cư yên ắng từ khoảng 9 giờ tối, và bữa tối gia đình là nếp sinh hoạt phổ biến. Ngoại lệ là Caldea, khu spa nước nóng với kiến trúc tháp kính tại Escaldes-Engordany, nơi nhiều người đến thư giãn sau khi trời tối vào mùa đông.',
     upsides: [
-      'Người dân ở đây thuộc nhóm sống thọ bậc nhất thế giới, với đi bộ đường dài và trượt tuyết nằm sẵn trong tuần mặc định chứ không phải bổ sung thêm.',
-      'Mức thuế thấp làm điện tử, mỹ phẩm và xăng dầu rẻ hơn hẳn so với Pháp và Tây Ban Nha láng giềng.',
-      'Sườn trượt, điểm khởi đầu đường mòn và hồ suối khoáng đều cách gần như mọi xã chỉ một chặng lái xe ngắn.',
+      'Người dân thuộc nhóm có tuổi thọ cao nhất thế giới, với đi bộ đường dài và trượt tuyết là hoạt động thường nhật chứ không phải những thú vui phải lên kế hoạch riêng.',
+      'Thuế thấp giúp đồ điện tử, mỹ phẩm và nhiên liệu rẻ hơn đáng kể so với hai nước láng giềng Pháp và Tây Ban Nha.',
+      'Các sườn núi trượt tuyết, điểm xuất phát đường mòn và hồ nước nóng đều cách hầu hết các khu dân cư chỉ một quãng lái xe ngắn.',
     ],
     downsides: [
-      'Giấy cư trú yêu cầu ký quỹ hoặc chứng minh thu nhập, và mọi thứ đều đổ dồn về hai thị trấn thung lũng.',
-      'Xe hơi gần như bắt buộc: đường núi mùa đông không đùa được, còn mạng xe buýt thưa nhanh chóng khi rời các thung lũng chính.',
-      'Việc làm hẹp — vận hành trượt tuyết, bán lẻ, ngân hàng và khách sạn là các trụ cột, ngoài ra gần như chẳng còn gì.',
+      'Giấy phép cư trú yêu cầu khoản ký quỹ hoặc bằng chứng thu nhập, và phần lớn hoạt động tập trung ở hai thị trấn nằm trong thung lũng.',
+      'Gần như cần có ô tô: đường núi vào mùa đông khá khắc nghiệt, còn xe buýt thưa dần khi ra khỏi các thung lũng chính.',
+      'Thị trường việc làm khá hạn hẹp, chủ yếu xoay quanh vận hành khu trượt tuyết, bán lẻ, ngân hàng và dịch vụ lưu trú — ngoài những lĩnh vực này không có nhiều lựa chọn.',
     ],
   },
   Austria: {
     tagline:
       'Vẻ thanh lịch cổ điển của di sản đế chế, những thung lũng Alps được gìn giữ chỉn chu và chất lượng sống hàng đầu.',
     realityCheck:
-      'Cửa hàng đóng cửa nghiêm ngặt ngày chủ nhật, giờ yên tĩnh bảo thủ (Ruhezeit), và giá ăn uống cùng dịch vụ cao.',
+      'Cửa hàng đóng cửa nghiêm ngặt vào Chủ nhật, quy định giờ yên tĩnh (Ruhezeit) khá khắt khe, và chi phí ăn uống cùng dịch vụ cao.',
     culture:
-      "Nghi lễ công dân cấu trúc cả ngày: câu chào 'Grüß Gott' mở đầu mọi quầy hàng, mùa vũ hội biến mùa đông Viên thành dịp trang trọng, và đa số dân thủ đô sống trong nhà ở xã hội hay nhà thuê giá cộng đồng do chương trình 'Gemeindebau' hơn trăm năm dựng nên. Cuối tuần lên núi mới là tín ngưỡng thật sự của tuần — tàu hoá đầy ba lô và gậy leo từ xuân tới thu. Nhạc cổ điển ở đây là hạ tầng công cộng, định giá cho dân địa phương chứ không cho du khách.",
+      "Các nghi thức xã hội định hình đời sống hằng ngày: lời chào 'Grüß Gott' vang lên ở hầu hết các quầy giao dịch, mùa vũ hội biến mùa đông Vienna thành chuỗi sự kiện trang trọng, và phần lớn cư dân thủ đô sống trong nhà ở xã hội hoặc nhà thuê được trợ giá nhờ chương trình 'Gemeindebau' có lịch sử hơn một thế kỷ. Cuối tuần lên núi mới là hoạt động được mong chờ nhất — từ mùa xuân đến mùa thu, các chuyến tàu đầy người mang theo đồ leo núi. Nhạc cổ điển ở đây gần như một tiện ích công cộng, với giá vé hướng đến cư dân chứ không chỉ khách du lịch.",
     people:
-      "Chính thức ở lối vào, chung thủy sau đó: lần gặp đầu kèm lịch sự và một khoảng cách nhỏ, tình bạn thật đến chậm, rồi gắn chặt mãi mãi. Cái 'Grant' của người Viên — than phiền công khai như một nghệ thuật — báo hiệu sự thoải mái chứ không phải thù ghét. Lời mời về nhà riêng mới là cột mốc thật.",
+      "Ban đầu khá nghiêm trang, nhưng khi đã thân thì rất gắn bó: những lần gặp đầu thường lịch sự và có chút giữ khoảng cách; tình bạn chân chính hình thành chậm, nhưng một khi đã có thì bền lâu. 'Grant' của người Vienna — thói quen càu nhàu nơi công cộng được nâng thành nghệ thuật — thường thể hiện sự thoải mái hơn là ác ý. Được mời đến nhà riêng là một dấu mốc quan trọng của sự thân thiết.",
     costOfLiving:
-      'Danh tiếng đắt đỏ là xứng đáng ở bàn ăn và dịch vụ — món chính nhà hàng và bất kỳ giờ thợ thủ công nào cũng tốn tiền thật — nhưng di sản nhà ở công cộng của Viên giữ giá thuê hợp lý hơn London, Paris hay Zurich. Tạp hóa siêu thị chiết khấu vẫn vừa túi, và giao thông công cộng cho phép sống không cần ô tô. Chỗ nghỉ trên núi là nơi ngân sách lặng lẽ gãy.',
+      'Danh tiếng đắt đỏ là có cơ sở, đặc biệt khi ăn nhà hàng hoặc sử dụng dịch vụ: một món chính hay một giờ làm của thợ chuyên nghiệp đều có giá đáng kể. Tuy vậy, hệ thống nhà ở đô thị lâu đời của Vienna giúp tiền thuê dễ chịu hơn London, Paris hay Zurich. Thực phẩm ở các siêu thị giá rẻ vẫn khá hợp túi tiền, và giao thông công cộng thuận tiện đến mức có thể sống không cần ô tô. Những chuyến nghỉ dưỡng trên núi mới là khoản khiến ngân sách tăng lên âm thầm.',
     workday:
-      "Viên làm việc 9:00–5:30 nghiêm ngặt với quãng nghỉ trưa đúng 12:00 — ai cũng tranh nhau bảng khuyến mãi 'Mittagsmenü' và thật sự rời tòa nhà. Cấp bậc có thật, chức danh được dùng đàng hoàng, nhưng ngày làm kết thúc đúng giờ, và không ai cảm ơn bạn vì chịu ở lại muộn.",
+      "Vienna có giờ làm khá nghiêm túc, thường từ 9:00 đến 17:30, với giờ nghỉ trưa lúc 12:00 được tuân thủ đúng giờ. Nhân viên tranh thủ các suất 'Mittagsmenü' (thực đơn trưa giá ưu đãi) và thực sự rời văn phòng để ăn. Cấp bậc công việc được coi trọng, chức danh thường được sử dụng, nhưng hết giờ là hết giờ — ở lại muộn không phải điều được đánh giá cao.",
     evening:
-      'Buổi tối thuộc về bếp nhà và quán Heuriger (rượu vang mới) trong xóm, nơi một carafe Grüner Veltliner và đồ nguội có thể kéo dài cả tối. Ở thành phố, một ly Melange trong quán cà phê trăm năm hay một vòng đi bộ quanh đại lộ Ring khép lại ngày dài.',
+      'Buổi tối thường dành cho nấu ăn tại nhà hoặc ghé quán Heuriger trong khu phố — quán phục vụ rượu vang địa phương — nơi một bình Grüner Veltliner cùng đĩa thịt nguội có thể kéo dài cả buổi. Trong thành phố, người ta có thể thưởng thức một ly Melange tại quán cà phê lâu đời hoặc thong thả đi bộ quanh đại lộ Ring để khép lại ngày.',
     upsides: [
-      'Đa số người Viên sống trong nhà ở do thành phố xây hoặc trợ cấp, giữ giá thuê bị chặn bởi chính sách chứ không phải cơn hoảng của thị trường.',
-      'Nước máy Viên chảy xuống bằng trọng lực từ các mạch suối trên núi Alps qua những đường ống lịch sử.',
-      'Đường sắt Semmering được UNESCO công nhận cùng bản hiện đại hoá của nó đưa các đầu mối đi bộ trên núi vào tầm một giờ từ thủ đô.',
+      'Phần lớn cư dân Vienna sống trong nhà ở do thành phố xây dựng hoặc trợ cấp, giúp tiền thuê được kiểm soát bằng chính sách thay vì phụ thuộc hoàn toàn vào biến động thị trường.',
+      'Nước máy Vienna được dẫn bằng trọng lực từ các vùng thu nước suối trên dãy Alps qua hệ thống đường ống núi có lịch sử lâu đời.',
+      'Tuyến đường sắt Semmering được UNESCO công nhận cùng tuyến hiện đại giúp các điểm xuất phát trekking trên núi nằm trong khoảng một giờ di chuyển từ thủ đô.',
     ],
     downsides: [
-      'Cửa hàng đóng cửa nghiêm ngặt ngày chủ nhật, giờ yên tĩnh bảo thủ (Ruhezeit), và giá ăn uống cùng dịch vụ cao.',
-      'Sự trang trọng xã hội làm chậm việc hoà nhập: các vòng bạn bè hình thành quanh trường học, gia đình và đồng nghiệp lâu năm, người mới thường phải chờ nhiều năm mới được vào trong.',
-      'Về mùa đông, Viên xám, ẩm và sương mù kín — chẳng giống tấm bưu thiếp núi Alps hai giờ đường về phía tây.',
+      'Cửa hàng đóng cửa nghiêm ngặt vào Chủ nhật, quy định giờ yên tĩnh (Ruhezeit) khá khắt khe, và chi phí ăn uống cùng dịch vụ cao.',
+      'Sự trang trọng trong giao tiếp khiến việc hòa nhập mất thời gian: các nhóm bạn thường hình thành từ thời đi học, gia đình hoặc đồng nghiệp lâu năm, nên người mới có thể phải chờ nhiều năm mới được đón nhận.',
+      'Mùa đông Vienna thường xám xịt, ẩm ướt và phủ sương mù — khác xa khung cảnh núi Alps như tranh cách đó khoảng hai giờ về phía tây.',
     ],
   },
   Belarus: {
     tagline:
       'Những đại lộ rộng lớn mang dấu ấn thời Xô viết, rừng nguyên sinh và đời sống công cộng ngăn nắp, ít phiền toái.',
     realityCheck:
-      'Áp bức chính trị và lệnh trừng phạt cô lập đời sống thường nhật; quy định xuất nhập cảnh thay đổi liên tục và đòi hỏi hướng dẫn chính thức cập nhật.',
+      'Đàn áp chính trị và các lệnh trừng phạt khiến đời sống thường nhật bị cô lập; quy định nhập cảnh thay đổi thường xuyên và cần tham khảo hướng dẫn chính thức mới nhất.',
     culture:
-      'Đời sống công cộng sạch bóng và đúng giờ — nền ga metro không một hạt bụi, mọi thứ chạy theo lịch — còn đời sống riêng tư giữ phần màu sắc: chuyện phiếm bên bàn bếp, cuối tuần vào rừng, và xem sân khấu là một thói quen thật chứ không phải dịp đặc biệt. Lịch năm giữ cả hai thứ lịch, với Giáng sinh Chính thống ngày 7 tháng 1 là ngày nghỉ công bên cạnh cây thông năm mới. Tiếng Nga thống trị lời nói thường ngày, tiếng Belarus len lỏi qua đời sống chính thức và biển hiệu.',
+      'Đời sống công cộng sạch sẽ và đúng giờ đến mức gần như hoàn hảo — sân ga metro không một hạt bụi, mọi thứ vận hành theo lịch — trong khi màu sắc của cuộc sống nằm ở không gian riêng: những câu chuyện bên bàn bếp, cuối tuần vào rừng và thói quen đi xem sân khấu, chứ không chỉ vào dịp đặc biệt. Lịch sinh hoạt kết hợp cả hai truyền thống, với Giáng sinh Chính thống giáo ngày 7 tháng 1 là ngày nghỉ bên cạnh dịp đón năm mới. Tiếng Nga chiếm ưu thế trong giao tiếp hằng ngày, còn tiếng Belarus hiện diện trong đời sống chính thức và trên biển hiệu.',
     people:
-      'Bề ngoài dè dặt và quy tắc được tôn trọng nơi công cộng, nhưng một lời mời lên bàn bếp đổi thay tất cả — hiếu khách nghĩa là ép ăn và rót trà đến khi bạn chịu hàng. Tình bạn khi đã hình thành kéo dài hàng chục năm. Hãy đợi những ý kiến thẳng thắn khi niềm tin đã có; hãy đợi sự im lặng ở bất cứ đâu chạm đến chính trị.',
+      'Người dân thường dè dặt và tôn trọng quy tắc nơi công cộng, nhưng một lời mời về nhà có thể làm thay đổi hoàn toàn không khí — sự hiếu khách thể hiện qua việc liên tục mời ăn và rót trà cho đến khi khách không thể từ chối thêm. Tình bạn một khi đã hình thành thường kéo dài hàng chục năm. Khi đã thân, họ có thể bày tỏ quan điểm rất thẳng thắn; riêng chuyện chính trị thì thường được giữ im lặng ở mọi nơi.',
     costOfLiving:
-      'Tính theo giá tuyệt đối thì rẻ: tạp hóa, giao thông và tiện ích chỉ tốn một phần giá phương Tây, còn thuê nhà ngoài trung tâm Minsk cũng vừa phải. Cái bắt là sự khan hiếm chứ không phải giá — nhiều thương hiệu nhập khẩu, đồ điện tử và hàng chất lượng khó tìm hoặc bị đội giá. Lương địa phương thấp, nhưng giá của những thứ cơ bản cũng vậy.',
+      'Chi phí nhìn chung thấp: thực phẩm, giao thông và tiện ích chỉ bằng một phần nhỏ so với mức ở Tây Âu, còn tiền thuê nhà ngoài trung tâm Minsk khá vừa phải. Vấn đề nằm ở nguồn cung hơn là giá cả — nhiều thương hiệu nhập khẩu, thiết bị điện tử và hàng chất lượng cao khó tìm hoặc bị bán với giá đội lên. Lương trong nước thấp, nhưng chi phí cho các nhu cầu cơ bản cũng thấp tương ứng.',
     workday:
-      'Nhà nước neo giữ cả ngày — các bộ, nhà máy và những người sử dụng lao động lớn chạy ca 8:00–5:00 đúng giờ, và metro Minsk đông đều theo lịch. Giờ trưa mang tính chức năng hơn là kéo dài, và nhiều thị trấn vẫn tổ chức đời sống quanh doanh nghiệp quốc doanh khổng lồ của mình.',
+      'Nhà nước vẫn giữ vai trò trung tâm trong nhịp sống: các bộ ngành, nhà máy và doanh nghiệp lớn thường vận hành theo ca 8:00–17:00 đúng giờ, còn metro Minsk đông khách theo lịch quen thuộc. Giờ nghỉ trưa chủ yếu để ăn uống nhanh, không kéo dài; tại nhiều thị trấn, đời sống hằng ngày vẫn xoay quanh doanh nghiệp quốc doanh lớn nhất địa phương.',
     evening:
-      'Trà bên bàn bếp, dạo xuống đại lộ Độc lập hay qua công viên Gorky, và draniki (bánh khoai tây) cho bữa tối — buổi tối ở đây mặc định là buổi tối trong nhà. Cuối tuần nghĩa là dacha, khu rừng, và những mùa hái nấm cùng quả mọng.',
+      'Uống trà bên bàn bếp, đi dạo trên đại lộ Độc lập hoặc qua công viên Gorky, rồi ăn draniki (bánh khoai tây) — buổi tối thường gắn với sinh hoạt trong nhà. Cuối tuần là dịp về dacha (nhà nghỉ ngoại ô), vào rừng và hái nấm, quả mọng khi đúng mùa.',
     upsides: [
-      'Khu bảo tồn Belovezhskaya Pushcha nuôi đàn bò rừng châu Âu trong một số khu rừng già nhất lục địa, cách Minsk vài giờ.',
-      'Vé opera, ballet và kịch được trợ giá xuống mức giữ trọn cả năm nghệ thuật trong tầm với ở mọi mức lương.',
-      'Metro, xe buýt và tàu điện Minsk dày đặc, đúng giờ, rẻ đến mức ô tô thật sự chỉ là tuỳ chọn.',
+      'Khu bảo tồn Belovezhskaya Pushcha là nơi sinh sống của đàn bò rừng châu Âu giữa những khu rừng cổ xưa bậc nhất lục địa, cách Minsk vài giờ di chuyển.',
+      'Vé opera, ballet và kịch được trợ giá đến mức người dân ở nhiều mức thu nhập vẫn có thể duy trì lịch thưởng thức nghệ thuật quanh năm.',
+      'Metro, xe buýt và xe điện ở Minsk có mạng lưới rộng, hoạt động đúng giờ và giá rẻ, khiến ô tô thực sự không phải phương tiện bắt buộc.',
     ],
     downsides: [
-      'Áp bức chính trị và lệnh trừng phạt cô lập đời sống thường nhật; quy định xuất nhập cảnh thay đổi liên tục và đòi hỏi hướng dẫn chính thức cập nhật.',
-      'Kệ hàng thời trừng phạt cho thấy điều đó: nhiều thương hiệu phương Tây, phụ tùng và hàng nhập khẩu đã khan hiếm, đắt lên, hoặc biến mất hẳn.',
-      'Nền kinh tế mang dáng dấp nhà nước, nên khối tư nhân và công ty ngoại gần như vắng bóng — thị trường việc làm chỉ có một kiến trúc duy nhất.',
+      'Đàn áp chính trị và các lệnh trừng phạt khiến đời sống thường nhật bị cô lập; quy định nhập cảnh thay đổi thường xuyên và cần tham khảo hướng dẫn chính thức mới nhất.',
+      'Tác động của các lệnh trừng phạt thể hiện rõ trên kệ hàng: nhiều thương hiệu phương Tây, phụ tùng và hàng nhập khẩu trở nên khan hiếm, đắt đỏ hoặc hoàn toàn không còn.',
+      'Nền kinh tế chịu sự chi phối mạnh của nhà nước, nên doanh nghiệp tư nhân và công ty nước ngoài không nhiều — thị trường việc làm chủ yếu vận hành theo một mô hình duy nhất.',
     ],
   },
   Belgium: {
@@ -115,24 +115,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Thuế thu nhập cá nhân cao và mùa thu đông thường xuyên xám xịt, mưa gió.',
     culture:
-      "Câu hỏi mà hầu như nước nào không đặt ra lại cấu trúc đời thường: bạn đang ở vùng ngôn ngữ nào? Flanders, Wallonia và Brussels song ngữ, mỗi bên mang riêng cửa hàng, chính trị và trường học, và vượt qua một ranh giới ngôn ngữ là đổi cả chất liệu của con phố. Mùa hè thuộc về 'kermis' — hội chợ làng chiếm cả quảng trường thị trấn — còn cuối tuần trôi về phía bờ biển để ăn 'moules-frites' (hến ăn với khoai chiên) ngay trên cát.",
+      "Đời sống hằng ngày được định hình bởi một câu hỏi mà nhiều quốc gia khác chẳng mấy khi phải đặt ra: bạn đang ở vùng ngôn ngữ nào? Flanders, Wallonia và Brussels song ngữ đều có hệ thống cửa hàng, chính trị và trường học riêng; chỉ cần vượt qua ranh giới ngôn ngữ, không khí của cả con phố cũng có thể thay đổi. Mùa hè thuộc về 'kermis' — những hội chợ làng chiếm trọn quảng trường — còn cuối tuần thường hướng ra bờ biển để thưởng thức 'moules-frites' (hến ăn kèm khoai tây chiên).",
     people:
-      'Khiêm tốn, thực tế và dị ứng với chuyện khoe khoang; trò chuyện nghiêng về tranh luận bên bàn ăn thay vì xã giao, và ý kiến bay tới tự do một khi bạn đã ngồi xuống. Lòng chung thủy là đồng tiền xã hội — người Bỉ giữ những vòng nhỏ bền bỉ thay vì rộng. Đa ngôn ngữ từ nhỏ, họ đổi giọng không cần nghi lễ.',
+      'Khiêm tốn, thực tế và không thích phô trương; người Bỉ thường thích tranh luận quanh bàn ăn hơn là xã giao qua loa, và sẵn sàng nêu quan điểm khi bạn đã ngồi cùng bàn. Lòng trung thành là giá trị xã hội quan trọng: họ thường duy trì những nhóm bạn nhỏ nhưng bền chặt, thay vì quen biết rộng. Được nuôi dạy trong môi trường đa ngôn ngữ, họ chuyển đổi ngôn ngữ và cách giao tiếp rất tự nhiên.',
     costOfLiving:
-      'Đắt, nhưng không đều: tiền thuê ở Brussels và Antwerp đau, món chính nhà hàng ngang mức thượng hạng phương Tây, và một tối đi chơi cộng dồn nhanh chóng. Tạp hóa là chỗ cân bằng — siêu thị thường định giá thực phẩm hợp lý — và mạng lưới đường sắt dày đặc khiến ô tô không cần thiết. Dịch vụ và thợ thủ công tốn tiền thật.',
+      'Chi phí cao nhưng khác biệt theo khu vực: tiền thuê nhà ở Brussels và Antwerp khá nặng, món chính tại nhà hàng có giá ngang các thành phố đắt đỏ ở Tây Âu, và một buổi tối đi chơi có thể tiêu tốn nhanh chóng. Thực phẩm là điểm cân bằng — siêu thị thông thường có giá khá hợp lý — còn mạng lưới đường sắt dày đặc giúp nhiều người không cần ô tô. Dịch vụ và công thợ vẫn có giá cao.',
     workday:
-      "Tuần 38 giờ là chuẩn pháp lý và hầu như được tôn trọng, dù những cuộc họp tìm đồng thuận hay kéo dài lịch. Giờ làm chạy khoảng 8:30–5:00, bữa trưa là một 'broodje' (bánh mì kẹp) nhanh hay khay căng tin, và thứ Sáu khép lại bằng 'vrijdagmiddagborrel' — những ly bia buổi chiều khai mạc cuối tuần.",
+      "Tuần làm việc 38 giờ là chuẩn pháp lý và phần lớn được tuân thủ, dù các cuộc họp tìm kiếm đồng thuận đôi khi kéo dài. Giờ làm thường khoảng 8:30–17:00; bữa trưa là một chiếc 'broodje' (bánh mì kẹp) hoặc suất ăn căng tin nhanh gọn. Thứ Sáu kết thúc bằng 'vrijdagmiddagborrel' — buổi uống bia chiều mở màn cho cuối tuần.",
     evening:
-      "Khoai tây chiên từ 'frietkot' (quán chiên), chấm mayonnaise trên bàn dã ngoại, vẫn là khép ngày kinh điển. Đêm dời về các quán cà phê màu nâu — gỗ tối, chuyện phiếm rì rầm, mỗi lần một ly bia tuyệt hảo — còn sáng chủ nhật thuộc về các chợ gia đình.",
+      "Khoai tây chiên mua ở 'frietkot' (quầy chiên nhỏ), ăn cùng mayonnaise tại bàn dã ngoại, là cách khép lại một ngày rất điển hình. Buổi tối thường chuyển sang các quán cà phê kiểu nâu — nội thất gỗ tối, trò chuyện vừa đủ nghe và mỗi lần thưởng thức một ly bia ngon — còn sáng Chủ nhật dành cho những phiên chợ gia đình.",
     upsides: [
-      'Một trong những mạng lưới đường sắt dày đặc nhất châu Âu đặt Antwerp, Ghent và bờ biển trong tầm một giờ từ phần lớn các chuyến đi làm hằng ngày.',
-      'Brussels nằm ngay ngã tư: Paris, Amsterdam, Cologne và London đều trong tầm một ngày bằng đường sắt tốc độ cao.',
-      "'Gentse Feesten' mười ngày ở Ghent cùng một lịch lễ hội kín mích mang cả một năm văn hoá của thành phố lớn với giá Bỉ chứ không phải giá Paris.",
+      'Một trong những mạng lưới đường sắt dày đặc nhất châu Âu giúp Antwerp, Ghent và bờ biển nằm trong khoảng một giờ đi lại từ nhiều nơi làm việc.',
+      'Brussels nằm ở vị trí giao điểm của châu Âu: Paris, Amsterdam, Cologne và London đều có thể đến bằng tàu cao tốc trong một chuyến đi ngắn ngày.',
+      "Lễ hội 'Gentse Feesten' kéo dài mười ngày ở Ghent cùng lịch sự kiện dày đặc mang đến đời sống văn hóa phong phú của một thành phố lớn, với mức giá dễ chịu hơn Paris.",
     ],
     downsides: [
       'Thuế thu nhập cá nhân cao và mùa thu đông thường xuyên xám xịt, mưa gió.',
-      'Quy trình ở xã (commune) nổi tiếng là chậm — đăng ký cư trú hay gia hạn giấy phép có thể kéo thành nhiều tháng ghé quầy chờ đợi.',
-      'Ranh giới ngôn ngữ chi phối việc làm: nhiều vị trí đòi tiếng Hà Lan hoặc tiếng Pháp cụ thể, và sai vùng với ngôn ngữ của bạn là cửa đóng.',
+      'Thủ tục tại chính quyền địa phương (commune) nổi tiếng chậm chạp — đăng ký cư trú hoặc gia hạn giấy phép có thể kéo dài nhiều tháng với những lần đến quầy liên tiếp.',
+      'Ranh giới ngôn ngữ ảnh hưởng trực tiếp đến cơ hội việc làm: nhiều vị trí yêu cầu tiếng Hà Lan hoặc tiếng Pháp, và nếu sống ở vùng không phù hợp với ngôn ngữ của mình, cơ hội có thể bị thu hẹp đáng kể.',
     ],
   },
   'Bosnia and Herzegovina': {
@@ -141,24 +141,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Chất lượng không khí mùa đông có thể xấu đi ở một số thung lũng đô thị.',
     culture:
-      "Những thung lũng núi nơi ba tôn giáo cùng chia sẻ các thành phố nhỏ bé — tháp gọi cầu nguyện, tháp chuông và một nhà thờ Do Thái cổ trong cùng một đường chân trời — và các ngày buộc quanh những bữa ăn dài và câu chuyện còn dài hơn. 'Sevdah', dòng dân ca u sầu sinh ra ở Sarajevo thời Ottoman, là âm thanh của nền văn hoá này: chậm, da diết, hay nhất khi nghe sống. Hai thực thể hành chính chồng lên bản đồ, nên giấy tờ có thể khác nhau tùy bạn đang đứng ở nửa nào của đất nước.",
+      "Những thung lũng miền núi có các thành phố nhỏ nơi ba tôn giáo cùng hiện diện — tháp minaret, tháp chuông nhà thờ và một giáo đường Do Thái cổ cùng nằm trên đường chân trời — với nhịp sống xoay quanh những bữa ăn dài và các cuộc trò chuyện còn dài hơn. 'Sevdah', dòng nhạc dân gian man mác buồn ra đời tại Sarajevo thời Ottoman, là âm thanh đặc trưng của nền văn hóa này: chậm rãi, da diết và hay nhất khi được nghe trực tiếp. Hai thực thể hành chính có ranh giới đan xen trên bản đồ, vì vậy thủ tục giấy tờ có thể khác nhau tùy bạn đang ở phần nào của đất nước.",
     people:
-      'Hào phóng và không vội vàng trong tình cảm: khách được cho ăn vượt mức, còn câu chuyện đi sâu thật nhanh — đừng ngạc nhiên khi chỉ vài phút đã bị hỏi về gia đình và cuộc sống. Hài đen là nghệ thuật đối phó của dân địa phương, và họ dùng nó rất điêu luyện. Người ngoài chịu chậm lại sẽ được đón nhận chẳng cần nghi lễ.',
+      'Người dân hào phóng và dành nhiều thời gian cho tình cảm: khách thường được mời ăn đến no quá mức, còn cuộc trò chuyện nhanh chóng trở nên sâu sắc — chỉ vài phút sau khi gặp, bạn có thể đã được hỏi về gia đình và cuộc sống riêng. Hài hước đen là cách người địa phương đối diện với khó khăn, và họ sử dụng nó rất điêu luyện. Những người ngoài biết sống chậm lại thường được đón nhận một cách tự nhiên, không cần nghi thức cầu kỳ.',
     costOfLiving:
-      'Một trong những góc dễ chịu nhất châu Âu: bữa ăn quán cà phê, nông sản và tiền thuê ngoài trung tâm Sarajevo chỉ tốn một phần so với giá Croatia bên kia biên giới. Hàng nhập khẩu bị đội giá, còn lương trung bình rất thấp. Đồng mark chuyển đổi neo vào euro, giữ giá cả ổn định.',
+      'Đây là một trong những nơi có chi phí sinh hoạt dễ chịu hơn cả ở châu Âu: bữa ăn tại quán, nông sản và tiền thuê nhà ngoài trung tâm Sarajevo chỉ bằng một phần nhỏ so với Croatia bên kia biên giới. Hàng nhập khẩu thường bị đội giá, còn mức lương trung bình rất thấp. Đồng mark chuyển đổi được neo vào euro, giúp giá cả tương đối ổn định.',
     workday:
-      'Sáng ra chưa vội: miếng burek (bánh lá nhân thịt) với sữa chua trên đường đi, rồi ly cà phê đầu tiên thuộc về chuyện trò. Văn phòng giữ giờ khoảng 8:00–4:00, và quãng nghỉ cà phê chậm rãi kiểu Bosnia được coi là một phần của ngày làm, không phải đồng xu bị móc khỏi nó.',
+      'Buổi sáng bắt đầu thong thả: một chiếc burek (bánh filo nhân thịt) cùng sữa chua trên đường đi làm, rồi ly cà phê đầu tiên dành cho chuyện trò. Văn phòng thường làm việc khoảng 8:00–16:00, và khoảng nghỉ cà phê kiểu Bosnia chậm rãi được xem là một phần của ngày làm việc, chứ không phải thời gian bị lấy mất khỏi công việc.',
     evening:
-      'Korzo — dạo bộ buổi tối — mới là sự kiện thật: ai cũng đi trên Ferhadija hay các con hẻm Baščaršija trong cái mát buổi chiều tối. Bữa tối là ćevapi với hành sống và bánh somun, kế đến ly cà phê kéo gần đến nửa đêm.',
+      'Korzo — cuộc dạo bộ buổi tối — mới là hoạt động chính: mọi người đi dọc Ferhadija hoặc len qua những con phố ở Baščaršija khi trời dịu mát. Bữa tối thường là ćevapi ăn cùng hành sống và bánh somun, sau đó là một ly cà phê có thể kéo dài đến gần nửa đêm.',
     upsides: [
-      'Chèo thuyền vượt thác trên Neretva và Tara ngang tầm các chuyến Alpine mà chỉ tốn một phần giá hướng dẫn viên.',
-      'Liên hoan phim tháng 8 của Sarajevo lấp thành phố bằng điện ảnh quốc tế và là sự kiện văn hoá của cả năm.',
-      'Ngôi chùa đạo dervish ở Blagaj bên miệng hang sông cùng cây cầu Mostar được dựng lại đều trong tầm với của cả hai thành phố lớn.',
+      'Chèo bè vượt thác trên sông Neretva và Tara mang lại trải nghiệm ngang tầm các chuyến đi vùng Alps, nhưng chi phí thuê hướng dẫn và thiết bị thấp hơn nhiều.',
+      'Liên hoan phim Sarajevo vào tháng 8 đưa điện ảnh quốc tế đến khắp thành phố và là sự kiện văn hóa nổi bật nhất trong năm.',
+      'Tu viện dervish ở Blagaj, nằm cạnh cửa hang nơi dòng sông chảy ra, cùng cây cầu Mostar được phục dựng đều có thể dễ dàng ghé thăm từ hai thành phố lớn.',
     ],
     downsides: [
       'Chất lượng không khí mùa đông có thể xấu đi ở một số thung lũng đô thị.',
-      'Di cư đã rỗng lớp lao động trẻ — các thị trấn trông già hơn tuổi thật, và tìm một dịch vụ chuyên biệt có thể mất nhiều thời gian.',
-      'Hệ thống ray thưa thớt và đường bộ uốn lượn; đi giữa các thành phố nghĩa là xe buýt chậm hay lái xe kiên nhẫn.',
+      'Làn sóng di cư đã khiến lực lượng lao động trẻ ở nhiều nơi suy giảm; các thị trấn có vẻ già hơn thực tế, và việc tìm dịch vụ chuyên môn đôi khi mất nhiều thời gian.',
+      'Mạng lưới đường sắt rất hạn chế, còn đường bộ quanh co; đi giữa các thành phố thường phải chấp nhận những chuyến xe buýt chậm hoặc tự lái xe khá lâu.',
     ],
   },
   Bulgaria: {
@@ -167,24 +167,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Hành chính chậm chạp, mùa đông đồng bằng xám xịt, và dân số già hoá ngoài Sofia và Plovdiv.',
     culture:
-      "Ngày 1 tháng 3 đến với 'Martenitsa' — sợi len đỏ trắng buộc vào cổ tay và cành cây để vội vàng đón xuân — còn ngày 24 tháng 5 kỷ niệm chính bảng chữ Cyrillic bằng những cuộc diễu hành của học sinh. Vi khuẩn làm nên sữa chua quốc hồn mang tên chính đất nước này, một niềm tự hào lặng lẽ. Múa dân gian 'Horo' xuất hiện lại ở mọi đám cưới, và núi giăng quanh hầu hết cuối tuần của ai có đôi giày leo.",
+      "Ngày 1 tháng 3 là dịp đón 'Martenitsa' — những sợi chỉ đỏ trắng buộc vào cổ tay hoặc cành cây để cầu mong mùa xuân đến sớm — còn ngày 24 tháng 5 tôn vinh chính bảng chữ cái Cyrillic bằng các cuộc diễu hành của học sinh. Vi khuẩn tạo nên sữa chua truyền thống của Bulgaria mang tên đất nước này, một niềm tự hào âm thầm. Điệu múa dân gian 'Horo' xuất hiện trong hầu hết các đám cưới, và những ngọn núi là điểm hẹn cuối tuần quen thuộc của bất kỳ ai có sẵn giày trekking.",
     people:
-      'Dè dặt trước, ấm áp sau: người Bulgaria cần một nhịp mới tan băng, rồi mang đến sự hiếu khách khiến bạn kinh ngạc — trong đó có việc cho bạn ăn dù bạn đến lúc đói hay không. Cú nghịch đảo gật-lắc nổi tiếng — gật đầu có thể nghĩa là không — khiến mọi người mới vấp ít nhất một lần. Lòng chung thủy với bạn bè mạnh mẽ và bền lâu.',
+      'Ban đầu khá dè dặt, sau đó mới ấm áp: người Bulgaria cần một chút thời gian để cởi mở, nhưng khi đã thân thiện thì sự hiếu khách có thể khiến bạn bất ngờ — kể cả việc liên tục mời ăn dù bạn chẳng hề đói. Cách gật đầu và lắc đầu trái với thông lệ ở nhiều nước — gật có thể mang nghĩa không — khiến người mới đến dễ nhầm ít nhất một lần. Tình bạn ở đây thường rất bền và gắn bó sâu sắc.',
     costOfLiving:
-      'Đây là nơi có một số mức sinh hoạt đô thị rẻ bậc nhất EU: bữa ăn nhà hàng, vé giao thông và tiền thuê ở Sofia chỉ là một phần so với các thủ đô phương Tây, còn thị trấn nhỏ còn rẻ hơn. Hàng nhập khẩu và ô tô là ngoại lệ — chúng mang giá phương Tây so với lương địa phương. Các khu nghỉ núi vẫn rẻ ngoài những tuần trượt tuyết.',
+      'Một trong những nơi có chi phí sinh hoạt tại đô thị thấp nhất EU: bữa ăn nhà hàng, vé giao thông và tiền thuê nhà ở Sofia chỉ bằng một phần nhỏ so với các thủ đô Tây Âu; thị trấn nhỏ còn rẻ hơn nữa. Hàng nhập khẩu và ô tô là ngoại lệ, bởi giá thường theo mặt bằng phương Tây trong khi lương địa phương thấp hơn nhiều. Các khu nghỉ dưỡng trên núi vẫn có giá phải chăng ngoài những tuần cao điểm trượt tuyết.',
     workday:
-      "Văn phòng Sofia chạy 9:00–6:00, buổi sáng bắt đầu với miếng banitsa (bánh phô mai) lấy từ cửa sổ lò bánh, ăn ấm tại bàn. Bữa trưa thường là 'biznes menyu' — canh, món chính và tráng miệng bằng giá một ổ bánh mì sandwich phương Tây — được tranh nhau trong khoảng 12:30 đến 2:00.",
+      "Văn phòng ở Sofia thường làm việc từ 9:00 đến 18:00. Buổi sáng bắt đầu bằng banitsa (bánh pastry nhân phô mai) mua ở cửa lò bánh, ăn khi còn nóng tại bàn làm việc. Bữa trưa thường là 'biznes menyu' — suất ăn gồm súp, món chính và tráng miệng với giá chỉ bằng một chiếc sandwich ở Tây Âu — được tranh thủ trong khoảng 12:30 đến 14:00.",
     evening:
-      'Đêm bắt đầu hơi muộn: ly rakia cùng salad shopska trước món chính, rồi dạo xuống đại lộ Vitosha hay vòng quanh công viên Borisova gradina. Mùa hè những sân thượng vẫn rộn ràng qua nửa đêm; mùa đông dời cả thế giới vào các mehana (quán rượu) với thịt nướng và nhạc dân gian.',
+      'Buổi tối thường bắt đầu hơi muộn: một ly rakia cùng salad shopska trước món chính, rồi đi dạo trên đại lộ Vitosha hoặc vòng quanh công viên Borisova gradina. Mùa hè, các quán sân hiên vẫn nhộn nhịp sau nửa đêm; mùa đông, mọi người tụ tập trong các mehana (quán ăn truyền thống) với thịt nướng và nhạc dân gian.',
     upsides: [
-      'Núi Vitosha mọc lên ngay mép mạng xe buýt phía nam Sofia, đưa đường mòn trên núi vào tầm một giờ từ thành phố.',
-      'Plovdiv — Thủ đô Văn hoá châu Âu 2019 — trải sân khấu La Mã và những con hẻm Ottoman quanh khu phố cổ dễ đi bộ.',
-      'Bãi biển Biển Đen ở Varna và Burgas giữ giá rẻ và vắng người vào tháng 6 và tháng 9.',
+      'Núi Vitosha nằm ngay rìa phía nam của mạng lưới xe buýt Sofia, giúp người dân có thể lên những cung đường trekking vùng núi chỉ trong khoảng một giờ từ thành phố.',
+      'Plovdiv — từng là Thủ đô Văn hóa châu Âu năm 2019 — kết hợp nhà hát La Mã cổ và những con phố thời Ottoman trong một khu phố cổ dễ đi bộ.',
+      'Các bãi biển Biển Đen ở Varna và Burgas vẫn có giá phải chăng và ít đông đúc vào tháng 6 và tháng 9.',
     ],
     downsides: [
       'Hành chính chậm chạp, mùa đông đồng bằng xám xịt, và dân số già hoá ngoài Sofia và Plovdiv.',
-      'Sofia nằm trong một cái bát thung lũng: nghịch đảo mùa đông giam khói bụi trên thành phố nhiều ngày liền.',
-      'Bệnh viện công chạy theo hàng đợi dài, nên bảo hiểm tư nhân và chi trả ngoài túi mới là chuẩn mực vận hành.',
+      'Sofia nằm trong một lòng chảo thung lũng, khiến hiện tượng nghịch nhiệt mùa đông giữ khói bụi phủ kín thành phố suốt nhiều ngày.',
+      'Hệ thống y tế công thường có thời gian chờ dài, nên bảo hiểm tư nhân và tự chi trả cho dịch vụ chăm sóc là lựa chọn phổ biến trên thực tế.',
     ],
   },
   Croatia: {
@@ -193,24 +193,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Các thị trấn ven biển tĩnh lặng và dịch vụ đóng cửa suốt mùa đông thấp điểm, còn lương nội địa vẫn thấp.',
     culture:
-      'Một đất nước của những vùng mạnh — sự thong thả ven biển Dalmatia, sự dứt khoát vùng nội địa, truyền thống làng quê Slavonia — mỗi vùng giữ riêng trung thành về ẩm thực và giọng nói. Dầu ô-liu và rượu tự làm trong gia đình là thói quen sống chứ không phải màn trưng bày di sản: tháng 10 nghĩa là hái, tháng 11 nghĩa là ép. Lịch Công giáo cấu trúc cả năm, với các ngày thánh đồng thời là ngày lễ làng khắp dọc bờ biển.',
+      'Croatia là đất nước có bản sắc vùng miền rõ nét: sự thư thái của vùng duyên hải Dalmatia, nhịp sống nhanh gọn ở miền lục địa và truyền thống làng quê Slavonia — mỗi vùng đều có khẩu vị ẩm thực và giọng địa phương riêng. Việc làm dầu ô-liu và rượu vang trong gia đình vẫn là hoạt động thường nhật, chứ không chỉ để trưng bày di sản: tháng 10 là mùa thu hoạch, tháng 11 là mùa ép. Lịch Công giáo định hình cả năm, với ngày lễ các thánh cũng trở thành dịp hội làng dọc khắp bờ biển.',
     people:
-      'Thẳng, dí dỏm và nhanh với ý kiến — người Dalmatia đặc biệt trao nhau những trào tiếu vui vẻ như một hình thức chào đón. Hiếu khách theo kịch bản cứng: bạn được mời thứ tốt nhất trong nhà, và từ chối không nằm trên thực đơn. Một người quen mùa hè mà quay lại vào mùa đông sẽ thành người nhà.',
+      'Người Croatia thẳng thắn, dí dỏm và thường nhanh chóng bày tỏ quan điểm — người Dalmatia đặc biệt thích trêu đùa qua lại như một cách thể hiện sự thân thiện. Sự hiếu khách có những quy tắc riêng: bạn sẽ được mời thưởng thức những gì ngon nhất trong nhà, và lời từ chối thường khó được chấp nhận. Một người quen gặp vào mùa hè mà quay lại vào mùa đông có thể đã được xem như người nhà.',
     costOfLiving:
-      'Mức trung theo tiêu chuẩn EU cộng thêm phần phụ du lịch: thuê nhà và hoá đơn nhà hàng ở Split và Dubrovnik nhảy vọt vào tháng 7-8, còn Zagreb và các thị trấn nội địa rẻ hơn đáng kể quanh năm. Tạp hóa hợp lý; sống trên đảo cộng thêm phí phà và phí nhập hàng. Euro đến vào 2023, chấm dứt bài toán quy đổi kuna trong đầu.',
+      'Chi phí ở mức trung bình theo tiêu chuẩn EU, nhưng có thêm phần chênh lệch do du lịch: tiền thuê nhà và hóa đơn nhà hàng tại Split, Dubrovnik tăng mạnh vào tháng 7 và tháng 8, trong khi Zagreb và các thành phố nội địa rẻ hơn đáng kể quanh năm. Thực phẩm có giá hợp lý; sống trên đảo phát sinh thêm chi phí phà và hàng hóa nhập vào. Euro được đưa vào sử dụng năm 2023, giúp chấm dứt việc phải quy đổi kuna trong đầu.',
     workday:
-      'Ngày bắt đầu với ly kava có thể kéo dài cả giờ — không ai vội ly cà phê đầu, và đó là nơi các quyết định thật được chốt. Văn phòng giữ 8:00–4:00 hay 9:00–5:00, và các thị trấn ven biển đổi cả nhịp sống theo mùa hè.',
+      'Ngày làm việc thường bắt đầu bằng một ly kava (cà phê) có thể kéo dài cả tiếng — không ai vội vàng với ly đầu tiên, và nhiều quyết định quan trọng thực ra được bàn tại đây. Văn phòng thường làm việc từ 8:00–16:00 hoặc 9:00–17:00, còn các thị trấn ven biển điều chỉnh nhịp sống theo mùa du lịch hè.',
     evening:
-      'Tạm xa bàn làm, fjaka — nghệ thuật nhàn nhã kiểu Dalmatia — lên ngôi, rồi đến korzo: ai cũng đi dạo trên Riva ở Split hay bờ biển Zadar trước bữa tối. Cá nướng với chard và khoai tây là chuẩn của buổi tối, và ly cà phê lúc 9 giờ đêm hoàn toàn bình thường.',
+      "Sau giờ làm là 'fjaka' — nghệ thuật tận hưởng sự nhàn nhã theo phong cách Dalmatia — rồi đến korzo, cuộc dạo bộ buổi tối: mọi người đi dọc Riva ở Split hoặc bờ biển Zadar trước bữa tối. Cá nướng ăn cùng cải cầu vồng và khoai tây là món quen thuộc, còn uống cà phê lúc 9 giờ tối hoàn toàn bình thường.",
     upsides: [
-      'Thành viên khối euro và Schengen từ tháng 1 năm 2023 xóa hàng chờ biên giới và phiền toái đổi tiền với phần còn lại của EU.',
-      'Các lối đi băng ván của hồ Plitvice cùng một dải vườn quốc gia nằm trong tầm chuyến cuối tuần từ cả hai thành phố lớn.',
-      'Mùa thấp điểm Adriatic từ tháng 10 đến tháng 5 trao cho cư dân chính bờ biển ấy với giá địa phương.',
+      'Việc gia nhập khu vực đồng euro và Schengen từ tháng 1 năm 2023 giúp giảm đáng kể thời gian chờ ở biên giới và những bất tiện về đổi tiền khi đi lại trong EU.',
+      'Các lối đi lát ván quanh hồ Plitvice cùng nhiều vườn quốc gia nằm trong tầm chuyến đi cuối tuần từ cả hai thành phố lớn.',
+      'Từ tháng 10 đến tháng 5, vùng Adriatic vào mùa thấp điểm, cho phép cư dân tận hưởng chính bờ biển ấy với mức giá địa phương.',
     ],
     downsides: [
       'Các thị trấn ven biển tĩnh lặng và dịch vụ đóng cửa suốt mùa đông thấp điểm, còn lương nội địa vẫn thấp.',
-      'Tháng 7 và 8 nhân đôi giá ven biển — nhà hàng, chỗ đậu xe và phòng nghỉ cùng chuyển sang giá du khách chỉ sau một đêm.',
-      'Cơ quan hành chính vẫn đòi chữ ký và ghé quầy trực tiếp; đừng ngạc nhiên khi cần công chứng viên cho những việc phần còn lại của châu Âu làm trực tuyến.',
+      'Tháng 7 và tháng 8, giá cả ven biển có thể tăng gấp đôi — từ nhà hàng, chỗ đậu xe đến phòng nghỉ đều chuyển sang mức giá dành cho khách du lịch gần như chỉ sau một đêm.',
+      'Cơ quan hành chính vẫn yêu cầu chữ ký và đến trực tiếp quầy; những việc mà phần còn lại của châu Âu xử lý trực tuyến đôi khi vẫn cần công chứng viên.',
     ],
   },
   Cyprus: {
@@ -219,24 +219,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Một hòn đảo chia đôi: dịch vụ, bất động sản và di chuyển khác nhau giữa nam và bắc; mùa hè dữ dội.',
     culture:
-      "Lái xe bên trái, xếp hàng kiểu Anh, giao dịch bằng tiếng Anh — di sản thuộc địa định hình chất liệu đời thường hơn cả những gì cư dân để ý. Phương ngữ Hy Lạp Síp là một nền nhạc riêng, và các kafeneia (quán cà phê) làng quê vẫn làm nhiệm vụ quốc hội của thế hệ lớn tuổi. 'Siga siga' — chậm mà chắc — không còn là câu nói mà là triết lý cai quản, và cái nóng tháng 5 đến tháng 10 thi hành nó một cách nghiêm khắc.",
+      "Lái xe bên trái, xếp hàng theo phong cách Anh và giao dịch bằng tiếng Anh — di sản thuộc địa ảnh hưởng đến đời sống hằng ngày nhiều hơn phần lớn cư dân nhận ra. Phương ngữ Hy Lạp của người Síp có âm điệu riêng, còn các 'kafeneia' (quán cà phê truyền thống) ở làng quê vẫn là nơi thế hệ lớn tuổi tụ họp và bàn chuyện cộng đồng. 'Siga siga' — cứ từ từ — không chỉ là một câu nói mà gần như là triết lý sống; cái nóng từ tháng 5 đến tháng 10 càng khiến nhịp sống ấy trở nên tất yếu.",
     people:
-      'Vui miệng, ấm áp và kết nối đến mức cực đoan — ai cũng biết anh họ của ai, và một lời giới thiệu cá nhân vượt mọi trang đánh giá. Gia đình là hệ điều hành, và lời mời tuôn chảy nhanh khi bạn đã được biết đến. Hiếu khách nghĩa là phần thứ hai được ép xuống như một vấn đề danh dự.',
+      'Người dân hoạt ngôn, thân thiện và có mạng lưới quan hệ rộng đến mức gần như ai cũng biết họ hàng của người khác. Một lời giới thiệu trực tiếp thường đáng tin hơn bất kỳ trang đánh giá nào. Gia đình là trung tâm của đời sống, và khi đã quen biết, lời mời thường đến rất nhanh. Hiếu khách còn thể hiện qua việc nhất quyết mời bạn ăn thêm, như một niềm tự hào.',
     costOfLiving:
-      'Hòn đảo tự định giá cao: tạp hóa cao hơn Hy Lạp nội địa, xăng đắt, còn thuê nhà ở Limassol đã leo lên nhóm dốc nhất lục địa. Ăn ngoài khả thi ở đầu quán taverna và chua ở đầu bến du thuyền. Cơ cấu lương thuế thấp mua lại một phần cảm giác đó cho cư dân.',
+      'Chi phí trên đảo khá cao: thực phẩm đắt hơn Hy Lạp đại lục, nhiên liệu có giá cao, còn tiền thuê nhà ở Limassol đã tăng lên mức thuộc hàng đắt đỏ nhất châu Âu. Ăn ngoài vẫn khá phải chăng tại các quán taverna bình dân, nhưng sẽ tốn kém hơn nhiều ở khu bến du thuyền. Cơ cấu lương và thuế thấp giúp cư dân bù đắp phần nào chi phí này.',
     workday:
-      'Chuẩn mực ảnh hưởng Anh còn nguyên: tiếng Anh là ngôn ngữ kinh doanh mặc định, các cuộc họp bắt đầu đúng giờ, và cơ quan nhà nước mở sớm — nhiều nơi từ 7:30 đến 8:30 — rồi đóng cửa giữa chiều. Khối tư nhân giữ giờ dài hơn, máy lạnh chống lại cái nóng từ tháng 5 đến tháng 10.',
+      'Các chuẩn mực chịu ảnh hưởng Anh vẫn phổ biến: tiếng Anh là ngôn ngữ kinh doanh mặc định, cuộc họp thường bắt đầu đúng giờ, và cơ quan công quyền mở cửa sớm — nhiều nơi từ 7:30 đến 8:30 — rồi đóng cửa vào giữa buổi chiều. Khu vực tư nhân thường làm việc lâu hơn, với điều hòa chống lại cái nóng kéo dài từ tháng 5 đến tháng 10.',
     evening:
-      'Bữa tối taverna neo giữ đêm — meze trải dài, halloumi nướng và cá dưới giàn nho, kéo dài hai ba giờ thong thả. Mùa hè thêm tắm hoàng hôn và dạo bờ biển ở Limassol và Larnaca; mùa đông thêm bóng đá trên TV quán và một ly Commandaria.',
+      'Bữa tối tại taverna là điểm nhấn của buổi tối — những đĩa meze phong phú, halloumi nướng và cá dưới giàn nho, kéo dài hai đến ba giờ trong không khí thong thả. Mùa hè có thêm những buổi bơi lúc hoàng hôn và đi dạo ven biển ở Limassol, Larnaca; mùa đông là bóng đá trên TV quán cùng một ly Commandaria.',
     upsides: [
-      'Tiếng Anh được dùng khắp nơi — hợp đồng, bệnh viện và cơ quan nhà nước vận hành thoải mái bằng nó.',
-      'Thuế doanh nghiệp 12,5% giữ thị trường việc làm chuyên môn và khởi nghiệp quốc tế hoá bất thường.',
-      'Bơi kéo dài từ tháng 5 vào tháng 11, và bãi biển là lựa chọn sau giờ làm ngày thường chứ không phải kỳ nghỉ.',
+      'Tiếng Anh được sử dụng rộng rãi — hợp đồng, bệnh viện và cơ quan nhà nước đều có thể làm việc thuận tiện bằng ngôn ngữ này.',
+      'Thuế doanh nghiệp 12,5% giúp thị trường việc làm chuyên môn và startup có tính quốc tế cao hơn đáng kể.',
+      'Mùa bơi kéo dài từ tháng 5 đến tận tháng 11, khiến bãi biển trở thành lựa chọn sau giờ làm ngày thường chứ không chỉ dành cho kỳ nghỉ.',
     ],
     downsides: [
       'Một hòn đảo chia đôi: dịch vụ, bất động sản và di chuyển khác nhau giữa nam và bắc; mùa hè dữ dội.',
-      'Không có đường sắt và xe buýt thưa dần ngoài các thành phố chính — hòn đảo chạy bằng ô tô, và giao thông phơi bày điều đó.',
-      'Khô hạn triền miên và sự phụ thuộc vào nhà máy khử muối khiến nước là ràng buộc thật; các giới hạn xuất hiện vào những mùa hè khô.',
+      'Không có đường sắt, còn mạng lưới xe buýt thưa dần khi ra khỏi các thành phố chính — cuộc sống trên đảo phụ thuộc vào ô tô, và tình trạng giao thông phản ánh rõ điều đó.',
+      'Hạn hán kéo dài cùng sự phụ thuộc vào nước khử muối khiến nguồn nước trở thành vấn đề thực sự; các biện pháp hạn chế có thể được áp dụng trong mùa hè khô hạn.',
     ],
   },
   'Czech Republic': {
@@ -245,50 +245,50 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tiếng Séc nổi tiếng khó với người nước ngoài, và giấy tờ hành chính thường chậm.',
     culture:
-      "Tính gia đình Bohemia pha một chút sân khấu: truyền thống cá chép Giáng sinh từng giữ con cá sống trong bồn tắm gia đình, hội hái nấm cuối tuần được tính điểm như môn thể thao, và văn hoá 'chata' (nhà nghỉ thôn quê) rỗng Prague vào các thứ Sáu. Nghệ thuật rối, hài hước phi lý và nhạc cổ điển ăn sâu vào hình ảnh tự thân của nền văn hoá. Tôn giáo hầu như không hiện diện — lịch làm việc thế tục triệt để.",
+      "Nếp sống gia đình Bohemia pha chút chất sân khấu: truyền thống cá chép Giáng sinh từng khiến nhiều gia đình giữ cá sống trong bồn tắm trước ngày lễ; việc đi hái nấm cuối tuần được xem nghiêm túc như một môn thể thao; còn văn hóa 'chata' (nhà nghỉ ở vùng quê) khiến Prague vắng người vào mỗi thứ Sáu. Nghệ thuật múa rối, óc hài hước phi lý và nhạc cổ điển đều ăn sâu vào bản sắc văn hóa. Tôn giáo ít ảnh hưởng đến đời sống thường nhật — lịch làm việc và sinh hoạt gần như hoàn toàn thế tục.",
     people:
-      'Lạnh lùng bề ngoài, khô ráo và dị ứng với cách bán hàng — chân thành được đo bằng việc bạn diễn ít đến mức nào. Small talk giữ ở mức tối thiểu, tình bạn bồi đắp chậm qua những bàn ăn chung và những chuyến đi bộ. Người Séc giữ một lời bình mang tính nhại lại chính đất nước mình; tham gia vào đó là nửa chặng đường trở thành người trong cuộc.',
+      'Người Séc thường dè dặt, hài hước khô khan và không thích sự khoa trương; họ đánh giá sự chân thành qua việc bạn không cố thể hiện quá nhiều. Những câu chuyện xã giao thường ngắn gọn, còn tình bạn hình thành từ từ qua các bữa ăn chung và những chuyến đi bộ. Người Séc thường xuyên tự trào về chính đất nước mình; nếu bạn có thể cùng tham gia những lời bình luận châm biếm ấy, bạn đã tiến được nửa chặng đường để hòa nhập.',
     costOfLiving:
-      'Prague đã trôi về phía giá phương Tây ở trung tâm, nhưng vé giao thông, tạp hóa và sống lấn một khu lân cận vẫn vừa túi. Tiền thuê là điểm nghẽn — lõi thành phố định giá theo du khách và thiếu hàng rao. Brno và các thành phố vùng rẻ hơn đáng kể so với thủ đô.',
+      'Giá cả ở trung tâm Prague đã tiệm cận mức Tây Âu, nhưng vé giao thông, thực phẩm và sinh hoạt ở những khu phố cách trung tâm một quãng vẫn khá vừa túi tiền. Tiền thuê nhà là vấn đề lớn — khu lõi thành phố có giá theo nhu cầu du lịch và nguồn căn hộ cho thuê hạn chế. Brno cùng các thành phố vùng rẻ hơn thủ đô rõ rệt.',
     workday:
-      "'Denní menu' là định chế của ngày làm: nhà hàng in thực đơn trưa cố định gồm canh cộng món chính, phục vụ 11:00–2:00, và các văn phòng rỗng người đúng giờ ấy. Giờ làm chạy 8:00–4:30 hay 9:00–5:00, tàu điện chở hết mọi người, và ở lại muộn không thuộc về văn hoá.",
+      "Giờ làm phổ biến là 8:00–16:30 hoặc 9:00–17:00; tàu điện đưa mọi người đi lại thuận tiện, còn làm thêm giờ không phải điều được khuyến khích. 'Denní menu' là nét đặc trưng của ngày làm việc: nhà hàng phục vụ thực đơn trưa cố định gồm súp và món chính, thường từ 11:00 đến 14:00, và nhiều văn phòng gần như vắng người đúng vào khung giờ ấy.",
     evening:
-      "Một pivo ở pub đầu ngõ hay vườn bia ('letní zahrádka') sau giờ làm gần như nghĩa vụ công dân. Bữa tối thường là goulash với knedlíky (bánh bột hấp) hay miếng schnitzel, và buổi tối khép sớm theo tiêu chuẩn Nam Âu.",
+      "Sau giờ làm, ghé quán pub trong khu phố hoặc vườn bia ('letní zahrádka') uống một ly pivo gần như là thói quen cộng đồng. Bữa tối thường có goulash ăn cùng knedlíky (bánh bột mì hấp) hoặc schnitzel, rồi buổi tối khép lại khá sớm nếu so với các nước Nam Âu.",
     upsides: [
-      'Gói giao thông cả năm của Prague phủ tàu điện, metro, xe buýt và cáp lên Petřín với giá rẻ hơn mức nhiều người châu Âu trả trong một tháng.',
-      'Tàu hoá về Berlin, Vienna, Kraków và Budapest trong vài giờ — quốc gia đầu mối của Trung Âu.',
-      'Hẻm núi đá cát của Bohemian Switzerland và rừng Šumava nằm trong tầm chuyến tàu cuối tuần từ thủ đô.',
+      'Vé giao thông năm ở Prague bao gồm tàu điện, metro, xe buýt và cả đường sắt leo núi Petřín, với chi phí thấp hơn số tiền nhiều người châu Âu trả cho một tháng đi lại.',
+      'Tàu hỏa kết nối Prague với Berlin, Vienna, Kraków và Budapest chỉ trong vài giờ — khiến Czech Republic trở thành điểm giao thông thuận tiện của Trung Âu.',
+      'Những hẻm núi đá sa thạch ở Bohemian Switzerland và các khu rừng Šumava đều nằm trong tầm chuyến đi cuối tuần bằng tàu từ thủ đô.',
     ],
     downsides: [
       'Tiếng Séc nổi tiếng khó với người nước ngoài, và giấy tờ hành chính thường chậm.',
-      'Thị trường cho thuê Prague chặt và nặng phí môi giới; căn hộ tốt bay nhanh và giá trung tâm bám theo thương mại du lịch.',
-      'Tiệm nhỏ và dịch vụ ngoài đô thị vẫn kỳ vọng tiền mặt nhiều hơn những gì người mới quen thẻ mong đợi.',
+      'Thị trường thuê nhà ở Prague khan hiếm và thường kèm phí môi giới cao; căn hộ tốt được thuê rất nhanh, còn giá ở trung tâm chịu ảnh hưởng mạnh của nhu cầu du lịch.',
+      'Các cửa hàng nhỏ và dịch vụ ở ngoài đô thị vẫn thường ưu tiên tiền mặt hơn mức mà những người mới quen thanh toán bằng thẻ có thể mong đợi.',
     ],
   },
   Denmark: {
     tagline:
       'Không khí ấm cúng theo tinh thần hygge, mạng lưới đường cao tốc dành cho xe đạp hàng đầu thế giới, thiết kế đặc trưng Đan Mạch và mức độ tin cậy xã hội rất cao.',
     realityCheck:
-      'Gió lùa và bóng tối mùa đông, cạnh tranh nhà ở khốc liệt ở Copenhagen, và mức giá ăn ngoài đắt đỏ hằng ngày.',
+      'Mùa đông tối tăm và nhiều gió, cạnh tranh nhà ở gay gắt tại Copenhagen, và chi phí ăn uống bên ngoài đắt đỏ.',
     culture:
-      "Văn hoá đồng thuận với một bức tường chặn sự tự mãn: 'Janteloven' — luật Jante, quy ước bất thành văn cấm tỏ ra hơn người — khiến việc khoe khoang tốn kém về mặt xã hội. Tháng 12 thuộc về 'julefrokost' — chuỗi tiệc trưa Giáng sinh với cá trích, rượu snaps và bài phát biểu — còn mùa hè nén cả năm xã giao vào sáu tuần ánh sáng. Cửa để mở, xe nôi đậu bên quán cà phê và xe đạp không khóa là cảnh bình thường chứ không phải giai thoại.",
+      "Văn hóa đề cao sự đồng thuận và không khuyến khích thái độ tự cho mình là hơn người: 'Janteloven' — luật Jante, một quy tắc bất thành văn không khuyến khích ai tỏ ra vượt trội — khiến việc khoe khoang dễ bị xã hội đánh giá không hay. Tháng 12 là mùa 'julefrokost', những bữa tiệc trưa Giáng sinh nối tiếp nhau với cá trích, rượu snaps và các bài phát biểu; còn mùa hè dồn cả năm gặp gỡ, giao lưu vào sáu tuần ngập ánh sáng. Cửa nhà để mở, xe nôi đậu bên ngoài quán cà phê và xe đạp không khóa là những cảnh thường ngày, chứ không phải chuyện hiếm để kể lại.",
     people:
-      'Thân thiện trong khuôn khổ: người Đan Mạch dễ gặp nhưng khó kết bạn — vòng bạn thời thơ ấu và câu lạc bộ giữ nguyên cả đời, và lịch đã kín trước vài tuần. Sự thẳng thắn nhẹ nhàng nhưng thật; một câu không đến mà không có lớp bọc. Khi đã vào trong vòng, lòng chung thủy chạy hàng chục năm.',
+      'Thân thiện nhưng vẫn có những ranh giới xã hội nhất định: người Đan Mạch dễ làm quen nhưng không dễ trở thành bạn thân. Các mối quan hệ từ thời thơ ấu và những nhóm sinh hoạt câu lạc bộ thường bền vững suốt đời, còn lịch hẹn có thể kín trước hàng tuần. Họ thẳng thắn một cách nhẹ nhàng nhưng chân thành; khi nói không, họ không cần vòng vo hay tìm cách xoa dịu. Một khi đã được xem là người trong nhóm, bạn có thể nhận được sự gắn bó kéo dài hàng chục năm.',
     costOfLiving:
-      'Phân khúc trên là thật: món chính nhà hàng, chuyến taxi và bất kỳ công việc dịch vụ nào đều đắt đến mức trừng phạt, và nhà ở Copenhagen cạnh tranh khốc liệt. Tạp hóa siêu thị chiết khấu vẫn trong giới hạn, và không ai cần ô tô — xe đạp cùng giao thông công hấp thụ phần lớn chuyến đi. Thuế đổi lại y tế, giữ trẻ và học hành không cần hoá đơn.',
+      'Mức giá đắt đỏ là có thật: món chính ở nhà hàng, taxi và hầu hết các dịch vụ đều có giá rất cao, trong khi cuộc cạnh tranh nhà ở tại Copenhagen vô cùng gay gắt. Thực phẩm ở các siêu thị bình dân vẫn có giá tương đối phải chăng, và phần lớn người dân không cần ô tô nhờ xe đạp cùng phương tiện công cộng đáp ứng hầu hết nhu cầu đi lại. Thuế được dùng để chi trả cho y tế, chăm sóc trẻ em và giáo dục, không phải trả thêm hóa đơn riêng.',
     workday:
-      "Luật định tuần 37 giờ và văn phòng tôn trọng điều đó — tại bàn từ 8:30, ra về trước 4:30. Bữa trưa là 'madpakke' mang theo hay bánh mì đen căng tin, phân cấp gần như vô hình, và nhiều đội nhóm khép tuần bằng bánh thứ Sáu.",
+      "Tuần làm việc tiêu chuẩn là 37 giờ và các văn phòng thực sự tôn trọng giới hạn đó: nhân viên thường có mặt lúc 8:30 và ra về lúc 4:30. Bữa trưa là đồ ăn tự mang theo 'madpakke' hoặc bánh mì lúa mạch đen ở căng tin. Phân cấp nơi công sở gần như không đáng kể, và nhiều nhóm khép lại tuần làm việc bằng món bánh ngọt thứ Sáu.",
     evening:
-      "Tối chạy theo 'foreningsliv' — đời sống câu lạc bộ của thể thao có tổ chức, hướng đạo và tình nguyện hấp thụ lịch của cha mẹ — hay hygge tại nhà. Mùa hè, các hồ bơi cảng ở Islands Brygge đầy những người bơi sau giờ làm.",
+      "Buổi tối thường xoay quanh 'foreningsliv' — đời sống câu lạc bộ với các hoạt động thể thao có tổ chức, hướng đạo và tình nguyện, vốn có thể chiếm khá nhiều thời gian của các bậc cha mẹ — hoặc những giờ phút hygge thư thái tại nhà. Mùa hè, các hồ bơi ngoài trời ở khu cảng Islands Brygge đông kín người đến bơi sau giờ làm.",
     upsides: [
-      "'Flexicurity' — thuê dễ đi kèm lưới an toàn mạnh — khiến đổi việc và khởi nghiệp thật sự ít rối ren.",
-      'Cầu Øresund đặt Malmö và miền nam Thuỵ Điển cách trung tâm Copenhagen khoảng ba mươi lăm phút tàu hoá.',
-      'Ánh sáng mùa hè trôi qua mười giờ tối, và cả thành phố di cư xuống bờ nước, công viên và tiệc vườn cho tới khi nó kết thúc.',
+      "'Flexicurity' — cơ chế tuyển dụng linh hoạt đi kèm mạng lưới an sinh xã hội vững chắc — giúp việc chuyển việc và khởi nghiệp bớt căng thẳng, rủi ro.",
+      'Tuyến kết nối Øresund giúp bạn đi tàu từ trung tâm Copenhagen đến Malmö và miền nam Thụy Điển chỉ trong khoảng ba mươi lăm phút.',
+      'Mùa hè, trời vẫn sáng sau 10 giờ tối, khiến người dân đổ ra các bờ sông, công viên và những bữa tiệc ngoài vườn cho đến khi mùa hè kết thúc.',
     ],
     downsides: [
-      'Gió lùa và bóng tối mùa đông, cạnh tranh nhà ở khốc liệt ở Copenhagen, và mức giá ăn ngoài đắt đỏ hằng ngày.',
-      'Tình bạn tuổi trưởng thành là hàng đợi chậm: những vòng bạn bè từ trường học và câu lạc bộ suốt đời hiếm khi mở, và người mới có thể chờ nhiều năm cho một lời mời thật.',
-      'Sở hữu ô tô bị đánh thuế tàn nhẫn — lệ phí đăng ký có thể nhân đôi hoặc nhân ba giá xe — giữ đất nước ưu tiên xe đạp bất kể bạn thích hay không.',
+      'Mùa đông tối tăm và nhiều gió, cạnh tranh nhà ở gay gắt tại Copenhagen, và chi phí ăn uống bên ngoài đắt đỏ.',
+      'Kết bạn thân khi đã trưởng thành là một quá trình chậm chạp: những nhóm bạn từ trường học và câu lạc bộ thường gắn bó suốt đời, ít khi mở rộng, nên người mới có thể phải chờ nhiều năm mới nhận được một lời mời thực sự.',
+      'Ô tô chịu thuế rất nặng: phí đăng ký có thể khiến giá xe tăng gấp đôi hoặc gấp ba, buộc đất nước duy trì lối sống ưu tiên xe đạp dù bạn có thích hay không.',
     ],
   },
   Estonia: {
@@ -297,24 +297,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Mùa đông tối dài, thị trường nhỏ xoay quanh Tallinn, và tiếng Estonia hay tiếng Nga cần cho một số thủ tục hành chính.',
     culture:
-      "Quốc gia ca hát: các lễ hội 'Laulupidu' từng góp phần chấm dứt chế độ Xô viết vẫn lấp đầy nhà hát ngoài trời chuyên dụng bằng hàng chục nghìn giọng, và hát hợp xướng vẫn là sở thích bình thường chứ không hẹp. Truyền thống xông khói được UNESCO công nhận còn sống ở vùng đông nam, và các đầm lầy Soomaa cho những chuyến đi giày tuyết qua cảnh quan như thời tiền loài người. Hơn nửa đất nước là rừng, và người Estonia dùng nó liên tục.",
+      "Estonia là đất nước của những người yêu ca hát: các lễ hội 'Laulupidu', từng góp phần chấm dứt chế độ Xô viết, vẫn thu hút hàng chục nghìn người cùng cất tiếng hát tại một khán đài ngoài trời được xây dựng riêng cho sự kiện này. Hát hợp xướng vẫn là một thú vui phổ biến, chứ không phải hoạt động chỉ dành cho một nhóm nhỏ. Truyền thống tắm sauna bằng khói được UNESCO ghi danh vẫn được gìn giữ ở vùng đông nam, còn các đầm lầy Soomaa là nơi lý tưởng để đi bộ bằng giày tuyết qua những cảnh quan gần như chưa bị con người tác động. Hơn một nửa diện tích đất nước được bao phủ bởi rừng, và người Estonia thường xuyên tìm đến những khu rừng ấy.",
     people:
-      'Nóng ấm theo kiểu lặng lẽ và dị ứng với lời thừa: người Estonia nói đúng ý mình, bỏ qua chuyện thời tiết, và xem sự im lặng trong trò chuyện là thoải mái chứ không gượng gạo. Tình bạn được chứng minh bằng hành động — một chuyến đi đầm lầy, một góc câu cá, một lời mời về lều gỗ. Người ngoài nào tôn trọng sự dè dặt sẽ thấy cánh cửa mở khá nhanh.',
+      'Ấm áp một cách kín đáo và không thích những cuộc trò chuyện vô thưởng vô phạt: người Estonia nói thẳng điều mình nghĩ, ít bắt chuyện xã giao về thời tiết và xem sự im lặng trong cuộc trò chuyện là điều tự nhiên, không hề khó xử. Họ thể hiện tình bạn qua những việc cùng làm — một chuyến đi bộ xuyên đầm lầy, một địa điểm câu cá quen thuộc hay lời mời đến nghỉ tại căn nhà gỗ. Người ngoài biết tôn trọng sự dè dặt của họ thường sẽ thấy họ cởi mở khá nhanh.',
     costOfLiving:
-      'Tổng thể cao nhất trong ba nước Baltic, vẫn thấp hơn nhiều so với các nước Bắc Âu bên kia biển: thuê nhà và tạp hóa Tallinn cao hơn Riga và Vilnius, bù lại lương cao hơn. Rượu bị đánh thuế dứt khoát. Giải trí cuối tuần chủ yếu là rừng, đầm và bờ biển — thứ không tốn gì và định hình cảm giác thực tế của ngân sách.',
+      'Là nước đắt đỏ nhất trong ba quốc gia Baltic, nhưng Estonia vẫn rẻ hơn đáng kể so với các nước Bắc Âu bên kia biển. Tiền thuê nhà và thực phẩm ở Tallinn cao hơn Riga và Vilnius, nhưng mức lương cũng cao hơn. Rượu chịu thuế khá nặng. Các hoạt động cuối tuần chủ yếu là khám phá rừng, đầm lầy và bờ biển — những nơi hầu như không tốn phí, góp phần giúp ngân sách sinh hoạt thực tế dễ thở hơn so với mặt bằng giá cả.',
     workday:
-      "Đời sống số không ma sát — nộp thuế, toa thuốc và giấy tờ chỉ vài phút — nhưng giờ văn phòng vẫn truyền thống: khoảng 9:00–6:00 với bữa trưa nóng đàng hoàng, thường là món 'päevapraad' của ngày. Cảnh công nghệ và khởi nghiệp Tallinn nghiêng về linh hoạt, làm từ xa và tiếng Anh.",
+      "Cuộc sống hằng ngày gần như không gặp trở ngại nhờ các dịch vụ số: nộp thuế, lấy đơn thuốc và xử lý giấy tờ đều có thể hoàn thành trong vài phút. Tuy vậy, giờ làm việc văn phòng vẫn khá truyền thống, khoảng 9:00–18:00, với một bữa trưa nóng tử tế, thường là món đặc biệt trong ngày 'päevapraad'. Ngành công nghệ và startup tại Tallinn có xu hướng làm việc linh hoạt, hỗ trợ làm từ xa và sử dụng tiếng Anh phổ biến.",
     evening:
-      'Ánh sáng mùa hè giữ sân thượng cà phê đông tới nửa đêm; mùa đông lật đời sống vào trong nhà — sauna, tối bàn cờ và nấu ăn tại gia. Những người gan góc giữ nghi thức quanh năm của một cú bơi lạnh ở Pirita hay một hồ rừng, kế đến là sauna.',
+      'Mùa hè, ánh sáng ban ngày kéo dài khiến các sân hiên quán cà phê đông khách đến tận nửa đêm. Mùa đông, mọi người chuyển vào trong nhà để đi sauna, chơi board game và nấu ăn. Những người ưa thử thách còn duy trì thói quen quanh năm: ngâm mình trong làn nước lạnh ở Pirita hoặc một hồ giữa rừng, rồi vào sauna làm ấm cơ thể.',
     upsides: [
-      'Chương trình e-Residency cho phép người ngoài cư trú vận hành một công ty cờ EU trên đường đua số của Estonia hoàn toàn trực tuyến.',
-      'Phà Tallinn–Helsinki vượt biển trong khoảng hai giờ, đặt thủ đô Phần Lan vào tầm cuối tuần.',
-      'Rừng ven biển và công viên trang viên của Lahemaa nằm dưới một giờ lái xe từ thủ đô.',
+      'Chương trình e-Residency cho phép người không cư trú thành lập và điều hành một công ty đăng ký tại EU hoàn toàn trực tuyến thông qua hạ tầng số của Estonia.',
+      'Phà Tallinn–Helsinki mất khoảng hai giờ, giúp bạn dễ dàng đến thủ đô Phần Lan cho một chuyến đi cuối tuần.',
+      'Những khu rừng ven biển và công viên quanh các trang viên ở Lahemaa cách thủ đô chưa đến một giờ lái xe.',
     ],
     downsides: [
       'Mùa đông tối dài, thị trường nhỏ xoay quanh Tallinn, và tiếng Estonia hay tiếng Nga cần cho một số thủ tục hành chính.',
-      'Y tế chuyên sâu nghĩa là thư giới thiệu và chờ đợi; nơi điều trị tốt dồn về Tallinn và Tartu, và mọi thứ không khẩn cấp đều xếp hàng.',
-      'Chủ nhật gần như câm lặng: cửa hàng đóng sớm, và ngoài hai thành phố lớn, lựa chọn cuối tuần co lại thành rừng và nhà.',
+      'Muốn tiếp cận dịch vụ y tế chuyên sâu thường phải có giấy chuyển tuyến và chờ đợi lâu. Các dịch vụ tốt nhất tập trung ở Tallinn và Tartu, còn những trường hợp không khẩn cấp thường phải xếp hàng.',
+      'Chủ nhật yên ắng đến lạ thường: cửa hàng đóng cửa sớm, và bên ngoài hai thành phố lớn, lựa chọn vui chơi cuối tuần chủ yếu chỉ còn rừng và nhà.',
     ],
   },
   Finland: {
@@ -323,24 +323,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Những mùa đông Bắc Âu dài và giá lạnh, giao tiếp hướng nội với small talk hiếm hoi, và thuế rượu cao.',
     culture:
-      "'Sisu' — từ không dịch nổi cho sự bền gan nghiến răng — là tự định nghĩa quốc gia. Lịch năm chứng minh điều đó: hè chí được trải qua ở 'mökki' (lều ven hồ) với bơi, lửa trại và muỗi, còn tháng 12 chạy bằng nến và chuỗi tiệc 'pikkujoulu'. Tango — trong mọi thứ nhập khẩu — lại là niềm đam mê Phần Lan thật sự với lễ hội mùa hè riêng, và cà phê được uống ở mức bình quân đầu người không nước nào sánh.",
+      "'Sisu' — từ không có cách dịch tương đương, diễn tả ý chí bền bỉ và khả năng chịu đựng đến cùng — là một phần cốt lõi trong bản sắc Phần Lan. Lịch sinh hoạt trong năm cũng phản ánh điều đó: giữa mùa hè, mọi người đến 'mökki' (nhà nghỉ ven hồ) để bơi lội, đốt lửa trại và chịu trận với muỗi; còn tháng 12 là mùa của nến và những bữa tiệc 'pikkujoulu'. Đáng ngạc nhiên là tango cũng thực sự được người Phần Lan yêu thích, đến mức có cả lễ hội mùa hè riêng. Không quốc gia nào có mức tiêu thụ cà phê bình quân đầu người cao hơn Phần Lan.",
     people:
-      'Sức ấm đến trong hành động chứ không phải lời — lời mời về lều, góc câu cá được chỉ cho, hoặc rót thêm ly không cần hỏi. Ngưỡng vào tình bạn Phần Lan cao, và lòng chung thủy phía sau nó hiếm hoi và vĩnh viễn. Sự một mình nơi công cộng được tôn trọng như một quyền lợi, không bị xem như triệu chứng.',
+      'Sự ấm áp được thể hiện qua hành động thay vì lời nói — lời mời đến nhà nghỉ ven hồ, chia sẻ địa điểm câu cá yêu thích hay lặng lẽ rót thêm đồ uống cho ai đó mà không cần hỏi. Để trở thành bạn của một người Phần Lan không phải chuyện dễ, nhưng một khi đã vượt qua được khoảng cách ban đầu, tình bạn thường rất bền chặt. Việc ở một mình nơi công cộng được tôn trọng như quyền riêng tư chính đáng, chứ không bị xem là điều bất thường.',
     costOfLiving:
-      'Helsinki chạy phân khúc trên cho ăn uống và dịch vụ, dù tiền thuê vẫn dưới Stockholm hay Copenhagen, và giá nhả càng lên bắc càng nhẹ. Chợ đồ cũ là định chế thật chứ không phải văn hoá ngách. Phần lớn giải trí cuối tuần — hồ, rừng, lều — không tốn một xu nào.',
+      'Helsinki thuộc nhóm thành phố có chi phí ăn uống và dịch vụ đắt đỏ nhất, dù tiền thuê nhà vẫn thấp hơn Stockholm và Copenhagen; giá cả cũng giảm dần khi đi về phía bắc. Các khu chợ đồ cũ là một phần quen thuộc của đời sống thường ngày, chứ không phải thú vui của một nhóm nhỏ. Phần lớn hoạt động cuối tuần — đi hồ, vào rừng hay nghỉ tại nhà gỗ — đều hoàn toàn miễn phí.',
     workday:
-      'Giờ làm bắt đầu sớm và khép sớm — chuẩn khoảng 7,5 giờ, thường 8:00–4:00 — và bữa trưa căng tin được trợ giá tại công trường là báu vật quốc gia thầm lặng: bữa nóng ba món vài euro. Đội nhóm phẳng, small talk tối thiểu, và các cuộc họp ngắn.',
+      'Ngày làm việc thường bắt đầu sớm và kết thúc sớm: thời lượng tiêu chuẩn khoảng 7,5 giờ, thường từ 8:00 đến 16:00. Bữa trưa tại căng tin công ty được trợ giá là một điều đáng quý trong đời sống Phần Lan: một bữa nóng đủ ba món chỉ với vài euro. Các nhóm làm việc ít phân cấp, chuyện xã giao không nhiều và các cuộc họp thường ngắn gọn.',
     evening:
-      "Sauna buổi tối là nghi thức gần như mỗi ngày — sauna tại nhà hay bể bơi địa phương — cùng chiếc 'saunamakkara' nướng và ly bia sau làn hơi nước. Mùa hè thêm tắm hồ dưới ánh sáng vô tận; mùa đông thêm nến, ghế sofa và đi ngủ sớm.",
+      "Đi sauna vào buổi tối gần như là thói quen hằng ngày, dù ở nhà hay tại nhà tắm công cộng, thường sau đó là xúc xích 'saunamakkara' nướng và một ly bia. Mùa hè có những buổi bơi hồ dưới ánh sáng gần như bất tận; mùa đông là thời gian dành cho nến, ghế sofa và những buổi tối đi ngủ sớm.",
     upsides: [
-      "'Jokamiehenoikeus' — quyền của mọi người — cho phép bạn cắm trại, đi bộ và hái lượm trên gần như toàn bộ đất tư nhân trong giới hạn hợp lý.",
-      'Không khí Phần Lan được các nghiên cứu quốc tế lặp đi lặp lại xếp vào nhóm sạch nhất từng đo được.',
-      'Nghỉ hè theo luật chạy dài, và tháng 7 cho thấy điều đó — văn phòng thưa người nhiều tuần liền mà không ai xin lỗi.',
+      "'Jokamiehenoikeus' — quyền tiếp cận thiên nhiên của mọi người — cho phép bạn cắm trại, đi bộ đường dài và hái lượm trên gần như mọi loại đất, kể cả đất tư nhân, miễn là tuân thủ một số giới hạn nhất định.",
+      'Nhiều nghiên cứu quốc tế liên tục xếp không khí Phần Lan vào nhóm trong lành nhất thế giới.',
+      'Luật quy định thời gian nghỉ hè khá dài, và tháng 7 thể hiện điều đó rõ nhất: văn phòng vắng người suốt nhiều tuần mà chẳng ai thấy cần phải xin lỗi.',
     ],
     downsides: [
       'Những mùa đông Bắc Âu dài và giá lạnh, giao tiếp hướng nội với small talk hiếm hoi, và thuế rượu cao.',
-      'Nghề nghiệp ngoài ngành công nghệ quốc tế thường chạy bằng tiếng Phần Lan — học ngôn ngữ không phải lựa chọn cho ván dài.',
-      'Ngoài Helsinki bản đồ rỗng: khoảng cách dài, dịch vụ mỏng, và mọi thứ chuyên sâu có thể nghĩa là một chuyến đi về phía nam.',
+      'Hầu hết công việc bên ngoài ngành công nghệ quốc tế đều sử dụng tiếng Phần Lan, vì vậy học ngôn ngữ này là điều cần thiết nếu bạn muốn gắn bó lâu dài.',
+      'Ngoài Helsinki, khoảng cách giữa các địa điểm rất xa và dịch vụ thưa thớt. Muốn tiếp cận các dịch vụ chuyên khoa, gần như bất kể lĩnh vực nào, có thể bạn sẽ phải đi về phía nam.',
     ],
   },
   Hungary: {
@@ -349,50 +349,50 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Một số quyền tự do dân sự và tự do báo chí bị chính sách chính phủ làm nguội lạnh; muốn xử lý giấy tờ thì tiếng Hungary là bắt buộc.',
     culture:
-      "Tiếng Hungary đứng hoàn toàn riêng lẻ — không họ hàng với bất cứ thứ gì quanh vùng — và chính điều đó nuôi một văn hóa chơi chữ, thuộc thơ làu làu và cãi nhau cho vui như một môn giải trí. Rượu 'pálinka' (brandy trái cây) cai quản các ly chúc, gulyás là món đồ ăn nhà chứ không phải bẫy du khách, và các đội múa dân gian vẫn tồn tại như những thiết chế cộng đồng thật sự. Bản tính dân tộc nghiêng về kiểu hài đen; than thở là một nghệ thuật đối thoại được thực hành với niềm tự hào.",
+      "Tiếng Hungary có nguồn gốc và cấu trúc hoàn toàn khác biệt so với các ngôn ngữ xung quanh, góp phần hình thành một nền văn hóa chuộng chơi chữ, thuộc thơ và tranh luận như một thú vui. 'Pálinka' (rượu mạnh chưng cất từ trái cây) là thức uống quen thuộc trong những dịp nâng ly chúc mừng; gulyás là món ăn thường có trong bữa cơm gia đình, chứ không chỉ là món được đưa vào thực đơn để chiều khách du lịch. Các nhóm múa dân gian vẫn là những tổ chức sinh hoạt cộng đồng thực thụ. Tính cách chung của người dân có phần thiên về hài hước đen tối; than thở cũng được xem như một nghệ thuật trò chuyện và được thực hành đầy tự hào.",
     people:
-      'Nói nhanh, hay cãi, và hiếu khách theo kiểu xưa — khách đến là được mời ăn liên tục, và một lời mời ăn tối nghĩa là cả buổi chứ không phải mấy phút. Sự ấm áp luôn đi kèm một lớp mỉa mai. Bi quan là phương ngữ chung chứ không phải một tâm trạng, còn niềm tin một khi đã thiết lập thì sâu và cá nhân đến mức hiếm thấy.',
+      'Hóm hỉnh, thích tranh luận và hiếu khách theo lối truyền thống: khách đến nhà thường được chủ nhà liên tục mời ăn thêm, còn lời mời dùng bữa tối đồng nghĩa với việc dành hàng giờ bên nhau chứ không phải chỉ ghé qua vài phút. Sự ấm áp thường đi kèm một chút mỉa mai. Bi quan gần như trở thành một cách nói chuyện chung, thay vì chỉ là tâm trạng cá nhân; còn khi lòng tin đã được xây dựng, mối quan hệ thường sâu sắc và chân thành.',
     costOfLiving:
-      'Trung Âu kiểu giá đáng đồng tiền: đi chợ đầu mối, xe transit và phần lớn dịch vụ rẻ hơn Viên bên kia biên giới chỉ một giờ lái xe rất nhiều. Giá thuê ở Budapest leo theo nhu cầu nhưng vẫn thấp hơn Tây Âu, còn các tỉnh thì rẻ đến chóng mặt. Đồng forint lên xuống khiến điện tử nhập khẩu và ô tô trở nên đắt so với lương địa phương.',
+      'Hungary là lựa chọn có chi phí hợp lý ở Trung Âu: thực phẩm tại các khu chợ, phương tiện công cộng và hầu hết dịch vụ đều rẻ hơn Vienna, thành phố nằm cách đó chỉ một giờ về phía tây, rất nhiều. Giá thuê nhà ở Budapest tăng theo nhu cầu nhưng vẫn thấp hơn Tây Âu, còn các tỉnh có chi phí rẻ hơn đáng kể. Đồng forint biến động khiến hàng điện tử và ô tô nhập khẩu trở nên đắt đỏ so với mức lương trong nước.',
     workday:
-      "Văn phòng Budapest làm việc 9:00–5:00, và buổi trưa thuộc về 'napi menü' — suất trưa ghi bảng gồm súp và một món chính, thứ giữ cho các nhà hàng thành phố sống tiếp qua giờ trưa. Khu vực nhà nước đông người và hình thức; các văn phòng startup và tech của thủ đô chạy lỏng hơn, dùng tiếng Anh trước.",
+      "Các văn phòng ở Budapest thường làm việc từ 9:00 đến 17:00, còn giờ nghỉ trưa là thời điểm của 'napi menü' — suất ăn trưa theo thực đơn cố định được viết trên bảng, thường gồm một món súp và một món chính, giúp các nhà hàng trong thành phố luôn đông khách vào buổi trưa. Khu vực công có quy mô lớn và môi trường làm việc khá hình thức; trong khi đó, các văn phòng startup và công nghệ tại thủ đô thường linh hoạt hơn, với tiếng Anh là ngôn ngữ làm việc chính.",
     evening:
-      'Ruin bar là đặc sản Budapest — sân trong vẽ graffiti của Szimpla Kert kéo cả người địa phương lẫn khách du lịch — nhưng nhiều tối khác giản dị hơn: một chiếc lángos, bữa cơm nhà, rồi dạo bộ dọc sông Danube. Tháng 12 thêm rượu vang nóng ở các chợ Giáng sinh.',
+      'Các ruin bar là nét đặc trưng của đời sống về đêm Budapest: sân trong phủ đầy graffiti của Szimpla Kert thu hút cả người địa phương lẫn du khách. Tuy nhiên, nhiều buổi tối lại giản dị hơn: ăn một chiếc bánh lángos hoặc dùng bữa ở nhà, rồi đi dạo dọc sông Danube. Tháng 12, các khu chợ Giáng sinh có thêm rượu vang nóng.',
     upsides: [
-      'Các thị trấn biển hồ Balaton và đồi vườn nho cách thủ đô một chuyến tàu dễ chịu, vừa đủ cho những cuối tuần hè.',
-      'Vé nhà hát opera và hòa nhạc chỉ bằng một phần nhỏ so với bất kỳ thủ đô Tây Âu nào — nghe nhạc giữa tuần là thói quen bình thường.',
-      'Khúc quanh Danube — những mảng đường lên thành Visegrád và các con hẻm nghệ sĩ Szentendre — biến một thứ Bảy rảnh thành một buổi chơi đàng hoàng.',
+      'Các thị trấn ven hồ và những ngọn đồi trồng nho quanh hồ Balaton chỉ cách thủ đô một chuyến tàu thuận tiện, rất thích hợp cho những kỳ nghỉ cuối tuần mùa hè.',
+      'Vé xem opera và hòa nhạc có giá chỉ bằng một phần nhỏ so với các thủ đô Tây Âu, khiến một đêm thưởng thức âm nhạc trực tiếp giữa tuần trở thành hoạt động giải trí bình thường.',
+      'Vùng khúc quanh sông Danube — với những cung đường tham quan lâu đài quanh Visegrád và các con phố nghệ sĩ ở Szentendre — biến một ngày thứ Bảy rảnh rỗi thành chuyến đi chơi trọn vẹn.',
     ],
     downsides: [
       'Một số quyền tự do dân sự và tự do báo chí bị chính sách chính phủ làm nguội lạnh; muốn xử lý giấy tờ thì tiếng Hungary là bắt buộc.',
-      'Y tế công lập thiếu kinh phí — xếp hàng chờ dài khiến hầu hết người đi làm phải mua thêm bảo hiểm tư nhân.',
-      'Đến mùa đông, lớp sương nghịch đảo đọng trên bát sông Budapest nhiều ngày liền; chất lượng không khí chậm hơn các thủ đô phương Tây.',
+      'Hệ thống y tế công thiếu kinh phí. Danh sách chờ kéo dài khiến nhiều người đi làm phải mua thêm bảo hiểm y tế tư nhân.',
+      'Vào mùa đông, hiện tượng nghịch nhiệt có thể khiến lớp khói bụi bị giữ lại trên khu vực lòng chảo Budapest nhiều ngày liền, làm chất lượng không khí kém hơn các thủ đô Tây Âu.',
     ],
   },
   Iceland: {
     tagline:
       'Những suối nước nóng địa nhiệt, hiện tượng mặt trời lúc nửa đêm, bãi biển cát đen và cảnh quan núi lửa kỳ vĩ như ngoài hành tinh.',
     realityCheck:
-      'Chi phí ăn uống, đi chợ và ăn ngoài thuộc hàng đắt nhất hành tinh, thời tiết gió bão khó đoán, và không có ô tô gần như không sống được.',
+      'Chi phí thực phẩm, đi chợ và ăn uống bên ngoài thuộc hàng đắt đỏ nhất thế giới, thời tiết gió giật mạnh khó lường, và cuộc sống phụ thuộc nhiều vào ô tô.',
     culture:
-      "Lịch năm ở đây viết bằng ánh sáng: hè kéo dài buổi tối đến khi nó tan biến, còn tháng 12 co lại còn vài giờ xám ngọc trai. Tiếng Iceland thích tạo từ mới thay vì vay mượn — 'sími' nghĩa là điện thoại — và tiệc 'þorrablót' giữa đông tái hiện các món lên men thời Viking với vẻ tận hưởng không hề giả tạo. Xã hội nhỏ đến mức ai cũng cách nhau hai người quen, và nó sống đúng như vậy.",
+      "Lịch sinh hoạt trong năm được quyết định bởi ánh sáng ban ngày: mùa hè, buổi tối dường như kéo dài bất tận, còn tháng 12 chỉ có vài giờ ánh sáng xám nhạt như ngọc trai. Người Iceland thích tự tạo từ mới thay vì vay mượn từ ngôn ngữ khác — 'sími' có nghĩa là điện thoại — và những bữa tiệc 'þorrablót' giữa mùa đông khôi phục các món ăn lên men có từ thời Viking, được mọi người thưởng thức với sự hào hứng thực sự. Xã hội nhỏ đến mức mỗi người chỉ cách người khác vài mối quan hệ quen biết, và đời sống thường ngày cũng phản ánh sự gần gũi ấy.",
     people:
-      'Thẳng đến mức thô, thân mật đến mức gọi tên đệm cho tất cả — từ thủ tướng trở xuống ai cũng được xưng tên riêng. Trong lần làm quen, thứ bậc gần như vô hình, và cuộc nói chuyện bắt đầu ngay từ giữa vấn đề chứ không phải chuyện thời tiết. Sự hào phóng mang tính thực dụng hơn là nghi lễ.',
+      'Thẳng thắn đến mức đôi khi có vẻ cộc lốc, và thân mật đến mức gần như ai cũng gọi nhau bằng tên riêng, từ thủ tướng trở xuống. Thứ bậc xã hội hầu như không thể hiện trong cách giới thiệu, và mọi người thường đi thẳng vào vấn đề thay vì mở đầu bằng chuyện thời tiết. Sự hào phóng thường được thể hiện qua những hành động thiết thực hơn là nghi thức xã giao.',
     costOfLiving:
-      'Mọi thứ nhập khẩu đều đeo theo cước vận chuyển, nên giỏ đi chợ làm người mới sốc — chuỗi giảm giá Bónus là thân hữu số một của ngân sách, còn sưởi địa nhiệt giữ hóa đơn tiện ích thành những bất ngờ hiếm hoi dễ chịu. Nấu ăn ở nhà là chiến lược sinh tồn quốc gia; nhà hàng là sự kiện theo thiết kế. Lương được lên tương ứng, giúp người bản địa nhiều hơn du khách.',
+      'Hàng hóa nhập khẩu phải chịu thêm chi phí vận chuyển đáng kể, khiến hóa đơn đi chợ có thể làm người mới đến bất ngờ. Chuỗi siêu thị giá rẻ Bónus là lựa chọn quen thuộc của những người muốn tiết kiệm, còn hệ thống sưởi địa nhiệt giúp hóa đơn tiện ích dễ chịu hơn dự kiến. Tự nấu ăn ở nhà là cách chính để người dân kiểm soát chi phí; ăn nhà hàng được xem như một dịp đặc biệt. Mức lương cũng được điều chỉnh để phù hợp với chi phí sinh hoạt cao, nhờ đó người dân địa phương ít chịu áp lực hơn du khách.',
     workday:
-      'Một công việc bình thường là 8:00–5:00 hoặc ít hơn — thử nghiệm tuần bốn ngày của thủ đô từng làm cả thế giới bàn tán — và phép năm được nghỉ thật. Trung tâm sinh hoạt sau giờ làm là bể bơi khu phố: ngâm bể nóng và tám chuyện không vội vàng thắng mọi văn hóa quán bar ở đây.',
+      'Một ngày làm việc thông thường bắt đầu lúc 8:00 và kết thúc lúc 17:00 hoặc sớm hơn; các thử nghiệm tuần làm việc bốn ngày tại thủ đô từng thu hút sự chú ý của truyền thông quốc tế. Người lao động thực sự sử dụng ngày nghỉ phép của mình. Địa điểm gặp gỡ sau giờ làm quen thuộc nhất là bể bơi trong khu phố: ngâm mình trong bồn nước nóng và thong thả trò chuyện được nhiều người Iceland ưa thích hơn văn hóa quán bar.',
     evening:
-      "Buổi tối xoay quanh các bể nóng của hồ bơi, bữa cơm gia đình, và một công chúng đi xem phim say mê khác thường. Ánh sáng mùa hè cho phép dạo bộ lúc nửa đêm và bắt trận golf muộn; mùa đông thì đọc sách dưới ánh nến trong 'jólabókaflóð' — cơn lũ sách Giáng sinh.",
+      "Buổi tối thường xoay quanh những bồn nước nóng tại bể bơi, bữa cơm gia đình và thói quen đi xem phim rất được người dân yêu thích. Ánh sáng mùa hè cho phép mọi người đi dạo lúc nửa đêm hoặc chơi golf muộn; mùa đông là thời gian đọc sách dưới ánh nến trong dịp 'jólabókaflóð' — mùa sách Giáng sinh.",
     upsides: [
-      'Sưởi district bằng địa nhiệt khiến hóa đơn tiện ích mùa đông chỉ bằng một phần nhỏ so với những gì vĩ tuyến này hàm ý.',
-      'Vành đai Ring Road lặp vòng quanh núi lửa, sông băng và thác nước thành một lộ trình ô tô trọn vòng mà dân bản địa đi trong những dịp cuối tuần dài.',
-      'Tiếng Anh gần như phổ thông khiến đi làm và giao tiếp xã hội mở ra ngay từ ngày đầu tiên.',
+      'Hệ thống sưởi khu vực bằng năng lượng địa nhiệt giúp hóa đơn tiện ích mùa đông chỉ bằng một phần nhỏ so với mức người ta có thể hình dung ở vĩ độ này.',
+      'Tuyến đường Ring Road nối các núi lửa, sông băng và thác nước trên khắp hòn đảo thành một cung đường ô tô khép kín, thường được người dân khám phá trong những kỳ nghỉ cuối tuần dài.',
+      'Hầu như ai cũng thông thạo tiếng Anh, giúp việc làm việc và giao tiếp xã hội trở nên thuận tiện ngay từ ngày đầu tiên.',
     ],
     downsides: [
-      'Chi phí ăn uống, đi chợ và ăn ngoài thuộc hàng đắt nhất hành tinh, thời tiết gió bão khó đoán, và không có ô tô gần như không sống được.',
-      'Xã hội nhỏ đến mức không có chuyện ẩn danh — chủ nhà, sếp và nha sĩ của bạn ở chung một group chat, và ai cũng biết chuyện của ai.',
-      'Mọi thứ đều phải đặt trước: nhà thuê, bàn ăn và chuyến đi cần vài tháng chuẩn bị, còn mùa hè cao điểm khiến kể cả việc vặt ngoài phố cũng lách khó.',
+      'Chi phí thực phẩm, đi chợ và ăn uống bên ngoài thuộc hàng đắt đỏ nhất thế giới, thời tiết gió giật mạnh khó lường, và cuộc sống phụ thuộc nhiều vào ô tô.',
+      'Xã hội nhỏ đến mức gần như không thể giữ được sự riêng tư: chủ nhà, sếp và nha sĩ của bạn có thể ở chung nhóm chat, và dường như ai cũng biết chuyện của người khác.',
+      'Gần như mọi thứ đều cần đặt trước: nhà thuê, bàn nhà hàng và các chuyến đi có thể phải lên kế hoạch trước nhiều tháng, trong khi lượng khách tăng mạnh vào mùa hè khiến ngay cả những việc vặt ở trung tâm thành phố cũng trở nên phức tạp.',
     ],
   },
   Ireland: {
@@ -401,24 +401,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Khủng hoảng nhà ở nghiêm trọng tại Dublin và Cork với giá thuê cực đắt, cộng thêm mưa phùn dai dẳng và trời âm u triền miên.',
     culture:
-      'Trò chuyện là nghề quốc gia — thời tiết làm câu mở đầu, thể thao là câu thứ hai, đến câu thứ ba thì không còn chủ đề cấm — và lịch năm thuộc về các thiết chế cộng đồng: câu lạc bộ GAA điều hành lớp huấn luyện thiếu niên, vòng xổ số, và một nửa máy móc xã giao của giáo xứ bằng công sức tình nguyện. Kỳ thi Leaving Cert biến mùa thi thành quốc kịch có phát trên đài phát thanh. Mùa hè ngập các lễ hội địa phương, mỗi thị trấn đều tin lễ hội của mình mới là thật.',
+      'Trò chuyện gần như là một nghệ thuật quốc gia: thời tiết là câu mở đầu, thể thao là chủ đề tiếp theo, và chỉ sau vài lượt trao đổi thì hầu như không còn chủ đề nào bị xem là cấm kỵ. Lịch sinh hoạt cộng đồng xoay quanh các tổ chức địa phương: câu lạc bộ GAA phụ trách huấn luyện thể thao cho thanh thiếu niên, các đợt xổ số gây quỹ và phần lớn hoạt động xã hội trong giáo xứ, tất cả đều dựa vào công sức tình nguyện. Kỳ thi Leaving Cert biến mùa thi thành một sự kiện được cả nước quan tâm, đến mức có cả chương trình tường thuật trên đài phát thanh. Mùa hè là mùa của hàng loạt lễ hội địa phương, và thị trấn nào cũng tin lễ hội của mình mới là hay nhất.',
     people:
-      "Sự ấm áp đến trong năm phút đầu — tán gẫu ở đây là thật lòng, và người lạ cũng châm ngón chuyện ở trạm xe buýt ngay lập tức không hề ngượng. 'Slagging' (trêu chọc tình cảm) là phương ngữ của tình bạn: nếu người địa phương trêu bạn, nghĩa là bạn đang được chào mừng. Thân tình dễ nhưng chưa tự động mở được vòng tròn thân cận; tuy nhiên nó khiến sự chờ đợi dễ chịu.",
+      "Sự ấm áp thường thể hiện ngay trong năm phút đầu tiên. Những cuộc trò chuyện xã giao ở đây rất chân thành, và người lạ sẵn sàng bắt chuyện tại trạm xe buýt mà không hề ngần ngại. 'Slagging' — kiểu trêu chọc thân mật, đầy thiện ý — là ngôn ngữ của tình bạn: nếu người địa phương trêu bạn, thường có nghĩa là họ đang chào đón bạn. Dễ dàng trò chuyện không đồng nghĩa với việc bạn lập tức được bước vào vòng thân thiết của ai đó, nhưng ít nhất quãng thời gian chờ đợi sẽ khá vui vẻ.",
     costOfLiving:
-      'Đi chợ, xăng và ly bia đắt nhưng vẫn trong tầm thường; nhà ở mới là ngoại lệ bẻ cong mọi ngân sách — Dublin đuổi cả những mức lương tử tế ra khỏi khu phố nơi họ làm việc. Giá cả dịu nhanh chóng ngoài thủ đô. Một hóa đơn sưởi trong ngôi nhà quê cũ có thể làm người mới đến mùa đông giật mình.',
+      'Thực phẩm, nhiên liệu và bia đều đắt nhưng vẫn có thể xoay xở; nhà ở mới là khoản khiến mọi ngân sách mất cân đối. Giá thuê tại Dublin cao đến mức ngay cả người có mức lương khá cũng khó sống ở khu vực gần nơi làm việc. Chi phí giảm nhanh khi ra khỏi thủ đô. Hóa đơn sưởi ấm một ngôi nhà nông thôn cũ cũng có thể khiến người mới đến bất ngờ vào mùa đông.',
     workday:
-      "Các văn phòng tech và tài chính Dublin giữ tuần hybrid 9:00–5:30, nhưng nhiều cuộc họp mà làm một email thì hơn, và vòng trà là thiêng liêng — đến lượt mà bỏ sẽ bị để ý. Ngoài thủ đô, 'carvery lunch' (bữa nướng trong quán rượu) vẫn neo định ngày thứ Sáu.",
+      "Các văn phòng công nghệ và tài chính tại Dublin thường làm việc theo mô hình kết hợp, trong khung giờ 9:00–17:30. Nhiều cuộc họp có vẻ hoàn toàn có thể thay bằng email, trong khi việc pha trà cho cả nhóm theo lượt lại là một thông lệ gần như bất khả xâm phạm — đến lượt mà bỏ qua sẽ bị mọi người để ý. Ngoài thủ đô, 'carvery lunch' — bữa trưa với món thịt quay trong quán rượu — vẫn là nét quen thuộc mỗi thứ Sáu.",
     evening:
-      "Quán rượu là phòng khách mở rộng: một buổi nhạc trad có thể nổ ra bất kể tối nào, căn 'snug' nhỏ kín các khách quen, và thứ Năm thường diễn vai thứ Sáu. Cuối tuần xoay quanh các trận GAA — hurling và bóng đá Gaelic — nơi câu lạc bộ là tim mạch xã hội của thị trấn.",
+      "Quán rượu giống như phần mở rộng của phòng khách gia đình: một buổi nhạc truyền thống có thể tự phát diễn ra vào bất kỳ tối nào, góc phòng nhỏ 'snug' luôn có khách quen, và tối thứ Năm thường mang không khí như tối thứ Sáu. Cuối tuần xoay quanh các trận đấu GAA — môn hurling và bóng đá Gaelic — với câu lạc bộ địa phương là trung tâm sinh hoạt xã hội của thị trấn.",
     upsides: [
-      'Quốc gia duy nhất trong EU dùng tiếng Anh làm ngôn ngữ đời thường — hậu Brexit, đó là bến đỗ tự nhiên cho người muốn tiếng Anh làm thứ tiếng đầu.',
-      'Hệ thống câu lạc bộ GAA trao người mới một cộng đồng tức thì — huấn luyện, tình nguyện và trại hè gom cả gia đình mới vào chỉ trong vài tuần.',
-      'Những cuối tuần dọc Wild Atlantic Way đưa biển lướt ván, thị trấn cảng và các buổi nhạc nhỏ vào tầm một buổi lái thứ Bảy từ các thành phố lớn.',
+      'Đây là quốc gia duy nhất trong EU mà tiếng Anh là ngôn ngữ chính trong đời sống hằng ngày. Sau Brexit, Ireland trở thành điểm đến tự nhiên cho những người muốn sinh sống và làm việc chủ yếu bằng tiếng Anh.',
+      'Mạng lưới câu lạc bộ GAA mang đến cho người mới một con đường nhanh chóng để hòa nhập cộng đồng: các hoạt động huấn luyện, tình nguyện và trại hè có thể giúp những gia đình mới trở thành một phần của địa phương chỉ trong vài tuần.',
+      'Những chuyến đi cuối tuần dọc tuyến Wild Atlantic Way đưa bạn đến các bãi biển lướt sóng, thị trấn cảng và những buổi biểu diễn âm nhạc thân mật, tất cả đều nằm trong tầm lái xe một ngày thứ Bảy từ các thành phố lớn.',
     ],
     downsides: [
       'Khủng hoảng nhà ở nghiêm trọng tại Dublin và Cork với giá thuê cực đắt, cộng thêm mưa phùn dai dẳng và trời âm u triền miên.',
-      'Y tế công lập chạy bằng danh sách chờ — một giấy giới thiệu chuyên khoa nghĩa là vài tháng, và bảo hiểm tư nhân gần như bắt buộc với ai đang đi làm.',
-      'Ngoài Dublin, bản đồ giao thông công cộng mỏng đi thấy rõ; sống ở quê là trọn gói với một chiếc ô tô và những quãng đường dài.',
+      'Hệ thống y tế công dựa vào danh sách chờ: việc khám chuyên khoa có thể phải chờ nhiều tháng, và bảo hiểm tư nhân gần như là điều cần thiết đối với nhiều người đang đi làm.',
+      'Ngoài Dublin, mạng lưới giao thông công cộng thưa thớt hơn đáng kể. Sống ở nông thôn thường đồng nghĩa với việc phải sở hữu ô tô và di chuyển những quãng đường dài.',
     ],
   },
   Kosovo: {
@@ -427,24 +427,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Việc được công nhận một phần gây rắc rối cho một số hộ chiếu, thị thực và chuyến bay; điện và bộ máy hành chính vẫn thất thường.',
     culture:
-      "Dân số trẻ nhất châu Âu với cách biệt rất xa — tuổi trung vị chỉ cỡ ba mươi — và năng lượng ấy nghe được ngay trên đường Pristina. Gia đình là hệ điều hành, và mùa hè kiều bào về quê biến các con đường thành dàn xe biển Đức, biển Thụy Sĩ, nhân đôi dân số nhiều thị trấn. 'Fli', lớp bánh nướng nhiều tầng trong hàng giờ dưới tro, trụ cột của các ngày lễ; sự hào phóng quanh bàn ăn vừa thi đua vừa chân thành.",
+      "Kosovo có dân số trẻ nhất châu Âu với khoảng cách rất lớn so với các nước còn lại — độ tuổi trung vị chỉ khoảng ba mươi — và sức trẻ ấy có thể cảm nhận rõ trên đường phố Pristina. Gia đình là trung tâm của mọi hoạt động, còn mùa hè là thời điểm cộng đồng người Kosovo ở nước ngoài trở về quê, khiến đường sá tràn ngập ô tô mang biển số Đức và Thụy Sĩ, đồng thời dân số nhiều thị trấn tăng gấp đôi. 'Fli', món bánh nhiều lớp được nướng hàng giờ dưới lớp than hồng, là món ăn không thể thiếu trong các dịp lễ; sự hào phóng quanh bàn ăn vừa chân thành vừa có phần thi đua.",
     people:
-      'Trẻ, thân mật, và thành thạo các thứ tiếng của nơi khác — tiếng Anh khá phổ biến trong nhóm dưới bốn mươi, và hiếu khách là điều người ta mang theo niềm tự hào thật. Khách được cho ăn vượt mức thoải mái, và giới thiệu chuyển qua mạng lưới gia đình rất nhanh. Dấu ấn kiều bào khiến nhiều người sở hữu song song hai vốn văn hóa.',
+      'Trẻ trung, thoải mái và thành thạo nhiều ngôn ngữ nước ngoài. Tiếng Anh khá phổ biến ở nhóm dưới bốn mươi tuổi, còn lòng hiếu khách là điều người dân thực sự tự hào. Khách đến nhà thường được mời ăn đến no căng, và các mối quan hệ quen biết nhanh chóng được kết nối thông qua mạng lưới gia đình. Ảnh hưởng của cộng đồng kiều bào khiến nhiều người có thể sống thành thạo trong hai nền văn hóa cùng lúc.',
     costOfLiving:
-      'Một trong những mặt bằng giá thấp nhất châu Âu: tiền thuê, bữa ăn ngoài và tối đi chơi chỉ bằng một phần nhỏ so với các nước láng giềng, và một khoản thu nhập khiêm tốn kiểu phương Tây sống rất sung. Hàng nhập khẩu cộng thêm phần chênh, còn lương thì thuộc nhóm thấp nhất lục địa. Đồng euro là tiền dùng hằng ngày, nên giá cả vẫn dễ đọc.',
+      'Kosovo có mặt bằng giá thuộc hàng thấp nhất châu Âu: tiền thuê nhà, bữa ăn ngoài và những buổi tối đi chơi chỉ tốn một phần nhỏ so với các nước láng giềng, nên ngay cả mức thu nhập khiêm tốn theo tiêu chuẩn phương Tây cũng có sức mua khá lớn. Hàng nhập khẩu thường có giá cao hơn, trong khi mức lương trong nước thuộc nhóm thấp nhất lục địa. Đồng euro được sử dụng trong các giao dịch hằng ngày, giúp việc theo dõi và so sánh giá cả khá dễ dàng.',
     workday:
-      "Toàn bộ thành phố chạy bằng espresso: ngày ở Pristina bắt đầu bằng ly 'makjato' trên đại lộ Nënë Tereza, và tách cà phê đầu tiên kiêm luôn buổi họp vạch kế hoạch. Văn phòng giữ giờ 9:00–5:00 hơn ít hơn, được định hình bởi khu vực công lớn, các tổ chức quốc tế và doanh nghiệp gia đình.",
+      "Pristina gần như vận hành bằng espresso: ngày mới bắt đầu với một ly 'makjato' dọc đại lộ Nënë Tereza, và tách cà phê đầu tiên thường kiêm luôn buổi trao đổi kế hoạch. Các văn phòng thường làm việc khoảng 9:00–17:00, với nhịp độ chịu ảnh hưởng của khu vực công có quy mô lớn, các tổ chức quốc tế và doanh nghiệp gia đình.",
     evening:
-      'Những tối ấm áp, cả thành phố ra đường — đại lộ korzo rì rầm kem và bàn cà phê đến nửa đêm. Mùa hè thuộc về mùa cưới, với tiệc tùng mấy đêm một tuần; mùa đông dời cuộc tụ họp về nhà, quanh tách cà phê và baklava.',
+      "Vào những buổi tối ấm áp, dường như cả thành phố đều ra ngoài đi dạo. Tuyến phố đi bộ 'korzo' trên đại lộ nhộn nhịp với các quầy kem và bàn cà phê đến tận nửa đêm. Mùa hè là mùa cưới, với tiệc mừng diễn ra vài đêm mỗi tuần; đến mùa đông, mọi người chuyển các buổi gặp gỡ vào nhà, quây quần bên cà phê và baklava.",
     upsides: [
-      'Hẻm núi Rugova trên Peja mở ra các đường leo núi, via ferrata và điểm tắm suối trong vòng một giờ từ thủ đô.',
-      'Một tối đi chơi rẻ đến mức cả lịch xã giao chạy bằng lương địa phương mà chẳng nặng vai.',
-      'Độ tuổi trung vị thuộc hàng thấp nhất châu Âu giữ nhịp cả nước luôn bồn chồn — quán mới, lễ hội mới và các dự án nhỏ mở liên tục.',
+      'Hẻm núi Rugova phía trên Peja mở ra những cung đường leo núi vùng Alps, các tuyến leo núi via ferrata và những điểm tắm suối, tất cả đều nằm trong phạm vi một giờ di chuyển từ thủ đô.',
+      'Chi phí cho những buổi tối đi chơi thấp đến mức người dân có thể duy trì lịch giao lưu dày đặc bằng mức lương địa phương mà không quá áp lực.',
+      'Dân số thuộc hàng trẻ nhất châu Âu giúp nhịp sống trong nước luôn sôi động: quán cà phê mới, lễ hội và các doanh nghiệp nhỏ liên tục xuất hiện.',
     ],
     downsides: [
       'Việc được công nhận một phần gây rắc rối cho một số hộ chiếu, thị thực và chuyến bay; điện và bộ máy hành chính vẫn thất thường.',
-      'Muốn ra khỏi khu vực thường nghĩa là phải vòng qua các thủ đô lân bang — chuyến bay thẳng và các kết nối rất thưa.',
-      'Mùa đông, không khí Pristina đặc lại khi trời lạnh đọng và lò sưởi gia đình đồng loạt lên khói.',
+      'Muốn đi ra ngoài khu vực thường phải nối chuyến qua các thủ đô lân cận, do số lượng chuyến bay thẳng và tuyến kết nối còn hạn chế.',
+      'Vào mùa đông, thời tiết lạnh cùng việc nhiều hộ gia đình đốt nhiên liệu để sưởi ấm khiến ô nhiễm không khí tích tụ trên Pristina.',
     ],
   },
   Latvia: {
@@ -453,24 +453,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Mùa đông dài và tối, thị trường lao động dồn về Riga; biết tiếng Latvia hay tiếng Nga giúp nhiều khi cần dịch vụ.',
     culture:
-      "Bài hát là xương sống quốc gia: Lễ hội Ca vũ diễn mỗi năm năm lần đổ đầy một amphitheater ven sông bằng hàng chục nghìn người trong quốc phục, và kho dân ca 'dainas' — những tứ tuyệt bốn câu — là di sản quốc gia. Phong tục đông chí có trước Cơ Đốc giáo của đất nước này một cách thoải mái; các ký hiệu cổ trang trí từ găng tay đến tiền giấy. 'Riga Black Balsam', rượu thảo mộc vị đắng, luôn xuất hiện ở phần chọc ghẹo của các lời chúc rượu.",
+      "Ca hát là một phần cốt lõi trong bản sắc quốc gia: Lễ hội Ca múa tổ chức năm năm một lần, thu hút hàng chục nghìn người mặc trang phục truyền thống đến khán đài ngoài trời ven sông. Kho tàng dân ca 'dainas' — gồm hàng nghìn bài thơ dân gian ngắn, mỗi bài có bốn câu — là một di sản quý giá của đất nước. Các phong tục đón ngày hạ chí có từ trước khi Latvia theo Cơ Đốc giáo từ rất lâu, và những biểu tượng cổ vẫn xuất hiện trên đủ thứ vật dụng, từ găng tay đến tiền giấy. 'Riga Black Balsam', loại rượu mùi thảo mộc có vị đắng, thường góp mặt trong những lời chúc rượu pha chút đùa vui.",
     people:
-      'Cân từng câu, kiệm lời và chuẩn xác — người Latvia chỉ nói khi có điều cần nói, và coi việc làm quen là chuyện nghiêm túc. Sự dè dặt kiểu Baltic tan chảy theo mùa chứ không theo số lần gặp; một lời mời vào bàn ăn gia đình mới là mốc thật sự. Hài khô chớm xuất hiện khi lòng tin đã ổn định.',
+      'Điềm đạm, kín đáo và chuẩn mực: người Latvia thường chỉ lên tiếng khi có điều thực sự muốn nói và coi trọng những lần giới thiệu, làm quen. Sự dè dặt đặc trưng vùng Baltic cần thời gian dài mới tan biến, tính bằng mùa chứ không chỉ vài lần gặp gỡ; một lời mời đến dùng bữa cùng gia đình mới là dấu mốc quan trọng. Khi lòng tin đã được xây dựng, khiếu hài hước khô khan của họ mới dần bộc lộ.',
     costOfLiving:
-      'Tiền thuê và đi chợ thấp hơn Tallinn, còn phần còn lại của đất nước rẻ hơn thủ đô rõ rệt. Hàng nhập khẩu và ăn ngoài nghiêng về mặt bằng giá gần phương Tây. Nền kinh tế cuối tuần của nông thôn chạy trên các nông trại của bạn bè, nên giải trí gần như miễn phí.',
+      'Tiền thuê nhà và thực phẩm rẻ hơn Tallinn, còn các khu vực khác trong nước có chi phí thấp hơn thủ đô đáng kể. Hàng nhập khẩu và ăn uống bên ngoài thường có mức giá gần với Tây Âu. Ở nông thôn, các hoạt động cuối tuần thường xoay quanh trang trại của bạn bè, nên chi phí vui chơi gần như bằng không.',
     workday:
-      "Riga giữ giờ 8:00 hoặc 9:00–5:00 kỷ luật, với bữa trưa nóng ra trò — 'dienas piedāvājums' tức suất ăn trong ngày — vào giữa trưa. Thị trường việc làm dồn vào các văn phòng ngân hàng, logistics và IT của thủ đô, và các nhóm tech làm từ xa ngày càng phổ biến.",
+      "Riga duy trì giờ làm việc khá nghiêm túc, thường từ 8:00 hoặc 9:00 đến 17:00, với một bữa trưa nóng tử tế vào giữa ngày — 'dienas piedāvājums', tức suất ăn cố định trong ngày. Việc làm tập trung chủ yếu ở các lĩnh vực ngân hàng, logistics và công nghệ thông tin tại thủ đô; trong khi đó, các nhóm công nghệ làm việc từ xa ngay từ đầu ngày càng phổ biến.",
     evening:
-      'Buổi tối nhàn nhạt: đi bộ qua công viên Bastejkalns hoặc dọc sông Daugava, một ly bia trong quán hầm khu phố cổ, rồi về nhà ăn tối. Trung hè (Jāņi) là ngoại lệ lớn nhất — cả nước dời về quê cho đống lửa, phô mai hạt thì là, và một đêm không ngủ.',
+      'Buổi tối thường diễn ra nhẹ nhàng: đi dạo trong công viên Bastejkalns hoặc dọc sông Daugava, uống bia tại một quán rượu dưới tầng hầm ở khu phố cổ, rồi trở về nhà ăn tối. Giữa mùa hè, dịp Jāņi là ngoại lệ lớn: cả nước đổ về vùng nông thôn để đốt lửa trại, ăn phô mai hạt thì là và thức trắng đêm.',
     upsides: [
-      'Khu nghỉ dưỡng bãi cát trắng Jūrmala cách trung tâm Riga nửa giờ tàu — tắm Baltic trước bữa tối là lựa chọn thật, không phải mơ.',
-      'Năm kho Zeppelin cải tạo của Chợ Trung tâm vận hành một trong những chợ thực phẩm ngày thường hay nhất châu Âu, với giá địa phương.',
-      'Nửa đất nước là rừng và bờ biển, đều công khai, gần như trống trải, và hiếm khi xa hơn một giờ lái.',
+      'Khu nghỉ dưỡng bãi biển Jūrmala với bãi cát trắng chỉ cách trung tâm Riga nửa giờ đi tàu, nên việc tắm biển Baltic trước bữa tối hoàn toàn khả thi.',
+      'Năm nhà chứa khí cầu Zeppelin được cải tạo thành khu Chợ Trung tâm, nơi có một trong những chợ thực phẩm hoạt động hằng ngày nổi tiếng nhất châu Âu với mức giá phù hợp với người dân địa phương.',
+      'Một nửa diện tích đất nước là rừng và bờ biển, đều mở cửa cho công chúng, phần lớn vắng vẻ và hiếm khi cách bạn quá một giờ di chuyển.',
     ],
     downsides: [
       'Mùa đông dài và tối, thị trường lao động dồn về Riga; biết tiếng Latvia hay tiếng Nga giúp nhiều khi cần dịch vụ.',
-      'Nông thôn đang rỗng dần — làng mạc mất người trẻ về Riga và về việc làm ở nước ngoài, để lại dịch vụ ngày càng mỏng.',
-      'Tàu và xe liên tỉnh thưa thớt, nên sống ngoài thủ đô âm thầm mặc định là có ô tô.',
+      'Vùng nông thôn đang mất dần dân số: các ngôi làng mất đi người trẻ, khi họ chuyển đến Riga hoặc ra nước ngoài tìm việc, khiến các dịch vụ tại địa phương ngày càng thưa thớt.',
+      'Tàu và xe buýt liên tỉnh không có nhiều chuyến, nên sống ngoài thủ đô thường đồng nghĩa với việc phải có ô tô.',
     ],
   },
   Liechtenstein: {
@@ -479,24 +479,24 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Nhà ở và giấy phép cư trú đều khan hiếm, và nhiều nhu cầu thiết thực phải tràn sang Áo hoặc Thụy Sĩ.',
     culture:
-      "Công quốc này vận hành như một công ty gia đình: lâu đài của thân vương nhìn Vaduz từ sườn đồi, cứ khoảng bảy dân thì có một công ty đăng ký, và sự giàu có của nhà nước nuôi một sự bình thản được cắt tỉa kỹ. 'Käsknöpfle' — bánh Knöpfle phô mai nướng dưới lớp hành phi — là món an ủi quốc dân. Tiếng Đức là ngôn ngữ, franc Thụy Sĩ là tiền tệ, và cả đất nước chạy qua chỉ trong chừng nửa giờ ô tô.",
+      "Công quốc này vận hành gần giống một doanh nghiệp gia đình: lâu đài của thân vương nằm trên sườn đồi nhìn xuống Vaduz, cứ khoảng bảy cư dân lại có một công ty đăng ký tại đây, và sự giàu có của đất nước góp phần duy trì một nhịp sống yên bình, ngăn nắp đến từng chi tiết. 'Käsknöpfle' — món bánh bột mì viên nấu với phô mai và phủ hành phi — là món ăn mang lại cảm giác ấm cúng quen thuộc của người dân. Tiếng Đức là ngôn ngữ chính thức, franc Thụy Sĩ là đơn vị tiền tệ, và bạn có thể lái xe băng qua toàn bộ đất nước chỉ trong khoảng nửa giờ.",
     people:
-      'Kín đáo, đúng giờ, và tử tế một cách lặng lẽ — chào hỏi trang trọng, danh tiếng là chuyện cả xóm, và ai cũng biết họ của ai. Người mới được đón tiếp lịch sự và tiêu hóa chậm. Một phần ba lực lượng lao động đến hằng ngày từ các nước láng giềng, nên tấm thảm xã hội không kín đáo như thoạt nhìn.',
+      'Kín đáo, đúng giờ và tử tế một cách nhẹ nhàng: người dân chào hỏi trang trọng, danh tiếng của mỗi người được biết đến trong cộng đồng, và dường như ai cũng biết họ của người khác. Người mới được đón tiếp lịch sự nhưng cần thời gian để thực sự hòa nhập. Một phần ba lực lượng lao động đi làm hằng ngày từ các quốc gia láng giềng, vì vậy đời sống cộng đồng không khép kín như vẻ ngoài ban đầu.',
     costOfLiving:
-      'Giá franc Thụy Sĩ đi kèm lương cấp Thụy Sĩ cho dân bản địa: đi chợ, ăn uống và dịch vụ ngang mặt bằng Zurich, dịu bớt nhờ chuyến siêu thị qua biên giới. Ăn ngoài đắt đến mức bếp nhà là chủ đạo. Con số này cân được nếu bạn có việc làm; tự nuôi mình thì tàn nhẫn.',
+      'Giá cả tính bằng franc Thụy Sĩ đi kèm mức lương tương đương Thụy Sĩ đối với người làm việc tại địa phương: thực phẩm, bữa ăn và dịch vụ có giá gần bằng Zurich, dù việc sang biên giới mua sắm có thể giúp tiết kiệm. Ăn ngoài đắt đến mức phần lớn người dân chủ yếu tự nấu ăn tại nhà. Mức chi phí này có thể cân đối nếu bạn có việc làm tại đây, nhưng sẽ rất nặng nề nếu phải sống bằng tiền tiết kiệm.',
     workday:
-      'Một phần rất lớn lực lượng lao động vượt biên giới vào hằng ngày từ Áo và Thụy Sĩ — từ dân ngân hàng đến kỹ sư Hilti — cho một ngày 8:00–5:00 đúng giờ tại Vaduz hay Schaan. Công quốc sống bằng tài chính và chế tạo chính xác, nói tiếng Đức, với sự trang trọng cấp Thụy Sĩ.',
+      'Một phần lớn lực lượng lao động hằng ngày đi qua biên giới từ Áo và Thụy Sĩ để đến làm việc, từ nhân viên ngân hàng đến kỹ sư của Hilti, theo khung giờ nghiêm túc 8:00–17:00 tại Vaduz hoặc Schaan. Nền kinh tế công quốc chủ yếu dựa vào tài chính và ngành sản xuất chính xác, sử dụng tiếng Đức và duy trì phong cách làm việc trang trọng tương đương Thụy Sĩ.',
     evening:
-      'Cả nước về cơ bản chấm công lúc 6 giờ chiều: các làng lặng đến 9 giờ tối, và buổi tối nghĩa là bữa cơm gia đình, leo đồi mùa hè trên cao nguyên Rhine, và fondue mùa đông. Một buổi thử rượu tại hầm rượu Hofkellerei của thân vương là mức hoang dã tối đa của một tối chơi.',
+      'Cả nước gần như ngừng hoạt động sau 18 giờ: các ngôi làng trở nên yên ắng từ khoảng 21 giờ, còn buổi tối thường dành cho bữa cơm gia đình, những chuyến đi bộ đường dài trên các ngọn đồi phía trên thung lũng Rhine vào mùa hè và món fondue vào mùa đông. Một buổi thử rượu tại xưởng rượu Hofkellerei của thân vương gần như là hoạt động sôi động nhất mà bạn có thể mong đợi cho một buổi tối đi chơi.',
     upsides: [
-      'Đường dắt bộ Alp bắt đầu ngay mép làng, và mạng lưới của cả công quốc đi bộ được từ đáy thung lũng Rhine.',
-      'Tội phạm gần như không tồn tại, và trẻ con tự đi bộ đến trường qua các ngôi làng mà ai cũng nhận mặt được.',
-      'Lương ngang mặt bằng Thụy Sĩ trong khi quãng đi làm và lịch năm chạy theo quy mô ngôi làng.',
+      'Các tuyến đường đi bộ đường dài bắt đầu ngay rìa hầu hết các ngôi làng, và toàn bộ mạng lưới đường mòn của công quốc đều có thể tiếp cận bằng cách đi bộ từ khu vực đáy thung lũng Rhine.',
+      'Tội phạm gần như không tồn tại, và trẻ em có thể tự đi bộ đến trường qua những ngôi làng nơi mọi người đều nhận ra chúng.',
+      'Mức lương tương đương Thụy Sĩ, trong khi quãng đường đi làm và nhịp sống thường ngày vẫn mang quy mô của một ngôi làng nhỏ.',
     ],
     downsides: [
       'Nhà ở và giấy phép cư trú đều khan hiếm, và nhiều nhu cầu thiết thực phải tràn sang Áo hoặc Thụy Sĩ.',
-      'Không có sân bay riêng — Zurich là cửa ngõ gần nhất — và lịch văn hóa mỏng đến mức tối kiểu đại thành phải qua biên giới mới có.',
-      'Mùa đông, sương mù trùm thung lũng Rhine nhiều tuần liền, làm mờ thứ ánh sáng Alp mà ai cũng đến để xem.',
+      'Công quốc không có sân bay riêng; Zurich là đầu mối hàng không lớn gần nhất, còn lịch hoạt động văn hóa quá ít ỏi nên muốn tận hưởng một buổi tối sôi động kiểu thành phố lớn thường phải qua biên giới.',
+      'Mùa đông, sương mù có thể bao phủ thung lũng Rhine suốt nhiều tuần, che khuất ánh sáng vùng Alps vốn là một trong những điều thu hút mọi người đến đây.',
     ],
   },
   Lithuania: {
@@ -505,180 +505,180 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Đông lạnh và tối kéo dài, nông thôn co rút; dịch vụ và việc làm tụ về Vilnius và Kaunas.',
     culture:
-      "Bóng rổ là tôn giáo chung — những tối Euroleague tại Kaunas đổ đầy nhà thi đấu Zalgiris như một nhà thờ — và bàn tiệc đêm Giáng sinh gánh lễ 'Kūčios' mười hai món nghiêm ngặt. Món 'šaltibarščiai' hồng lạnh (súp củ dền) là chữ ký mùa hè, còn cuối tuần hồ vườn là giải trí mặc định. Đống lửa giữa hè và mùa săn nấm mùa thu điều hành lịch của các gia đình.",
+      "Bóng rổ là niềm đam mê chung của cả nước: những đêm thi đấu EuroLeague tại Kaunas khiến nhà thi đấu Žalgiris chật kín người hâm mộ, chẳng khác nào một thánh đường. Bữa tối đêm Giáng sinh tuân theo truyền thống 'Kūčios' với đúng mười hai món ăn. Món 'šaltibarščiai' màu hồng, ăn lạnh (súp củ dền) là đặc sản mùa hè, còn những ngày cuối tuần bên hồ hoặc trong vườn là cách thư giãn quen thuộc. Các đống lửa đêm giữa mùa hè và những chuyến đi hái nấm vào mùa thu cũng là một phần trong lịch sinh hoạt của gia đình.",
     people:
-      'Kiệm lời nơi công cộng, phơi phới trên bàn ăn: người Lithuania cần vài lần gặp để tan chảy, rồi trao lại một lòng trung thành tính theo thập kỷ. Sự thẳng thắn đến không kèm đệm, và than về thời tiết là nghi lễ kết thân. Hiếu khách thể hiện qua thức ăn — để ai đó rời bàn Lithuania mà đói là thất bại của chủ nhà, chưa bao giờ của khách.',
+      'Kín đáo nơi công cộng nhưng sôi nổi quanh bàn ăn: người Lithuania có thể cần vài lần gặp gỡ mới trở nên cởi mở, nhưng một khi đã thân thiết, họ thường duy trì tình bạn và lòng trung thành trong nhiều thập kỷ. Họ nói thẳng mà không cần lựa lời cho nhẹ nhàng, và than phiền về thời tiết là một cách để tạo sự gắn kết. Lòng hiếu khách được thể hiện qua đồ ăn: nếu khách rời khỏi bàn ăn của một gia đình Lithuania mà vẫn còn đói, chủ nhà sẽ xem đó là thiếu sót của mình, chứ không phải lỗi của khách.',
     costOfLiving:
-      'Giá Vilnius leo theo những năm bùng nổ — trung tâm giờ mang mặt bằng thủ đô thật sự — nhưng đi chợ, đi lại và các tỉnh vẫn khiêm tốn, và một bữa trưa nóng ở căng tin khu phố vẫn rẻ vô kể. Các thành phố vùng chạy rẻ hơn thủ đô nhiều. Với một thu nhập trung bình, giá trị ở đây thuộc hàng mạnh nhất châu Âu.',
+      'Giá cả tại Vilnius đã tăng lên trong những năm kinh tế bùng nổ, và khu trung tâm hiện có mức chi phí tương xứng với một thủ đô. Tuy nhiên, thực phẩm, phương tiện công cộng và sinh hoạt tại các tỉnh vẫn tương đối phải chăng; một bữa trưa nóng ở căng tin khu phố cũng chưa đắt. Các thành phố vùng có chi phí thấp hơn thủ đô đáng kể. Với người có thu nhập trung bình, Lithuania là một trong những nơi có mức sống tương xứng với chi phí tốt nhất châu Âu.',
     workday:
-      "Vilnius giữ giờ 8:30–5:30, với fintech là động cơ tăng trưởng — các văn phòng startup của thủ đô chạy linh hoạt, tiếng Anh trước. Bữa trưa là suất 'dienos pietūs', rẻ đến mức nấu ăn giữa trưa thành điều không bắt buộc, còn khu vực nhà nước giữ nhịp nghiêm ngặt hơn.",
+      "Các văn phòng tại Vilnius thường làm việc từ 8:30 đến 17:30, trong đó fintech là động lực tăng trưởng chính. Các startup ở thủ đô thường có giờ làm linh hoạt và sử dụng tiếng Anh làm ngôn ngữ làm việc chủ yếu. Bữa trưa thường là suất ăn cố định 'dienos pietūs', có giá phải chăng đến mức bạn không nhất thiết phải tự nấu vào giữa ngày; trong khi đó, khu vực công vẫn duy trì giờ giấc nghiêm ngặt hơn.",
     evening:
-      'Tối hè là bia và ban công — dạo bờ sông qua phố cổ, nướng ngói ở các mảnh vườn canh tác — trong khi đông tối gọi cepelinai (bánh khoai) và sauna. Thứ Sáu thường khép lại bằng bữa tối dài với ông bà.',
+      'Những buổi tối mùa hè thường dành cho bia trên ban công, đi dạo dọc bờ sông qua khu phố cổ và tiệc nướng tại các khu vườn được phân lô để người dân canh tác. Mùa đông tối tăm là lúc người ta tìm đến món cepelinai (bánh khoai tây nhân thịt) và sauna. Thứ Sáu thường kết thúc bằng một bữa tối dài tại nhà ông bà.',
     upsides: [
-      'Bề dune của Curonian Spit — dải UNESCO phải đi phà đến — tạo nên một cuối tuần hè phi thường.',
-      'Vilnius đứng trong nhóm thủ đô xanh nhất châu Âu, với công viên giữa phố và rừng ngay ven mép.',
-      'Hồ và chỗ tắm điểm khắp thôn quê gần đến mức một trận tắm tối là chuyện thường ngày, không phải chuyến đi.',
+      'Cảnh quan đồi cát của bán đảo Curonian Spit — dải đất được UNESCO công nhận và có thể đến bằng phà — là điểm đến tuyệt vời cho một kỳ nghỉ cuối tuần mùa hè.',
+      'Vilnius nằm trong nhóm thủ đô xanh nhất châu Âu, với các công viên ngay trong thành phố và những cánh rừng ở khu vực ven đô.',
+      'Hồ và các địa điểm bơi lội rải rác khắp vùng nông thôn, nhiều nơi gần đến mức bạn có thể ghé tắm vào buổi tối như một thói quen thường ngày, chứ không cần lên kế hoạch cho một chuyến đi riêng.',
     ],
     downsides: [
       'Đông lạnh và tối kéo dài, nông thôn co rút; dịch vụ và việc làm tụ về Vilnius và Kaunas.',
-      'Giá thuê Vilnius leo nhanh theo những năm tăng trưởng — chênh lệch giữa thủ đô và thôn quê rộng thêm mỗi năm.',
-      'Hàng nhập khẩu, điện tử và xăng đeo mác giá phương Tây trong khi lương thì rõ ràng chưa phương Tây.',
+      'Giá thuê nhà tại Vilnius tăng nhanh cùng với đà phát triển kinh tế của thành phố, khiến khoảng cách giá cả giữa thủ đô và nông thôn ngày càng lớn qua từng năm.',
+      'Hàng nhập khẩu, đồ điện tử và nhiên liệu có mức giá tương đương Tây Âu, trong khi tiền lương địa phương thấp hơn đáng kể so với Tây Âu.',
     ],
   },
   Luxembourg: {
     tagline:
       'Thủ đô đa ngôn ngữ với ngành tài chính phát triển, nép mình giữa những thung lũng xanh và lâu đài cổ; phương tiện giao thông công cộng miễn phí trên toàn quốc.',
     realityCheck:
-      'Nhà ở khan hiếm và đắt, còn phần lớn người lao động sang công qua biên giới Pháp, Bỉ hoặc Đức.',
+      'Nhà ở khan hiếm và đắt đỏ, trong khi phần lớn người lao động đi làm từ bên kia biên giới Pháp, Bỉ hoặc Đức.',
     culture:
-      "Thực chất là một thủ đô được làng lâu đài vây quanh, nhưng lịch của Đại công quốc vẫn chừa chỗ cho 'Schueberfouer' — hội chợ khổng lồ chạy từ năm 1340, mỗi mùa hè chiếm cánh đồng Glacis suốt ba tuần. Ba ngôn ngữ hành chính chia nhau phần giấy tờ, và bản sắc quốc gia chạy lặng lẽ tự tin dưới lớp kính ngân hàng. Bữa trưa gia đình Chủ nhật trong vườn làng giữ phần lớn xã hội này không rã.",
+      "Về cơ bản, đây là một thủ đô được bao quanh bởi những ngôi làng có lâu đài, nhưng lịch lễ hội của Đại công quốc vẫn dành chỗ cho 'Schueberfouer' — hội chợ khổng lồ có từ năm 1340, chiếm trọn quảng trường Glacis trong ba tuần mỗi mùa hè. Ba ngôn ngữ hành chính cùng được sử dụng trong giấy tờ, còn bản sắc dân tộc vẫn hiện diện đầy tự tin nhưng kín đáo phía sau những tòa nhà kính của ngành ngân hàng. Bữa trưa Chủ nhật bên gia đình trong khu vườn ở làng quê là một phần quan trọng gắn kết cộng đồng.",
     people:
-      'Lịch sự, quốc tế, và dè dặt — tỷ lệ dân sinh nước ngoài thuộc hàng cao nhất châu Âu khiến việc là người mới trở thành bình thường chứ không hiếm. Tình bạn hình thành qua công việc, câu lạc bộ và con cái nhiều hơn qua ngẫu nhiên. Tiếng Luxembourgish, ngôn ngữ quốc gia, là cánh cửa của người trong; chỉ vài câu cũng mở được sự ấm áp thật.',
+      'Lịch thiệp, quốc tế và có phần dè dặt — tỷ lệ cư dân sinh ra ở nước ngoài thuộc hàng cao nhất châu Âu, nên người mới đến không phải điều gì xa lạ. Tình bạn thường hình thành qua công việc, câu lạc bộ và con cái hơn là những cuộc gặp tình cờ. Tiếng Luxembourgish, ngôn ngữ quốc gia, là cánh cửa dẫn vào cộng đồng bản địa; chỉ cần biết vài câu cũng có thể nhận được sự nồng hậu chân thành.',
     costOfLiving:
-      'Lương thuộc nhóm cao nhất EU, và giá thì cạnh tranh lại: nhà ở trung tâm và ăn ngoài chạy top đầu, đi chợ bớt, còn chiến lược dân bản địa kinh điển là chạy siêu thị sang Pháp hoặc Đức. Xăng rẻ đến mức hàng xóm đổ đầy tại đây. Phép tính này cân được nhờ sàn lương cao.',
+      'Mức lương thuộc hàng cao nhất EU, nhưng giá cả cũng chẳng kém cạnh: nhà ở trung tâm và ăn uống tại nhà hàng đều rất đắt, trong khi thực phẩm có giá dễ chịu hơn. Một thói quen phổ biến của cư dân là sang Pháp hoặc Đức mua sắm ở siêu thị. Nhiên liệu rẻ đến mức người dân các nước láng giềng cũng sang đây đổ xăng. Mức chi tiêu cao vẫn có thể cân đối được nhờ mặt bằng lương tối thiểu rất cao.',
     workday:
-      'Ba ngôn ngữ theo mặc định — tiếng Pháp cho văn bản, Luxembourgish trong hành lang, tiếng Anh trong tech — với giờ 8:00–5:30 và một giờ nghỉ trưa ra trò. Ngân hàng, quỹ và các cơ quan EU định nhịp ngày, và tàu miễn phí toàn quốc biến đoạn đi làm thành phần dễ chịu nhất.',
+      'Môi trường làm việc đa ngôn ngữ: tiếng Pháp trong văn bản hành chính, tiếng Luxembourgish ở hành lang văn phòng và tiếng Anh trong ngành công nghệ, với giờ làm khoảng 8:00–17:30 và giờ nghỉ trưa đúng nghĩa. Ngân hàng, quỹ đầu tư và các cơ quan EU định hình nhịp làm việc, còn hệ thống tàu hỏa miễn phí toàn quốc giúp việc đi lại trở nên nhẹ nhàng hơn.',
     evening:
-      'Ly đồ uống sau giờ làm đổ đầy các bãi ven sông khu Grund bên dưới phố cổ, nhưng phần đông lái xe về nhà làng ăn tối. Cuối tuần thuộc về những chuyến đi bộ gia đình qua mê cung đá Mullerthal và picnic bên các thung lũng chấm lâu đài.',
+      'Sau giờ làm, các sân hiên ven sông ở khu Grund, phía dưới khu phố cổ, thường đông khách uống rượu và trò chuyện. Tuy nhiên, phần lớn mọi người vẫn lái xe về nhà ở các ngôi làng để ăn tối. Cuối tuần dành cho những chuyến đi bộ cùng gia đình qua mê cung đá ở Mullerthal và những buổi dã ngoại bên các thung lũng rải rác lâu đài.',
     upsides: [
-      'Các cơ quan EU, quỹ đầu tư và một ngành tài chính dày khiến thị trường việc làm sâu rộng cho cả người nói tiếng Anh, Pháp lẫn Đức.',
-      'Địa lý cuối tuần trải ba nước — vườn nho Moselle, vùng Ardennes, và các thị trấn ven sông Đức trong vòng một giờ.',
-      'An ninh vượt trội cho một thủ đô tài chính — tội phạm bạo lực hiếm và phố vẫn êm đến khuya.',
+      'Các cơ quan EU, quỹ đầu tư và ngành tài chính phát triển dày đặc tạo nên thị trường việc làm đa dạng cho người nói tiếng Anh, Pháp và Đức.',
+      'Cuối tuần có thể khám phá ba quốc gia: những vườn nho vùng Moselle, dãy Ardennes và các thị trấn ven sông của Đức đều nằm trong phạm vi một giờ di chuyển.',
+      'Mức độ an toàn đặc biệt cao đối với một trung tâm tài chính — tội phạm bạo lực hiếm gặp và đường phố vẫn yên bình về đêm.',
     ],
     downsides: [
-      'Nhà ở khan hiếm và đắt, còn phần lớn người lao động sang công qua biên giới Pháp, Bỉ hoặc Đức.',
-      'Lịch văn hóa yên tĩnh so với đẳng cấp tài sản trên màn trình diễn — cảnh đoàn của một thị trấn tầm trung với giá thủ đô.',
-      'Thiếu tiếng Pháp, Đức hay Luxembourgish, đời sống chuyên môn dừng ngay rìa bong bóng các công ty quốc tế.',
+      'Nhà ở khan hiếm và đắt đỏ, trong khi phần lớn người lao động đi làm từ bên kia biên giới Pháp, Bỉ hoặc Đức.',
+      'Đời sống văn hóa khá trầm lắng so với mức độ giàu có phô bày — không khí sinh hoạt giống một thị trấn cỡ vừa, nhưng chi phí lại ngang tầm thủ đô.',
+      'Nếu không biết tiếng Pháp, Đức hoặc Luxembourgish, cơ hội phát triển nghề nghiệp sẽ bị hạn chế bên ngoài các công ty quốc tế.',
     ],
   },
   Malta: {
     tagline:
       'Quần đảo Địa Trung Hải sử dụng tiếng Anh rộng rãi, nổi bật với mùa lễ hội làng festa, các điểm lặn biển và cộng đồng người nước ngoài sinh sống đông đảo.',
     realityCheck:
-      'Một trong những đảo dày đặc nhất châu Âu: mùa hè chật ních, nhà ở khan hiếm, và tiếng ồn mùa xây dựng.',
+      'Đây là một trong những quốc gia có mật độ dân số cao nhất châu Âu: mùa hè đông đúc, nhà ở khan hiếm và tiếng ồn từ các công trình xây dựng kéo dài theo mùa.',
     culture:
-      'Một quần đảo Công giáo nơi đời làng vẫn xoay quanh giáo xứ — lịch năm, trường học và nhịp Chủ nhật đều khúm núm theo — và tiếng Malta, ngôn ngữ Semitic duy nhất của châu Âu, viết gốc Ả Rập bằng chữ Latinh bên trên đổ thêm một lớp Ý. Quần đảo nhỏ đến biển cách mọi nơi vài phút, và điều đó định hình kế hoạch cuối tuần, bất động sản lẫn tính tình cùng lúc. Biển hiệu tiếng Anh phủ lên toàn bộ.',
+      'Một quần đảo Công giáo nơi đời sống làng quê vẫn xoay quanh giáo xứ — lịch lễ hội, trường học và nhịp sinh hoạt ngày Chủ nhật đều chịu ảnh hưởng của nhà thờ. Tiếng Malta, ngôn ngữ Semitic duy nhất ở châu Âu, sử dụng chữ Latinh để ghi lại những từ có gốc Ả Rập, đồng thời chịu ảnh hưởng sâu sắc từ tiếng Ý. Quần đảo nhỏ đến mức từ hầu như bất cứ đâu cũng chỉ mất vài phút để ra biển; điều này ảnh hưởng đến kế hoạch cuối tuần, thị trường bất động sản và cả tính cách cư dân. Biển hiệu tiếng Anh hiện diện khắp nơi.',
     people:
-      'Rôm rả, ấm, và to tiếng theo nghĩa trìu mến — câu chuyện bắt đầu giữa chừng câu dở, hàng xóm biết chuyện nhà bạn, và hiếu khách nghĩa là cho khách ăn theo phản xạ. Tiếng Anh giúp nhập hội dễ dàng ngay từ ngày đầu. Mạng lưới gia đình chạy cả thế giới thực dụng; vấn đề nào cũng có một người anh họ đứng sau.',
+      'Cởi mở, ấm áp và nói chuyện sôi nổi theo cách thân tình — mọi người có thể bắt chuyện ngay giữa câu, hàng xóm thường biết khá nhiều chuyện của nhau, còn lòng hiếu khách thể hiện qua việc tự nhiên mời khách dùng bữa. Tiếng Anh giúp người mới dễ dàng hòa nhập ngay từ ngày đầu. Mạng lưới gia đình đóng vai trò quan trọng trong đời sống thực tế; dường như vấn đề nào cũng có một người anh họ có thể giúp đỡ.',
     costOfLiving:
-      'Kinh tế đảo: đi chợ chạy cao hơn lục địa, và tiền thuê Sliema đến St Julian’s leo dữ dội theo nhu cầu làm từ xa. Thợ bánh khu phố và đồ ăn địa phương vẫn rẻ; thứ gì nhập khẩu hay giáp mặt biển thì được định giá tương ứng. Mùa điều hòa cộng thêm một dòng điện mùa hè vào hóa đơn.',
+      "Chi phí sinh hoạt trên đảo có những đặc thù riêng: thực phẩm thường đắt hơn so với phần lớn châu Âu lục địa, còn giá thuê nhà tại khu vực từ Sliema đến St Julian's đã tăng mạnh do nhu cầu làm việc từ xa. Tiệm bánh trong khu phố và các món ăn địa phương vẫn có giá phải chăng; hàng nhập khẩu và những địa điểm sát bờ biển thì đắt hơn tương xứng. Vào mùa hè, tiền điện còn tăng thêm do nhu cầu sử dụng điều hòa.",
     workday:
-      'Công việc chạy bằng tiếng Anh — các công ty iGaming, tài chính và du lịch định nhịp — với giờ 8:30–5:00 hơn ít hơn và một quãng nghỉ giữa buổi pastizzi với trà mà không ai hỏi vì sao. Đi làm ngắn theo chuẩn châu Âu, dù một hòn đảo dày thế này vẫn khiến nó chậm.',
+      'Tiếng Anh là ngôn ngữ làm việc phổ biến — các công ty trò chơi trực tuyến (iGaming), tài chính và du lịch định hình nhịp kinh tế — với giờ làm khoảng 8:30–17:00. Giữa buổi sáng thường có giờ nghỉ uống trà và ăn bánh pastizzi, một thói quen quen thuộc đến mức chẳng ai cần thắc mắc. Quãng đường đi làm ngắn theo tiêu chuẩn châu Âu, nhưng mật độ dân cư cao khiến việc di chuyển vẫn có thể chậm chạp.',
     evening:
-      'Mùa hè thuộc về các festa — lễ giáo xứ với pháo hoa và ban kèn đồng lật ngược cả kế hoạch tối thường ngày — cộng thêm dạo bờ biển Sliema và tắm từ các mỏm đá. Bữa tối nghi thức là fenkata, hầm thỏ với rượu vang, ăn chậm rãi trên bàn nông trại.',
+      'Mùa hè là mùa của các lễ hội festa — những dịp lễ của giáo xứ với pháo hoa và ban nhạc kèn đồng, đủ sức làm đảo lộn kế hoạch của cả những tối trong tuần. Người dân còn thích dạo biển ở Sliema và bơi từ các mỏm đá ven bờ. Một bữa tối mang tính truyền thống thường là fenkata, món thỏ hầm với rượu vang, được thưởng thức thong thả bên chiếc bàn trong một ngôi nhà nông thôn.',
     upsides: [
-      'Tiếng Anh là ngôn ngữ chính thức — tòa án, bệnh viện và chính phủ chạy bằng nó như ngôn ngữ mẹ đẻ.',
-      'Mùa tắm kéo dài từ tháng 4 vào tháng 11, và các bãi đá nằm trong tầm đi bộ từ phần lớn thị trấn.',
-      'Cả nước gói gọn trong nửa giờ lái — kể cả sân bay, vách đá và bãi biển.',
+      'Tiếng Anh là ngôn ngữ chính thức — tòa án, bệnh viện và các cơ quan chính phủ đều sử dụng tiếng Anh như một ngôn ngữ làm việc thông thường.',
+      'Có thể tắm biển từ tháng 4 đến tận tháng 11, và phần lớn thị trấn đều có bãi biển đá trong khoảng cách đi bộ.',
+      'Cả nước nhỏ đến mức có thể lái xe từ đầu này sang đầu kia trong khoảng nửa giờ, bao gồm cả sân bay, vách đá và bãi biển.',
     ],
     downsides: [
-      'Một trong những đảo dày đặc nhất châu Âu: mùa hè chật ních, nhà ở khan hiếm, và tiếng ồn mùa xây dựng.',
-      'Mật độ ô tô thuộc nhóm cao nhất châu Âu trên các con đường sinh ra cho một thế kỷ chậm hơn — tắc nghẽn là cấu trúc, không phải giờ cao điểm.',
-      'Sốt đảo là thật ở kích thước này: một kỳ nghỉ giải tỏa thật sự cần sân bay và một chuyến bay.',
+      'Đây là một trong những quốc gia có mật độ dân số cao nhất châu Âu: mùa hè đông đúc, nhà ở khan hiếm và tiếng ồn từ các công trình xây dựng kéo dài theo mùa.',
+      'Mật độ ô tô thuộc hàng cao nhất châu Âu, trong khi đường sá được xây dựng từ thời giao thông còn thưa thớt — tắc nghẽn là vấn đề thường trực chứ không chỉ xuất hiện vào giờ cao điểm.',
+      'Cảm giác ngột ngạt vì sống trên đảo là điều có thật ở một nơi nhỏ như thế này: muốn thực sự đổi không khí, bạn thường phải ra sân bay và đi một chuyến bay.',
     ],
   },
   Moldova: {
     tagline:
       'Một trong những vùng ít được du khách ghé thăm nhất châu Âu, với những ngôi làng bên tu viện, hầm rượu vang quy mô khổng lồ và nhịp sống nông thôn thong thả.',
     realityCheck:
-      'Kinh tế vẫn thuộc nhóm nghèo nhất châu Âu; giá năng lượng, di cư, và tiếng Romania hay tiếng Nga định hình đời thường.',
+      'Moldova vẫn là một trong những nền kinh tế nghèo nhất châu Âu; chi phí năng lượng, tình trạng di cư và việc sử dụng tiếng Romania hoặc tiếng Nga đều ảnh hưởng rõ rệt đến đời sống hằng ngày.',
     culture:
-      "Văn hóa làng khoác lên mình bộ đồ quốc gia: lòng hiếu khách kiểu tiệc nhà sâu đến đáy, sợi chỉ đỏ trắng 'Mărțișor' buộc ngày 1 tháng 3, và các ngày lễ Chính thống vẫn sắp xếp năm của nông thôn. Tiếng Romania và tiếng Nga cùng lưu hành, đánh dấu cả thế hệ lẫn địa lý. Vách đá vôi Orheiul Vechi, với các hang ẩn tu khắc trên sông, neo định bản sắc của vùng đất.",
+      "Văn hóa làng quê hiện diện rõ nét trong đời sống quốc gia: lòng hiếu khách nồng hậu đến mức khách được mời dự tiệc tại nhà, những sợi chỉ đỏ trắng 'Mărțișor' được buộc vào ngày 1 tháng 3, và các ngày lễ Chính thống giáo vẫn định hình nhịp sống nông thôn quanh năm. Tiếng Romania và tiếng Nga cùng được sử dụng, phản ánh sự khác biệt giữa các thế hệ và vùng miền. Những vách đá vôi ở Orheiul Vechi, nơi có các tu viện ẩn tu được xây dựng trong vách đá phía trên dòng sông, là một biểu tượng đặc trưng của cảnh quan đất nước.",
     people:
-      'Thuộc nhóm những người bỗng chốc thân thiện nhất châu Âu — lời mời theo sau lần làm quen rất nhanh, và bàn ăn đầy mọi thứ nhà có. Câu hỏi thẳng thắn về đời bạn đến trong vài phút. Nhóm dưới bốn mươi ngày càng nói tiếng Anh và dẫn bằng tiếng Romania, trong khi tiếng Nga vẫn là cầu nối các thế hệ.',
+      'Người dân thuộc nhóm cởi mở và hiếu khách nhất châu Âu — chỉ cần mới quen biết, bạn đã có thể được mời đến nhà, nơi bàn ăn nhanh chóng được dọn đầy những món ngon sẵn có. Họ cũng thường hỏi khá thẳng thắn về cuộc sống riêng của bạn ngay trong vài phút đầu gặp gỡ. Người dưới 40 tuổi ngày càng sử dụng tiếng Anh nhiều hơn và thường giao tiếp chủ yếu bằng tiếng Romania, trong khi tiếng Nga vẫn là cầu nối giữa các thế hệ.',
     costOfLiving:
-      'Chi phí thấp nhất châu Âu: rau củ chợ, bánh mì, bữa ăn ngoài và tiền thuê đều chạy ở mức mà phần còn lại của lục địa đã quên — một căn hộ Chisinau rẻ theo mọi tiêu chuẩn. Hàng nhập khẩu và xăng gánh phần chênh mà tiền thuê không có. Một thu nhập từ xa hoặc IT khiến phép tính trở nên phi thường.',
+      'Chi phí sinh hoạt thuộc hàng thấp nhất châu Âu: rau củ ở chợ, bánh mì, bữa ăn tại nhà hàng và tiền thuê nhà đều rẻ đến mức nhiều nơi khác trên lục địa khó hình dung. Một căn hộ ở Chisinau có giá thuê thấp theo hầu hết mọi tiêu chuẩn. Ngược lại, hàng nhập khẩu và nhiên liệu thường đắt hơn tương đối. Nếu có thu nhập từ công việc từ xa hoặc ngành công nghệ thông tin, bạn có thể tận hưởng sức mua rất cao.',
     workday:
-      'Chisinau thuộc nhóm thủ đô rẻ nhất châu Âu, và ngày làm phản ánh điều đó: giờ 9:00–6:00, khu vực công lớn, nông nghiệp, và một làng IT nhỏ nhưng đang lớn. Giờ nghỉ trưa đủ dài cho mămăligă (bột ngô) với phô mai hay một chiếc plăcintă từ chợ.',
+      'Chisinau là một trong những thủ đô có chi phí sinh hoạt thấp nhất châu Âu, và nhịp làm việc cũng phản ánh điều đó: giờ hành chính thường từ 9:00 đến 18:00, với khu vực công lớn, ngành nông nghiệp và lĩnh vực công nghệ thông tin tuy còn nhỏ nhưng đang phát triển. Giờ nghỉ trưa đủ dài để thưởng thức mămăligă (món bột ngô nấu đặc) ăn cùng phô mai hoặc một chiếc bánh plăcintă mua ở chợ.',
     evening:
-      'Tối ở đây xoay quanh bếp gia đình và rượu vang tự ủ — tỷ lệ hộ tự đóng chai của riêng mình đáng nể một cách lạ lùng. Khách được đưa thẳng xuống hầm sâu Cricova hay Mileștii Mici cho các trận chúc rượu marathon; tối thường ngày khép lặng lẽ bên tách trà và câu chuyện.',
+      'Buổi tối thường xoay quanh căn bếp gia đình và rượu vang tự làm — một tỷ lệ đáng kể các hộ gia đình tự sản xuất và đóng chai rượu vang của riêng mình. Khách đến chơi thường được đưa xuống những hầm rượu khổng lồ ở Cricova hoặc Mileștii Mici để tham gia những buổi nâng ly kéo dài bất tận. Những buổi tối bình thường thường khép lại nhẹ nhàng bên tách trà và những câu chuyện trò.',
     upsides: [
-      'Tu viện hang và thung lũng sông Orheiul Vechi tạo nên nửa ngày tham quan ngoạn mục từ thủ đô với chi phí gần bằng không.',
-      'Các điền trang rượu như Purcari rót những chai đạt chuẩn quốc tế với giá địa phương, cách thủ đô một giờ về phía nam.',
-      'Làng IT nhỏ của Chisinau đấm xa hơn mức thu nhập cả nước rất nhiều, tuyển người ưu tiên tiếng Anh với lương địa phương khá.',
+      'Tu viện trong hang động và thung lũng sông ở Orheiul Vechi tạo nên một chuyến tham quan nửa ngày ngoạn mục từ thủ đô với chi phí gần như bằng không.',
+      'Những điền trang rượu vang như Purcari sản xuất các loại rượu đạt chất lượng quốc tế với mức giá địa phương, cách thủ đô khoảng một giờ về phía nam.',
+      'Ngành công nghệ thông tin tuy nhỏ ở Chisinau nhưng phát triển vượt xa mặt bằng thu nhập chung của đất nước, với các công việc ưu tiên tiếng Anh và mức lương tốt so với thị trường địa phương.',
     ],
     downsides: [
-      'Kinh tế vẫn thuộc nhóm nghèo nhất châu Âu; giá năng lượng, di cư, và tiếng Romania hay tiếng Nga định hình đời thường.',
-      "Đường giữa các thị trấn vá víu và chậm, và 'marshrutka' (minivan ghép khách) đặt nhịp liên tỉnh.",
-      'Ngoài thủ đô, tiền mặt vẫn là mặc định đang vận hành — phủ sóng thẻ mỏng đi nhanh ở các thị trấn nhỏ.',
+      'Moldova vẫn là một trong những nền kinh tế nghèo nhất châu Âu; chi phí năng lượng, tình trạng di cư và việc sử dụng tiếng Romania hoặc tiếng Nga đều ảnh hưởng rõ rệt đến đời sống hằng ngày.',
+      "Đường sá giữa các thị trấn thường chắp vá và di chuyển chậm; xe minibus chạy chung tuyến 'marshrutka' là phương tiện phổ biến cho các chuyến đi liên tỉnh.",
+      'Ngoài thủ đô, tiền mặt vẫn là phương thức thanh toán mặc định — khả năng thanh toán bằng thẻ giảm nhanh ở các thị trấn nhỏ.',
     ],
   },
   Monaco: {
     tagline:
       'Sự xa hoa đặc trưng của Địa Trung Hải, từ những bến cảng sang trọng đến đường đua Formula 1 trên phố, trong một quốc gia nhỏ nổi tiếng về an ninh.',
     realityCheck:
-      'Định cư đòi hỏi chứng minh tài sản đáng kể hoặc một chủ lao động tại Monaco, và phần lớn người lao động sang công từ Pháp.',
+      'Muốn định cư phải chứng minh có tài sản đáng kể hoặc có việc làm tại Monaco, trong khi phần lớn người lao động đi làm từ Pháp.',
     culture:
-      "Quốc gia sườn đồi này vận hành như câu lạc bộ riêng: cung điện của thân vương trên 'Le Rocher' (tảng đá) nhìn xuống một cảng du thuyền cỡ lớn, nhà hát opera giữ đều mùa diễn của mình, và mọi thứ được đánh bóng đến độ sáng không bao giờ phai hẳn. Chính người Monégasque — một bộ tộc nhỏ với phương ngữ Liguria riêng — giữ những truyền thống mà phần lớn du khách không bao giờ để ý dưới lớp lấp lánh. Đời ở đây trang trọng, gắn với biển, và an toàn đến mức hơi nhạt.",
+      "Quốc gia nằm trên sườn đồi này vận hành gần giống một câu lạc bộ tư nhân: cung điện của Thân vương trên 'Le Rocher' (Tảng Đá) nhìn xuống bến cảng đầy những siêu du thuyền, nhà hát opera vẫn duy trì mùa biểu diễn đều đặn, và mọi thứ luôn được chăm chút bóng bẩy đến từng chi tiết. Người Monégasque bản địa — một cộng đồng nhỏ có phương ngữ gốc Liguria riêng — vẫn gìn giữ những truyền thống mà phần lớn du khách không nhận ra bên dưới vẻ hào nhoáng. Đời sống ở đây trang trọng, gắn bó với biển và an toàn đến mức đôi khi có phần đơn điệu.",
     people:
-      'Nhã nhặn, kín đáo, và phân tầng xã hội rõ ràng — các gia đình Monégasque, cư dân quốc tế và lực lượng lao động nói tiếng Pháp chiếm những tầng nhìn thấy được, và việc chuyển mã giữa các tầng là thứ thành thục địa phương. Trang trọng là tông mặc định; sự ấm áp hiện ra qua sự thân thuộc. Danh tiếng đi trước mỗi người trong một quốc gia cỡ này.',
+      'Lịch thiệp, kín đáo và phân tầng xã hội rõ rệt — các gia đình Monégasque, cư dân quốc tế và lực lượng lao động nói tiếng Pháp tạo thành những nhóm xã hội dễ nhận thấy. Khả năng chuyển đổi cách giao tiếp giữa các nhóm này là một kỹ năng cần thiết trong đời sống địa phương. Sự trang trọng là chuẩn mực, còn sự ấm áp thường chỉ thể hiện khi đã trở nên thân thiết. Trong một quốc gia nhỏ như thế này, danh tiếng của mỗi người thường được biết đến trước cả khi họ xuất hiện.',
     costOfLiving:
-      'Giá cả chính là điểm đến: tiền thuê một căn hộ khiêm tốn có thể vượt nguyên một mức lương châu Âu, cà phê chạy theo chuẩn Riviera, đi chợ định giá cho du thuyền, và chế độ thuế dành cho cư dân là cái đối trọng. Mua sắm thường ngày và các thói quen nhảy qua biên giới sang Pháp. Mọi thứ còn lại được canh theo chuẩn của bến cảng.',
+      'Giá cả đắt đỏ chính là một phần bản chất của nơi này: tiền thuê một căn hộ khiêm tốn cũng có thể vượt quá toàn bộ mức lương ở nhiều nước châu Âu, cà phê có giá ngang các điểm nghỉ dưỡng cao cấp trên Riviera, còn thực phẩm được định giá theo sức mua của giới siêu giàu. Chế độ thuế ưu đãi dành cho cư dân là yếu tố bù đắp phần nào. Người dân thường sang Pháp để mua sắm và giải quyết các nhu cầu sinh hoạt thông thường. Những dịch vụ và tiện ích còn lại đều được định giá theo tiêu chuẩn xa hoa của bến cảng.',
     workday:
-      'Tuần làm việc theo luật là 39 giờ, dành cho ngân hàng, văn phòng gia đình (family office) và dịch vụ du thuyền trên một sườn đồi đi bộ xuyên trong chưa đến một giờ. Bữa trưa nhanh và kiểu công việc quanh Carré d’Or; đến 6:30 các con phố bắt đầu thở ra khi đám người ngày rời về.',
+      "Theo luật, tuần làm việc kéo dài 39 giờ, chủ yếu trong các lĩnh vực ngân hàng, văn phòng quản lý tài sản gia đình (family office) và dịch vụ du thuyền. Toàn bộ công quốc nằm trên sườn đồi đủ nhỏ để đi bộ xuyên qua trong chưa đầy một giờ. Bữa trưa thường diễn ra nhanh gọn, mang tính công việc quanh khu Carré d'Or; đến khoảng 18:30, đường phố bắt đầu thưa dần khi những người đến làm việc ban ngày trở về nhà.",
     evening:
-      'Tối của cư dân êm hơn tấm bưu thiếp: một ly aperitif tại Café de Paris hay một bãi ven cảng, rồi ăn tối ở các khu dân cư. Tuần Grand Prix lật ngược mọi thứ — tiếng ồn, du thuyền, và những bữa tiệc trên mái chạy đến khuya.',
+      'Buổi tối của cư dân yên tĩnh hơn nhiều so với hình ảnh hào nhoáng trên bưu thiếp: một ly khai vị tại Café de Paris hoặc sân hiên bên cảng, sau đó là bữa tối ở khu dân cư. Tuần lễ đua Grand Prix lại hoàn toàn khác — tiếng động cơ, du thuyền và những bữa tiệc trên sân thượng kéo dài đến khuya.',
     upsides: [
-      'Không thuế thu nhập cá nhân cho cư dân — công dân Pháp là ngoại lệ được ghi rõ trong hiệp ước 1963 — một cơ chế gần như không có điểm tương đồng ở châu Âu.',
-      'Đường sắt Nice–Ventimiglia chạy xuyên qua công quốc — Riviera và Liguria của Ý chỉ là những chuyến tàu.',
-      'Bệnh viện của công quốc cùng các bệnh viện đại học Nice bên cạnh tạo nên một vùng bán kính ngắn với y tế hàng đầu.',
+      'Cư dân không phải nộp thuế thu nhập cá nhân — ngoại lệ đáng chú ý là công dân Pháp theo hiệp ước năm 1963 — một cơ chế gần như không có tiền lệ tương đương ở châu Âu.',
+      'Tuyến đường sắt Nice–Ventimiglia chạy qua công quốc, giúp dễ dàng đi đến vùng Riviera của Pháp và vùng Liguria của Ý bằng tàu hỏa.',
+      'Bệnh viện của công quốc cùng các bệnh viện đại học ở Nice gần đó mang đến dịch vụ y tế chất lượng cao trong phạm vi di chuyển ngắn.',
     ],
     downsides: [
-      'Định cư đòi hỏi chứng minh tài sản đáng kể hoặc một chủ lao động tại Monaco, và phần lớn người lao động sang công từ Pháp.',
-      'Thực chất không có thị trường cho thuê — vài nghìn căn xoay vòng trong một quỹ nhà tí xíu, và cái gì có sẵn cũng định giá theo kiểu đó.',
-      'Đời thường cần đến Pháp: siêu thị, sự đa dạng, và phần lớn việc vặt nghĩa là qua biên giới hoặc trả phần phụ trội.',
+      'Muốn định cư phải chứng minh có tài sản đáng kể hoặc có việc làm tại Monaco, trong khi phần lớn người lao động đi làm từ Pháp.',
+      'Thị trường cho thuê nhà gần như không có nguồn cung thực sự — chỉ vài nghìn căn hộ được giao dịch trong một thị trường rất nhỏ, và bất cứ căn nào có sẵn cũng đều có giá cực cao.',
+      'Đời sống thường nhật phụ thuộc nhiều vào Pháp: muốn mua sắm ở siêu thị, tìm nhiều lựa chọn hàng hóa hay giải quyết phần lớn việc vặt, bạn phải qua biên giới hoặc chấp nhận trả giá cao tại Monaco.',
     ],
   },
   Montenegro: {
     tagline:
       'Vịnh Kotor với mặt nước len giữa những dãy núi dựng đứng, các bãi biển Adriatic và cao nguyên Durmitor hoang sơ — tất cả trong một đất nước nhỏ bé.',
     realityCheck:
-      'Đời ven biển chạy bằng mùa du lịch; hành chính chậm và hạ tầng mùa đông hạn chế.',
+      'Đời sống ven biển phụ thuộc vào mùa du lịch; thủ tục hành chính chậm chạp và cơ sở hạ tầng phục vụ mùa đông còn hạn chế.',
     culture:
-      'Một đất nước nhỏ ôm hai thế giới: các thị trấn tường đá và quán bar biển của bờ Adriatic, cùng các cao nguyên, hẻm núi và tuyết của miền núi phía bắc — quãng đường biển lên núi chỉ tốn một buổi chiều. Mạng lưới gia đình sâu và đầy tự hào, và giao thức tiếp khách nghĩa là ghế tốt nhất, ly rượu tốt nhất, và một lời chúc cho sức khỏe của bạn trước khi hỏi chuyện. Cả nước nhỏ đến mức biển, một cái hồ và một dãy núi cùng vừa vào một thứ Bảy.',
+      'Một đất nước nhỏ nhưng có hai thế giới riêng: những thị trấn có tường thành và quán bar ven biển ở bờ Adriatic, cùng các cao nguyên, hẻm núi và núi tuyết ở miền bắc — chỉ mất một buổi chiều lái xe để đi từ biển lên vùng núi. Mạng lưới gia đình rất gắn bó và là niềm tự hào của người dân. Khi tiếp khách, chủ nhà thường dành cho khách chỗ ngồi tốt nhất, rót ly rượu ngon nhất và nâng ly chúc sức khỏe trước khi bắt đầu trò chuyện. Đất nước nhỏ đến mức bạn có thể dành cùng một ngày thứ Bảy để ghé biển, hồ và cả một dãy núi.',
     people:
-      'Nhàn nhạt và tự hào dữ dội về quê hương mình — những cuộc trò chuyện về các đức tính của đất nước chỉ phân nửa là đùa. Hiếu khách theo kịch bản Balkan: bạn được cho ăn, được nâng ly, và được nhận nuôi trước khi tối tàn. Ai cũng là anh em họ của người nào đó, và các vấn đề tan vào mạng lưới rất nhanh.',
+      'Thoải mái, dễ gần và vô cùng tự hào về quê hương — những cuộc trò chuyện ca ngợi đất nước đôi khi có chút đùa vui, nhưng phần lớn đều xuất phát từ sự tự hào chân thành. Lòng hiếu khách mang đậm phong cách Balkan: đến cuối buổi tối, bạn sẽ được mời ăn uống, cùng nâng ly và được đón nhận như người nhà. Ai cũng có quan hệ họ hàng hoặc quen biết với ai đó, nên nhiều vấn đề được giải quyết nhanh chóng nhờ mạng lưới quan hệ.',
     costOfLiving:
-      'Tính bằng euro và rẻ theo chuẩn Adriatic — ăn ngoài và phần lớn tiền thuê thị trấn thấp hơn mức Croatia, dù vịnh Kotor leo theo cầu ngoại. Vùng biển nhân đôi giá vào mùa; phía bắc yên và rẻ quanh năm. Công việc du lịch theo mùa trả bằng tiền tips.',
+      'Sử dụng đồng euro và có chi phí phải chăng theo tiêu chuẩn vùng Adriatic — ăn uống bên ngoài và tiền thuê nhà ở phần lớn các thị trấn thấp hơn Croatia, dù giá bất động sản quanh vịnh Kotor đang tăng theo nhu cầu của người nước ngoài. Giá cả ven biển có thể tăng gấp đôi vào mùa du lịch, trong khi miền bắc vẫn yên tĩnh và rẻ quanh năm. Công việc du lịch theo mùa thường có thêm thu nhập từ tiền boa.',
     workday:
-      'Các văn phòng Podgorica giữ giờ 9:00–5:00, nhưng vùng biển chạy theo mùa: hè là ngày du lịch 12 tiếng, đông là bảo trì và nhịp hành chính thong thả. Ly espresso đầu tiên buổi sáng không thể thương lượng, và thường kiêm luôn buổi gặp đầu tiên.',
+      'Các văn phòng ở Podgorica thường làm việc từ 9:00 đến 17:00, nhưng khu vực ven biển vận hành theo mùa du lịch: mùa hè có những ngày làm việc 12 tiếng trong ngành dịch vụ, còn mùa đông chủ yếu là bảo trì và nhịp hành chính chậm rãi. Ly espresso đầu tiên vào buổi sáng gần như là điều bắt buộc, và thường cũng chính là cuộc gặp công việc đầu tiên trong ngày.',
     evening:
-      'Korzo buổi tối là nhịp tim — các con hẻm tường đá của Kotor và các dải bờ biển nhồi những người dạo bộ không vội. Bữa tối là cá nướng, giông Njeguši, và một ly vranac đỏ; quán bar biển rì rầm đến khuya mùa hè, còn mùa đông chuyển sang các quán tavern và cuối tuần trượt tuyết Kolašin.',
+      "Những buổi dạo phố buổi tối, hay 'korzo', là nhịp sống đặc trưng — các con hẻm trong tường thành Kotor và những lối đi dạo ven biển luôn có người thong thả tản bộ. Bữa tối thường có cá nướng, thịt nguội hun khói Njeguši và một ly vang đỏ vranac. Mùa hè, các quán bar ven biển nhộn nhịp đến khuya; mùa đông, người dân chuyển sang những quán rượu ấm cúng và các chuyến đi trượt tuyết cuối tuần ở Kolašin.",
     upsides: [
-      'Euro là tiền đang dùng dù không thuộc khu vực euro — ngân hàng và định giá vẫn đơn giản cho người gắn với EU.',
-      'Đường sắt Belgrade–Bar luồn qua các hẻm núi và cầu cao trên một trong những hành trình tàu hay nhất châu Âu.',
-      'Hẻm núi Tara — thuộc nhóm sâu nhất châu Âu — mở mùa chèo bè xuân trên nước tan băng.',
+      'Đồng euro được sử dụng làm tiền tệ dù Montenegro không thuộc khu vực đồng euro — việc giao dịch ngân hàng và định giá trở nên đơn giản hơn với người có liên hệ tài chính với EU.',
+      'Tuyến đường sắt Belgrade–Bar xuyên qua những hẻm núi và cầu cạn, là một trong những hành trình tàu hỏa đẹp nhất châu Âu.',
+      'Hẻm núi sông Tara — thuộc nhóm sâu nhất châu Âu — có mùa chèo bè vượt thác vào mùa xuân nhờ lượng nước từ tuyết tan.',
     ],
     downsides: [
-      'Đời ven biển chạy bằng mùa du lịch; hành chính chậm và hạ tầng mùa đông hạn chế.',
-      'Ngoài du lịch, bất động sản và quán bar, thị trường việc làm mỏng — sự nghiệp chuyên môn nghĩa là mùa vụ ven biển hoặc một quãng sang công qua biên giới.',
-      'Bản đồ đường sắt chỉ có một tuyến; mọi nơi khác nghĩa là xe buýt hay ô tô riêng trên đường núi.',
+      'Đời sống ven biển phụ thuộc vào mùa du lịch; thủ tục hành chính chậm chạp và cơ sở hạ tầng phục vụ mùa đông còn hạn chế.',
+      'Ngoài du lịch, bất động sản và dịch vụ ăn uống, thị trường việc làm khá hạn hẹp — muốn phát triển sự nghiệp chuyên môn thường phải dựa vào công việc theo mùa ở vùng biển hoặc đi làm qua biên giới.',
+      'Mạng lưới đường sắt chỉ có một tuyến; muốn đến hầu hết những nơi khác phải đi xe buýt hoặc tự lái xe trên các cung đường núi.',
     ],
   },
   'North Macedonia': {
     tagline:
       'Những điểm nghỉ dưỡng bên hồ và giữa núi non, cùng thủ đô sôi động với mức chi tiêu phải chăng.',
     realityCheck:
-      'Biết tiếng địa phương giúp nhiều với hành chính và công việc ngoài các khu trung tâm.',
+      'Biết tiếng địa phương sẽ giúp ích đáng kể khi làm thủ tục hành chính và tìm việc bên ngoài các khu vực trung tâm.',
     culture:
-      "Skopje chạy nóng — mùa hè thung lũng thuộc nhóm khắc nghiệt nhất châu Âu — và đất nước dịch chuyển về Ohrid khi thế đó, nơi các bãi biển và nhà thờ Byzantine cùng chung một mặt nước. Mùa thu là nghi lễ 'ajvar': cả các hộ gia đình nướng và hủ hóa ớt cho đến khi bếp nồng mùi món quốc dân đang thành hình. Lịch Chính thống và Hồi giáo chồng lên nhau công khai — hai Lễ Phục sinh và hai Giáng sinh chào nhau trên cùng các con phố.",
+      'Skopje có mùa hè nóng gay gắt — thung lũng nơi thành phố tọa lạc thuộc nhóm những nơi có mùa hè khắc nghiệt nhất châu Âu — nên khi thời tiết nóng lên, người dân thường tìm đến Ohrid, nơi bãi biển và những nhà thờ Byzantine cùng soi bóng xuống mặt hồ. Mùa thu là mùa của nghi thức làm ajvar: cả gia đình cùng nướng ớt và đóng hũ bảo quản, khiến căn bếp ngập mùi món ăn đặc trưng của đất nước. Lịch lễ Chính thống giáo và Hồi giáo cùng hiện diện công khai — các dịp Lễ Phục sinh và Giáng sinh của hai cộng đồng diễn ra trên cùng những con phố.',
     people:
-      'Ấm, thẳng, và hào phóng đến mức lỗi — khách được cho ăn trước khi được giới thiệu, và lời mời leo thang nhanh từ một lời chào đầu tiên đến các buổi tiệc gia đình. Hai cộng đồng cùng chia đất nước, và những phép lịch sự thường ngày vượt ranh giới đó dễ hơn chính trị gợi ý. Tiếng Anh khá phổ biến trong giới trẻ thành thị.',
+      'Ấm áp, thẳng thắn và hào phóng đến mức đôi khi hơi quá đà — khách thường được mời ăn trước cả khi được giới thiệu, còn lời mời có thể nhanh chóng chuyển từ một cuộc gặp xã giao sang các buổi sum họp gia đình. Hai cộng đồng cùng chung sống trong đất nước, và những phép lịch sự thường ngày vượt qua ranh giới cộng đồng dễ dàng hơn nhiều so với những gì tình hình chính trị có thể khiến người ngoài hình dung. Tiếng Anh khá phổ biến trong giới trẻ ở thành thị.',
     costOfLiving:
-      'Thuộc nhóm góc rẻ nhất Balkan: ăn ngoài, tiền thuê và đời quán cà phê chạy thấp hơn nhiều so với Croatia hay Hy Lạp, và Ohrid chỉ cộng thêm một phần phụ theo mùa. Hàng nhập khẩu và xăng chạy gần mặt bằng phương Tây trên các mức lương rất thấp. Với một thu nhập từ xa, giá trị ở đây khó có nước nào trong lục địa bì được.',
+      'Đây là một trong những nơi có chi phí thấp nhất vùng Balkan: bữa ăn nhà hàng, tiền thuê nhà và sinh hoạt quán cà phê đều rẻ hơn nhiều so với Croatia hay Hy Lạp; riêng Ohrid chỉ đắt hơn vào mùa du lịch. Hàng nhập khẩu và nhiên liệu lại có giá gần với mặt bằng Tây Âu, trong khi mức lương trong nước rất thấp. Nếu có thu nhập từ công việc từ xa, sức mua của bạn sẽ thuộc hàng tốt nhất châu Âu.',
     workday:
-      'Skopje giữ giờ 9:00–5:00 với một giờ đầu không vội — cà phê sáng đậm kiểu Thổ không thể thương lượng, thường uống tại một kafana Chợ Cổ. Việc nhà nước, gia công IT và doanh nghiệp gia đình định nhịp, và quãng nghỉ cà phê giữa buổi dài bao nhiêu cũng được.',
+      'Các văn phòng ở Skopje thường làm việc từ 9:00 đến 17:00, với giờ đầu ngày khá thong thả. Cà phê sáng đậm kiểu Thổ Nhĩ Kỳ là thói quen khó bỏ, thường được thưởng thức tại một quán kafana ở khu Chợ Cổ. Việc làm trong khu vực nhà nước, gia công công nghệ thông tin và các doanh nghiệp gia đình định hình nhịp kinh tế; giờ nghỉ uống cà phê giữa buổi có thể kéo dài tùy thích.',
     evening:
-      'Korzo dọc quảng trường Macedonia và cầu Đá đầy người mỗi tối, kem trên tay. Bữa tối nghĩa là tavče gravče (hầm đậu trong nồi đất) hay kebapi với một chai Skopsko tại kafana, và các ban công quán cà phê giữ khách đến nửa đêm vào hè.',
+      'Lối đi dạo korzo quanh Quảng trường Macedonia và Cầu Đá luôn đông người mỗi tối, nhiều người vừa đi vừa ăn kem. Bữa tối thường là tavče gravče (món đậu hầm trong nồi đất) hoặc kebapi ăn cùng bia Skopsko tại một quán kafana. Vào mùa hè, các sân hiên quán cà phê luôn kín khách đến tận nửa đêm.',
     upsides: [
-      'Hồ Ohrid — hồ UNESCO với các nhà thờ trung cổ sát mép nước — là mặc định mùa hè, một cuối tuần dễ dàng từ thủ đô.',
-      'Chèo kayak và leo hang Matka Canyon nằm nửa giờ từ trung tâm Skopje.',
-      'Chợ tươi và bữa ăn ngoài rẻ đến mức cả mời khách lẫn được mời đều thành thói quen dễ.',
+      'Hồ Ohrid — di sản UNESCO với những nhà thờ thời Trung cổ nằm sát mép nước — là điểm đến mùa hè quen thuộc, rất thuận tiện cho một chuyến đi cuối tuần từ thủ đô.',
+      'Hẻm núi Matka với các hoạt động chèo kayak và khám phá hang động chỉ cách trung tâm Skopje khoảng nửa giờ.',
+      'Chợ thực phẩm tươi và bữa ăn bên ngoài có giá rẻ đến mức việc mời khách đến nhà hay nhận lời mời của người khác đều trở thành những thói quen dễ dàng.',
     ],
     downsides: [
-      'Biết tiếng địa phương giúp nhiều với hành chính và công việc ngoài các khu trung tâm.',
-      'Sương khói mùa đông đọng trên bồn địa Skopje — một số tối xếp vào nhóm không khí tồi nhất châu Âu.',
-      'Nắng nóng hè của thủ đô là một bài toán hạ tầng — các tòa nhà không điều hòa biến tháng 7 thành một kỳ thử thách.',
+      'Biết tiếng địa phương sẽ giúp ích đáng kể khi làm thủ tục hành chính và tìm việc bên ngoài các khu vực trung tâm.',
+      'Khói bụi mùa đông thường đọng lại trong lòng chảo Skopje — có những ngày chất lượng không khí thuộc hàng tệ nhất châu Âu.',
+      'Nắng nóng mùa hè ở thủ đô cũng là một vấn đề về hạ tầng — những tòa nhà không có điều hòa có thể biến tháng 7 thành một thử thách sức chịu đựng.',
     ],
   },
   Poland: {
@@ -687,310 +687,310 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     realityCheck:
       'Chất lượng không khí mùa đông có thể kém đi vì sưởi than ở các thị trấn nhỏ, và chính sách xã hội vẫn bảo thủ hơn Tây Âu.',
     culture:
-      "Bàn cơm gia đình là trụ cột của cả tuần: ngày tên ('imieniny') được coi trọng gần như sinh nhật, dịp nghỉ 'Majówka' tháng Năm biến cả nước thành một chuyến đi đường dài, và Ngày Wszystkich Świętych mỗi 1/11 biến nghĩa trang thành biển ánh nến. Câu tục ngữ 'Gość w dom, Bóg w dom' — khách đến là phước đến — được thực hành rất nghiêm túc. Công giáo đặt nhịp lịch năm kể cả với những người chẳng đi lễ.",
+      "Bữa cơm gia đình là trọng tâm của đời sống hằng tuần: ngày lễ tên thánh ('imieniny') được tổ chức gần quan trọng như sinh nhật, kỳ nghỉ 'Majówka' vào tháng Năm khiến nhiều người lên đường cho những chuyến du lịch xuyên quốc gia, còn Ngày Các Thánh vào ngày 1 tháng 11 biến nghĩa trang thành biển nến lung linh. Câu tục ngữ 'Gość w dom, Bóg w dom' — khách đến nhà là Chúa đến nhà — được người Ba Lan thực hành đúng nghĩa. Công giáo vẫn định hình nhịp sinh hoạt trong năm, kể cả với những người không thường xuyên đi lễ.",
     people:
-      "Xưng hô đặt lên trước — người lạ luôn là 'Pan', 'Pani' (ngài và bà) cho tới khi cả hai bên nhất trí đổi cách gọi — nhưng sự ấm áp đến rất chân thành, và chủ nhà không bao giờ cho phép khách từ chối thêm phần ăn. Người Ba Lan nói thẳng ý kiến và nhanh tay giúp việc thực tế. Tình bạn nảy nở nhanh và được giữ gìn nghiêm túc.",
+      "Cách xưng hô trang trọng được đặt lên hàng đầu — người lạ thường được gọi là 'Pan' hoặc 'Pani' (ông/bà) cho đến khi cả hai bên đồng ý chuyển sang cách gọi thân mật hơn. Tuy vậy, sự ấm áp và chân thành thường đến rất tự nhiên, còn chủ nhà sẽ khó lòng chấp nhận việc khách từ chối món ăn được mời thêm. Người Ba Lan thẳng thắn khi bày tỏ quan điểm và sẵn sàng giúp đỡ những việc thiết thực. Tình bạn có thể hình thành nhanh chóng và thường được trân trọng lâu dài.",
     costOfLiving:
-      'Nhà vô địch giá trị trong nhóm các nước lớn của châu Âu: tiền nhà, đi lại và đi chợ đều thấp hơn hẳn mức Đức hay Áo, dù trung tâm Warsaw và Kraków leo thang mỗi năm. Wrocław, Poznań và các thành phố vùng cân bằng khá tốt giữa giá cả và chất lượng sống. Văn hóa nhà hàng rẻ đến mức thành thói quen hằng tuần.',
+      'Ba Lan là một trong những lựa chọn có giá trị tốt nhất trong nhóm các quốc gia lớn ở châu Âu: tiền thuê nhà, giao thông công cộng và thực phẩm đều rẻ hơn đáng kể so với Đức hay Áo, dù giá ở trung tâm Warsaw và Kraków tăng đều mỗi năm. Wrocław, Poznań và các thành phố khu vực mang lại sự cân bằng tốt giữa chi phí và chất lượng sống. Ăn uống tại nhà hàng đủ rẻ để trở thành thói quen hằng tuần.',
     workday:
-      "Văn phòng giữ giờ kỷ luật 8:00–4:00 hay 9:00–5:00, và buổi trưa nghĩa là 'danie dnia' — bữa trưa set súp cộng món chính, một định chế thật thụ của ngày thường. Các hãng công nghệ và tài chính Warsaw chạy tuần hybrid hiện đại; nhịp độ nghiêm túc và mỗi lúc một nhanh.",
+      "Các văn phòng thường làm việc theo giờ giấc khá kỷ luật, từ 8:00–16:00 hoặc 9:00–17:00. Bữa trưa thường có 'danie dnia' — suất ăn trong ngày gồm súp và món chính, một nét sinh hoạt quen thuộc của dân văn phòng. Các công ty công nghệ và tài chính ở Warsaw áp dụng mô hình làm việc kết hợp hiện đại; môi trường làm việc nghiêm túc và nhịp độ ngày càng nhanh.",
     evening:
-      'Bữa tối xoay quanh gia đình — pierogi, kotlet schabowy (thịt heo tẩm bột chiên giòn), súp rosół chủ nhật — và những vòng đi bộ giữa sân các dãy chung cư hay dọc kè sông Vistula. Chợ Giáng sinh tháng Mười Hai khiến cả một buổi tối thứ Ba cũng mang sắc lễ hội.',
+      'Bữa tối thường xoay quanh gia đình với pierogi, kotlet schabowy (thịt heo tẩm bột chiên) và súp rosół vào Chủ nhật. Sau đó, mọi người có thể đi dạo quanh sân trong các khu chung cư hoặc dọc những lối đi ven sông Vistula. Các khu chợ Giáng sinh vào tháng Mười Hai khiến ngay cả một buổi tối thứ Ba bình thường cũng trở nên rộn ràng không khí lễ hội.',
     upsides: [
-      'Đường sắt nhanh nối Warsaw với Kraków dưới ba tiếng, và Gdańsk hay Wrocław cũng nằm trên các tuyến kết nối tốc độ.',
-      'Bờ Baltic và vùng hồ Masuria ôm lấy đất nước bằng hai nền văn hóa mùa hè hoàn toàn khác biệt.',
-      'Doanh nghiệp nói tiếng Anh ở Warsaw, Kraków và Wrocław tuyển nhân sự quốc tế với lương bản địa đang tăng.',
+      'Các tuyến tàu nhanh nối Warsaw và Kraków trong chưa đầy ba giờ; Gdańsk và Wrocław cũng có kết nối đường sắt thuận tiện.',
+      'Bờ biển Baltic và vùng hồ Masuria mang đến hai kiểu nghỉ hè hoàn toàn khác nhau ở hai đầu đất nước.',
+      'Các trung tâm doanh nghiệp sử dụng tiếng Anh tại Warsaw, Kraków và Wrocław tuyển dụng nhân sự quốc tế với mức lương trong nước ngày càng tăng.',
     ],
     downsides: [
       'Chất lượng không khí mùa đông có thể kém đi vì sưởi than ở các thị trấn nhỏ, và chính sách xã hội vẫn bảo thủ hơn Tây Âu.',
-      'Chăm sóc chuyên khoa công luôn kèm hàng đợi — bảo hiểm tư nhân rẻ đến mức đa số người đi làm tự trang bị cho mình.',
-      'Giá thuê Warsaw và Kraków tăng nhanh hơn bất cứ đâu trong nước, kéo dãn khoảng cách thủ đô với các tỉnh.',
+      'Dịch vụ khám chuyên khoa trong hệ thống y tế công thường phải chờ lâu — bảo hiểm y tế tư nhân đủ rẻ để phần lớn người đi làm lựa chọn mua thêm.',
+      'Giá thuê nhà ở Warsaw và Kraków tăng nhanh hơn các khu vực khác trong nước, khiến khoảng cách chi phí giữa thủ đô và các tỉnh ngày càng lớn.',
     ],
   },
   Romania: {
     tagline:
       'Những thị trấn Trung cổ ở Transylvania, vùng hoang dã thuộc dãy Carpathian và một trong những cộng đồng công nghệ phát triển nhanh nhất châu Âu.',
     realityCheck:
-      'Đường nông thôn và y tế còn thua Tây Âu; động đất là rủi ro được ghi nhận ở Bucharest.',
+      'Đường sá nông thôn và dịch vụ y tế còn kém xa Tây Âu; động đất là một rủi ro đã được ghi nhận tại Bucharest.',
     culture:
-      "Ấm áp kiểu Latinh-Balkan trên nền móng Transylvania: ngày tên ('ziua numelui') được mừng như sinh nhật, những cabin núi ('cabane') cuối tuần chật kín dân xông pha, và 'țuică' (rượu mận) xuất hiện ngay khi bạn bước qua ngưỡng cửa một gia đình. Làng quê vẫn sống bằng vườn cây, mứt tự làm và các cụ, trong khi Bucharest chạy theo nhịp cà phê có cồn. Lịch Chính thống lặng lẽ chia mùa cho cả năm nông thôn.",
+      "Sự ấm áp kiểu Latinh-Balkan trên nền văn hóa Transylvania: ngày lễ tên thánh ('ziua numelui') được tổ chức như sinh nhật, các nhà nghỉ trên núi ('cabane') đông kín người đi bộ đường dài vào cuối tuần, và rượu mận chưng cất 'țuică' thường được mời ngay khi bạn bước qua ngưỡng cửa một gia đình. Đời sống làng quê vẫn xoay quanh vườn cây ăn trái, các món bảo quản tự làm và ông bà trong gia đình, trong khi Bucharest vận hành với nhịp sống hối hả. Lịch lễ Chính thống giáo âm thầm định hình nhịp sinh hoạt nông thôn quanh năm.",
     people:
-      'Ấm áp, hóm hỉnh và bắt chuyện tức thì — ý kiến, chuyện cười và cả đời chuyện riêng đến trong lần gặp đầu tiên. Hiếu khách nghĩa là được dọn món ngon nhất của nhà rồi được âu yếm hỏi han về đời bạn. Dưới lớp hài mỉm mai là một thứ lạc quan thật lòng về hướng đi của đất nước.',
+      'Ấm áp, hóm hỉnh và dễ dàng bắt chuyện — quan điểm cá nhân, chuyện cười và những câu chuyện đời tư có thể xuất hiện ngay trong lần gặp đầu tiên. Lòng hiếu khách thể hiện qua việc đãi khách những món ngon nhất trong nhà, đồng thời thân tình hỏi han về cuộc sống của họ. Ẩn dưới khiếu hài hước có phần bi quan là niềm lạc quan chân thành về tương lai đất nước.',
     costOfLiving:
-      'Rẻ theo kiểu thay đổi cả ngân sách: rau củ chợ, bữa quán và dịch vụ rẻ hơn Tây Âu rất nhiều, các thành phố tỉnh còn rẻ hơn nữa. Giá thuê Bucharest và Cluj leo theo nhu cầu công nghệ. Một mức lương remote khiêm tốn sống sung như một mức lương bản địa hào phóng.',
+      'Chi phí thấp đến mức có thể làm thay đổi hoàn toàn cách bạn phân bổ ngân sách: rau củ ở chợ, bữa ăn nhà hàng và các dịch vụ đều rẻ hơn nhiều so với Tây Âu, còn các thành phố tỉnh lẻ thậm chí còn rẻ hơn nữa. Giá thuê nhà ở Bucharest và Cluj đang tăng theo nhu cầu từ ngành công nghệ. Với một mức thu nhập từ xa khiêm tốn, bạn vẫn có thể sống rất thoải mái so với mặt bằng địa phương.',
     workday:
-      "Bucharest giữ giờ 9:00–6:00, dịu bớt nhờ văn hóa trưa quán cà phê — 'meniul zilei' gồm súp, món chính và tráng miệng, rẻ hơn một ly cà phê ở phương Tây. Văn phòng IT và dịch vụ chia sẻ chạy giờ linh hoạt, tiếng Anh trước, trong khi cơ quan nhà nước giữ nhịp chậm và nhiều nghi thức.",
+      "Giờ làm việc ở Bucharest thường từ 9:00 đến 18:00, nhưng phần nào được cân bằng nhờ văn hóa ăn trưa tại quán cà phê khá phát triển. Suất ăn trong ngày 'meniul zilei' gồm súp, món chính và bánh ngọt tráng miệng, đôi khi còn rẻ hơn một ly cà phê ở Tây Âu. Các văn phòng công nghệ thông tin và dịch vụ dùng chung thường có lịch làm việc linh hoạt, ưu tiên tiếng Anh, trong khi cơ quan nhà nước vẫn duy trì nhịp làm việc chậm và nhiều nghi thức hơn.",
     evening:
-      'Mùa hè, đêm thuộc về các terase — mici (xúc xích nướng không vỏ) chấm mù tạt, nhấp bia dưới bóng những hàng cây già — và các quán phố cổ chật nếp bạn trẻ. Mùa đông chuyển về nhà với sarmale (bắp cải cuốn) và chuyến dạo mall tất yếu.',
+      "Mùa hè, buổi tối thường diễn ra ở các sân hiên ngoài trời 'terase' — nơi mọi người thưởng thức mici (xúc xích nướng không vỏ) với mù tạt và bia dưới những hàng cây đoạn. Các quán bar ở khu phố cổ cũng đông kín giới trẻ. Mùa đông, mọi người thường ở nhà ăn sarmale (bắp cải cuộn nhân thịt) hoặc đi dạo trong trung tâm thương mại, một hoạt động gần như không thể thiếu.",
     upsides: [
-      "Các lối mòn đánh dấu và nhà nghỉ núi 'cabane' trên Carpathian biến trek chòi sang chòi thành môn thể thao quốc dân, gần mọi thành phố đều với tới.",
-      'Fiber tốc độ cao chạy sâu vào tận thôn xóm — tốc độ vùng quê khiến một số nơi Tây Âu phải ngại.',
-      'Những làng người Saxon và nhà thờ thành lũy Transylvania, một cảnh quan UNESCO, nằm trong tầm cuối tuần của các thành phố lớn.',
+      "Những con đường mòn có biển chỉ dẫn và nhà nghỉ trên núi 'cabane' ở dãy Carpathian khiến các chuyến đi bộ đường dài từ nhà nghỉ này sang nhà nghỉ khác trở thành hoạt động phổ biến, với điểm xuất phát thuận tiện từ hầu hết các thành phố.",
+      'Internet cáp quang tốc độ cao phủ rộng khắp đất nước — tốc độ mạng ở nhiều vùng nông thôn còn vượt trội so với một số khu vực tại Tây Âu.',
+      'Những ngôi làng của người Saxon Transylvania và các nhà thờ kiên cố thuộc cảnh quan di sản UNESCO đều nằm trong tầm một chuyến đi cuối tuần từ các thành phố lớn.',
     ],
     downsides: [
-      'Đường nông thôn và y tế còn thua Tây Âu; động đất là rủi ro được ghi nhận ở Bucharest.',
-      'Giá thuê Bucharest và Cluj tăng vọt khi làng công nghệ lớn lên — cửa sổ giá trị hẹp lại từng năm.',
-      'Giấy tờ hành chính vẫn chuộng tờ giấy, con dấu và nhiều chuyến ra quầy — kiên nhẫn trở thành một tiện ích thiết yếu.',
+      'Đường sá nông thôn và dịch vụ y tế còn kém xa Tây Âu; động đất là một rủi ro đã được ghi nhận tại Bucharest.',
+      'Giá thuê nhà ở Bucharest và Cluj tăng nhanh cùng sự phát triển của ngành công nghệ, khiến lợi thế chi phí sinh hoạt ngày càng thu hẹp.',
+      'Thủ tục hành chính vẫn chuộng hồ sơ giấy, con dấu và nhiều lần đến trực tiếp cơ quan — bạn cần chuẩn bị sẵn sự kiên nhẫn.',
     ],
   },
   Russia: {
     tagline:
       'Lãnh thổ rộng lớn với cảnh quan đa dạng, những đô thị lớn giàu di sản văn hóa và sự khác biệt rõ rệt về khí hậu cũng như lối sống giữa các vùng.',
     realityCheck:
-      'Khí hậu, dịch vụ và điều kiện di chuyển chênh lệch rất lớn trên khắp đất nước; hãy tham khảo hướng dẫn chính thức hiện hành.',
+      'Khí hậu, dịch vụ và điều kiện đi lại khác biệt rất lớn giữa các vùng trên cả nước; hãy tham khảo hướng dẫn chính thức mới nhất trước khi lên kế hoạch.',
     culture:
-      "Tiếp khách là một màn diễn: khách được ăn đến mức quá tải, các ly chúc tuân theo một kịch bản không lời, và tiếp chuyện tử tế là môn cạnh tranh. Năm mới chứ không phải Giáng sinh sở hữu mùa cây và quà; 'banya' (nhà tắm hơi) với nghi lễ cành bạch dương là màn reset tuần; kẻ lữ hành ngồi lặng một lát trước chuyến xa để cầu may. Mê tín sống động và dễ mến — nó ấn định lúc nào nên ngồi và góc bàn nào thuộc về bạn.",
+      "Lòng hiếu khách ở đây được thể hiện rất nhiệt tình: khách được mời ăn đến no căng, các lời chúc rượu tuân theo những quy tắc bất thành văn, và khả năng tiếp đãi chu đáo gần như là một nghệ thuật để thể hiện. Năm mới, chứ không phải Giáng sinh, mới là dịp chính của mùa cây thông và quà tặng mùa đông. Nghi thức tắm hơi 'banya' với cành bạch dương là cách thư giãn và phục hồi sức lực hằng tuần. Trước những chuyến đi xa, nhiều người còn ngồi yên một lát để cầu may. Những tập tục mê tín vẫn tồn tại một cách thân thuộc — chúng có thể quyết định khi nào nên ngồi xuống và góc nào trên bàn là chỗ của bạn.",
     people:
-      'Bề ngoài hầm hố — phục vụ không kèm nụ cười, người lạ không có lời vòng vo — nhưng bên dưới là văn hóa trung thành sâu hơn đa số nơi khác: bạn bè nghĩa là cần nhau lúc 3 giờ sáng và người ta vẫn xuất hiện. Đối thoại lao vào chuyện triết học rất nhanh một khi niềm tin hình thành. Lịch sự và ấm áp song hành chẳng mâu thuẫn.',
+      'Ấn tượng ban đầu có thể khá lạnh lùng — nhân viên phục vụ không nhất thiết mỉm cười, người lạ thường không nói những câu xã giao cho có — nhưng phía sau vẻ ngoài ấy là một văn hóa coi trọng lòng trung thành sâu sắc. Tình bạn có nghĩa là sẵn sàng có mặt khi người khác cần, kể cả lúc 3 giờ sáng. Khi đã có lòng tin, cuộc trò chuyện có thể nhanh chóng chuyển sang những chủ đề triết học. Sự trang trọng và ấm áp cùng tồn tại mà không hề mâu thuẫn.',
     costOfLiving:
-      'Moscow và Petersburg định giá như đô thị toàn cầu về tiền nhà và ăn ngoài, trong khi thực phẩm, đi lại và vé văn hóa rẻ đến ngỡ ngàng — vé góc trên của một vở ballet đỉnh có khi rẻ hơn vé xem phim ở phương Tây. Các vùng còn rẻ hơn xa cả hai thủ đô. Hàng nhập khẩu là dòng giá thất thường, theo rúp và bản đồ trừng phạt.',
+      'Moscow và Saint Petersburg có giá thuê nhà và ăn uống ngang tầm các đô thị lớn trên thế giới, trong khi thực phẩm, giao thông công cộng và vé tham quan văn hóa vẫn rẻ đến bất ngờ — một chỗ ngồi ở khu vực cao của nhà hát ballet hàng đầu đôi khi còn rẻ hơn vé xem phim ở Tây Âu. Các vùng khác có chi phí thấp hơn đáng kể so với cả hai thủ đô. Hàng nhập khẩu là khoản chi biến động mạnh, phụ thuộc vào tỷ giá đồng rúp và các lệnh trừng phạt quốc tế.',
     workday:
-      'Giờ chính thức là 9:00–6:00, nhưng chuẩn mực thật kéo dài hơn — ở lại văn phòng Moscow quá 8 giờ tối chẳng có gì lạ. Chuyến đi làm có khi hoành tráng như phim: chui xuống những ga Metro treo đèn chùm qua chặng thang máy sâu, kềnh một cuốn sách hay podcast cho đoạn đường dài xuống đáy.',
+      'Giờ làm việc chính thức thường là 9:00–18:00, nhưng trên thực tế nhiều người làm muộn hơn — ở lại văn phòng tại Moscow sau 20:00 không phải chuyện hiếm. Việc đi làm đôi khi cũng giống một cảnh phim: xuống những thang cuốn sâu hun hút để đến các ga tàu điện ngầm lộng lẫy với đèn chùm, tranh thủ đọc sách hoặc nghe podcast trong suốt quãng đường di chuyển dài.',
     evening:
-      'Cuối ngày nghiêng về bên trong nhà: trà với bánh ngọt trên bàn bếp, phim bộ, và vòng đi bộ quanh công viên khu. Cuối tuần thuộc về dacha — gieo trồng tháng Năm, thu hoạch tháng Chín — còn mùa đông thuộc về các sân băng công viên Gorky.',
+      'Buổi tối thường thiên về sinh hoạt trong nhà: uống trà và ăn bánh ngọt bên bàn bếp, xem phim bộ rồi đi dạo quanh công viên trong khu phố. Cuối tuần thường dành cho nhà nghỉ ngoại ô dacha — trồng trọt vào tháng Năm và thu hoạch vào tháng Chín — còn mùa đông là thời điểm các sân trượt băng ở công viên Gorky nhộn nhịp.',
     upsides: [
-      'Bolshoi, Hermitage và các dàn nhạc lớn định giá vé theo tú tiền bản địa — văn hóa hàn lâm thành lệ hằng tuần.',
-      'Tàu cao tốc Sapsan nối Moscow và Petersburg chừng bốn tiếng, biến hai thủ đô thành một hành lang.',
-      'Tàu nằm liên tỉnh biến những cự ly lục địa thành khả thi — thức dậy cách đó 700 cây số là chuyện thường.',
+      'Nhà hát Bolshoi, bảo tàng Hermitage và các dàn nhạc giao hưởng lớn có giá vé phù hợp với túi tiền người dân địa phương — thưởng thức nghệ thuật hàn lâm có thể trở thành thói quen hằng tuần.',
+      'Tàu cao tốc Sapsan nối Moscow và Saint Petersburg trong khoảng bốn giờ, giúp hai thủ đô trở thành một hành lang di chuyển thuận tiện.',
+      'Các chuyến tàu giường nằm đường dài giúp việc đi qua những khoảng cách khổng lồ trở nên dễ dàng hơn — thức dậy ở một thành phố cách nơi khởi hành 700 km là chuyện bình thường.',
     ],
     downsides: [
-      'Khí hậu, dịch vụ và điều kiện di chuyển chênh lệch rất lớn trên khắp đất nước; hãy tham khảo hướng dẫn chính thức hiện hành.',
-      'Thẻ do nước ngoài phát hành không dùng được ở bất kỳ đâu trong nước — đời sống hằng ngày xoay quanh tiền mặt hoặc thẻ Mir phát hành nội địa.',
-      'Khoảng cách thuộc tầm lục địa: một chuyến cuối tuần có thể phải băng múi giờ, và lựa chọn thưa dần ngoài các hành lang chính.',
+      'Khí hậu, dịch vụ và điều kiện đi lại khác biệt rất lớn giữa các vùng trên cả nước; hãy tham khảo hướng dẫn chính thức mới nhất trước khi lên kế hoạch.',
+      'Thẻ thanh toán do ngân hàng nước ngoài phát hành không hoạt động tại Nga — đời sống hằng ngày chủ yếu dựa vào tiền mặt hoặc thẻ Mir do ngân hàng trong nước phát hành.',
+      'Khoảng cách giữa các địa điểm có quy mô lục địa: một chuyến đi cuối tuần đôi khi phải vượt qua nhiều múi giờ, còn lựa chọn di chuyển ngày càng hạn chế khi rời xa các tuyến đường chính.',
     ],
   },
   'San Marino': {
     tagline:
       'Nền cộng hòa có lịch sử từ thời Trung cổ nằm trên đỉnh núi, với những tòa tháp dựng bên vách đá, nhìn xuống vùng đồi Emilia-Romagna.',
     realityCheck:
-      'Giấy phép cư trú giới hạn theo chỉ tiêu, và gần như toàn bộ đời sống thực tế diễn ra qua các thị trấn Ý lân cận.',
+      'Giấy phép cư trú bị giới hạn theo chỉ tiêu, và gần như mọi nhu cầu sinh hoạt thực tế đều được đáp ứng thông qua các thị trấn lân cận của Ý.',
     culture:
-      "Nền cộng hòa còn tồn tại lâu đời nhất thế giới theo lời kể của chính dân nước này — họ tính từ một người thợ đá tên Marinus ở thế kỷ thứ tư — ngày nay do hai Thống đốc Nhiếp chính đứng đầu, thay nhau mỗi sáu tháng. 'Torta Tre Monti' (bánh wafer lớp lớp đặt tên theo ba tòa tháp) là món tráng miệng quốc gia, nghề in tem là một ngành công nghiệp tí hon, và đời sống Ý chảy vào ra chẳng có ma sát biên giới. Khu trung tâm cổ là một sống núi mọc tháp nhìn xuống đồi Romagna.",
+      "Theo cách người dân tự hào kể lại, đây là nền cộng hòa còn tồn tại lâu đời nhất thế giới — lịch sử được tính từ một người thợ đá tên Marinus vào thế kỷ thứ tư. Ngày nay, đất nước được điều hành bởi hai Thống đốc Nhiếp chính, thay phiên nhau sau mỗi sáu tháng. 'Torta Tre Monti' (bánh wafer nhiều lớp đặt tên theo ba tòa tháp) là món tráng miệng đặc trưng của quốc gia, ngành sản xuất tem tuy nhỏ nhưng có vai trò đáng kể, còn đời sống thường nhật gắn bó chặt chẽ với nước Ý mà hầu như không gặp trở ngại về biên giới. Khu phố cổ nằm trên một dãy núi với những tòa tháp nhìn xuống vùng đồi Romagna.",
     people:
-      'Tự hào, lịch sự kiểu cung cách và quấn chặt theo mạng lưới họ hàng — người Sammarinesi nắm giữ một trong những quốc tịch lâu đời nhất thế giới và đối xử với nó đúng như vậy. Đa số nói cả phương ngữ Romagna lẫn tiếng Ý chuẩn. Dân số nhỏ đến nỗi gia đình nào cũng biết gia đình nào, và tình bạn tính theo thế hệ.',
+      'Tự hào về bản sắc, lịch thiệp và gắn bó chặt chẽ với mạng lưới gia đình — người Sammarinese coi trọng quốc tịch lâu đời của mình và xem đó là một phần quan trọng trong bản sắc. Phần lớn cư dân sử dụng cả phương ngữ Romagna lẫn tiếng Ý chuẩn. Dân số nhỏ đến mức các gia đình hầu như đều biết nhau, còn tình bạn thường được duy trì qua nhiều thế hệ.',
     costOfLiving:
-      'Giá cả là của Ý — chính xác hơn là của Romagna: đi chợ, bữa ăn và dịch vụ ngang với vùng dưới núi, chẳng dính dáng gì hình mẫu thiên đường thuế. Nhà ở mới là cái bẫy; nguồn cung quá ít và phần lớn truyền tay trong các gia đình. Xăng và một số mặt hàng rẻ hơn chút so với mức Ý tương đương.',
+      'Giá cả mang mặt bằng của nước Ý, cụ thể là vùng Romagna: thực phẩm, bữa ăn và các dịch vụ có mức giá tương tự khu vực bên dưới ngọn núi, chứ không phải kiểu đắt đỏ của một thiên đường thuế. Nhà ở mới là vấn đề khó khăn; nguồn cung rất ít và phần lớn được chuyển nhượng trong nội bộ các gia đình. Nhiên liệu và một số mặt hàng có giá thấp hơn đôi chút so với mặt bằng chung ở Ý.',
     workday:
-      'Ngày làm theo khung giờ Ý: sáng đúng giờ, bữa trưa thoải mái dài, với ngân hàng, bán lẻ và du lịch làm ba cột trụ. Nhiều nhân viên vượt đèo lên từ Romagna mỗi sáng, và đến chạng vạng thì các con dốc quanh co cùng cáp treo funivia đã vắng tanh.',
+      'Nhịp làm việc theo giờ giấc kiểu Ý: buổi sáng bắt đầu đúng giờ, bữa trưa kéo dài đầy đủ, còn ngân hàng, bán lẻ và du lịch là những ngành chủ lực. Nhiều nhân viên đi làm hằng ngày từ vùng Romagna bên dưới lên núi. Đến đầu buổi tối, những con đường quanh co và tuyến cáp treo funivia thường vắng khách.',
     evening:
-      'Đêm yên tĩnh đúng chất đỉnh núi: ly aperitivo ở Piazza della Libertà và đi dạo hoàng hôn dọc tường thành sát vực cạnh Tháp Thứ Nhất. Muốn nhộn nhịp hơn, cáp treo trôi xuống Borgo Maggiore, và những trattoria Rimini chỉ nửa giờ đường.',
+      'Buổi tối trên đỉnh núi yên tĩnh và thanh bình: người dân thưởng thức aperitivo ở Piazza della Libertà rồi đi dạo ngắm hoàng hôn dọc những bức tường thành sát vách đá gần Tháp Thứ Nhất. Nếu muốn một buổi tối sôi động hơn, bạn có thể đi cáp treo xuống Borgo Maggiore hoặc ghé các quán trattoria ở Rimini, cách đó chỉ nửa giờ.',
     upsides: [
-      'Thuế nhẹ hơn Ý trên một số phương diện, đủ để sống thoải mái với mức giá vùng bình thường.',
-      'Bãi biển Adriatic Rimini nằm nửa giờ dưới núi, và những hành lang vòm Bologna chỉ hai tiếng lái thẳng.',
-      'Tội phạm gần như không tồn tại, và đất nước nhỏ đến mức quan chức tự nghe điện thoại của chính mình.',
+      'Thuế suất thấp hơn Ý ở một số lĩnh vực giúp cư dân có thể sống thoải mái với mức giá sinh hoạt thông thường của khu vực.',
+      'Các bãi biển Adriatic ở Rimini chỉ cách chân núi nửa giờ, còn những dãy hành lang mái vòm ở Bologna có thể đến bằng ô tô trong khoảng hai giờ.',
+      'Tội phạm gần như không đáng kể, và quy mô nhỏ của quốc gia khiến người dân có thể dễ dàng liên hệ trực tiếp với các quan chức.',
     ],
     downsides: [
-      'Giấy phép cư trú giới hạn theo chỉ tiêu, và gần như toàn bộ đời sống thực tế diễn ra qua các thị trấn Ý lân cận.',
-      'Buổi tối và chủ nhật nghiêm khắc kiểu làng im: cửa hàng đóng sớm và ngọn núi tắt đèn từ chín giờ.',
-      'Tìm nhà dựa vào tai nghe miệng chứ không phải bảng đăng tin — căn hộ hiếm khi ra thị trường mở.',
+      'Giấy phép cư trú bị giới hạn theo chỉ tiêu, và gần như mọi nhu cầu sinh hoạt thực tế đều được đáp ứng thông qua các thị trấn lân cận của Ý.',
+      'Buổi tối và ngày Chủ nhật yên ắng như ở một ngôi làng nhỏ: cửa hàng đóng cửa sớm và trên núi gần như tắt hết đèn từ 21:00.',
+      'Muốn tìm nhà thường phải nhờ người quen giới thiệu thay vì tìm trên các trang đăng tin — căn hộ hiếm khi được đưa ra thị trường cho thuê hoặc mua bán công khai.',
     ],
   },
   Serbia: {
     tagline:
       'Cuộc sống về đêm sôi động suốt ngày đêm trên những con thuyền neo bên sông ở Belgrade, ẩm thực thịnh soạn và chi phí sinh hoạt hợp lý tại các thành phố lớn.',
     realityCheck:
-      'Sương mù mùa đông có thể đọng trên Belgrade, và chính trị hội nhập EU làm rối một số kế hoạch dài hạn.',
+      'Khói bụi mùa đông có thể bao phủ Belgrade, còn những bất ổn xoay quanh tiến trình hội nhập EU khiến một số kế hoạch dài hạn trở nên khó lường.',
     culture:
-      "'Slava' — ngày thánh của gia đình, mừng bằng nến, bánh nghi lễ và cửa nhà rộng mở — được UNESCO ghi danh và là định chế mạnh nhất lịch năm; đại gia đình luân chuyển qua slava của từng thành viên. 'Inat' (lòng kiêu căng ngang tàng, cố làm ngược chỉ để cứng đầu) là nguyên tắc vận hành quốc gia mà người ta thừa nhận với nụ cười. Chữ Cyrillic và Latin sẻ nhau từng con phố, và mùa thu rang ajvar thơm lừng cả khu dân.",
+      "'Slava' — ngày lễ vị thánh bảo hộ của gia đình, được tổ chức bằng nến, bánh nghi lễ và việc mở cửa đón khách — đã được UNESCO ghi danh và là một trong những truyền thống quan trọng nhất trong năm; các thành viên đại gia đình lần lượt tổ chức ngày slava của riêng mình. 'Inat' (tinh thần ngang bướng, quyết làm ngược chỉ để thể hiện sự bất phục) được xem như một nét tính cách quốc gia và thường được nhắc đến với sự hài hước. Chữ Cyrillic và Latin cùng xuất hiện trên khắp các con phố, còn mùa thu, hương ớt nướng làm ajvar lan khắp các khu dân cư.",
     people:
-      'Nhiệt tình, trung thành, sẵn sàng cãi nhau rồi ôm nhau nhanh hơn — ở đây to tiếng chẳng phải giận. Hiếu khách thấm sâu: gia đình của một người bạn sẽ nhận bạn vào nhà trong vòng vài tuần. Hài đen và tính tự nhận thức là mặc định của trò chuyện, còn chê Belgrade là truyền thống của người Belgrade.',
+      'Giàu cảm xúc, trung thành, dễ tranh luận nhưng cũng nhanh chóng làm hòa — ở đây, nói lớn tiếng không có nghĩa là đang tức giận. Lòng hiếu khách rất sâu đậm: chỉ sau vài tuần, gia đình một người bạn có thể xem bạn như người nhà. Hài hước đen và khả năng tự giễu là những nét quen thuộc trong trò chuyện; riêng việc than phiền về Belgrade gần như đã trở thành truyền thống của người dân thành phố.',
     costOfLiving:
-      'Belgrade giữ nhịp đô thị lớn ở mức giá Balkan: bữa quán, chầu cà phê và đêm chơi ngoài chỉ bằng một phần phương Tây, còn tiền thuê nhà tuy tăng hằng năm vẫn dưới mức các nước cùng vùng. Đi chợ rẻ; hàng nhập định giá kiểu phương Tây. Phép tính thuận nhất với người mang thu nhập từ bên ngoài vào.',
+      'Belgrade mang đến nhịp sống đô thị lớn với mức giá kiểu Balkan: ăn nhà hàng, ngồi cà phê và vui chơi buổi tối rẻ hơn nhiều so với các thủ đô Tây Âu. Tiền thuê nhà vẫn thấp hơn nhiều thành phố trong khu vực, dù tăng đều mỗi năm. Thực phẩm trong nước có giá phải chăng, nhưng hàng nhập khẩu thường đắt ngang Tây Âu. Mức sống đặc biệt dễ chịu với người có thu nhập từ nước ngoài.',
     workday:
-      "Belgrade giữ giờ cỡ 9:00–5:00, nhưng giờ bắt đầu thật sự do ly 'domaća kafa' (cà phê nấu tay) đầu tiên quyết định. IT là đầu máy — các hãng dev outsource chạy lịch thân thiện phương Tây, nói tiếng Anh — trong khi cơ quan nhà nước vẫn nhịp chậm và nhiều nghi lễ.",
+      "Giờ làm việc ở Belgrade thường quanh mức 9:00–17:00, nhưng ngày làm việc thực sự bắt đầu sau tách 'domaća kafa' (cà phê pha trên bếp) đầu tiên. Công nghệ thông tin là động lực chính của nền kinh tế: các công ty gia công phần mềm thường làm việc theo giờ thuận tiện cho khách hàng phương Tây và sử dụng tiếng Anh, trong khi cơ quan nhà nước vẫn vận hành chậm rãi, nặng tính thủ tục.",
     evening:
-      'Skadarlija và các kafana của nó — quán rượu bohemian lát đá với nhạc tamburica sống — đỡ đầu những đêm kinh điển gồm roštilj (nướng), rakija và ngồi lâu không vội vã. Korzo tối lấp đầy phố Knez Mihailova, và hàng hiên cà phê dọc sông Sava chơi đến khuya.',
+      'Những quán kafana ở Skadarlija — các quán rượu mang phong cách bohemian, nằm trên những con phố lát đá và có nhạc tamburica biểu diễn trực tiếp — là điểm hẹn cho những buổi tối truyền thống với roštilj (đồ nướng), rakija và những cuộc vui kéo dài thong thả. Phố Knez Mihailova đông người đi dạo vào buổi tối, còn các quán cà phê ven sông Sava mở cửa đến khuya.',
     upsides: [
-      'Lễ hội EXIT lấp pháo đài Novi Sad bằng dàn nghệ sĩ toàn cầu mỗi tháng Bảy — một trong những lễ hội lớn châu Âu thành lệ thường của dân bản.',
-      'Đồi nho Fruška Gora và các tu viện ven Danube cách thủ đô một tiếng, chuẩn bài cho những cuối tuần nhàn.',
-      'Các hãng dev outsource tuyển ưu tiên tiếng Anh, với mức lương về sức mua xa hơn hẳn chi phí bản địa.',
+      'Lễ hội EXIT đưa dàn nghệ sĩ quốc tế đến biểu diễn tại pháo đài Novi Sad vào tháng Bảy hằng năm — một trong những lễ hội âm nhạc lớn của châu Âu, đồng thời là sự kiện quen thuộc với người dân địa phương.',
+      'Những ngọn đồi trồng nho ở Fruška Gora và các tu viện ven sông Danube chỉ cách thủ đô khoảng một giờ, rất thuận tiện cho những chuyến đi cuối tuần.',
+      'Các công ty gia công phần mềm thường tuyển dụng với tiếng Anh là ngôn ngữ làm việc chính; mức lương có thể mang lại sức mua đáng kể so với chi phí sinh hoạt địa phương.',
     ],
     downsides: [
-      'Sương mù mùa đông có thể đọng trên Belgrade, và chính trị hội nhập EU làm rối một số kế hoạch dài hạn.',
-      'Giao thông và chỗ đậu xe của Belgrade hỗn loạn vì lỗi thiết kế lâu đời — ô tô ở đây là một cuộc đàm phán hằng ngày.',
-      'Lương bản địa thua xa giá hàng nhập: bất cứ thứ gì có thương hiệu, đồ điện hay hàng ngoại đều đeo tem giá phương Tây.',
+      'Khói bụi mùa đông có thể bao phủ Belgrade, còn những bất ổn xoay quanh tiến trình hội nhập EU khiến một số kế hoạch dài hạn trở nên khó lường.',
+      'Giao thông và chỗ đậu xe ở Belgrade hỗn loạn do quy hoạch đô thị tồn tại nhiều bất cập từ lâu — sở hữu ô tô đồng nghĩa với việc phải xoay xở mỗi ngày.',
+      'Lương trong nước không theo kịp giá hàng nhập khẩu: đồ có thương hiệu, thiết bị điện tử và hàng ngoại thường mang mức giá tương đương Tây Âu.',
     ],
   },
   Slovakia: {
     tagline:
       'Những cung đường trekking trên dãy High Tatras, các thị trấn nghỉ dưỡng suối khoáng và những thành phố lịch sử nhỏ gọn với mức sống phải chăng ngay sát Áo.',
     realityCheck:
-      'Thị trường việc làm quốc tế nhỏ; vùng nông thôn phía đông thua vùng Bratislava về lương và dịch vụ.',
+      'Thị trường việc làm quốc tế khá nhỏ; khu vực nông thôn phía đông có mức lương và chất lượng dịch vụ thấp hơn vùng Bratislava.',
     culture:
-      "Truyền thống dân gian thực sự còn sống: 'fujara' — cây sáo chăn cừu thổi bồi âm được UNESCO ghi danh — vẫn vang ở những lễ hội như Východná, và cuối tuần thuộc về các mảnh vườn 'chata' cùng nhà gỗ gia đình. Văn hóa phô mai cừu trú ngụ sâu trong núi — 'bryndza' là sản phẩm di sản được bảo hộ — còn đi núi là giải trí mặc định chứ chẳng phải thú chơi ngách. Chủ nhật làng quê vẫn chia tuần cho phần lớn đất nước.",
+      "Truyền thống dân gian vẫn hiện diện sống động: 'fujara' — loại sáo chăn cừu tạo âm bội, được UNESCO ghi danh — vẫn vang lên tại những lễ hội như Východná, còn cuối tuần thường dành cho những mảnh vườn 'chata' và nhà nghỉ nhỏ của gia đình. Văn hóa phô mai cừu có vị trí đặc biệt ở các vùng núi — 'bryndza' là sản phẩm truyền thống được bảo hộ — và đi bộ đường dài là hoạt động giải trí phổ biến, chứ không phải thú vui của một nhóm nhỏ. Ở nhiều vùng, sinh hoạt ngày Chủ nhật tại làng quê vẫn định hình nhịp sống cả tuần.",
     people:
-      'Khiêm tốn, thực tế và giữ mình lúc đầu — sự ấm áp của người Slovak thể hiện qua lời đề nghị giúp và mời ăn chứ không phải lời tuyên bố. Lịch sự tan dần thành hài hước kiểu khô theo thời gian. Tình bạn tích lũy qua hoạt động chung: câu lạc bộ đi núi, căn nhà gỗ, giải thể thao.',
+      'Ban đầu khá khiêm tốn, thực tế và kín đáo — người Slovakia thể hiện sự ấm áp bằng cách giúp đỡ và mời bạn dùng bữa hơn là nói những lời hoa mỹ. Theo thời gian, sự dè dặt nhường chỗ cho lối hài hước khô khan. Tình bạn thường hình thành qua những hoạt động chung như câu lạc bộ leo núi, những kỳ nghỉ ở nhà nghỉ gia đình hay các giải đấu thể thao.',
     costOfLiving:
-      'Tiền thuê Bratislava thấp hơn Vienna cách một tiếng về phía tây đáng kể, và phần còn lại của đất nước sụt giá mạnh từ đó. Đi chợ, đi lại và dịch vụ đều thấp. Miền đông và các thị trấn tỉnh rẻ hơn thủ đô một cách kịch tính, chênh lệch có khi lên tới một nửa.',
+      'Tiền thuê nhà ở Bratislava thấp hơn đáng kể so với Vienna, cách đó khoảng một giờ về phía tây; càng đi xa thủ đô, chi phí sinh hoạt càng giảm. Thực phẩm, giao thông công cộng và các dịch vụ đều tương đối rẻ. Miền đông và những thị trấn tỉnh lẻ có chi phí thấp hơn Bratislava rất nhiều.',
     workday:
-      "Bratislava chạy giờ 8:00–4:30, và bữa trưa set 'denné menu' là một định chế — súp cộng món chính vài euro, ăn trên bàn tử tế chứ không phải trên mặt bàn làm việc. Các nhà máy ô tô, trung tâm dịch vụ chia sẻ và văn phòng IT đặt nhịp, và đi làm sang Vienna mỗi ngày là phương án hoàn toàn khả thi.",
+      "Ở Bratislava, giờ làm việc thường từ 8:00 đến 16:30. Bữa trưa theo suất 'denné menu' là một nét sinh hoạt quen thuộc: chỉ vài euro cho một phần súp và món chính, được ăn đàng hoàng tại bàn thay vì ngay trên bàn làm việc. Các nhà máy ô tô, trung tâm dịch vụ dùng chung và văn phòng công nghệ thông tin là những lĩnh vực định hình nhịp làm việc. Việc đi làm hằng ngày sang Vienna cũng là lựa chọn thực tế.",
     evening:
-      'Giờ tan làm mang hình dáng bờ sông: dạo bến Danube hay các ngõ phố cổ, ly pivo trong pivnica, bóng đá trên TV quán rượu. Bữa tối có khi là bryndzové halušky (bánh bột khoai ăn kèm phô mai cừu) — nặng bụng, được yêu, và tốt nhất là đi bộ tiêu sau đó.',
+      'Buổi tối sau giờ làm thường gắn với những không gian ven sông: đi dạo dọc bờ Danube hoặc qua các con phố trong khu phố cổ, uống một ly pivo tại quán pivnica và xem bóng đá trên màn hình quán rượu. Bữa tối có thể là bryndzové halušky (bánh bột khoai tây ăn kèm phô mai cừu) — món ăn đậm đà, chắc bụng và rất được yêu thích, nhưng ăn xong có lẽ nên đi bộ một vòng.',
     upsides: [
-      'Sân bay, concert và các đường bay của Vienna cách một tiếng về phía tây — một đô thị lớn dùng như hạ tầng.',
-      'Dãy hành lang suối khoáng cổ Piešťany cho một cuối tuần chậm rãi ngâm nước nóng đích thực.',
-      'Lối mòn đánh dấu, nhà nghỉ núi và xe buýt tới đầu đường mòn biến leo núi chủ nhật thành hệ thống quốc dân vận hành thật.',
+      'Sân bay Vienna, các buổi hòa nhạc và mạng lưới đường bay quốc tế chỉ cách khoảng một giờ về phía tây — bạn có thể tận dụng tiện ích của một đô thị lớn mà không cần sống ở đó.',
+      'Những dãy hành lang tắm khoáng cổ kính tại Piešťany là điểm đến lý tưởng cho một cuối tuần thư thả với trải nghiệm ngâm mình trong suối nước nóng.',
+      'Hệ thống đường mòn có biển chỉ dẫn, nhà nghỉ trên núi và xe buýt đến các điểm xuất phát giúp việc đi bộ đường dài vào Chủ nhật trở thành hoạt động dễ tiếp cận trên khắp cả nước.',
     ],
     downsides: [
-      'Thị trường việc làm quốc tế nhỏ; vùng nông thôn phía đông thua vùng Bratislava về lương và dịch vụ.',
-      'Khối chung cư thời cộng sản chiếm lĩnh nguồn nhà ở — tình trạng mỗi tòa một khác, và chi phí tu sửa đè lên chủ nhà.',
-      'Mùa đông miền xuôi xám và ẩm, với mùa cao điểm núi ngắn hơn những cuốn brochure gợi ý.',
+      'Thị trường việc làm quốc tế khá nhỏ; khu vực nông thôn phía đông có mức lương và chất lượng dịch vụ thấp hơn vùng Bratislava.',
+      'Các khu chung cư xây từ thời cộng sản chiếm tỷ trọng lớn trong nguồn cung nhà ở — chất lượng mỗi tòa nhà khác nhau đáng kể, và chủ sở hữu thường phải tự gánh chi phí cải tạo.',
+      'Mùa đông ở vùng đồng bằng thường âm u và ẩm ướt; mùa có thể tận hưởng khung cảnh núi Alps đẹp như bưu thiếp ngắn hơn nhiều so với những gì tài liệu du lịch gợi ra.',
     ],
   },
   Slovenia: {
     tagline:
       'Hồ Bled và dãy Alps Julian chỉ cách Ljubljana chưa đầy một giờ — một thủ đô nhỏ gọn, nơi nhịp sống chậm rãi gắn liền với văn hóa quán cà phê.',
     realityCheck:
-      'Nhà ở Ljubljana khan hiếm, và tiếng Slovenia cần thiết cho phần lớn việc hành chính và nghề nghiệp.',
+      'Nhà ở tại Ljubljana khan hiếm, và tiếng Slovenia là yêu cầu cần thiết trong phần lớn công việc hành chính cũng như các vị trí chuyên môn.',
     culture:
-      "Một quốc gia của những người nuôi ong — ong Carniolan là giống bản địa, Ngày Ong thế giới là sáng kiến của Slovenia, và tổ ong đứng ngay trong vườn nhà thường — và một quốc gia của dân leo núi, với 'pohodništvo' (đi bộ núi) là môn thể thao quốc dân. Rượu vang cực kỳ địa phương, vườn nho gối đầu vào đồi của mỗi vùng. Xã hội nhỏ đến nỗi cựu tổng thống nổi tiếng đạp xe đi làm mà mọi người thấy đó là chuyện thường.",
+      "Đây là đất nước của những người nuôi ong — ong mật Carniolan có nguồn gốc bản địa, Ngày Ong Thế giới là sáng kiến của Slovenia, và tổ ong có mặt ngay trong những khu vườn bình thường — đồng thời cũng là đất nước của những người mê đi bộ đường dài, với 'pohodništvo' (đi bộ đường núi) là hoạt động giải trí phổ biến nhất. Rượu vang mang đậm tính địa phương, với những vườn nho trải khắp các vùng đồi. Xã hội nhỏ đến mức một cựu tổng thống từng nổi tiếng vì đạp xe đi làm, và người dân xem đó là chuyện hết sức bình thường.",
     people:
-      'Lịch sự, dè dặt và thực tế về ngoài trời — lời mời ban đầu thường hướng về lối mòn hơn là phòng khách, và tình bạn chứng minh mình qua sự đáng tin. Người Slovenia âm thầm tự hào và cũng tự trêu về điều đó. Một khi bạn đã vào trong, sự ấm áp là thật và lời giúp là cụ thể.',
+      'Lịch sự, kín đáo và thực tế, đặc biệt trong các hoạt động ngoài trời — những lời mời đầu tiên thường là cùng đi bộ trên đường mòn hơn là đến nhà chơi, còn tình bạn được thể hiện qua sự đáng tin cậy. Người Slovenia có niềm tự hào thầm lặng và cũng không ngại tự trêu mình về điều đó. Một khi đã trở nên thân thiết, bạn sẽ nhận được sự ấm áp chân thành và sự giúp đỡ thiết thực.',
     costOfLiving:
-      'Mức giá ngang Áo trong khi lương thua xa — góc giàu có nhất cựu Nam Tư cũng là góc đắt nhất. Ljubljana gánh phần premium; các thị trấn tỉnh và miền đông dịu đi. Rau củ chợ và vang địa phương giữ ngân sách ăn uống trong giới hạn, nhưng ăn kiểu Ý ở quảng trường thì trả giá Ý.',
+      'Giá cả gần ngang Áo trong khi mức lương thấp hơn — vùng có mức sống cao nhất trong số các nước thuộc Nam Tư cũ cũng là nơi đắt đỏ nhất. Ljubljana có chi phí cao hơn hẳn, còn các thị trấn tỉnh lẻ và khu vực phía đông dễ chịu hơn. Rau củ mua ở chợ và rượu vang địa phương giúp ngân sách ăn uống không quá căng thẳng, nhưng ăn uống kiểu Ý tại các quảng trường thì phải trả mức giá tương đương ở Ý.',
     workday:
-      "Ljubljana bắt đầu sớm — tại bàn lúc 8:00, tan 4:00, và thứ Sáu thường tan 2:00, vì nhiều công ty nén tuần vào thứ Hai đến thứ Năm. 'Malica' (bữa trưa được trợ cấp trong giờ làm) là phúc lợi tiêu chuẩn, và ở thành phố cỡ này, đi làm chỉ là một vòng đạp xe.",
+      "Ljubljana bắt đầu ngày làm việc khá sớm — có mặt tại bàn lúc 8:00, tan làm lúc 16:00 và thường kết thúc từ 14:00 vào thứ Sáu, vì nhiều công ty bố trí phần lớn công việc trong khoảng thứ Hai đến thứ Năm. 'Malica' (bữa trưa được trợ cấp trong ngày làm việc) là phúc lợi phổ biến, và trong một thành phố nhỏ như thế này, đi làm bằng xe đạp là chuyện bình thường.",
     evening:
-      'Sau giờ làm là bờ sông Ljubljanica — ly bia hay kava chậm rãi trên bàn ven sông — kèm bữa tối štruklji (bánh cuốn) và thói quen quốc dân trốn về phía Alps Julian, nơi các đầu đường mòn cách chưa đầy một tiếng.',
+      'Sau giờ làm, người dân thường tìm đến bờ sông Ljubljanica để nhâm nhi bia hoặc cà phê kava tại những chiếc bàn ven sông. Bữa tối có thể có štruklji (món bột cuộn nhân), và nhiều người có thói quen tìm về phía dãy Alps Julian để đi bộ đường dài — các điểm xuất phát của những cung đường núi chỉ cách thành phố chưa đầy một giờ.',
     upsides: [
-      'Lộ trình đánh dấu của Đường núi Slovenia băng qua những sống núi — một xương sống leo núi quốc gia với nhà nghỉ dọc đường.',
-      'Bãi biển Adriatic ở Koper cách thủ đô dưới chín mươi phút — tắm biển sau giờ làm là lời hứa địa lý giữ được.',
-      'Tư cách EU và đồng euro giữ cho đi lại, ngân hàng và giấy tờ trơn tru với những ai gắn với EU.',
+      'Tuyến Đường mòn Núi Slovenia có biển chỉ dẫn băng qua các dãy núi của đất nước, tạo thành một mạng lưới leo núi xuyên suốt với các nhà nghỉ trên núi dọc đường.',
+      'Bờ biển Adriatic tại Koper cách thủ đô chưa đến 90 phút — việc đi tắm biển sau giờ làm hoàn toàn khả thi về mặt khoảng cách.',
+      'Tư cách thành viên EU và khu vực đồng euro giúp việc đi lại, giao dịch ngân hàng và xử lý giấy tờ thuận tiện hơn đối với những người có liên hệ với EU.',
     ],
     downsides: [
-      'Nhà ở Ljubljana khan hiếm, và tiếng Slovenia cần thiết cho phần lớn việc hành chính và nghề nghiệp.',
-      'Đám đông cuối tuần ở những điểm nổi — bờ hồ Bled, ven biển — cũng chạm tới người dân; sự yên tĩnh đòi hỏi các lối mòn hạng hai.',
-      'Đời chơi về đêm chạy chậm và sớm — các chầu ngoài trời vãn nhanh sau chín giờ, và tự phát không phải mặc định.',
+      'Nhà ở tại Ljubljana khan hiếm, và tiếng Slovenia là yêu cầu cần thiết trong phần lớn công việc hành chính cũng như các vị trí chuyên môn.',
+      'Cuối tuần, những điểm du lịch nổi tiếng như bờ hồ Bled và vùng ven biển thường đông đúc, gây bất tiện cả cho cư dân địa phương; muốn tìm sự yên tĩnh, bạn thường phải chọn những cung đường ít nổi tiếng hơn.',
+      'Đời sống xã hội khá trầm lắng và kết thúc sớm — các hoạt động vui chơi bên ngoài thường thưa dần sau 21:00, còn những cuộc hẹn ngẫu hứng không phải điều phổ biến.',
     ],
   },
   Sweden: {
     tagline:
       'Lối sống chừng mực theo tinh thần lagom, thiên nhiên quần đảo còn nguyên sơ, những giờ nghỉ cà phê fika và tinh thần đổi mới dựa trên sự bình đẳng.',
     realityCheck:
-      'Nhiệt độ đóng băng dưới 0 và giờ ánh sáng ngắn vào mùa đông, cộng thêm hàng đợi dài để chờ thuê căn hộ.',
+      'Nhiệt độ có thể xuống dưới 0°C và thời gian có ánh sáng ban ngày rất ngắn vào mùa đông, trong khi việc tìm thuê căn hộ thường phải chờ đợi lâu.',
     culture:
-      "Lịch năm có hiến pháp riêng: 'fredagsmys' — tối thứ sáu ấm cúng với taco và tivi — là định chế quốc gia, Midsummer với cột may, cá trích và bài hát snaps vượt trên cả Năm mới, và 'nummerlapp' (phiếu xếp hàng) cai trị mọi quầy bằng sự đồng lòng im lặng. Ánh sáng mùa hè được tiêu ngoài trời với sự nghiêm túc mà mùa đông đòi lại. Rượu chạy qua chuỗi độc quyền nhà nước, nơi giữ giờ thứ Bảy ngắn và đóng cửa nguyên Chủ nhật.",
+      "Lịch sinh hoạt trong năm gần như có hiến pháp riêng: 'fredagsmys' — tối thứ Sáu ấm cúng với taco và tivi — là một truyền thống quốc gia; lễ Midsummer với cây nêu, cá trích và những bài hát khi uống rượu snaps còn được coi trọng hơn cả Tết Dương lịch. 'Nummerlapp' (phiếu lấy số thứ tự) hiện diện ở hầu hết các quầy dịch vụ, và mọi người lặng lẽ tuân theo trật tự xếp hàng. Người Thụy Điển tận dụng ánh sáng mùa hè để hoạt động ngoài trời hết mình, như thể bù đắp cho những tháng mùa đông u ám. Rượu bia được bán qua hệ thống cửa hàng độc quyền của nhà nước, vốn có giờ mở cửa ngắn vào thứ Bảy và đóng cửa hoàn toàn vào Chủ nhật.",
     people:
-      'Tốt bụng, chu đáo và chậm xâm phạm — không gian cá nhân được tôn trọng đến mức việc khởi đầu tiếp xúc gần như là nhiệm vụ của người mới. Sự thẳng thắn trầm tĩnh và mang hình hài đồng thuận; bất đồng đến như một câu hỏi. Tình bạn, một khi đã thành, đáng tin và không drama, xây quanh các hoạt động chung chứ không phải những chuyến ghé tự phát.',
+      'Tốt bụng, chu đáo và ít khi chủ động xen vào chuyện người khác — không gian riêng tư được tôn trọng đến mức người mới thường phải tự mình bắt chuyện trước. Sự thẳng thắn được thể hiện nhẹ nhàng và hướng đến đồng thuận; ngay cả khi bất đồng, người ta cũng thường mở lời bằng một câu hỏi. Một khi đã hình thành, tình bạn thường bền vững, ít drama và được vun đắp qua các hoạt động chung hơn là những chuyến ghé thăm bất chợt.',
     costOfLiving:
-      'Cao nhưng phân bổ đều: đi chợ hợp lý, phương tiện công cộng giá phải, còn tiền thuê, dịch vụ và bữa nhà hàng gánh phần premium. Thuế của chuỗi độc quyền biến rượu thành món mua có kế hoạch. Lương được điều chỉnh theo để cân lại, và nhà nước phúc lợi gỡ hầu hết nỗi lo hóa đơn mà mức giá nơi khác hàm ý.',
+      'Chi phí sinh hoạt cao nhưng tương đối đồng đều giữa các khoản: thực phẩm có giá khá hợp lý, giao thông công cộng đáng tiền, trong khi tiền thuê nhà, dịch vụ và ăn uống tại nhà hàng đắt đỏ hơn. Thuế và cơ chế độc quyền bán rượu khiến việc mua đồ uống có cồn thường phải được tính toán trước. Mức lương nhìn chung tương xứng với chi phí, còn hệ thống phúc lợi xã hội giúp giảm bớt nhiều gánh nặng tài chính mà mức giá cao có thể gây ra.',
     workday:
-      "Ngày văn phòng bắt đầu nhẹ nhàng trong khoảng 8:00–9:00, và 'fika' — chầu cà phê bánh xoắn quế chung cả nhóm — chia cắt giữa sáng bằng những buổi nói chuyện phẳng phiu thật sự. Tuần hybrid là tiêu chuẩn, lịch làm việc tôn trọng giờ đón trẻ mẫu giáo, và 5:00 nghĩa là 5:00.",
+      "Ngày làm việc tại văn phòng thường bắt đầu thong thả trong khoảng 8:00–9:00. 'Fika' — giờ nghỉ uống cà phê và ăn bánh quế cùng đồng nghiệp — là một phần quen thuộc của buổi sáng, với không khí trao đổi cởi mở và bình đẳng giữa các cấp bậc. Làm việc kết hợp tại văn phòng và ở nhà đã trở nên phổ biến; lịch làm việc thường tính đến giờ đón con ở trường mẫu giáo, và 17:00 thực sự là giờ kết thúc công việc.",
     evening:
-      'Ở nhà là trọng tâm của buổi tối: nấu ăn, phòng gym, hoặc đi bộ và cà phê với một người bạn — thường hẹn trước vài ngày, hiếm khi tự phát. Mùa hè sáng lóa kéo mọi người ra công viên và hàng hiên ven nước; mùa đông tối om biến nhà cửa ấm ánh nến.',
+      'Buổi tối thường dành cho gia đình và những hoạt động tại nhà: nấu ăn, đến phòng gym hoặc đi dạo uống cà phê với bạn bè — những cuộc hẹn thường được lên kế hoạch trước vài ngày, hiếm khi diễn ra ngẫu hứng. Vào mùa hè, trời sáng lâu khiến mọi người đổ ra công viên và các quán ven mặt nước; mùa đông tối sớm khiến nhà cửa trở nên ấm cúng với ánh nến.',
     upsides: [
-      "'Allemansrätten' — quyền tự do đi lại — mở gần như toàn bộ đất tư cho cắm trại, hái lượm và tắm hồ với rất ít hạn chế.",
-      'Nghỉ thai sản 480 ngày mỗi đứa trẻ, chia giữa hai bố mẹ, là bảo đảm pháp lý định hình lại đời sống làm việc.',
-      'Hàng chục nghìn hòn đảo quần đảo Stockholm cách thủ đô một chuyến phà ngắn — cuối tuần hè có địa lý riêng.',
+      "'Allemansrätten' — quyền tiếp cận thiên nhiên — cho phép mọi người đi bộ, cắm trại, hái lượm và bơi ở hồ trên gần như mọi vùng đất, kể cả đất tư nhân, với một số quy định hạn chế.",
+      'Chế độ nghỉ phép dành cho cha mẹ kéo dài tổng cộng 480 ngày cho mỗi con, được chia sẻ giữa hai phụ huynh theo quy định pháp luật và có ảnh hưởng lớn đến cách tổ chức đời sống công việc.',
+      'Quần đảo Stockholm với hàng chục nghìn hòn đảo chỉ cách thủ đô một chuyến phà ngắn — mùa hè mở ra vô số lựa chọn cho những chuyến đi cuối tuần.',
     ],
     downsides: [
-      'Nhiệt độ đóng băng dưới 0 và giờ ánh sáng ngắn vào mùa đông, cộng thêm hàng đợi dài để chờ thuê căn hộ.',
-      'Đường nghề ngoài các công ty quốc tế thường chững lại nếu không biết tiếng Thụy Điển — họp hành, lộ thăng chức và đời sống công đều chạy bằng tiếng đó.',
-      'Giờ của chuỗi độc quyền rượu là một loại thuế kế hoạch: đóng cửa Chủ nhật, thứ Bảy ngắn, và không có chuyện mua gấp vào buổi tối.',
+      'Nhiệt độ có thể xuống dưới 0°C và thời gian có ánh sáng ban ngày rất ngắn vào mùa đông, trong khi việc tìm thuê căn hộ thường phải chờ đợi lâu.',
+      'Cơ hội phát triển nghề nghiệp ngoài các công ty quốc tế thường bị hạn chế nếu không biết tiếng Thụy Điển — các cuộc họp, cơ hội thăng tiến và phần lớn hoạt động xã hội đều sử dụng ngôn ngữ này.',
+      'Giờ hoạt động của hệ thống cửa hàng độc quyền bán rượu đòi hỏi phải lên kế hoạch trước: đóng cửa Chủ nhật, mở cửa trong thời gian ngắn vào thứ Bảy và không thể mua thêm vào buổi tối.',
     ],
   },
   Turkey: {
     tagline:
       'Eo biển Bosphorus nối liền hai bờ Âu – Á, văn hóa trà đậm dấu ấn Ottoman, không khí náo nhiệt ở các khu chợ và những bờ biển xanh ngọc.',
     realityCheck:
-      'Lạm phát nội tệ cao khiến giá cả hàng ngày khó đoán, và giao thông Istanbul dày đặc.',
+      'Lạm phát nội tệ cao khiến giá cả hàng ngày biến động khó lường, trong khi giao thông ở Istanbul thường xuyên ùn tắc nghiêm trọng.',
     culture:
-      "Sự đón tiếp là một kịch bản không có lối thoát — 'Hoş geldiniz' được nói liên tục và nói bằng lòng thật — và kết cấu của ngày mang tính xã hội: 'kahvaltı' (bàn tiệc sáng) dài trôi về phía trưa, 'mahalle' (tổ dân phố) nơi chủ cửa hàng thuộc cả thói quen của bạn, và 'hamam' (nhà tắm hơi) như màn reset tuần. Với đa số dân thành thị, tôn giáo đốt lịch năm nhiều hơn là canh soát hành vi, và mùa Ramadan nhịp ban ngày dịu đi ở một số khu.",
+      "Lòng hiếu khách được thể hiện theo những quy tắc gần như không thể từ chối — câu 'Hoş geldiniz' (chào mừng quý khách) được nói thường xuyên và xuất phát từ sự chân thành. Nhịp sống hằng ngày xoay quanh các hoạt động cộng đồng: bữa sáng 'kahvaltı' thịnh soạn kéo dài đến gần trưa, khu dân cư 'mahalle' nơi chủ cửa hàng dần thuộc lòng thói quen của bạn, và 'hamam' (nhà tắm kiểu Thổ Nhĩ Kỳ) như một cách thư giãn, phục hồi năng lượng mỗi tuần. Với phần lớn cư dân đô thị, tôn giáo định hình lịch sinh hoạt nhiều hơn là kiểm soát hành vi; trong tháng Ramadan, nhịp sống ban ngày tại một số khu vực trở nên chậm rãi hơn.",
     people:
-      'Tò mò, bộc trực và tức thì — người lạ thành bạn đối thoại trong vài phút, và hiếu khách leo thang từ một bàn ăn chung lên bữa cơm nhà nấu mà chẳng báo trước. Niềm tự hào khi đãi khách là thật và còn mang tính thi đua; từ chối là hành vi duy nhất mất lịch sự. Tình bạn nghĩa là được nuốt vào quỹ đạo của cả gia đình.',
+      'Tò mò, giàu biểu cảm và cởi mở — người lạ có thể nhanh chóng trở thành bạn trò chuyện chỉ sau vài phút. Lòng hiếu khách đôi khi được đẩy xa hơn dự tính: từ chia sẻ một bàn ăn đến lời mời về nhà dùng bữa do gia chủ tự nấu. Người Thổ Nhĩ Kỳ thực sự tự hào về khả năng tiếp đãi khách, thậm chí còn muốn làm tốt hơn người khác; từ chối lời mời ăn uống mới là điều dễ bị xem là bất lịch sự. Tình bạn thường đồng nghĩa với việc bạn được chào đón vào vòng sinh hoạt của cả gia đình.',
     costOfLiving:
-      'Rẻ ở tầng đường phố: bữa quán, rau quả, quán cắt tóc và đi lại chỉ bằng một phần các nước châu Âu, còn dịch vụ nội địa thì rẻ nổi tiếng. Đồ điện và ô tô nhập khẩu chịu mức chênh đau đớn, và nhiều căn hộ đô thị báo giá bằng đô la hay euro — lạm phát đã biến định giá ngoại tệ thành chuẩn. Thu nhập ngoại mua được một cuộc sống đáng ao ước; thu nhập theo lira thì cần chiến lược.',
+      'Những khoản chi tiêu thường ngày khá rẻ: ăn uống ở quán bình dân, mua rau quả, cắt tóc và đi lại chỉ tốn một phần nhỏ so với các nước châu Âu; dịch vụ trong nước cũng nổi tiếng là phải chăng. Ngược lại, thiết bị điện tử và ô tô nhập khẩu chịu mức giá đội lên rất cao. Tiền thuê nhà tại nhiều đô thị thường được niêm yết bằng đô la hoặc euro — lạm phát đã khiến việc định giá bằng ngoại tệ trở nên phổ biến. Người có thu nhập từ nước ngoài có thể tận hưởng mức sống rất thoải mái, trong khi người nhận lương bằng đồng lira phải tính toán chi tiêu kỹ lưỡng.',
     workday:
-      'Tuần thứ Hai–thứ Sáu chạy cỡ 9:00–6:00 trên dòng chảy çay không ngừng — ly hoa tulip xuất hiện cả ngày, và từ chối một ly khó hơn cả công việc. Ở Istanbul, đi làm có thể là chuyến phà Bosphorus thay cho ùn tắc, và tháng Tám vắt kiệt văn phòng suốt nhiều tuần.',
+      'Tuần làm việc từ thứ Hai đến thứ Sáu thường kéo dài khoảng 9:00–18:00, với những tách çay (trà) xuất hiện liên tục trong ngày. Trà thường được phục vụ trong những chiếc ly thủy tinh hình hoa tulip, và từ chối một lời mời uống trà đôi khi còn khó hơn cả hoàn thành công việc. Ở Istanbul, bạn có thể đi phà qua eo biển Bosphorus để đến chỗ làm thay vì mắc kẹt trong dòng xe cộ. Đến tháng Tám, nhiều văn phòng vắng người trong vài tuần do kỳ nghỉ hè.',
     evening:
-      'Tối kéo dài: meze và rakı dưới bóng những hàng cây cổ thụ, vườn trà với những ván backgammon, quán nargile, và bóng đá trên mọi màn hình — nhất là đêm derby. Mùa hè nghĩa là ngồi ven biển đến khuya; mùa đông dời tất cả vào các quán nướng ocakbaşı.',
+      'Buổi tối thường kéo dài với các món meze và rượu rakı dưới bóng cây, những khu vườn trà có bàn chơi cờ backgammon, quán cà phê nargile và bóng đá trên khắp các màn hình — đặc biệt sôi động vào những đêm derby. Mùa hè là những buổi ngồi ven biển đến khuya; mùa đông, mọi người chuyển vào các quán nướng ocakbaşı ấm cúng.',
     upsides: [
-      'Bệnh viện tư chuẩn Tây Âu với mức giá kéo bệnh nhân từ khắp châu Âu sang khám chữa.',
-      'Hàng không giá rẻ khâu đất nước lại — Istanbul, biển và Cappadocia kết nối nhau với chi phí tí hon.',
-      "Chợ 'pazar' đường phố mỗi tuần bán rau quả với giá siêu thị không thể cạnh tranh — đồ tươi là mặc định, không phải xa xỉ.",
+      'Các bệnh viện tư nhân cung cấp dịch vụ chăm sóc đạt tiêu chuẩn Tây Âu với mức giá hấp dẫn, thu hút bệnh nhân từ nhiều nước châu Âu đến khám chữa bệnh.',
+      'Các hãng hàng không giá rẻ kết nối nhiều vùng trong nước — việc di chuyển giữa Istanbul, các khu nghỉ dưỡng ven biển và Cappadocia tương đối dễ dàng với chi phí thấp.',
+      "Những khu chợ đường phố 'pazar' họp hằng tuần bán rau quả với mức giá mà siêu thị khó cạnh tranh — thực phẩm tươi là lựa chọn phổ biến chứ không phải món hàng xa xỉ.",
     ],
     downsides: [
-      'Lạm phát nội tệ cao khiến giá cả hàng ngày khó đoán, và giao thông Istanbul dày đặc.',
-      'Tiền thuê ở các đô thị lớn ngày càng neo ngoại tệ, nên chi phí nhà ở có thể trôi độc lập với nền kinh tế bản địa.',
-      'Sự chuẩn bị động đất nằm phía sau mọi suy nghĩ và mọi cuộc kiểm định công trình — nó thật sự quyết định người ta chọn sống ở đâu và thế nào.',
+      'Lạm phát nội tệ cao khiến giá cả hàng ngày biến động khó lường, trong khi giao thông ở Istanbul thường xuyên ùn tắc nghiêm trọng.',
+      'Tiền thuê nhà tại các thành phố lớn ngày càng được neo theo ngoại tệ, khiến chi phí nhà ở có thể tăng hoặc giảm độc lập với tình hình kinh tế trong nước.',
+      'Nguy cơ động đất luôn hiện diện trong suy nghĩ của người dân và được cân nhắc trong mỗi lần kiểm tra công trình — yếu tố này thực sự ảnh hưởng đến việc họ lựa chọn nơi ở và cách sinh sống.',
     ],
   },
   Ukraine: {
     tagline:
       'Những thành phố giàu dấu ấn lịch sử, đời sống cộng đồng gắn kết và cảnh quan thiên nhiên đa dạng.',
     realityCheck:
-      'Điều kiện an ninh bị ảnh hưởng bởi cuộc chiến đang diễn ra; hãy tham khảo hướng dẫn đi lại chính thức hiện hành.',
+      'Tình hình an ninh chịu ảnh hưởng trực tiếp từ cuộc chiến đang diễn ra; hãy tham khảo hướng dẫn đi lại chính thức mới nhất trước khi lên kế hoạch.',
     culture:
-      "Xã hội dân sự tự tái sinh quanh công tác thiện nguyện — các mạng lưới tương trợ chia đồ ăn, chăm người già và gọi vốn máy bay không người lái với sự nhanh gọn đáng kinh ngạc — còn văn hóa thường ngày dựa vào hài đen, những cuộc trò chuyện dài trên bàn bếp, và coi việc giữ nhịp bình thường là một giá trị. 'Borshch', món hầm củ dền được UNESCO ghi danh là di sản Ukraine, là nghi thức của gian bếp hơn là món đặt trong nhà hàng. Tiếng Ukraine đã trỗi dậy trong đời sống hằng ngày như một lựa chọn chủ ý.",
+      "Xã hội dân sự đã tái tổ chức mạnh mẽ quanh hoạt động tình nguyện — các mạng lưới tương trợ nhanh chóng phân phát thực phẩm, chăm sóc người cao tuổi và gây quỹ mua máy bay không người lái. Văn hóa thường ngày gắn với lối hài hước đen, những cuộc trò chuyện dài bên bàn bếp và quan niệm rằng duy trì nhịp sống bình thường cũng là một giá trị đáng bảo vệ. 'Borshch', món canh củ dền đã được UNESCO ghi danh là di sản văn hóa Ukraine, là món ăn quen thuộc trong gia đình hơn là một món thường gọi ở nhà hàng. Tiếng Ukraine ngày càng được sử dụng rộng rãi trong đời sống hằng ngày như một lựa chọn có chủ ý.",
     people:
-      'Thẳng, ấm, và khoác giáp bằng sự hài hước — chuyện đi sâu rất nhanh, hiếu khách nài nỉ cả khi tủ đồ không dư dả, và sự bền bỉ vừa được đòi ở mọi người vừa được mọi người trao nhau. Người nước ngoài được đón bằng tò mò và ấm áp thật lòng.',
+      'Thẳng thắn, ấm áp và luôn có khiếu hài hước như một lớp áo giáp — mọi người dễ đi vào những cuộc trò chuyện sâu sắc, lòng hiếu khách vẫn được thể hiện ngay cả khi gia đình không dư dả, và sự kiên cường vừa là điều mỗi người mong đợi ở người khác, vừa là điều họ sẵn sàng trao cho nhau. Người nước ngoài thường được đón tiếp bằng sự tò mò và thiện chí chân thành.',
     costOfLiving:
-      'Khiêm tốn theo chuẩn châu Âu nhưng rối thêm vì kinh tế chiến thời: đồ ăn, đi lại và dịch vụ giữ giá thấp, trong khi hàng nhập khẩu, nhiên liệu và một số thị trường nhà ở trôi theo hryvnia và hoàn cảnh. Thu nhập kiếm từ ngoài nước sống rất thoải mái; lương bản địa phải chi tiêu chừng mực. Thẻ và tiền mặt cùng lưu thông thoải mái trong các thành phố.',
+      'Chi phí sinh hoạt tương đối thấp theo tiêu chuẩn châu Âu, nhưng nền kinh tế thời chiến khiến tình hình phức tạp hơn: thực phẩm, giao thông và dịch vụ vẫn rẻ, trong khi hàng nhập khẩu, nhiên liệu và một số thị trường nhà ở biến động theo tỷ giá hryvnia và tình hình thực tế. Người có thu nhập từ nước ngoài có thể sống rất thoải mái; người nhận lương trong nước phải cân nhắc chi tiêu kỹ hơn. Tại các thành phố, thanh toán bằng thẻ và tiền mặt đều thuận tiện.',
     workday:
-      'Chiến tranh định hình nhịp làm việc — cảnh báo không kích tạm dừng họp, máy phát vù vù xuyên qua các đợt mất điện — nhưng công việc vẫn tiếp diễn, phần lớn remote hay hybrid, và đúng giờ. Văn phòng Kyiv giữ khung 9:00–6:00; ngành IT, chạy theo hợp đồng phương Tây, thích nghi nhanh nhất.',
+      'Chiến tranh ảnh hưởng trực tiếp đến nhịp làm việc — các cuộc họp có thể phải tạm dừng khi còi báo động không kích vang lên, máy phát điện hoạt động trong những đợt mất điện — nhưng công việc vẫn tiếp tục, phần lớn theo hình thức từ xa hoặc kết hợp, với tác phong đúng giờ. Các văn phòng ở Kyiv thường làm việc từ 9:00 đến 18:00; ngành công nghệ thông tin, vốn phục vụ nhiều khách hàng phương Tây, là lĩnh vực thích nghi nhanh nhất.',
     evening:
-      'Đời quán cà phê bền bỉ như một hành động nhỏ giữ lấy sự bình thường: hàng hiên Kyiv rộn rã mùa hè, và một ly espresso hay bia thủ công cùng bạn bè vẫn là lệ thường. Mùa đông chuyển bữa tối về nhà — varenyky (bánh bột), trà, và chuyện trò dài trên bàn bếp.',
+      'Sinh hoạt tại các quán cà phê vẫn được duy trì như một cách nhỏ bé để giữ nhịp sống bình thường: vào mùa hè, các quán có sân hiên ở Kyiv luôn rộn ràng, còn việc uống espresso hoặc bia thủ công cùng bạn bè vào buổi tối vẫn là thói quen quen thuộc. Mùa đông, mọi người thường chuyển bữa tối về nhà với varenyky (bánh bột nhồi nhân), trà và những cuộc trò chuyện kéo dài bên bàn bếp.',
     upsides: [
-      'Diia, ứng dụng nhà nước trong điện thoại, lo giấy tờ, chứng minh thư và một tỉ lệ giấy tờ hành chính đáng kinh ngạc qua mạng.',
-      'Chuẩn ưu tiên tiếng Anh của ngành công nghệ khiến hội nhập nghề nghiệp khả thi cho người nước ngoài có chuyên môn, ngay cả bây giờ.',
-      'Các mạng thiện nguyện kiêm luôn hạ tầng xã hội — người mới tham gia một mạng sẽ có cộng đồng và tiếng bản địa nhanh.',
+      'Diia, ứng dụng chính phủ trên điện thoại, cho phép xử lý giấy tờ, giấy tờ tùy thân và một phần đáng kể thủ tục hành chính trực tuyến.',
+      'Ngành công nghệ có môi trường làm việc ưu tiên tiếng Anh, giúp những người nước ngoài có chuyên môn phù hợp vẫn có cơ hội hòa nhập nghề nghiệp, ngay cả trong bối cảnh hiện tại.',
+      'Các mạng lưới tình nguyện cũng đóng vai trò như hạ tầng kết nối cộng đồng — người mới tham gia thường nhanh chóng tìm được bạn bè và làm quen với ngôn ngữ, đời sống địa phương.',
     ],
     downsides: [
-      'Điều kiện an ninh bị ảnh hưởng bởi cuộc chiến đang diễn ra; hãy tham khảo hướng dẫn đi lại chính thức hiện hành.',
-      'Sở hữu ô tô giờ đòi thêm một hợp đồng bảo hiểm rủi ro quân sự bên trên bảo hiểm thường — thêm một dòng chi tiêu tháng trong ngân sách điều chỉnh theo chiến tranh.',
-      'Hàng triệu người Ukraine sống nước ngoài vì an toàn, nên sinh nhật, đám cưới và cuộc gọi chủ nhật trải dài qua biên giới — sự vắng mặt là thuế lặng lẽ của đời thường.',
+      'Tình hình an ninh chịu ảnh hưởng trực tiếp từ cuộc chiến đang diễn ra; hãy tham khảo hướng dẫn đi lại chính thức mới nhất trước khi lên kế hoạch.',
+      'Việc sở hữu ô tô hiện có thể phát sinh thêm khoản bảo hiểm rủi ro chiến tranh bên cạnh bảo hiểm thông thường — một khoản chi phí định kỳ cần tính đến trong ngân sách thời chiến.',
+      'Hàng triệu người Ukraine đang sống ở nước ngoài để bảo đảm an toàn, khiến sinh nhật, đám cưới và những cuộc gọi Chủ nhật thường diễn ra giữa các múi giờ, biên giới — sự vắng mặt của người thân đã trở thành một gánh nặng âm thầm trong đời sống hằng ngày.',
     ],
   },
   'Vatican City': {
     tagline:
       'Quốc gia nhỏ nhất thế giới, đồng thời là trung tâm toàn cầu của Giáo hội Công giáo, nằm trọn trong lòng thành phố Rome.',
     realityCheck:
-      'Quốc tịch mang tính chức vụ chứ không tính cư trú: chỉ có giáo sĩ, lính gác và một số công nhân nhất định sống trong tường thành.',
+      'Quốc tịch gắn với chức vụ chứ không phải quyền cư trú thông thường: chỉ giáo sĩ, lính gác và một số nhân viên nhất định mới sinh sống bên trong tường thành.',
     culture:
-      'Một năm ở đây là lịch phụng vụ khoác áo nhà nước: các ngày lễ thánh chính là ngày nghỉ lễ, tân binh Đội cận vệ Thụy Sĩ tuyên thệ mỗi ngày 6/5 kỷ niệm cuộc Cướp phá Rome 1527, và Clericus Cup — giải bóng đá của chủng sinh và nhân viên tòa thánh — cung cấp kịch tính thế tục. Trong tường thành không có siêu thị, không có bệnh viện, không có nhà ở thường; nhà thuốc và bưu điện là hạ tầng công cộng.',
+      'Lịch trong năm là lịch phụng vụ được tổ chức theo khuôn khổ của một nhà nước: các ngày lễ tôn giáo cũng là ngày nghỉ chính thức; tân binh Đội cận vệ Thụy Sĩ tuyên thệ vào ngày 6/5 hằng năm, kỷ niệm cuộc cướp phá Rome năm 1527; còn Clericus Cup — giải bóng đá dành cho chủng sinh và nhân viên Giáo triều — mang đến những màn tranh tài thể thao hiếm hoi. Bên trong tường thành không có siêu thị, bệnh viện hay nhà ở thông thường; nhà thuốc và bưu điện là những dịch vụ công cộng thiết yếu.',
     people:
-      'Một nơi làm việc vài trăm người mà cả thế giới dõi theo: giáo sĩ từ mọi lục địa, những người lính gác trẻ đa ngôn ngữ, và nhân viên tòa thánh chào nhau qua nhiều thế hệ phục vụ. Lịch sự theo chuẩn Roman — hình thức mà ấm áp. Không ai ở đây vô danh.',
+      'Đây là nơi làm việc chỉ có vài trăm người nhưng luôn nằm trong tầm quan sát của cả thế giới: giáo sĩ đến từ mọi châu lục, những lính gác trẻ thông thạo nhiều ngôn ngữ và nhân viên Giáo triều đã phục vụ qua nhiều thế hệ. Phép lịch sự ở đây trang trọng nhưng vẫn ấm áp theo phong cách Rome. Không ai có thể sống ẩn danh.',
     costOfLiving:
-      'Chiếc ví sống ở Rome — trong tường thành không có thị trường nhà, cửa hàng tạp hóa hay hóa đơn điện nước, nên ngân sách thực tế là ngân sách trung tâm Rome, định giá như một thủ đô châu Âu. Dải giá trung thực: đây là một khu phố của một thành phố lớn gắn thêm một định chế toàn cầu.',
+      'Chi tiêu thực tế diễn ra ở Rome — bên trong tường thành không có thị trường nhà ở, cửa hàng tạp hóa hay hóa đơn tiện ích sinh hoạt thông thường. Vì vậy, ngân sách cần tính theo mặt bằng giá của khu trung tâm Rome, vốn tương đương các thủ đô lớn ở châu Âu. Nói cho đúng, đây là một khu vực nhỏ thuộc một thành phố lớn, nơi đặt trụ sở của một tổ chức có tầm ảnh hưởng toàn cầu.',
     workday:
-      'Khoảng 800 cư dân — phần lớn giáo sĩ cộng thêm Đội cận vệ Thụy Sĩ — giữ ngày làm đo bằng phụng vụ: thánh lễ sáng, giờ làm bàn của tòa thánh, và Angelus buổi trưa. Gần như mọi người khác điểm danh từ Rome, và khi tối xuống, nhà nước bé nhỏ nhất thế giới cũng vắng người.',
+      'Khoảng 800 cư dân — chủ yếu là giáo sĩ và thành viên Đội cận vệ Thụy Sĩ — có nhịp sinh hoạt gắn với phụng vụ: thánh lễ buổi sáng, giờ làm việc tại các cơ quan Giáo triều và kinh cầu Angelus vào buổi trưa. Hầu hết những người còn lại đến làm việc từ Rome, khiến quốc gia nhỏ nhất thế giới gần như vắng người vào mỗi buổi tối.',
     evening:
-      "'Buổi tối' ở đây nghĩa là các hành lang vòm rực đèn pha, lính gác trực đêm, và một khoảng lặng nghe được xuyên qua Quảng trường Thánh Peter khi du khách ngày đã lui. Khu vườn từ lâu là đường dạo tối của giáo hoàng; những người còn lại dùng bữa ở Rome.",
+      'Buổi tối ở đây là những dãy hành lang có mái vòm được chiếu sáng rực rỡ, lính gác trực đêm và sự tĩnh lặng bao trùm Quảng trường Thánh Phêrô sau khi khách tham quan đã rời đi. Các khu vườn Vatican từ lâu là nơi giáo hoàng đi dạo vào buổi tối; những người khác thường trở về Rome để dùng bữa.',
     upsides: [
-      'Bưu điện Tòa thánh nổi tiếng tin cậy hơn của Ý — dân Rome tự qua biên giới để gửi những thứ quan trọng.',
-      'Toàn bộ nguồn cung đô thị của Rome — chợ, bệnh viện, tàu hỏa, nightlife — khởi đầu ngay mép Quảng trường Thánh Peter.',
-      'An ninh gần với tuyệt đối nhất mà thế giới hiện đại làm được, ở một nhà nước nhỏ đủ để canh từng góc.',
+      'Bưu điện Vatican nổi tiếng là đáng tin cậy hơn bưu điện Italy — chính người dân Rome đôi khi cũng sang đây gửi những bưu phẩm quan trọng.',
+      'Toàn bộ hệ thống tiện ích đô thị của Rome — chợ, bệnh viện, tàu hỏa và đời sống giải trí — đều bắt đầu ngay bên ngoài Quảng trường Thánh Phêrô.',
+      'Mức độ an ninh gần với tuyệt đối theo tiêu chuẩn thế giới hiện đại, trong một nhà nước nhỏ đến mức lực lượng an ninh có thể kiểm soát mọi góc phố.',
     ],
     downsides: [
-      'Quốc tịch mang tính chức vụ chứ không tính cư trú: chỉ có giáo sĩ, lính gác và một số công nhân nhất định sống trong tường thành.',
-      'Không có thị trường cho thuê ở bất kỳ mức giá nào — nhà ở buộc vào chức vụ hay dịch vụ, và đến giáo sĩ cấp cao cũng đi làm từ Rome.',
-      'Mọi việc thường nhật đòi rời khỏi nhà nước: đi chợ, trường học và các thói quen thường ngày đều sống ở phía Ý của bức tường.',
+      'Quốc tịch gắn với chức vụ chứ không phải quyền cư trú thông thường: chỉ giáo sĩ, lính gác và một số nhân viên nhất định mới sinh sống bên trong tường thành.',
+      'Không tồn tại thị trường cho thuê nhà ở, bất kể mức giá — chỗ ở gắn liền với chức vụ hoặc công việc phục vụ, và ngay cả nhiều giáo sĩ cấp cao cũng đi làm từ Rome.',
+      'Mọi nhu cầu sinh hoạt thường ngày đều đòi hỏi phải ra khỏi lãnh thổ Vatican: mua thực phẩm, đi học và các hoạt động thường nhật đều diễn ra ở phía Italy bên kia bức tường.',
     ],
   },
   Greenland: {
     tagline:
       'Những chuyến đi thuyền qua các vịnh hẹp phủ đầy băng ở Bắc Cực, di sản săn bắt của người Inuit, thủ đô nhỏ như một ngôi làng và nhịp sống chịu ảnh hưởng sâu sắc bởi sự thay đổi ánh sáng theo mùa.',
     realityCheck:
-      'Một mùa đông những ngày xám ngắn, giá kiểu Đan Mạch cộng thêm trên gần như mọi hàng nhập khẩu, và các thị trấn chỉ nối với nhau bằng đường hàng không và biển.',
+      'Mùa đông có những ngày ngắn và âm u, gần như mọi mặt hàng nhập khẩu đều có giá cao hơn mặt bằng Đan Mạch, còn các thị trấn chỉ kết nối với nhau bằng đường hàng không và đường biển.',
     culture:
-      'Đời sống chạy theo mùa: hè là mùa tàu — câu bơn ngược lên vịnh, chuyến thuyền gia đình tới những khu định cư bỏ hoang, cả thủ đô xuống nước — còn mùa đông xếp lại mọi thứ quanh bóng tối và nhà thi đấu. Các thị trấn nhỏ đến mức tin tức quốc gia thật sự là tin địa phương, và ngày quốc khánh 21/6 kiêm luôn sinh nhật chung với kaffemik trong mỗi khu phố. Âm nhạc chạy từ rap Greenlandic đến pop Đan Mạch mà không cần xin lỗi ai.',
+      'Đời sống vận hành theo mùa: mùa hè là thời gian dành cho thuyền bè — câu cá bơn trên các vịnh hẹp, những chuyến đi thuyền cùng gia đình đến các khu định cư bỏ hoang, và cả thủ đô cũng hướng ra mặt nước. Mùa đông lại buộc mọi hoạt động xoay quanh bóng tối và nhà thi đấu thể thao. Các thị trấn nhỏ đến mức tin tức quốc gia cũng mang tính địa phương rất rõ, còn ngày Quốc khánh 21/6 đồng thời là dịp mọi người cùng mừng vui với những buổi kaffemik tại từng khu dân cư. Âm nhạc trải dài từ rap Greenlandic đến nhạc pop Đan Mạch mà không cần phân biệt hay biện minh.',
     people:
-      'Kalaallisut là mô liên kết và tiếng Đan Mạch là ngôn ngữ làm việc thứ hai, nên người ngoài học một câu chào là mở được cánh cửa thật. Những cộng đồng vài trăm người biết cả việc của nhau và ra tay giúp — mẻ cá, chiếc xe tuyết hỏng, buổi lễ trưởng thành của một đứa trẻ. Hiếu khách mang tính thực dụng: bạn được cho ăn trước, hỏi chuyện sau, và được nhớ đến vào lần sau thị trấn gặp lại bạn.',
+      'Tiếng Kalaallisut là sợi dây kết nối cộng đồng, còn tiếng Đan Mạch là ngôn ngữ làm việc thứ hai; vì vậy, người ngoài chỉ cần học một câu chào cũng có thể mở ra những mối quan hệ chân thành. Trong các cộng đồng chỉ vài trăm người, mọi người đều biết chuyện của nhau và sẵn sàng giúp đỡ — từ chia sẻ mẻ cá, sửa chiếc xe trượt tuyết bị hỏng đến dự lễ trưởng thành của con cái. Lòng hiếu khách rất thực tế: khách được mời ăn trước, trò chuyện sau, và được nhớ mặt vào lần tiếp theo khi cả thị trấn gặp lại.',
     costOfLiving:
-      'Gần như mọi món trên kệ đến bằng tàu hay máy bay, nên đi chợ mang phụ phí nhập khẩu chồng lên mức giá Bắc Âu gốc, và một căn hộ khiêm tốn ở thủ đô nuốt một phần lớn tiền lương — lương công vụ và ngư nghiệp được nâng lên tương xứng, điều giúp người dân hơn là du khách. Nhà ở là nút thắt thật sự: Nuuk thiếu căn hộ mạn tính, và danh sách chờ là bước chuẩn trong mọi lần chuyển đi.',
+      'Gần như mọi mặt hàng trên kệ đều được vận chuyển bằng tàu hoặc máy bay, khiến giá thực phẩm phải cộng thêm chi phí nhập khẩu trên nền giá vốn đã cao của Bắc Âu. Một căn hộ khiêm tốn tại thủ đô cũng có thể chiếm phần lớn tiền lương. Mức lương trong khu vực công và ngành đánh bắt cá được điều chỉnh tương đối cao để bù đắp, có lợi cho cư dân địa phương hơn là du khách. Nút thắt lớn nhất thực sự là nhà ở: Nuuk thường xuyên thiếu căn hộ, và việc phải chờ trong danh sách đăng ký là chuyện bình thường khi chuyển đến đây.',
     workday:
-      'Tuần làm chạy theo khuôn Bắc Âu — văn phòng từ 8:00 đến 16:00, toàn thời gian nghĩa là 40 giờ, và những giờ nghỉ cà phê mà ai cũng dừng thật. Mỏ lương của Nuuk nghiêng về việc nhà nước, bệnh viện, nhà máy cá và cửa hàng, và các buổi họp trượt giữa Kalaallisut và tiếng Đan Mạch tùy ai có mặt trong phòng. Thứ Sáu chậm lại thành cà phê và bánh chung từ lâu trước khi kim đồng hồ bảo vậy.',
+      'Tuần làm việc theo khuôn mẫu Bắc Âu — văn phòng thường mở cửa từ 8:00 đến 16:00, làm việc toàn thời gian tương đương 40 giờ mỗi tuần, và mọi người thực sự nghỉ giữa giờ để uống cà phê. Nguồn việc làm và thu nhập ở Nuuk chủ yếu đến từ cơ quan chính phủ, bệnh viện, nhà máy chế biến cá và các cửa hàng. Ngôn ngữ trong các cuộc họp thay đổi giữa Kalaallisut và tiếng Đan Mạch tùy theo thành phần tham dự. Đến thứ Sáu, nhịp làm việc chậm lại, mọi người thường cùng uống cà phê và ăn bánh từ trước khi hết giờ làm.',
     evening:
-      'Ngày khép sớm và tối xoay quanh nhà, với nhà thi đấu là trung tâm xã hội thật sự — tập bóng ném và bóng đá gánh những tháng tối, và cả gia đình cùng xuất hiện. Mùa hè lật ngược: tàu ra khơi dưới bầu trời chưa từng tối hẳn, và luôn có người dò vịnh tìm cá voi. Những buổi kaffemik cuối tuần — hội trà mở cửa dài cho sinh nhật, lễ trưởng thành và ngày đầu mùa săn — là các cuộc hẹn thật của lịch năm.',
+      'Buổi tối thường bắt đầu sớm và chủ yếu dành cho gia đình, với nhà thi đấu thể thao là trung tâm sinh hoạt cộng đồng thực sự — các buổi tập bóng ném và bóng đá giúp mọi người duy trì hoạt động trong những tháng mùa đông tối tăm, và cả gia đình thường cùng đến xem. Mùa hè thì hoàn toàn khác: thuyền bè ra khơi dưới bầu trời không bao giờ tối hẳn, và lúc nào cũng có người quan sát mặt vịnh để tìm cá voi. Những buổi kaffemik cuối tuần — các buổi tụ họp mở cửa đón khách, uống cà phê kéo dài nhân dịp sinh nhật, lễ trưởng thành hay ngày đầu mùa săn bắt — mới là những cuộc hẹn thực sự định hình lịch sinh hoạt trong năm.',
     upsides: [
-      'Bạn có thể đi thuyền, ngắm cá voi hoặc thả câu trong tầm mắt căn hộ của mình trên đảo lớn nhất thế giới.',
-      'Bảo vệ lao động mạnh và y tế công cộng áp dụng, ở những thị trấn mà chuyến đi xấu nhất là năm phút đi bộ.',
-      'Với chừng 57.000 người dọc trọn một bờ biển Bắc Cực, các thị trấn an toàn và nhỏ đủ để cảm thấy thân quen trong vài tuần.',
+      'Bạn có thể đi thuyền, ngắm cá voi hoặc thả câu ngay trong tầm mắt căn hộ của mình trên hòn đảo lớn nhất thế giới.',
+      'Người lao động được bảo vệ bởi các quy định lao động chặt chẽ và hệ thống y tế công cộng; tại nhiều thị trấn, quãng đường đi làm tệ nhất cũng chỉ là năm phút đi bộ.',
+      'Với khoảng 57.000 người sống dọc bờ biển Bắc Cực rộng lớn, các thị trấn tương đối an toàn và nhỏ gọn, đủ để bạn cảm thấy quen thuộc với cộng đồng chỉ sau vài tuần.',
     ],
     downsides: [
-      'Một mùa đông những ngày xám ngắn, giá kiểu Đan Mạch cộng thêm trên gần như mọi hàng nhập khẩu, và các thị trấn chỉ nối với nhau bằng đường hàng không và biển.',
-      'Chăm sóc chuyên khoa thường nghĩa là bệnh viện quốc gia ở Nuuk, và nhiều khi tiếp nối bằng chuyến bay y tế sang Đan Mạch, nên khoảng cách là một yếu tố sức khỏe ở các khu định cư.',
-      'Giữa nơi làm việc ưu tiên Kalaallisut, giấy tờ bằng ngoại ngữ và hàng chờ nhà ở có thể dài hơn hợp đồng đầu tiên, việc ổn định đòi quyết tâm thật sự.',
+      'Mùa đông có những ngày ngắn và âm u, gần như mọi mặt hàng nhập khẩu đều có giá cao hơn mặt bằng Đan Mạch, còn các thị trấn chỉ kết nối với nhau bằng đường hàng không và đường biển.',
+      'Việc khám chữa bệnh chuyên khoa thường đòi hỏi phải đến bệnh viện tuyến quốc gia ở Nuuk, thậm chí nhiều trường hợp còn cần chuyến bay y tế tiếp tục sang Đan Mạch; vì vậy, khoảng cách địa lý ảnh hưởng trực tiếp đến khả năng tiếp cận dịch vụ y tế tại các khu định cư xa.',
+      'Việc ổn định cuộc sống đòi hỏi cam kết thực sự: nhiều nơi làm việc ưu tiên tiếng Kalaallisut, giấy tờ có thể sử dụng ngôn ngữ thứ hai, còn thời gian chờ nhà ở đôi khi kéo dài hơn cả hợp đồng lao động đầu tiên của bạn.',
     ],
   },
 };
