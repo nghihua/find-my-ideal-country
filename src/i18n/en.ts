@@ -36,6 +36,8 @@ export const en = {
   'quiz.subtitleStage': 'Stage {stage}: {stageName} • Question {n} of {total}',
   'quiz.skipFilter': 'Skip Filter',
   'quiz.prevQuestion': 'Previous Question',
+  'quiz.nextQuestion': 'Next Question',
+  'quiz.seeResults': 'See Results',
   'quiz.continueSelections': 'Continue with selections',
   'quiz.skipPractical': 'Skip optional practical filters',
   'quiz.resultSubtitle': 'Your Global Relocation Match',

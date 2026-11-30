@@ -34,6 +34,8 @@ export const vi: UIStrings = {
   'quiz.subtitleStage': 'Phần {stage}: {stageName} • Câu {n}/{total}',
   'quiz.skipFilter': 'Bỏ qua tiêu chí này',
   'quiz.prevQuestion': 'Câu hỏi trước',
+  'quiz.nextQuestion': 'Câu tiếp theo',
+  'quiz.seeResults': 'Xem kết quả',
   'quiz.continueSelections': 'Tiếp tục',
   'quiz.skipPractical': 'Bỏ qua các câu hỏi không bắt buộc',
   'quiz.resultSubtitle': 'Những điểm đến phù hợp với bạn',

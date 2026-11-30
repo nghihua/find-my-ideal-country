@@ -36,6 +36,7 @@ export function openQuiz() {
   modal.classList.remove('hidden');
   modal.classList.add('flex');
   renderQuizStep();
+  document.getElementById('quiz-body')!.scrollTop = 0;
 }
 
 export function closeQuiz() {
@@ -108,7 +109,6 @@ function renderQuizStep() {
 
     </div>
 
-    ${currentQuizStep > 0 || q.multiSelect ? `
     <!-- Sticky footer: #quiz-body has no padding, so this pins flush to the
          scroller's bottom edge and options scroll behind the opaque bar. -->
     <div class="quiz-sticky-footer sticky bottom-0 z-10 mt-4 px-5 sm:px-8 pt-3 pb-4 sm:pb-5 bg-white border-t border-[#dadce0]">
@@ -119,9 +119,10 @@ function renderQuizStep() {
         </button>
       </div>
       ` : ''}
-      ${q.multiSelect ? `<div class="space-y-2 ${currentQuizStep > 0 ? 'mt-2' : ''}"><button id="continue-selection-btn" class="w-full py-3 rounded-full bg-[#1a73e8] text-white hover:bg-[#1557b0] transition-colors">${t('quiz.continueSelections')}</button>${q.id === 'continent' ? `<button id="skip-practical-btn" class="w-full py-2 text-xs text-[#5f6368] hover:text-[#1a73e8]">${t('quiz.skipPractical')}</button>` : ''}</div>` : ''}
+      ${q.multiSelect
+        ? `<div class="space-y-2 ${currentQuizStep > 0 ? 'mt-2' : ''}"><button id="continue-selection-btn" class="w-full py-3 rounded-full bg-[#1a73e8] text-white hover:bg-[#1557b0] transition-colors">${t('quiz.continueSelections')}</button>${q.id === 'continent' ? `<button id="skip-practical-btn" class="w-full py-2 text-xs text-[#5f6368] hover:text-[#1a73e8]">${t('quiz.skipPractical')}</button>` : ''}</div>`
+        : `<div class="${currentQuizStep > 0 ? 'mt-2' : ''}"><button id="next-quiz-btn" ${userAnswers[q.id] === undefined ? 'disabled' : ''} class="w-full py-3 rounded-full bg-[#1a73e8] text-white hover:bg-[#1557b0] transition-colors disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-[#1a73e8]">${currentQuizStep === total - 1 ? t('quiz.seeResults') : t('quiz.nextQuestion')}</button></div>`}
     </div>
-    ` : ''}
   `;
 
   // Attach option click listeners
@@ -129,11 +130,26 @@ function renderQuizStep() {
     btn.addEventListener('click', () => handleQuizAnswer(q.id, btn.dataset.quizValue!));
   });
   document.getElementById('prev-quiz-btn')?.addEventListener('click', prevQuizStep);
-  document.getElementById('continue-selection-btn')?.addEventListener('click', () => { currentQuizStep++; renderQuizStep(); });
-  document.getElementById('skip-practical-btn')?.addEventListener('click', () => {
-    currentQuizStep = Math.max(0, QUIZ_QUESTIONS_REF.findIndex(question => question.id === 'visaPath'));
-    renderQuizStep();
+  document.getElementById('next-quiz-btn')?.addEventListener('click', () => {
+    if (currentQuizStep < total - 1) {
+      showQuizStep(currentQuizStep + 1);
+    } else {
+      calculateQuizResult();
+    }
   });
+  document.getElementById('continue-selection-btn')?.addEventListener('click', () => showQuizStep(currentQuizStep + 1));
+  document.getElementById('skip-practical-btn')?.addEventListener('click', () => {
+    showQuizStep(Math.max(0, QUIZ_QUESTIONS_REF.findIndex(question => question.id === 'visaPath')));
+  });
+}
+
+/** Advances/retreats to a question step and restores the scroller to the top,
+ *  so each question opens at its header, not mid-option-list. Selection
+ *  re-renders inside a question intentionally keep the scroll position. */
+function showQuizStep(step: number) {
+  currentQuizStep = step;
+  renderQuizStep();
+  document.getElementById('quiz-body')!.scrollTop = 0;
 }
 
 function handleQuizAnswer(questionId: string, value: string) {
@@ -153,20 +169,14 @@ function handleQuizAnswer(questionId: string, value: string) {
     renderQuizStep();
     return;
   }
+  // Single-select answers stay on the question; the Next button advances.
   userAnswers[questionId] = value;
-  
-  if (currentQuizStep < QUIZ_QUESTIONS_REF.length - 1) {
-    currentQuizStep++;
-    renderQuizStep();
-  } else {
-    calculateQuizResult();
-  }
+  renderQuizStep();
 }
 
 function prevQuizStep() {
   if (currentQuizStep > 0) {
-    currentQuizStep--;
-    renderQuizStep();
+    showQuizStep(currentQuizStep - 1);
   }
 }
 
@@ -186,6 +196,7 @@ interface ScoredCountry {
 }
 
 function calculateQuizResult() {
+  document.getElementById('quiz-body')!.scrollTop = 0;
   document.getElementById('quiz-progress')!.style.width = "100%";
   document.getElementById('quiz-subtitle')!.textContent = t('quiz.resultSubtitle');
 
