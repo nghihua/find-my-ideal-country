@@ -16,7 +16,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       'Người Bồ Đào Nha thường cởi mở, nói năng nhẹ nhàng và khiêm tốn hơn nhiều người tưởng. Trình độ tiếng Anh thuộc hàng cao nhất Nam Âu, và người dân thường kiên nhẫn, chân thành, thân thiện với những vị khách biết tôn trọng văn hóa địa phương. Câu chuyện thường bắt đầu bằng gia đình và bóng đá. Một khi được mời đến ăn trưa Chủ nhật, bạn có thể ngồi bên bàn ăn đông vui suốt nhiều giờ.',
     costOfLiving:
-      'Chi phí sinh hoạt ở mức vừa phải so với Tây Âu, dù giá thuê nhà tại Lisbon và Porto đã tăng mạnh. Những thị trấn ven biển nhỏ như Nazaré, Ericeira hay vùng Silver Coast vẫn có mức sống khá dễ chịu: một bữa hải sản tươi khoảng 10–14 USD, còn rượu vang địa phương có giá dưới 4 USD.',
+      'Chi phí sinh hoạt ở mức vừa phải so với Tây Âu, dù giá thuê nhà tại Lisbon và Porto đã tăng mạnh. Những thị trấn ven biển nhỏ như Nazaré, Ericeira hay vùng Silver Coast vẫn có mức sống khá dễ chịu: một bữa hải sản tươi khoảng 260–360 nghìn ₫, còn rượu vang địa phương có giá dưới 100 nghìn ₫.',
     workday:
       'Buổi sáng thường bắt đầu thong thả trong khoảng 9:00–9:30. Buổi chiều có giờ nghỉ trưa kéo dài 1–2 tiếng, thường được dành để ăn uống cùng đồng nghiệp bên ngoài văn phòng. Văn hóa làm việc quá hối hả không được đánh giá cao; sự đều đặn và bền bỉ được coi trọng hơn việc lúc nào cũng tỏ ra bận rộn.',
     evening:
@@ -94,7 +94,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       'Người Tây Ban Nha thường cởi mở, nhiệt tình và thích giao lưu. Việc tụ tập cùng bạn bè và gia đình nhiều thế hệ là chuyện thường ngày; cuộc sống xoay quanh bạn bè, ẩm thực và lễ hội. Các cuộc hẹn thường không quá cứng nhắc và đôi khi chỉ được xác nhận vào phút chót, vì vậy khả năng thích nghi với giờ giấc thay đổi quan trọng hơn việc luôn đúng giờ tuyệt đối.',
     costOfLiving:
-      'Chi phí sinh hoạt tương đối phải chăng so với Bắc Âu. Nông sản tươi ngon, rượu vang địa phương giá khoảng 3–6 USD và dịch vụ y tế có chi phí hợp lý giúp cuộc sống hằng ngày khá dễ chịu. Giá thuê nhà tăng nhanh nhất tại Madrid, Barcelona và các thành phố ven biển, trong khi những thị trấn nội địa và thủ phủ vùng nhỏ vẫn có mức sống dễ chịu hơn đáng kể.',
+      'Chi phí sinh hoạt tương đối phải chăng so với Bắc Âu. Nông sản tươi ngon, rượu vang địa phương giá khoảng 80–150 nghìn ₫ và dịch vụ y tế có chi phí hợp lý giúp cuộc sống hằng ngày khá dễ chịu. Giá thuê nhà tăng nhanh nhất tại Madrid, Barcelona và các thành phố ven biển, trong khi những thị trấn nội địa và thủ phủ vùng nhỏ vẫn có mức sống dễ chịu hơn đáng kể.',
     workday:
       'Theo truyền thống, ngày làm việc được chia thành hai ca, với giờ nghỉ trưa muộn khoảng 14:00–16:00. Tuy nhiên, nhiều văn phòng doanh nghiệp hiện đại đã chuyển sang lịch làm việc 9:00–18:00, đồng thời áp dụng quyền ngắt kết nối ngoài giờ được pháp luật bảo vệ.',
     evening:
@@ -146,7 +146,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     people:
       "Người Italy thường ấm áp, giàu cảm xúc, biểu cảm và rất tự hào về quê hương mình — một nét văn hóa gọi là 'campanilismo'. Những cuộc trò chuyện và mối quan hệ thân tình thường bắt đầu bên ly cà phê hoặc rượu vang. Trong lần gặp đầu, phép lịch sự và hình thức rất quan trọng: từ cách xưng hô, chào hỏi đến trang phục. Khi đã thân thiết, sự nồng nhiệt và những lời trêu đùa sẽ đến rất tự nhiên.",
     costOfLiving:
-      'Chi phí sinh hoạt ở mức trung bình. Nguyên liệu tươi tại chợ, một ly espresso (khoảng 1,20 USD) và các bữa ăn tại quán địa phương có giá khá phải chăng nếu tránh những khu phố tập trung đông khách du lịch. Milan và khu vực trung tâm Rome đắt đỏ nhất, trong khi miền Nam và các thị trấn nhỏ trên đồi có giá thuê nhà thấp hơn nhưng cũng ít việc làm lương cao hơn.',
+      'Chi phí sinh hoạt ở mức trung bình. Nguyên liệu tươi tại chợ, một ly espresso (khoảng 30 nghìn ₫) và các bữa ăn tại quán địa phương có giá khá phải chăng nếu tránh những khu phố tập trung đông khách du lịch. Milan và khu vực trung tâm Rome đắt đỏ nhất, trong khi miền Nam và các thị trấn nhỏ trên đồi có giá thuê nhà thấp hơn nhưng cũng ít việc làm lương cao hơn.',
     workday:
       'Buổi sáng thường bắt đầu bằng một ly espresso nhanh tại quán cà phê quen thuộc gần nhà. Công việc kết hợp giữa niềm tự hào nghề nghiệp và các mối quan hệ đồng nghiệp, với những giờ nghỉ trưa tử tế để ăn uống và nghỉ ngơi.',
     evening:
@@ -218,7 +218,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     tagline:
       'Sự chuẩn xác đặc trưng vùng Alps, hồ nước trong vắt, không gian công cộng sạch đẹp, trật tự và mức sống thịnh vượng hàng đầu.',
     realityCheck:
-      'Chi phí sinh hoạt cực kỳ đắt đỏ: bảo hiểm y tế tư nhân là bắt buộc, một bữa ăn bình dân cũng có thể tốn hơn 30 USD. Giờ yên tĩnh (Ruhezeit) được thực thi nghiêm ngặt và các cửa hàng đóng cửa hoàn toàn vào Chủ nhật.',
+      'Chi phí sinh hoạt cực kỳ đắt đỏ: bảo hiểm y tế tư nhân là bắt buộc, một bữa ăn bình dân cũng có thể tốn hơn 770 nghìn ₫. Giờ yên tĩnh (Ruhezeit) được thực thi nghiêm ngặt và các cửa hàng đóng cửa hoàn toàn vào Chủ nhật.',
     culture:
       'Xã hội Thụy Sĩ được xây dựng trên nền tảng dân chủ trực tiếp, chính sách trung lập, ý thức tôn trọng cộng đồng và sự tỉ mỉ trong nghề thủ công. Hòa bình, sạch sẽ và đúng giờ là những giá trị được đặt lên hàng đầu. Các câu lạc bộ địa phương, phiên chợ theo mùa và hệ thống nghĩa vụ quân sự dân quân tạo điều kiện để người dân tham gia vào đời sống cộng đồng. Ngay cả những thị trấn nhỏ cũng dựa nhiều vào hoạt động tình nguyện và các cuộc trưng cầu dân ý.',
     people:
@@ -235,7 +235,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
       'Mạng lưới giao thông công cộng sạch sẽ, đáng tin cậy và cực kỳ đúng giờ.',
     ],
     downsides: [
-      'Chi phí sinh hoạt cực kỳ đắt đỏ: bảo hiểm y tế tư nhân là bắt buộc, một bữa ăn bình dân cũng có thể tốn hơn 30 USD. Giờ yên tĩnh (Ruhezeit) được thực thi nghiêm ngặt và các cửa hàng đóng cửa hoàn toàn vào Chủ nhật.',
+      'Chi phí sinh hoạt cực kỳ đắt đỏ: bảo hiểm y tế tư nhân là bắt buộc, một bữa ăn bình dân cũng có thể tốn hơn 770 nghìn ₫. Giờ yên tĩnh (Ruhezeit) được thực thi nghiêm ngặt và các cửa hàng đóng cửa hoàn toàn vào Chủ nhật.',
       'Thị trường thuê nhà cạnh tranh gay gắt; nhiều hợp đồng yêu cầu người bảo lãnh tại Thụy Sĩ và một khoản tiền đặt cọc lớn.',
       'Nếu không biết tiếng Đức hoặc tiếng Pháp, việc hòa nhập sâu vào đời sống xã hội sẽ khó khăn hơn nhiều.',
     ],

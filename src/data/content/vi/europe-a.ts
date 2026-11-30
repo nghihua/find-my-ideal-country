@@ -329,7 +329,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Helsinki thuộc nhóm thành phố có chi phí ăn uống và dịch vụ đắt đỏ nhất, dù tiền thuê nhà vẫn thấp hơn Stockholm và Copenhagen; giá cả cũng giảm dần khi đi về phía bắc. Các khu chợ đồ cũ là một phần quen thuộc của đời sống thường ngày, chứ không phải thú vui của một nhóm nhỏ. Phần lớn hoạt động cuối tuần — đi hồ, vào rừng hay nghỉ tại nhà gỗ — đều hoàn toàn miễn phí.',
     workday:
-      'Ngày làm việc thường bắt đầu sớm và kết thúc sớm: thời lượng tiêu chuẩn khoảng 7,5 giờ, thường từ 8:00 đến 16:00. Bữa trưa tại căng tin công ty được trợ giá là một điều đáng quý trong đời sống Phần Lan: một bữa nóng đủ ba món chỉ với vài euro. Các nhóm làm việc ít phân cấp, chuyện xã giao không nhiều và các cuộc họp thường ngắn gọn.',
+      'Ngày làm việc thường bắt đầu sớm và kết thúc sớm: thời lượng tiêu chuẩn khoảng 7,5 giờ, thường từ 8:00 đến 16:00. Bữa trưa tại căng tin công ty được trợ giá là một điều đáng quý trong đời sống Phần Lan: một bữa nóng đủ ba món chỉ với khoảng 100 nghìn ₫. Các nhóm làm việc ít phân cấp, chuyện xã giao không nhiều và các cuộc họp thường ngắn gọn.',
     evening:
       "Đi sauna vào buổi tối gần như là thói quen hằng ngày, dù ở nhà hay tại nhà tắm công cộng, thường sau đó là xúc xích 'saunamakkara' nướng và một ly bia. Mùa hè có những buổi bơi hồ dưới ánh sáng gần như bất tận; mùa đông là thời gian dành cho nến, ghế sofa và những buổi tối đi ngủ sớm.",
     upsides: [
@@ -823,7 +823,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Tiền thuê nhà ở Bratislava thấp hơn đáng kể so với Vienna, cách đó khoảng một giờ về phía tây; càng đi xa thủ đô, chi phí sinh hoạt càng giảm. Thực phẩm, giao thông công cộng và các dịch vụ đều tương đối rẻ. Miền đông và những thị trấn tỉnh lẻ có chi phí thấp hơn Bratislava rất nhiều.',
     workday:
-      "Ở Bratislava, giờ làm việc thường từ 8:00 đến 16:30. Bữa trưa theo suất 'denné menu' là một nét sinh hoạt quen thuộc: chỉ vài euro cho một phần súp và món chính, được ăn đàng hoàng tại bàn thay vì ngay trên bàn làm việc. Các nhà máy ô tô, trung tâm dịch vụ dùng chung và văn phòng công nghệ thông tin là những lĩnh vực định hình nhịp làm việc. Việc đi làm hằng ngày sang Vienna cũng là lựa chọn thực tế.",
+      "Ở Bratislava, giờ làm việc thường từ 8:00 đến 16:30. Bữa trưa theo suất 'denné menu' là một nét sinh hoạt quen thuộc: chỉ khoảng 100 nghìn ₫ cho một phần súp và món chính, được ăn đàng hoàng tại bàn thay vì ngay trên bàn làm việc. Các nhà máy ô tô, trung tâm dịch vụ dùng chung và văn phòng công nghệ thông tin là những lĩnh vực định hình nhịp làm việc. Việc đi làm hằng ngày sang Vienna cũng là lựa chọn thực tế.",
     evening:
       'Buổi tối sau giờ làm thường gắn với những không gian ven sông: đi dạo dọc bờ Danube hoặc qua các con phố trong khu phố cổ, uống một ly pivo tại quán pivnica và xem bóng đá trên màn hình quán rượu. Bữa tối có thể là bryndzové halušky (bánh bột khoai tây ăn kèm phô mai cừu) — món ăn đậm đà, chắc bụng và rất được yêu thích, nhưng ăn xong có lẽ nên đi bộ một vòng.',
     upsides: [

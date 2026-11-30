@@ -147,7 +147,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Việc sử dụng đô la Mỹ làm tiền tệ chính thức giúp loại bỏ rủi ro quy đổi tỷ giá, nhưng cũng kéo theo một phần mặt bằng giá của Mỹ. Nông sản ở chợ và vé xe buýt rất rẻ, trong khi thực phẩm đóng gói nhập khẩu và đồ điện tử có giá cao. Tiền thuê nhà ở Quito và Cuenca tương đối phải chăng so với chất lượng sống; ngược lại, quần đảo Galápagos và các thị trấn du lịch thường có mức giá dành cho khách tham quan.',
     workday:
-      'Ngày làm việc bắt đầu khá sớm — khoảng 8:00 hoặc 8:30 tại các văn phòng ở Quito — và thường xoay quanh bữa almuerzo tại khu trung tâm: một suất ăn cố định gồm súp, món chính ăn cùng cơm và nước ép tươi, chỉ tốn vài đô la. Thói quen nghỉ trưa dài kiểu siesta vẫn tồn tại ở một số thành phố nhưng đang dần biến mất trong môi trường công sở; phần lớn nhân viên chỉ nghỉ theo khung một giờ thông thường.',
+      'Ngày làm việc bắt đầu khá sớm — khoảng 8:00 hoặc 8:30 tại các văn phòng ở Quito — và thường xoay quanh bữa almuerzo tại khu trung tâm: một suất ăn cố định gồm súp, món chính ăn cùng cơm và nước ép tươi, chỉ tốn khoảng 100 nghìn ₫. Thói quen nghỉ trưa dài kiểu siesta vẫn tồn tại ở một số thành phố nhưng đang dần biến mất trong môi trường công sở; phần lớn nhân viên chỉ nghỉ theo khung một giờ thông thường.',
     evening:
       'Buổi tối chủ yếu dành cho gia đình — mọi người thường ăn tối khoảng 19:30, sau đó thong thả đi dạo quanh công viên Parque La Carolina ở Quito hoặc dọc bờ kè Malecón 2000 tại Guayaquil. Kế hoạch cuối tuần thường xoay quanh ceviche, bia lạnh và nhà của bất kỳ ai có đủ chỗ để đón mọi người.',
     upsides: [

@@ -7,10 +7,10 @@ import type { UIStrings } from './en';
 
 export const vi: UIStrings = {
   'layout.title':
-    'Tìm quốc gia phù hợp với bạn — Bản đồ tương tác khám phá lối sống và định cư khắp thế giới',
+    'Tui nên đi đâu — Bản đồ tương tác về lối sống và cơ hội định cư',
   'layout.description':
     'So sánh 200 quốc gia để tìm nơi sống phù hợp với bạn. Khám phá bản đồ thế giới tương tác, làm trắc nghiệm lối sống và tìm hiểu thông tin thực tế về cuộc sống và định cư tại từng điểm đến.',
-  'header.brand.title': 'Tìm quốc gia phù hợp với bạn',
+  'header.brand.title': 'Tui nên đi đâu?',
   'header.brand.subtitle':
     'Khám phá cuộc sống và cơ hội định cư trên khắp thế giới',
   'header.resetZoom': 'Đặt lại mức thu phóng bản đồ',
@@ -24,10 +24,11 @@ export const vi: UIStrings = {
   'panel.metricCost': 'Chi phí (1 người)',
   'panel.metricWorkLife': 'Cân bằng công việc và cuộc sống',
   'panel.metricSafety': 'Mức độ an toàn',
-  'panel.metricCostBasis': 'Ước tính cho một người: căn hộ một phòng ngủ khiêm tốn ngoài trung tâm, đồ ăn địa phương, giao thông công cộng.',
+  'panel.metricCostBasis':
+    'Ước tính cho một người: căn hộ một phòng ngủ khiêm tốn ngoài trung tâm, đồ ăn địa phương, giao thông công cộng.',
   'panel.metricCostNote': 'Ở một mình · 1PN · ăn uống bình dân',
-  'quiz.fab': 'Tìm quốc gia phù hợp với bạn',
-  'quiz.modalTitle': 'Trắc nghiệm tìm nơi sống phù hợp',
+  'quiz.fab': 'Tui hợp ở đâu?',
+  'quiz.modalTitle': 'Tui hợp ở đâu?',
   'quiz.modalSubtitle': 'Khám phá nơi sống lý tưởng trong hơn 170 điểm đến',
   'quiz.closeTitle': 'Đóng',
   'quiz.subtitleStage': 'Phần {stage}: {stageName} • Câu {n}/{total}',
