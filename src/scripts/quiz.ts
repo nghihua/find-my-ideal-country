@@ -111,7 +111,7 @@ function renderQuizStep() {
     ${currentQuizStep > 0 || q.multiSelect ? `
     <!-- Sticky footer: #quiz-body has no padding, so this pins flush to the
          scroller's bottom edge and options scroll behind the opaque bar. -->
-    <div class="sticky bottom-0 z-10 mt-4 px-5 sm:px-8 pt-3 pb-4 sm:pb-5 bg-white border-t border-[#dadce0]">
+    <div class="quiz-sticky-footer sticky bottom-0 z-10 mt-4 px-5 sm:px-8 pt-3 pb-4 sm:pb-5 bg-white border-t border-[#dadce0]">
       ${currentQuizStep > 0 ? `
       <div class="flex justify-start">
         <button id="prev-quiz-btn" class="text-xs font-medium text-[#5f6368] hover:text-[#1a73e8] flex items-center gap-1.5 transition-colors">

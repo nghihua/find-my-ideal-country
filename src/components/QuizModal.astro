@@ -54,8 +54,15 @@ const t = tFor(Astro.currentLocale);
         <!-- No padding here: the sticky quiz footer (quiz.ts) must pin flush to
              this scroller's bottom edge, so each rendered view wraps its own
              px-5 sm:px-8 py-5 sm:py-6 padding instead. -->
-        <div id="quiz-body" class="overflow-y-auto flex-1 bg-white">
-            <!-- Question or Result dynamically rendered here -->
+        <div class="relative flex-1 min-h-0 flex flex-col">
+            <div id="quiz-body" class="overflow-y-auto flex-1 min-h-0 bg-white">
+                <!-- Question or Result dynamically rendered here -->
+            </div>
+            <!-- Scroll-edge scrims: scrollAffordance.ts toggles scroll-fade-top /
+                 scroll-fade-bottom on #quiz-body; global.css lights the top overlay
+                 via a sibling selector and casts the bottom shadow upward from the
+                 sticky footer (.quiz-sticky-footer), so no extra JS lives here. -->
+            <div class="scroll-cue-top pointer-events-none absolute inset-x-0 top-0 z-20 opacity-0 transition-opacity duration-200"></div>
         </div>
     </div>
 </div>

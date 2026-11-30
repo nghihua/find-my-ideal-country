@@ -121,6 +121,26 @@ body {
     mask-image: linear-gradient(to bottom, transparent, #000 16px, #000 calc(100% - 24px), transparent);
 }
 
+/* Scroll-Edge Scrims (quiz modal) — a second cue beyond the edge masks: a soft
+   shadow pins the scroller's top edge while content remains above, and the
+   sticky footer casts an upward shadow onto the content scrolling under it
+   while content remains below. Visibility is driven purely by the scroll-fade-*
+   classes scrollAffordance.ts toggles on #quiz-body; the top overlay is a later
+   sibling in QuizModal.astro, and the ID in the selector outranks the opacity-0
+   utility no matter how Tailwind sorts. */
+#quiz-body ~ .scroll-cue-top {
+    height: 20px;
+    will-change: opacity;
+    background: linear-gradient(to bottom, rgba(32, 33, 36, 0.10), rgba(32, 33, 36, 0));
+}
+#quiz-body.scroll-fade-top ~ .scroll-cue-top {
+    opacity: 1;
+}
+#quiz-body.scroll-fade-bottom .quiz-sticky-footer {
+    box-shadow: 0 -10px 14px -6px rgba(32, 33, 36, 0.14), 0 -2px 4px -2px rgba(32, 33, 36, 0.10);
+    transition: box-shadow 200ms;
+}
+
 /* Dynamic-viewport corrections. Tailwind (JIT and the old Play CDN) emits
    utilities in alphabetical order, so pairing a fallback with a smarter
    sibling class cannot work: h-dvh sorts before h-screen and [90svh] before
