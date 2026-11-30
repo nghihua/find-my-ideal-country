@@ -35,7 +35,7 @@ export const vi: UIStrings = {
   'quiz.skipFilter': 'Bỏ qua tiêu chí này',
   'quiz.prevQuestion': 'Câu hỏi trước',
   'quiz.continueSelections': 'Tiếp tục',
-  'quiz.skipPractical': 'Bỏ qua các tiêu chí thực tế',
+  'quiz.skipPractical': 'Bỏ qua các câu hỏi không bắt buộc',
   'quiz.resultSubtitle': 'Những điểm đến phù hợp với bạn',
   'quiz.emptyFilters':
     'Không tìm thấy điểm đến nào phù hợp với các tiêu chí bạn đã chọn. Hãy làm lại trắc nghiệm và nới lỏng một vài điều kiện loại trừ.',
