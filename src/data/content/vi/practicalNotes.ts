@@ -286,17 +286,17 @@ export const PRACTICAL_NOTES_VI = {
   },
   Vietnam: {
     englishEaseNote:
-      'EF EPI 2026 xếp quốc gia này vào nhóm thấp về khả năng tiếng Anh của người trưởng thành. Khả năng tiếp cận dịch vụ hằng ngày vẫn khác nhau theo nơi sống, độ tuổi và nghề nghiệp.',
+      'EF EPI 2026 xếp quốc gia này vào nhóm thấp về trình độ tiếng Anh của người trưởng thành. Khả năng giao tiếp bằng tiếng Anh khi sử dụng dịch vụ còn tùy vào địa phương, độ tuổi và nghề nghiệp.',
     airQualityNote:
-      'CDC ghi nhận mức bụi mịn cao, đặc biệt ở Hanoi, Ho Chi Minh City và các tỉnh lân cận. Chất lượng không khí khác nhau theo thành phố và theo mùa.',
+      'CDC ghi nhận tình trạng ô nhiễm bụi mịn ở mức cao, đặc biệt tại Hà Nội, TP. Hồ Chí Minh và các tỉnh lân cận. Mức độ ô nhiễm thay đổi theo địa phương và mùa trong năm.',
     hazardNote:
-      'ThinkHazard xếp rủi ro bão nhiệt đới và ngập đô thị ở mức cao trên toàn quốc. Mức phơi nhiễm thực tế phụ thuộc thành phố, quận, mùa và điều kiện nhà ở.',
+      'ThinkHazard xếp nguy cơ bão nhiệt đới và ngập đô thị ở mức cao trên toàn quốc. Rủi ro thực tế tùy thuộc vào nơi ở, khu vực và mùa trong năm.',
     tapWaterNote:
-      'CDC cho biết nước máy ở Vietnam không an toàn để uống; đá trong đồ uống cũng có thể được làm từ nước máy.',
+      'CDC khuyến cáo không uống trực tiếp nước máy tại Việt Nam. Đá trong đồ uống cũng có thể được làm từ nguồn nước này.',
     healthcareNote:
-      'CDC ghi nhận các phòng khám và bệnh viện tư phục vụ người nước ngoài tại Hanoi và Ho Chi Minh City, nhưng lưu ý chăm sóc nội trú và chuyên khoa còn hạn chế hơn ở nơi khác; du khách được khuyến nghị mua bảo hiểm sơ tán y tế.',
+      'CDC ghi nhận Hà Nội và TP. Hồ Chí Minh có bệnh viện, phòng khám tư phục vụ người nước ngoài, nhưng dịch vụ điều trị nội trú và chuyên khoa ở nơi khác còn hạn chế. Du khách nên mua bảo hiểm chi trả chi phí chuyển viện, kể cả ra nước ngoài khi cần cấp cứu.',
     taxProfileNote:
-      'Người cư trú tại Vietnam chịu thuế trên toàn bộ thu nhập toàn cầu theo biểu thuế lũy tiến.',
+      'Người cư trú thuế tại Việt Nam phải nộp thuế trên thu nhập toàn cầu theo biểu thuế lũy tiến.',
   },
   Germany: {
     englishEaseNote:

@@ -922,7 +922,7 @@ export interface QuizQuestion {
   stageName: string;
   question: string;
   subtitle: string;
-  category: 'budget' | 'lgbtq' | 'rights' | 'transit' | 'convenience' | 'weekend' | 'climate' | 'temperature' | 'humidity' | 'rainfall' | 'snowfall' | 'religion' | 'openness' | 'density' | 'career' | 'priority';
+  category: 'budget' | 'rights' | 'transit' | 'convenience' | 'weekend' | 'climate' | 'temperature' | 'humidity' | 'rainfall' | 'snowfall' | 'religion' | 'openness' | 'density' | 'career' | 'priority';
   /** Multi-select questions toggle options, require Continue, and use best-match scoring. */
   multiSelect?: boolean;
   options: QuizOption[];

@@ -83,14 +83,15 @@ export const en = {
   'quiz.persona.carFree': 'Car-Free Urbanite',
   'quiz.persona.streetLife': 'Street-Life Explorer',
   'quiz.persona.globalCitizen': 'Global Citizen',
+  'quiz.jewelleryNote': 'Shopping for pretty vintage jewellery? Take a look at',
+  'quiz.jewelleryLink': 'Hikaru Kako on Instagram',
   'quiz.retake': 'Retake Quiz with Different Preferences',
 
   // Quiz scoring reasons (shown under "Why X fits your lifestyle")
   'reason.budget.lean': 'Exceptional value (<$1,400/mo) allowing comfortable living',
   'reason.budget.moderate': 'Comfortable mid-range living expenses ({cost})',
   'reason.budget.premium': 'World-class public services and high-standard infrastructure',
-  'reason.lgbtq.leader': 'Global leader in equality with full marriage and civil protections',
-  'reason.lgbtq.protected': 'Legally protected and welcoming environment',
+  'reason.rights.lgbtq': 'Strong legal protections and social acceptance for LGBTQ+ people',
   'reason.rights.gender': 'Strong legal gender-equality protections',
   'reason.rights.expression': 'Robust protections for free expression and a free press',
   'reason.rights.religious': 'Full freedom to practice any faith or none',

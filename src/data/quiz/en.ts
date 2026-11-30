@@ -321,6 +321,12 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
         icon: 'fa-solid fa-people-arrows',
       },
       {
+        label: 'LGBTQ+ Rights & Safety',
+        desc: 'Legal protection and everyday social safety for LGBTQ+ people.',
+        value: 'lgbtq',
+        icon: 'fa-solid fa-rainbow',
+      },
+      {
         label: 'Reproductive Rights',
         desc: 'Access to contraception and reproductive healthcare.',
         value: 'reproductive',
@@ -329,37 +335,6 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
       {
         label: 'No Preference / Not a Personal Priority',
         desc: 'Do not filter countries based on these rights.',
-        value: 'no-preference',
-        icon: 'fa-solid fa-asterisk',
-        isNoPreference: true,
-      },
-    ],
-  },
-  {
-    id: 'lgbtq',
-    multiSelect: true,
-    stage: 1,
-    stageName: 'Essentials & Dealbreakers',
-    question: 'What level of LGBTQ+ rights and social safety is required?',
-    subtitle:
-      'Legal protections and public acceptance vary drastically across borders.',
-    category: 'lgbtq',
-    options: [
-      {
-        label: 'Must be Legally Protected & Celebrated',
-        desc: 'Full marriage equality, anti-discrimination laws, vibrant open community.',
-        value: 'protected',
-        icon: 'fa-solid fa-rainbow',
-      },
-      {
-        label: 'Moderate Acceptance / Safe',
-        desc: 'General social tolerance and safety, even if conservative customs linger.',
-        value: 'tolerant',
-        icon: 'fa-solid fa-shield-heart',
-      },
-      {
-        label: 'No Preference / Not a Personal Priority',
-        desc: 'Do not filter out countries based on LGBTQ+ policies or social norms.',
         value: 'no-preference',
         icon: 'fa-solid fa-asterisk',
         isNoPreference: true,

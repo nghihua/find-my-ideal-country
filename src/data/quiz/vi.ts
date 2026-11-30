@@ -329,41 +329,16 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
         icon: 'fa-solid fa-people-arrows',
       },
       {
+        label: 'Quyền LGBTQ+',
+        desc: 'Bảo vệ pháp lý và an toàn xã hội cho người LGBTQ+.',
+        value: 'lgbtq',
+        icon: 'fa-solid fa-rainbow',
+      },
+      {
         label: 'Quyền sức khỏe sinh sản',
         desc: 'Tiếp cận biện pháp tránh thai và dịch vụ chăm sóc sinh sản.',
         value: 'reproductive',
         icon: 'fa-solid fa-baby',
-      },
-      {
-        label: 'Sao cũng được',
-        desc: 'Tôi không quan trọng yếu tố này',
-        value: 'no-preference',
-        icon: 'fa-solid fa-asterisk',
-        isNoPreference: true,
-      },
-    ],
-  },
-  {
-    id: 'lgbtq',
-    multiSelect: true,
-    stage: 1,
-    stageName: 'Điều kiện tiên quyết',
-    question: 'Bạn yêu cầu quyền LGBTQ+ ở mức nào?',
-    subtitle:
-      'Sự bảo vệ về pháp lý và mức độ chấp nhận trong xã hội khác nhau rất nhiều giữa các nước.',
-    category: 'lgbtq',
-    options: [
-      {
-        label: 'Phải được pháp luật bảo vệ & xã hội cởi mở',
-        desc: 'Hôn nhân bình đẳng đầy đủ, luật chống phân biệt đối xử, cộng đồng mở nở rộ.',
-        value: 'protected',
-        icon: 'fa-solid fa-rainbow',
-      },
-      {
-        label: 'Chấp nhận vừa phải / an toàn',
-        desc: 'Chấp nhận chung và an toàn về mặt xã hội, dù phong tục bảo thủ còn tồn tại.',
-        value: 'tolerant',
-        icon: 'fa-solid fa-shield-heart',
       },
       {
         label: 'Sao cũng được',

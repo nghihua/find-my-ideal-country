@@ -294,27 +294,27 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Vietnam: {
     tagline:
-      'Nhịp sống đường phố sôi động, văn hóa cà phê trứ danh và tinh thần tự kinh doanh, xoay xở mưu sinh đầy nhiệt huyết nhưng gần gũi.',
+      'Phố phường nhộn nhịp, quán cà phê khắp nơi, con người thân thiện, chịu khó buôn bán làm ăn.',
     realityCheck:
-      'Giao thông xe máy hỗn loạn và tiếng còi xe liên tục, độ ẩm nhiệt đới cùng chất lượng không khí suy giảm theo mùa ở các thành phố lớn, và chính sách thị thực thường xuyên thay đổi.',
+      'Giao thông đông đúc, tiếng còi xe inh ỏi, thời tiết nóng ẩm và ô nhiễm không khí theo mùa là những điều khó tránh khỏi ở các thành phố lớn. Quy định về thị thực cũng có thể thay đổi.',
     culture:
-      'Đời sống Việt Nam là sự kết hợp giữa các giá trị gia đình chịu ảnh hưởng Nho giáo, kiến trúc thời Pháp thuộc và tinh thần lạc quan hướng tới tương lai. Sinh hoạt thường diễn ra ngay trên vỉa hè, từ những buổi tập thái cực quyền trong công viên lúc sáng sớm đến các bữa ăn quây quần bên những chiếc ghế nhựa thấp. Tín ngưỡng thờ cúng tổ tiên, những dịp đoàn tụ ngày Tết và cảnh cha mẹ đưa đón con đi học bằng xe máy đều cho thấy gia đình giữ vị trí trung tâm. Trong khi đó, thế hệ trẻ đang thúc đẩy sự phát triển nhanh chóng của văn hóa cà phê và hệ sinh thái startup.',
+      'Đời sống Việt Nam là sự giao thoa giữa nếp sống gia đình chịu ảnh hưởng Nho giáo, kiến trúc thời Pháp thuộc và tinh thần lạc quan trước sự phát triển của xã hội hiện đại. Sinh hoạt thường diễn ra ngoài phố, từ những buổi tập thái cực quyền trong công viên lúc sáng sớm đến cảnh mọi người quây quần bên những quán ăn vỉa hè. Tục thờ cúng tổ tiên, dịp sum họp ngày Tết và hình ảnh cha mẹ đưa đón con đi học bằng xe máy cho thấy gia đình luôn giữ vị trí quan trọng. Trong khi đó, ngày càng nhiều người trẻ mở quán cà phê và thử sức khởi nghiệp.',
     people:
-      'Ấm áp, tò mò, bền bỉ và nổi tiếng hiếu khách. Người Việt thường năng động trong việc làm ăn, coi trọng gia đình, đồng thời sẵn lòng trò chuyện bằng tiếng Anh hoặc mời người mới quen dùng bữa, uống trà đá. Sự hiếu khách thường rất tự nhiên, không câu nệ hình thức: thay vì trao danh thiếp, người ta có thể kéo thêm một chiếc ghế nhựa trên vỉa hè để mời bạn ngồi xuống.',
+      'Người Việt thường thân thiện, cởi mở, ham tìm hiểu và chịu khó làm ăn. Họ coi trọng gia đình, sẵn lòng trò chuyện bằng tiếng Anh hoặc mời người mới quen dùng bữa, uống trà đá. Sự hiếu khách cũng rất tự nhiên: thay vì xã giao bằng danh thiếp, người ta có thể đơn giản kéo thêm chiếc ghế nhựa bên đường để mời bạn ngồi.',
     costOfLiving:
-      'Một trong những nơi có chi phí sinh hoạt tương xứng với chất lượng cuộc sống tốt nhất thế giới. Căn hộ hiện đại trong tòa nhà cao tầng có hồ bơi ở TP. Hồ Chí Minh hoặc Đà Nẵng có giá thuê khoảng $450–$750/tháng. Một tô phở hoặc ổ bánh mì có giá $1.50–$3, còn một chuyến Grab đi xuyên thành phố khoảng $2.',
+      'Ở Việt Nam, bạn có thể sống khá thoải mái mà không cần chi tiêu quá nhiều. Tại TP. Hồ Chí Minh hoặc Đà Nẵng, một căn hộ hiện đại trong tòa nhà có hồ bơi có giá thuê khoảng $450–$750/tháng. Một tô phở hay ổ bánh mì chỉ khoảng $1.50–$3, còn một chuyến Grab đi xuyên thành phố khoảng $2.',
     workday:
-      'Ngày làm việc thường bắt đầu sớm, khoảng 7:30–8:00 sáng, để tránh cái nóng nhiệt đới. Nhiều người bắt đầu ngày mới bằng một ly cà phê sữa đá đậm đà. Không ít văn phòng và cửa hàng vẫn duy trì giờ nghỉ trưa từ 12:00 đến 1:30, dành thời gian ăn uống và chợp mắt trước khi làm việc trở lại.',
+      'Ngày làm việc thường bắt đầu sớm, khoảng 7:30–8:00 sáng, để tránh cái nóng ban ngày. Cà phê sữa đá là thức uống quen thuộc giúp nhiều người tỉnh táo bắt đầu ngày mới. Nhiều văn phòng và cửa hàng vẫn nghỉ trưa từ 12:00 đến 1:30 để ăn uống và chợp mắt.',
     evening:
-      'Khi trời dịu mát, các thành phố bắt đầu nhộn nhịp hơn. Các gia đình chạy xe máy dọc bờ sông, giới trẻ tụ tập tại những quán cà phê được thiết kế đẹp mắt đến tận 11 giờ đêm, còn bạn bè gặp nhau ở những quán nhậu vỉa hè để thưởng thức hải sản nướng và bia lạnh.',
+      'Khi trời dịu mát, phố phường lại nhộn nhịp. Các gia đình chở nhau đi dạo dọc bờ sông, giới trẻ ngồi kín những quán cà phê được trang trí đẹp mắt đến tận 11 giờ đêm. Bạn bè thường tụ tập ở các quán nhậu ven đường, thưởng thức hải sản nướng và bia lạnh.',
     upsides: [
-      'Chi phí sinh hoạt thấp, cho phép tận hưởng chất lượng cuộc sống tốt và thường xuyên ăn ngoài mà không tốn kém.',
-      'Ẩm thực đặc sắc và văn hóa cà phê khó nơi nào sánh kịp.',
-      'Kinh tế phát triển nhanh, đời sống đầy năng lượng và người dân thân thiện.',
+      'Chi phí sinh hoạt thấp, dễ dàng tận hưởng cuộc sống tiện nghi và thường xuyên ăn ngoài mà không quá tốn kém.',
+      'Ẩm thực phong phú, đặc sắc và văn hóa cà phê sôi động.',
+      'Kinh tế phát triển nhanh, hoạt động buôn bán, kinh doanh nhộn nhịp và người dân thân thiện.',
     ],
     downsides: [
-      'Giao thông xe máy hỗn loạn và tiếng còi xe liên tục, độ ẩm nhiệt đới cùng chất lượng không khí suy giảm theo mùa ở các thành phố lớn, và chính sách thị thực thường xuyên thay đổi.',
-      'Tiếng Anh ít phổ biến bên ngoài các khu du lịch và cộng đồng người nước ngoài; nhiều thủ tục hành chính cần sử dụng tiếng Việt.',
+      'Giao thông đông đúc, tiếng còi xe inh ỏi, thời tiết nóng ẩm và ô nhiễm không khí theo mùa là những điều khó tránh khỏi ở các thành phố lớn. Quy định về thị thực cũng có thể thay đổi.',
+      'Tiếng Anh chưa phổ biến ngoài các khu du lịch và nơi tập trung người nước ngoài; nhiều thủ tục hành chính cần sử dụng tiếng Việt.',
       'Mùa hè thường có mưa lớn, ngập lụt và bão, đặc biệt ở miền Trung và miền Bắc.',
     ],
   },

@@ -85,7 +85,7 @@ export const SOCIAL_NOTES_VI = {
   },
   Vietnam: {
     newcomerNote:
-      'Hiếu khách ven đường và những lời mời cơm mời trà xuất hiện rất tự nhiên, tạo ngay một lưới nâng đỡ xã hội cho người mới; nhưng đổi lại đời tư mỏng, và sự tò mò về chuyện lương, vợ con, gia đình luôn hiện diện hằng ngày.',
+      'Những lời mời ăn cơm, uống trà và sự giúp đỡ từ hàng xóm khiến người mới đến dễ hòa nhập. Tuy nhiên, sự gần gũi đôi khi cũng đi kèm ít riêng tư: chuyện lương bổng, tình cảm và gia đình thường được đem ra hỏi han.',
   },
   Germany: {
     newcomerNote:

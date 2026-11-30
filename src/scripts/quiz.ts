@@ -195,16 +195,6 @@ function calculateQuizResult() {
     const timezoneAnswers = selectedValues('timezoneOverlap');
     if (timezoneAnswers.length && tz && !timezoneAnswers.includes(tz)) return false;
 
-    // LGBTQ+ Filter — the weakest selected requirement sets the bar: a country
-    // stays eligible if it satisfies ANY selected level.
-    const lgbtqSelection = selectedValues('lgbtq');
-    if (lgbtqSelection.length) {
-      const meetsSelectedLgbtq = lgbtqSelection.some(ans =>
-        (ans === 'tolerant' && dim.lgbtqTier >= 3) || (ans === 'protected' && dim.lgbtqTier >= 4));
-      if (!meetsSelectedLgbtq) return false;
-    }
-
-
     // Social Rights must-haves are NOT a silent exclusion: countries that fail
     // are scored anyway, kept out of the recommendation slots, and surfaced in
     // the results as flagged near-misses when they would otherwise rank top-3
@@ -287,27 +277,6 @@ function calculateQuizResult() {
       totalScore += bestScore;
       reasons.push(...bestReasons);
       if (bestEvidence) profileEvidence.push({ label: t('evidence.costOfLiving'), text: firstSentence(country.costOfLiving) });
-    }
-
-    // Dimension 2: LGBTQ+ & Inclusivity (best-match across selected levels)
-    const lgbtqAnswers = selectedValues('lgbtq');
-    if (lgbtqAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      for (const ans of lgbtqAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        if (ans === 'protected') {
-          if (dim.lgbtqTier >= 5) { score = 10; rs.push(t('reason.lgbtq.leader')); }
-          else if (dim.lgbtqTier === 4) { score = 8; rs.push(t('reason.lgbtq.protected')); }
-        } else if (ans === 'tolerant') {
-          if (dim.lgbtqTier >= 3) { score = 10; }
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
     }
 
     // Dimension: Social Rights Priorities — scored as the mean across all
@@ -824,6 +793,16 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
           <p class="text-xs sm:text-sm text-[#5f6368] max-w-lg mx-auto mt-1 font-normal leading-relaxed">"${c.tagline}"</p>
         </div>
       </div>
+
+      <!-- Partner Spotlight -->
+      <a href="https://www.instagram.com/hikarukako" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white border border-[#dadce0] rounded-xl px-3.5 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)] hover:bg-[#f8f9fa] hover:border-[#c4c7c5] transition-colors text-left">
+        <span class="w-8 h-8 shrink-0 rounded-full bg-[#f3e8fd] text-[#8430ce] flex items-center justify-center text-xs">
+          <i class="fa-solid fa-gem"></i>
+        </span>
+        <span class="text-xs text-[#5f6368] leading-relaxed">
+          ${t('quiz.jewelleryNote')} <span class="font-medium text-[#1a73e8]">${t('quiz.jewelleryLink')} →</span>
+        </span>
+      </a>
 
       <!-- Quick Metrics Strip -->
       <div class="grid grid-cols-3 gap-2.5 bg-[#f8f9fa] border border-[#dadce0] rounded-2xl p-3 text-center">
