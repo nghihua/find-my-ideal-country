@@ -48,6 +48,8 @@ export interface LifestyleDimensions {
 export interface PracticalFactors {
   visaFit?: 'easy' | 'moderate' | 'difficult' | 'unknown';
   visaRoutes?: Partial<Record<'remote' | 'mobility' | 'sponsored', 'available' | 'limited' | 'unknown'>>;
+  /** One hedged eligibility sentence per sourced route ('available'/'limited' only). */
+  visaRouteNotes?: Partial<Record<'remote' | 'mobility' | 'sponsored', string>>;
   healthcare?: 'public' | 'private-required' | 'affordable-private' | 'mixed' | 'unknown';
   healthcareNote?: string;
   englishEase?: 1 | 2 | 3 | 4 | 5;

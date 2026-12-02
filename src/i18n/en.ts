@@ -6,8 +6,10 @@
 
 export const en = {
   // Layout / document head
-  'layout.title': 'Find My Ideal Country — Interactive Global Lifestyle & Relocation Atlas',
-  'layout.description': 'Compare 200 countries for your next move: an interactive world map, a lifestyle quiz, and honest relocation dossiers for every destination.',
+  'layout.title':
+    'Find My Ideal Country — Interactive Global Lifestyle & Relocation Atlas',
+  'layout.description':
+    'Compare 200 countries for your next move: an interactive world map, a lifestyle quiz, and honest relocation dossiers for every destination.',
 
   // Header
   'header.brand.title': 'Find My Ideal Country',
@@ -25,7 +27,8 @@ export const en = {
   'panel.metricCost': 'Cost (1 person)',
   'panel.metricWorkLife': 'Work-Life',
   'panel.metricSafety': 'Safety',
-  'panel.metricCostBasis': 'Estimate for one person: modest one-bedroom outside the centre, local food, public transport.',
+  'panel.metricCostBasis':
+    'Estimate for one person: modest one-bedroom outside the centre, local food, public transport.',
   'panel.metricCostNote': 'Solo renter · modest 1BR · local food',
 
   // Quiz
@@ -41,10 +44,12 @@ export const en = {
   'quiz.continueSelections': 'Continue with selections',
   'quiz.skipPractical': 'Skip optional practical filters',
   'quiz.resultSubtitle': 'Your Global Relocation Match',
-  'quiz.emptyFilters': 'No destinations match those filters. Retake the quiz and relax one or more dealbreakers.',
+  'quiz.emptyFilters':
+    'No destinations match those filters. Retake the quiz and relax one or more dealbreakers.',
   'quiz.relaxedNoteTitle': 'Closest Matches Shown',
-  'quiz.relaxedNote': 'No destination met every dealbreaker, so these preferences were relaxed: {items}.',
-  'quiz.relaxed.safety': 'Safety above 8/10',
+  'quiz.relaxedNote':
+    'No destination met every dealbreaker, so these preferences were relaxed: {items}.',
+  'quiz.relaxed.safety': 'Safety above 7.5/10',
   'quiz.relaxed.transit': 'Car-free living',
   'quiz.relaxed.budget': 'Your budget ceiling',
   'quiz.relaxed.timezone': 'Timezone overlap',
@@ -55,17 +60,21 @@ export const en = {
   'quiz.workLife': 'Work-Life',
   'quiz.safetyScore': 'Safety Score',
   'quiz.weatherIn': 'Typical weather in {name}',
-  'quiz.weatherNote': 'Approximate seasonal range; conditions vary by region, elevation, and season.',
+  'quiz.weatherNote':
+    'Approximate seasonal range; conditions vary by region, elevation, and season.',
   'quiz.whyFits': 'Why {name} fits your lifestyle:',
-  'quiz.balancedFallback': 'Balanced quality of life matching your lifestyle priorities',
+  'quiz.balancedFallback':
+    'Balanced quality of life matching your lifestyle priorities',
   'quiz.fromProfile': 'From the {name} profile:',
   'quiz.profileHighlights': 'Profile highlights',
   'quiz.realityCheckTitle': 'The Reality Check & Trade-offs:',
-  'quiz.realityCheckFallback': 'Local language proficiency and patience with paperwork are recommended.',
+  'quiz.realityCheckFallback':
+    'Local language proficiency and patience with paperwork are recommended.',
   'quiz.exploreOnMap': 'Explore {name} on Map',
   'quiz.runnerUp': 'Runner-up: {name} ({percent}%)',
   'quiz.wildcard': 'Wildcard: {name} ({percent}%)',
-  'quiz.rightsFlaggedTitle': 'Also a strong match — but fails your rights must-haves',
+  'quiz.flaggedTitle': 'Also a strong match — but fails a must-have',
+  'quiz.safetyFlaggedLine': 'Fails your safety must-have (Safety: {value})',
   'quiz.compareTopTwo': 'Compare top two',
   'quiz.downloadCard': 'Download persona card',
   'quiz.exploreAllMatches': 'Explore all matches on map',
@@ -83,10 +92,14 @@ export const en = {
   'quiz.rowNaturalHazards': 'Natural hazards',
   'quiz.rowTradeOff': 'Trade-off',
   'quiz.rowRealityCheck': 'Reality check',
-  'quiz.comparisonNote': 'Country-level screening only: visa eligibility, tax treatment, healthcare access, and environmental conditions vary by person and location. Confirm current details for your situation and destination.',
+  'quiz.comparisonNote':
+    'Country-level screening only: visa eligibility, tax treatment, healthcare access, and environmental conditions vary by person and location. Confirm current details for your situation and destination.',
   'quiz.sourceN': 'Source {n}',
   'quiz.visaResidency': 'Right of residence already held (not scored)',
   'quiz.visaNotAnswered': 'Not answered',
+  'quiz.visaStatus.available': 'an official route exists',
+  'quiz.visaStatus.limited': 'a restricted route exists',
+  'quiz.visaStatus.unknown': 'not confirmed in this pass',
   'quiz.shareHeading': 'MY GLOBAL MATCH',
   'quiz.sharePersonaLine': 'The {persona} profile',
   'quiz.persona.carFree': 'Car-Free Urbanite',
@@ -98,47 +111,82 @@ export const en = {
   'quiz.randomCountry': 'Try a random country',
 
   // Quiz scoring reasons (shown under "Why X fits your lifestyle")
-  'reason.budget.lean': 'Exceptional value (<$800/mo) allowing comfortable living',
+  'reason.budget.lean':
+    'Exceptional value (<$800/mo) allowing comfortable living',
   'reason.budget.moderate': 'Comfortable mid-range living expenses ({cost})',
-  'reason.budget.premium': 'World-class public services and high-standard infrastructure',
-  'reason.rights.lgbtq': 'Strong legal protections and social acceptance for LGBTQ+ people',
+  'reason.budget.premium':
+    'World-class public services and high-standard infrastructure',
+  'reason.rights.lgbtq':
+    'Strong legal protections and social acceptance for LGBTQ+ people',
   'reason.rights.gender': 'Strong legal gender-equality protections',
-  'reason.rights.expression': 'Robust protections for free expression and a free press',
+  'reason.rights.expression':
+    'Robust protections for free expression and a free press',
   'reason.rights.religious': 'Full freedom to practice any faith or none',
-  'reason.rights.racialEthnic': 'Strong anti-discrimination protections for minorities',
+  'reason.rights.racialEthnic':
+    'Strong anti-discrimination protections for minorities',
   'reason.rights.reproductive': 'Full access to reproductive healthcare',
-  'reason.transit.walkableRail': 'Pedestrian-first cities and extensive passenger rail',
-  'reason.transit.motorbike': 'Vibrant scooter mobility and rapid street connectivity',
+  'reason.transit.walkableRail':
+    'Pedestrian-first cities and extensive passenger rail',
+  'reason.transit.motorbike':
+    'Vibrant scooter mobility and rapid street connectivity',
   'reason.transit.car': 'Scenic open highways and easy personal vehicle travel',
-  'reason.convenience.high': '24/7 convenience stores, rapid delivery apps, and affordable services',
-  'reason.convenience.diy': "Strong self-reliance culture with respect for service workers' leisure",
-  'reason.weekend.vibrant': '7-day vibrant commerce, bustling night markets, and late-night social spots',
-  'reason.weekend.quiet': 'Sacred peaceful Sundays and calm residential evenings',
-  'reason.climate.tropical': 'Year-round tropical sunshine and outdoor lifestyle',
-  'reason.climate.fourSeasons': 'Vivid four seasons with crisp autumns and snowy winters',
-  'reason.climate.mildCoastal': 'Temperate coastal climate with refreshing ocean breezes',
-  'reason.religion.secular': 'Secular society with freedom from religious pressure',
-  'reason.religion.tradition': 'Rich cultural traditions and festivals with low religious enforcement',
-  'reason.religion.prominent': 'Active spiritual community with accessible religious facilities',
-  'reason.openness.cosmopolitan': 'Cosmopolitan society with high English fluency and welcoming integration',
-  'reason.openness.reserved': 'Authentic local immersion where living like a local takes priority over expat infrastructure',
-  'reason.fabric.woven5': 'Close-knit, community-woven social fabric with spontaneous hospitality',
-  'reason.fabric.woven4': 'Warm, approachable social environment with easy neighborly connections',
-  'reason.fabric.balanced3': 'Balanced social fabric with polite situational warmth and respected boundaries',
-  'reason.fabric.private1': 'Privacy-first culture where personal space and quiet boundaries are respected',
-  'reason.fabric.private2': 'Reserved and courteous social culture without intrusive personal questioning',
-  'reason.density.bustling': 'Bustling, dense urban dynamism and youthful street life',
-  'reason.density.spacious': 'Peaceful, uncrowded landscapes with plenty of breathing room',
-  'reason.career.nomadRemote': 'An official remote-work visa route exists; eligibility still depends on your circumstances',
-  'reason.career.nomadLimited': 'Remote-work routes exist but carry real restrictions; check income and stay-length requirements',
-  'reason.career.corporate': 'Major international corporate hub with high-wage career prospects',
+  'reason.convenience.high':
+    '24/7 convenience stores, rapid delivery apps, and affordable services',
+  'reason.convenience.diy':
+    "Strong self-reliance culture with respect for service workers' leisure",
+  'reason.weekend.vibrant':
+    '7-day vibrant commerce, bustling night markets, and late-night social spots',
+  'reason.weekend.quiet':
+    'Sacred peaceful Sundays and calm residential evenings',
+  'reason.climate.tropical':
+    'Year-round tropical sunshine and outdoor lifestyle',
+  'reason.climate.fourSeasons':
+    'Vivid four seasons with crisp autumns and snowy winters',
+  'reason.climate.mildCoastal':
+    'Temperate coastal climate with refreshing ocean breezes',
+  'reason.religion.secular':
+    'Secular society with freedom from religious pressure',
+  'reason.religion.tradition':
+    'Rich cultural traditions and festivals with low religious enforcement',
+  'reason.religion.prominent':
+    'Active spiritual community with accessible religious facilities',
+  'reason.openness.cosmopolitan':
+    'Cosmopolitan society with high English fluency and welcoming integration',
+  'reason.openness.reserved':
+    'Authentic local immersion where living like a local takes priority over expat infrastructure',
+  'reason.fabric.woven5':
+    'Close-knit, community-woven social fabric with spontaneous hospitality',
+  'reason.fabric.woven4':
+    'Warm, approachable social environment with easy neighborly connections',
+  'reason.fabric.balanced3':
+    'Balanced social fabric with polite situational warmth and respected boundaries',
+  'reason.fabric.private1':
+    'Privacy-first culture where personal space and quiet boundaries are respected',
+  'reason.fabric.private2':
+    'Reserved and courteous social culture without intrusive personal questioning',
+  'reason.density.bustling':
+    'Bustling, dense urban dynamism and youthful street life',
+  'reason.density.spacious':
+    'Peaceful, uncrowded landscapes with plenty of breathing room',
+  'reason.career.nomadRemote':
+    'An official remote-work visa route exists; eligibility still depends on your circumstances',
+  'reason.career.nomadLimited':
+    'Remote-work routes exist but carry real restrictions; check income and stay-length requirements',
+  'reason.career.corporate':
+    'Major international corporate hub with high-wage career prospects',
   'reason.priority.safety': 'World-leading personal safety (Safety: {value})',
-  'reason.priority.foodie': 'Celebrated culinary traditions and renowned food culture',
-  'reason.priority.wlb': 'Superb work-life balance and protected employee leisure ({value})',
-  'reason.priority.nature': 'Spectacular immediate access to mountains, coastlines, and national parks',
-  'reason.priority.warmth': 'Close-knit community fabric where neighbors become friends',
-  'reason.visa.available': 'An official route exists for this relocation path; eligibility still depends on your circumstances',
-  'reason.visa.limited': 'A restricted route exists for some applicants; check passport, age, income, and sponsor requirements',
+  'reason.priority.foodie':
+    'Celebrated culinary traditions and renowned food culture',
+  'reason.priority.wlb':
+    'Superb work-life balance and protected employee leisure ({value})',
+  'reason.priority.nature':
+    'Spectacular immediate access to mountains, coastlines, and national parks',
+  'reason.priority.warmth':
+    'Close-knit community fabric where neighbors become friends',
+  'reason.visa.available':
+    'An official route exists for this relocation path; eligibility still depends on your circumstances',
+  'reason.visa.limited':
+    'A restricted route exists for some applicants; check passport, age, income, and sponsor requirements',
 
   // Quiz evidence labels (quotes pulled from the country profile)
   'evidence.costOfLiving': 'Cost of living',
@@ -190,11 +238,11 @@ export const en = {
   'fit.visa.remote': 'Remote-work route',
   'fit.visa.mobility': 'Working-holiday route',
   'fit.visa.sponsored': 'Sponsored job route',
-  'fit.priority.safety': 'World-class safety',
-  'fit.priority.foodie': 'Food scene',
-  'fit.priority.wlb': 'Work-life balance',
-  'fit.priority.nature': 'Nature access',
-  'fit.priority.warmth': 'Community warmth',
+  'fit.priority.safety': 'Safety (Your top priority)',
+  'fit.priority.foodie': 'Food scene (Your top priority)',
+  'fit.priority.wlb': 'Work-life balance (Your top priority)',
+  'fit.priority.nature': 'Nature access (Your top priority)',
+  'fit.priority.warmth': 'Community warmth (Your top priority)',
 
   // Dossier (country panel content)
   'badge.transit.walkableRail': 'Walkable Towns & Rail',
@@ -233,12 +281,14 @@ export const en = {
   'dossier.rights.religious': 'Religious Freedom',
   'dossier.rights.racialEthnic': 'Racial & Ethnic Equality',
   'dossier.rights.reproductive': 'Reproductive Rights',
-  'dossier.rightsDisclaimer': 'Tiering reflects legal status and major rights indices; not legal advice.',
+  'dossier.rightsDisclaimer':
+    'Tiering reflects legal status and major rights indices; not legal advice.',
   'dossier.rightsOverall': 'Overall',
   'dossier.practicalTitle': 'Practical relocation factors',
   'dossier.checked': 'Checked {date}',
   'dossier.dataNeedsSourcing': 'Data needs sourcing',
-  'dossier.practicalDisclaimer': 'Country-level screening information only. Eligibility, costs, services, and environmental conditions can vary by person and location; confirm details for your situation and destination.',
+  'dossier.practicalDisclaimer':
+    'Country-level screening information only. Eligibility, costs, services, and environmental conditions can vary by person and location; confirm details for your situation and destination.',
   'dossier.visaRoutes': 'Visa routes',
   'dossier.healthcare': 'Healthcare',
   'dossier.englishIndependence': 'English independence',
@@ -248,7 +298,8 @@ export const en = {
   'dossier.taxProfile': 'Tax profile',
   'dossier.sourceN': 'Source {n}',
   'dossier.realityCheckTitle': 'The Reality Check & Trade-offs:',
-  'dossier.realityCheckFallback': 'Paperwork, language adjustments, and regional cultural customs require patience and local learning.',
+  'dossier.realityCheckFallback':
+    'Paperwork, language adjustments, and regional cultural customs require patience and local learning.',
   'dossier.upsidesTitle': 'The Upsides',
   'dossier.downsidesTitle': 'The Downsides',
   'dossier.workdayTitle': 'What a Typical Workday is Like',
@@ -295,7 +346,8 @@ export const en = {
   'author.copy': 'Copy',
   'author.openMailTitle': 'Open Mail Client',
   'author.feedbackHeading': 'Have feedback or suggestions?',
-  'author.feedbackBody': 'Whether you want to suggest new destination features, update cost-of-living metrics, or share your own relocation story, your input is always welcome!',
+  'author.feedbackBody':
+    'Whether you want to suggest new destination features, update cost-of-living metrics, or share your own relocation story, your input is always welcome!',
   'author.copiedToast': 'Email address copied to clipboard!',
   'author.emailFallbackToast': 'Email: {email}',
 

@@ -1,15 +1,15 @@
-import type { CountryData, SocialRightsKey } from '../data/countries';
-import { getSocialRightScore } from '../data/countries';
+import type { CountryData, PracticalFactors, SocialRightsKey } from '../data/countries';
 import { describeClimateProfilePoints } from '../data/climateProfiles';
+import { getSocialRightScore } from '../data/countries';
 import { USD_TO_VND_NOTE } from '../data/currency';
 import { socialWarmthBandLabel } from '../data/socialWarmth';
-import type { Locale } from '../i18n';
-import { t, getLocale } from '../i18n';
+import { getLocale, t } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
+import { getHardConflicts, scoreCountry } from './quiz';
+import { clearQuizAnswers, loadQuizAnswers } from './quizStore';
 import { showToast } from './toast';
-import { loadQuizAnswers, clearQuizAnswers } from './quizStore';
-import { scoreCountry, getHardConflicts } from './quiz';
 
+import type { Locale } from '../i18n';
 // GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
 // time; every call site must no-op through the optional call.
 const ga = (window as any).gtag as ((...args: any[]) => void) | undefined;
@@ -56,21 +56,31 @@ const VI_REGION_LABELS: Record<string, string> = {
 };
 
 /** Localized region-chip label; canonical string for en (byte-identical). */
-export function localizedRegionLabel(region: string, locale: Locale = getLocale()): string {
+export function localizedRegionLabel(
+  region: string,
+  locale: Locale = getLocale(),
+): string {
   if (locale !== 'vi') return region;
   return VI_REGION_LABELS[region] ?? region;
 }
 
 export function renderCountryDossier(data: CountryData) {
   ga?.('event', 'dossier_open', { country: data.name });
-  document.getElementById('panel-icon')!.innerHTML = `<i class="${data.icon}"></i>`;
-  document.getElementById('panel-region')!.textContent = localizedRegionLabel(data.region);
-  document.getElementById('panel-title')!.textContent = getLocalizedName(data.name, getLocale());
+  document.getElementById('panel-icon')!.innerHTML =
+    `<i class="${data.icon}"></i>`;
+  document.getElementById('panel-region')!.textContent = localizedRegionLabel(
+    data.region,
+  );
+  document.getElementById('panel-title')!.textContent = getLocalizedName(
+    data.name,
+    getLocale(),
+  );
   document.getElementById('panel-tagline')!.textContent = `"${data.tagline}"`;
   const costEl = document.getElementById('metric-cost')!;
   costEl.textContent = data.cost;
   const costBasis = t('panel.metricCostBasis');
-  costEl.title = getLocale() === 'vi' ? `${costBasis}\n${USD_TO_VND_NOTE}` : costBasis;
+  costEl.title =
+    getLocale() === 'vi' ? `${costBasis}\n${USD_TO_VND_NOTE}` : costBasis;
   document.getElementById('metric-wlb')!.textContent = data.wlb;
   document.getElementById('metric-safety')!.textContent = data.safety;
 
@@ -82,7 +92,10 @@ export function renderCountryDossier(data: CountryData) {
   // the dossier without the card; no reload needed).
   const fitCard = document.getElementById('fit-card');
   if (fitCard) {
-    ga?.('event', 'quiz_fit_view', { country: data.name, percent: fitCard.dataset.percent });
+    ga?.('event', 'quiz_fit_view', {
+      country: data.name,
+      percent: fitCard.dataset.percent,
+    });
     document.getElementById('fit-clear-btn')?.addEventListener('click', () => {
       clearQuizAnswers();
       ga?.('event', 'quiz_fit_clear', { country: data.name });
@@ -91,7 +104,9 @@ export function renderCountryDossier(data: CountryData) {
     });
   }
 
-  document.getElementById('country-panel')!.classList.remove('translate-x-full');
+  document
+    .getElementById('country-panel')!
+    .classList.remove('translate-x-full');
 }
 
 export function closeCountryPanel() {
@@ -153,7 +168,7 @@ const VI_PRACTICAL_LABELS: Record<string, string> = {
   'car-dependent': 'phụ thuộc ô tô',
   'mixed-transit': 'kết hợp nhiều phương tiện',
   'vibrant-24-7': 'sôi động 24/7',
-  'quiet-sunday': 'chủ nhật yên tĩnh',
+  'quiet-sunday': 'yên tĩnh',
   standard: 'bình thường',
   // shared fallback
   unknown: 'chưa rõ',
@@ -161,7 +176,7 @@ const VI_PRACTICAL_LABELS: Record<string, string> = {
 
 /** Titlecase passthrough used as the English rendering and the unknown-token fallback. */
 const titlecaseFactor = (value: string): string =>
-  value.replace(/-/g, ' ').replace(/\b\w/g, letter => letter.toUpperCase());
+  value.replace(/-/g, ' ').replace(/\b\w/g, (letter) => letter.toUpperCase());
 
 /**
  * Readable label for a practical-factor enum token, or a composed string of
@@ -169,41 +184,106 @@ const titlecaseFactor = (value: string): string =>
  * passthrough byte-for-byte; Vietnamese uses curated labels and falls back to
  * the same titlecase passthrough for tokens outside the map.
  */
-export function localizedFactorLabel(value?: string, locale: Locale = getLocale()): string {
+export function localizedFactorLabel(
+  value?: string,
+  locale: Locale = getLocale(),
+): string {
   if (!value) return t('dossier.notSourced');
   if (locale !== 'vi') return titlecaseFactor(value);
   const mapped = VI_PRACTICAL_LABELS[value];
   if (mapped) return mapped;
   if (value.includes(': ')) {
-    return value.split(', ').map(pair => {
-      const separator = pair.indexOf(': ');
-      if (separator < 0) return VI_PRACTICAL_LABELS[pair] ?? titlecaseFactor(pair);
-      const head = pair.slice(0, separator);
-      const tail = pair.slice(separator + 2);
-      return `${VI_PRACTICAL_LABELS[head] ?? titlecaseFactor(head)}: ${VI_PRACTICAL_LABELS[tail] ?? titlecaseFactor(tail)}`;
-    }).join(', ');
+    return value
+      .split(', ')
+      .map((pair) => {
+        const separator = pair.indexOf(': ');
+        if (separator < 0)
+          return VI_PRACTICAL_LABELS[pair] ?? titlecaseFactor(pair);
+        const head = pair.slice(0, separator);
+        const tail = pair.slice(separator + 2);
+        return `${VI_PRACTICAL_LABELS[head] ?? titlecaseFactor(head)}: ${VI_PRACTICAL_LABELS[tail] ?? titlecaseFactor(tail)}`;
+      })
+      .join(', ');
   }
   return titlecaseFactor(value);
 }
 
+/**
+ * Labeled "Route: status" composition shared by the dossier practical grid and
+ * the quiz comparison card. Raw enum tokens are never user-facing; statuses use
+ * short i18n labels and the general visaFit labels a route with no sourced
+ * status. `withNotes` appends each sourced route's eligibility note as a small
+ * second line (used by the comparison card, where detail is the point).
+ */
+export function labeledVisaCell(
+  practical?: PracticalFactors,
+  withNotes = false,
+): string {
+  if (!practical?.visaRoutes) {
+    return practical?.visaFit
+      ? localizedFactorLabel(practical.visaFit)
+      : t('dossier.notSourced');
+  }
+  return (Object.entries(practical.visaRoutes) as ['remote' | 'mobility' | 'sponsored', 'available' | 'limited' | 'unknown'][])
+    .map(([route, status]) => {
+      const line = `${t(`fit.visa.${route}` as Parameters<typeof t>[0])}: ${t(`quiz.visaStatus.${status}` as Parameters<typeof t>[0])}`;
+      const note = withNotes ? practical.visaRouteNotes?.[route] : undefined;
+      return note
+        ? `${line}<br><span class="text-[10px] text-[#5f6368]">${note}</span>`
+        : line;
+    })
+    .join(' · ');
+}
+
 function getTransitBadge(tier?: string) {
   switch (tier) {
-    case 'walkable-rail': return { label: t('badge.transit.walkableRail'), icon: 'fa-solid fa-train-subway' };
-    case 'motorbike-active': return { label: t('badge.transit.motorbikeActive'), icon: 'fa-solid fa-motorcycle' };
-    case 'car-dependent': return { label: t('badge.transit.carDependent'), icon: 'fa-solid fa-car' };
-    default: return { label: t('badge.transit.default'), icon: 'fa-solid fa-bus' };
+    case 'walkable-rail':
+      return {
+        label: t('badge.transit.walkableRail'),
+        icon: 'fa-solid fa-train-subway',
+      };
+    case 'motorbike-active':
+      return {
+        label: t('badge.transit.motorbikeActive'),
+        icon: 'fa-solid fa-motorcycle',
+      };
+    case 'car-dependent':
+      return {
+        label: t('badge.transit.carDependent'),
+        icon: 'fa-solid fa-car',
+      };
+    default:
+      return { label: t('badge.transit.default'), icon: 'fa-solid fa-bus' };
   }
 }
 
 function getConvenienceBadge(c?: number) {
-  if (!c || c >= 5) return { label: t('badge.convenience.max'), icon: 'fa-solid fa-basket-shopping' };
-  if (c === 4) return { label: t('badge.convenience.high'), icon: 'fa-solid fa-store' };
-  if (c === 3) return { label: t('badge.convenience.standard'), icon: 'fa-solid fa-clock' };
-  return { label: t('badge.convenience.low'), icon: 'fa-solid fa-screwdriver-wrench' };
+  if (!c || c >= 5)
+    return {
+      label: t('badge.convenience.max'),
+      icon: 'fa-solid fa-basket-shopping',
+    };
+  if (c === 4)
+    return { label: t('badge.convenience.high'), icon: 'fa-solid fa-store' };
+  if (c === 3)
+    return {
+      label: t('badge.convenience.standard'),
+      icon: 'fa-solid fa-clock',
+    };
+  return {
+    label: t('badge.convenience.low'),
+    icon: 'fa-solid fa-screwdriver-wrench',
+  };
 }
 
-
-const RIGHTS_ORDER: SocialRightsKey[] = ['lgbtq', 'gender', 'expression', 'religious', 'racialEthnic', 'reproductive'];
+const RIGHTS_ORDER: SocialRightsKey[] = [
+  'lgbtq',
+  'gender',
+  'expression',
+  'religious',
+  'racialEthnic',
+  'reproductive',
+];
 const RIGHTS_ICONS: Record<SocialRightsKey, string> = {
   lgbtq: 'fa-solid fa-rainbow',
   gender: 'fa-solid fa-venus-mars',
@@ -223,11 +303,13 @@ const RIGHTS_TIER_COLORS: Record<number, string> = {
 /** Full "Social Rights & Safety" section: composite overall band + one row per sourced right. */
 function renderSocialRightsSection(dim: CountryData['dimensions']): string {
   if (!dim) return '';
-  const allTiers = RIGHTS_ORDER
-    .map(key => getSocialRightScore(dim, key))
-    .filter((t): t is 1 | 2 | 3 | 4 | 5 => t !== undefined);
+  const allTiers = RIGHTS_ORDER.map((key) =>
+    getSocialRightScore(dim, key),
+  ).filter((t): t is 1 | 2 | 3 | 4 | 5 => t !== undefined);
   if (!allTiers.length) return '';
-  const overall = Math.round(allTiers.reduce((a, b) => a + b, 0) / allTiers.length);
+  const overall = Math.round(
+    allTiers.reduce((a, b) => a + b, 0) / allTiers.length,
+  );
   return `
         <div class="sm:col-span-2 p-3 rounded-xl bg-[#f8f9fa] border border-[#f1f3f4]">
           <div class="flex items-center justify-between gap-2 mb-2">
@@ -243,11 +325,17 @@ ${renderSocialRightsRows(dim)}
 
 function renderSocialRightsRows(dim: CountryData['dimensions']): string {
   if (!dim) return '';
-  const rows = RIGHTS_ORDER
-    .map(key => ({ key, tier: getSocialRightScore(dim, key) }))
-    .filter((r): r is { key: SocialRightsKey; tier: 1 | 2 | 3 | 4 | 5 } => r.tier !== undefined);
+  const rows = RIGHTS_ORDER.map((key) => ({
+    key,
+    tier: getSocialRightScore(dim, key),
+  })).filter(
+    (r): r is { key: SocialRightsKey; tier: 1 | 2 | 3 | 4 | 5 } =>
+      r.tier !== undefined,
+  );
   if (!rows.length) return '';
-  return rows.map(({ key, tier }) => `
+  return rows
+    .map(
+      ({ key, tier }) => `
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 min-w-0">
               <span class="w-6 h-6 rounded-full bg-[#f1f3f4] text-[#3c4043] flex items-center justify-center shrink-0 text-[10px]">
@@ -257,31 +345,63 @@ function renderSocialRightsRows(dim: CountryData['dimensions']): string {
             </div>
             <div class="flex items-center gap-1.5 shrink-0">
               <span class="flex items-center gap-0.5" aria-hidden="true">
-                ${[1, 2, 3, 4, 5].map(n => `<span class="w-1.5 h-1.5 rounded-full ${n <= tier ? 'bg-current' : 'bg-[#bdc1c6]'}"></span>`).join('')}
+                ${[1, 2, 3, 4, 5].map((n) => `<span class="w-1.5 h-1.5 rounded-full ${n <= tier ? 'bg-current' : 'bg-[#bdc1c6]'}"></span>`).join('')}
               </span>
               <span class="text-[10px] font-medium ${RIGHTS_TIER_COLORS[tier]} truncate">
                 ${t(`badge.rights.tier${tier}`)}
               </span>
             </div>
-          </div>`).join('');
+          </div>`,
+    )
+    .join('');
 }
 
 function getClimateBadge(cl?: string) {
   switch (cl) {
-    case 'tropical': return { label: t('badge.climate.tropical'), icon: 'fa-solid fa-sun' };
-    case 'warm-sun': return { label: t('badge.climate.warmSun'), icon: 'fa-solid fa-sun-plant-wilt' };
-    case 'four-seasons': return { label: t('badge.climate.fourSeasons'), icon: 'fa-solid fa-leaf' };
-    case 'cold-winter': return { label: t('badge.climate.coldWinter'), icon: 'fa-solid fa-snowflake' };
-    case 'mild-coastal': return { label: t('badge.climate.mildCoastal'), icon: 'fa-solid fa-water' };
-    default: return { label: t('badge.climate.default'), icon: 'fa-solid fa-cloud-sun' };
+    case 'tropical':
+      return { label: t('badge.climate.tropical'), icon: 'fa-solid fa-sun' };
+    case 'warm-sun':
+      return {
+        label: t('badge.climate.warmSun'),
+        icon: 'fa-solid fa-sun-plant-wilt',
+      };
+    case 'four-seasons':
+      return {
+        label: t('badge.climate.fourSeasons'),
+        icon: 'fa-solid fa-leaf',
+      };
+    case 'cold-winter':
+      return {
+        label: t('badge.climate.coldWinter'),
+        icon: 'fa-solid fa-snowflake',
+      };
+    case 'mild-coastal':
+      return {
+        label: t('badge.climate.mildCoastal'),
+        icon: 'fa-solid fa-water',
+      };
+    default:
+      return {
+        label: t('badge.climate.default'),
+        icon: 'fa-solid fa-cloud-sun',
+      };
   }
 }
 
 function getWeekendBadge(w?: string) {
   switch (w) {
-    case 'vibrant-24-7': return { label: t('badge.weekend.vibrant'), icon: 'fa-solid fa-martini-glass-citrus' };
-    case 'quiet-sunday': return { label: t('badge.weekend.quiet'), icon: 'fa-solid fa-bed' };
-    default: return { label: t('badge.weekend.default'), icon: 'fa-solid fa-calendar-check' };
+    case 'vibrant-24-7':
+      return {
+        label: t('badge.weekend.vibrant'),
+        icon: 'fa-solid fa-martini-glass-citrus',
+      };
+    case 'quiet-sunday':
+      return { label: t('badge.weekend.quiet'), icon: 'fa-solid fa-bed' };
+    default:
+      return {
+        label: t('badge.weekend.default'),
+        icon: 'fa-solid fa-calendar-check',
+      };
   }
 }
 
@@ -323,26 +443,36 @@ function buildFitPanelHTML(data: CountryData): string {
 
   // Same banding spirit as the results screen: strong green, partial amber,
   // weak red.
-  const band = fit.matchPercent >= 80
-    ? { bg: 'bg-[#e6f4ea]', text: 'text-[#137333]', bar: 'bg-[#34a853]' }
-    : fit.matchPercent >= 60
-      ? { bg: 'bg-[#fef7e0]', text: 'text-[#b06000]', bar: 'bg-[#fbbc04]' }
-      : { bg: 'bg-[#fce8e6]', text: 'text-[#c5221f]', bar: 'bg-[#ea4335]' };
+  const band =
+    fit.matchPercent >= 80
+      ? { bg: 'bg-[#e6f4ea]', text: 'text-[#137333]', bar: 'bg-[#34a853]' }
+      : fit.matchPercent >= 60
+        ? { bg: 'bg-[#fef7e0]', text: 'text-[#b06000]', bar: 'bg-[#fbbc04]' }
+        : { bg: 'bg-[#fce8e6]', text: 'text-[#c5221f]', bar: 'bg-[#ea4335]' };
 
   // Weakest dimensions only — a mismatch panel, not a full re-score table.
   // The generic "Top priority" row is labeled with the user's actual choice
   // (compact fit.priority.* labels); if they picked no priority, the row was
   // never scored, so nothing shows — filter defensively anyway.
-  const priorityAnswer = typeof saved.answers['priority'] === 'string' ? saved.answers['priority'] : undefined;
-  const priorityLabel = priorityAnswer && priorityAnswer !== 'no-preference'
-    ? t(`fit.priority.${priorityAnswer}` as Parameters<typeof t>[0])
-    : undefined;
+  const priorityAnswer =
+    typeof saved.answers['priority'] === 'string'
+      ? saved.answers['priority']
+      : undefined;
+  const priorityLabel =
+    priorityAnswer && priorityAnswer !== 'no-preference'
+      ? t(`fit.priority.${priorityAnswer}` as Parameters<typeof t>[0])
+      : undefined;
   const weakest = [...fit.dimensionResults]
-    .filter(row => row.max > 0 && row.score / row.max < 0.6)
-    .filter(row => row.key !== 'priority' || priorityLabel)
+    .filter((row) => row.max > 0 && row.score / row.max < 0.6)
+    .filter((row) => row.key !== 'priority' || priorityLabel)
     // A mean can hide an individual failure (e.g. social rights averaging a
     // must-have tier-2 LGBTQ+ record up to 6/10) — surface those too.
-    .concat([...fit.dimensionResults].filter(row => (row.parts ?? []).some(p => p.bad) && row.score / row.max >= 0.6))
+    .concat(
+      [...fit.dimensionResults].filter(
+        (row) =>
+          (row.parts ?? []).some((p) => p.bad) && row.score / row.max >= 0.6,
+      ),
+    )
     .sort((a, b) => a.score / a.max - b.score / b.max)
     .slice(0, 3);
 
@@ -362,44 +492,70 @@ function buildFitPanelHTML(data: CountryData): string {
         <div class="h-full ${band.bar}" style="width:${fit.matchPercent}%"></div>
       </div>
 
-      ${conflicts.length ? `
+      ${
+        conflicts.length
+          ? `
       <div class="space-y-1.5">
         <div class="text-[10px] font-semibold uppercase tracking-wider text-[#c5221f] flex items-center gap-1.5">
           <i class="fa-solid fa-ban text-[#ea4335]"></i> ${t('fit.conflictsTitle')}
         </div>
         <ul class="space-y-1 text-xs text-[#3c4043] leading-relaxed">
-          ${conflicts.map(key => `<li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-[#ea4335] text-[10px] mt-1 shrink-0"></i><span>${t(`fit.conflict.${key}` as Parameters<typeof t>[0])}</span></li>`).join('')}
+          ${conflicts.map((key) => `<li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-[#ea4335] text-[10px] mt-1 shrink-0"></i><span>${t(`fit.conflict.${key}` as Parameters<typeof t>[0])}</span></li>`).join('')}
         </ul>
-      </div>` : ''}
+      </div>`
+          : ''
+      }
 
-      ${weakest.length ? `
+      ${
+        weakest.length
+          ? `
       <div class="space-y-1.5">
         <div class="text-[10px] font-semibold uppercase tracking-wider text-[#5f6368] flex items-center gap-1.5">
           <i class="fa-solid fa-gauge-simple-high text-[#5f6368]"></i> ${t('fit.mismatchesTitle')}
         </div>
         <div class="space-y-2">
-          ${weakest.map(row => {
-            let detail = '';
-            if (row.key === 'climate' && row.parts?.length) {
-              const climateLabel = t((FIT_DIM_LABELS[row.parts[0].key] ?? 'badge.climate.default') as Parameters<typeof t>[0]);
-              detail = t('fit.climate.actual', { climate: climateLabel });
-            } else if (row.key === 'visa' && row.parts?.some(p => p.bad)) {
-              const flaggedParts = row.parts.filter(p => p.bad);
-              const items = flaggedParts
-                .map(p => t((FIT_DIM_LABELS[p.key] ?? `fit.dim.${p.key}`) as Parameters<typeof t>[0]))
-                .join(' · ');
-              // All flagged visa paths share the same cause: no sourced route,
-              // scored via the country's general visaFit fallback.
-              const difficulty = flaggedParts.find(p => p.fallback)?.fallback;
-              detail = t('fit.visa.missing', { items })
-                + (difficulty ? ` (${t('fit.visa.generalDifficulty', { difficulty: localizedFactorLabel(difficulty) })})` : '');
-            } else {
-              const flagged = (row.parts ?? []).filter(p => p.bad)
-                .map(p => t((FIT_DIM_LABELS[p.key] ?? `fit.dim.${p.key}`) as Parameters<typeof t>[0]))
-                .join(' · ');
-              if (flagged) detail = t('fit.env.flagged', { items: flagged });
-            }
-            return `
+          ${weakest
+            .map((row) => {
+              let detail = '';
+              if (row.key === 'climate' && row.parts?.length) {
+                const climateLabel = t(
+                  (FIT_DIM_LABELS[row.parts[0].key] ??
+                    'badge.climate.default') as Parameters<typeof t>[0],
+                );
+                detail = t('fit.climate.actual', { climate: climateLabel });
+              } else if (row.key === 'visa' && row.parts?.some((p) => p.bad)) {
+                const flaggedParts = row.parts.filter((p) => p.bad);
+                const items = flaggedParts
+                  .map((p) =>
+                    t(
+                      (FIT_DIM_LABELS[p.key] ??
+                        `fit.dim.${p.key}`) as Parameters<typeof t>[0],
+                    ),
+                  )
+                  .join(' · ');
+                // All flagged visa paths share the same cause: no sourced route,
+                // scored via the country's general visaFit fallback.
+                const difficulty = flaggedParts.find(
+                  (p) => p.fallback,
+                )?.fallback;
+                detail =
+                  t('fit.visa.missing', { items }) +
+                  (difficulty
+                    ? ` (${t('fit.visa.generalDifficulty', { difficulty: localizedFactorLabel(difficulty) })})`
+                    : '');
+              } else {
+                const flagged = (row.parts ?? [])
+                  .filter((p) => p.bad)
+                  .map((p) =>
+                    t(
+                      (FIT_DIM_LABELS[p.key] ??
+                        `fit.dim.${p.key}`) as Parameters<typeof t>[0],
+                    ),
+                  )
+                  .join(' · ');
+                if (flagged) detail = t('fit.env.flagged', { items: flagged });
+              }
+              return `
             <div>
               <div class="flex items-center justify-between text-[11px] mb-0.5">
                 <span class="text-[#3c4043]">${row.key === 'priority' && priorityLabel ? priorityLabel : t((FIT_DIM_LABELS[row.key] ?? `fit.dim.${row.key}`) as Parameters<typeof t>[0])}</span>
@@ -410,9 +566,12 @@ function buildFitPanelHTML(data: CountryData): string {
               </div>
               ${detail ? `<p class="text-[10px] text-[#ea4335] mt-0.5">${detail}</p>` : ''}
             </div>`;
-          }).join('')}
+            })
+            .join('')}
         </div>
-      </div>` : ''}
+      </div>`
+          : ''
+      }
 
       <button id="fit-clear-btn" class="text-[10px] text-[#5f6368] hover:text-[#1a73e8] underline">${t('fit.clear')}</button>
     </section>
@@ -430,7 +589,9 @@ function buildDossierHTML(data: CountryData): string {
   const practical = data.practical;
   const practicalValue = localizedFactorLabel;
   const hazardSummary = practical?.hazardTypes
-    ? Object.entries(practical.hazardTypes).map(([type, level]) => `${type}: ${level}`).join(', ')
+    ? Object.entries(practical.hazardTypes)
+        .map(([type, level]) => `${type}: ${level}`)
+        .join(', ')
     : practical?.hazardLevel;
 
   return `
@@ -478,7 +639,9 @@ function buildDossierHTML(data: CountryData): string {
             </div>
           </div>
           <ul class="mt-2 pl-12 space-y-1.5 list-disc text-[10px] leading-relaxed text-[#5f6368]">
-            ${describeClimateProfilePoints(data.climateProfile).map(detail => `<li>${detail}</li>`).join('')}
+            ${describeClimateProfilePoints(data.climateProfile)
+              .map((detail) => `<li>${detail}</li>`)
+              .join('')}
           </ul>
         </div>
 
@@ -503,7 +666,7 @@ function buildDossierHTML(data: CountryData): string {
       </div>
       <p class="text-[10px] text-[#5f6368] leading-relaxed">${t('dossier.practicalDisclaimer')}</p>
       <div class="grid grid-cols-2 gap-2 text-xs">
-        <span class="text-[#5f6368]">${t('dossier.visaRoutes')}</span><span>${practicalValue(practical?.visaRoutes ? Object.entries(practical.visaRoutes).map(([route, status]) => `${route}: ${status}`).join(', ') : practical?.visaFit)}</span>
+        <span class="text-[#5f6368]">${t('dossier.visaRoutes')}</span><span>${labeledVisaCell(practical)}</span>
         <span class="text-[#5f6368]">${t('dossier.healthcare')}</span><span>${practicalValue(practical?.healthcare)}</span>
         <span class="text-[#5f6368]">${t('dossier.englishIndependence')}</span><span>${practicalValue(practical?.englishEase ? `${practical.englishEase}/5` : undefined)}</span>
         <span class="text-[#5f6368]">${t('dossier.tapWater')}</span><span>${practicalValue(practical?.tapWater)}</span>
@@ -511,6 +674,11 @@ function buildDossierHTML(data: CountryData): string {
         <span class="text-[#5f6368]">${t('dossier.naturalHazards')}</span><span>${practicalValue(hazardSummary)}</span>
         <span class="text-[#5f6368]">${t('dossier.taxProfile')}</span><span>${practicalValue(practical?.taxProfile)}</span>
       </div>
+      ${practical?.visaRouteNotes
+        ? `<p class="text-xs text-[#5f6368] leading-relaxed">${(Object.entries(practical.visaRouteNotes) as ['remote' | 'mobility' | 'sponsored', string][])
+            .map(([route, note]) => `${t(`fit.visa.${route}` as Parameters<typeof t>[0])}: ${note}`)
+            .join(' ')}</p>`
+        : ''}
       ${practical?.healthcareNote ? `<p class="text-xs text-[#5f6368] leading-relaxed">${practical.healthcareNote}</p>` : ''}
       ${practical?.englishEaseNote ? `<p class="text-xs text-[#5f6368] leading-relaxed">${practical.englishEaseNote}</p>` : ''}
       ${practical?.taxProfileNote ? `<p class="text-xs text-[#5f6368] leading-relaxed">${practical.taxProfileNote}</p>` : ''}
@@ -537,7 +705,7 @@ function buildDossierHTML(data: CountryData): string {
           <i class="fa-solid fa-circle-check text-[#34a853]"></i> ${t('dossier.upsidesTitle')}
         </h4>
         <ul class="space-y-2.5 text-xs sm:text-sm text-[#202124] leading-relaxed">
-          ${data.upsides.map(item => `<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#34a853] text-xs mt-1 shrink-0"></i><span>${item}</span></li>`).join('')}
+          ${data.upsides.map((item) => `<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#34a853] text-xs mt-1 shrink-0"></i><span>${item}</span></li>`).join('')}
         </ul>
       </div>
       <div class="bg-[#fce8e6] border border-[#fad2cf] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
@@ -545,7 +713,7 @@ function buildDossierHTML(data: CountryData): string {
           <i class="fa-solid fa-circle-exclamation text-[#ea4335]"></i> ${t('dossier.downsidesTitle')}
         </h4>
         <ul class="space-y-2.5 text-xs sm:text-sm text-[#202124] leading-relaxed">
-          ${data.downsides.map(item => `<li class="flex items-start gap-2"><i class="fa-solid fa-minus text-[#ea4335] text-xs mt-1 shrink-0"></i><span>${item}</span></li>`).join('')}
+          ${data.downsides.map((item) => `<li class="flex items-start gap-2"><i class="fa-solid fa-minus text-[#ea4335] text-xs mt-1 shrink-0"></i><span>${item}</span></li>`).join('')}
         </ul>
       </div>
     </section>
@@ -592,14 +760,18 @@ function buildDossierHTML(data: CountryData): string {
           ${t('dossier.peopleTitle')}
         </h4>
         <p class="text-xs sm:text-sm text-[#3c4043] leading-relaxed">${data.people}</p>
-        ${data.socialWarmth ? `
+        ${
+          data.socialWarmth
+            ? `
           <div class="mt-3 pt-2.5 border-t border-[#f1f3f4]">
             <div class="text-[10px] font-medium text-[#5f6368] uppercase tracking-wider mb-1">
               ${t('dossier.socialFabricLabel')} <span class="font-medium text-[#1a73e8] ${getLocale() === 'vi' ? 'normal-case' : 'normal-case capitalize'}">${socialWarmthBandLabel(data.socialWarmth).replace(/-/g, ' ')}</span>
             </div>
             ${data.socialWarmthNote ? `<p class="text-xs text-[#5f6368] leading-relaxed">${data.socialWarmthNote}</p>` : ''}
           </div>
-        ` : ''}
+        `
+            : ''
+        }
       </div>
       <div class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.08)]">
         <h4 class="font-display font-medium text-sm sm:text-base text-[#202124] flex items-center gap-2.5 mb-2">

@@ -1,17 +1,19 @@
-import type { CountryData, QuizQuestion, SocialRightsKey } from '../data/countries';
+import type { CountryData, PracticalFactors, QuizQuestion, SocialRightsKey } from '../data/countries';
 import { getSocialRightScore } from '../data/countries';
 import { getAllGlobalCountries } from '../data/globalCountries';
 import { describeClimateProfile } from '../data/climateProfiles';
 import { setMatchColors } from './map';
-import { localizedFactorLabel, localizedRegionLabel } from './dossier';
+import { labeledVisaCell, localizedFactorLabel, localizedRegionLabel } from './dossier';
 import { t, getLocale } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
 import { saveQuizAnswers, type QuizAnswers } from './quizStore';
 
 /** Minimum safety score (out of 10) that can satisfy the "World-Class Public
  *  Safety" non-negotiable. Below this band the priority is treated as a
- *  dealbreaker rather than a soft boost. Missing data never qualifies. */
-const SAFETY_PRIORITY_MIN = 8;
+ *  dealbreaker rather than a soft boost, though the strongest near-misses are
+ *  surfaced in the results report instead of vanishing (see flaggedTop in
+ *  renderResultsView). Missing data never qualifies. */
+const SAFETY_PRIORITY_MIN = 7.5;
 
 /** Hard-filter dealbreakers, ordered by relaxation priority: when a quiz answer
  *  combination eliminates every country, dealbreakers are dropped front-to-back
@@ -234,6 +236,10 @@ interface ScoredCountry {
   profileEvidence: ProfileEvidence[];
   realityCheck: string;
   rightsFlags?: { key: SocialRightsKey; tier: 1 | 2 }[];
+  /** True when the country failed the safety non-negotiable but passed every
+   *  other dealbreaker, was scored anyway, and ranked high enough to surface
+   *  as a near-miss. Rendered in the flagged near-miss report. */
+  safetyNearMiss?: boolean;
 }
 
 /** One scored quiz dimension, surfaced by the dossier fit panel. `max` mirrors
@@ -314,9 +320,10 @@ function hardConflicts(c: CountryData, selections: HardFilterSelections, dropped
   }
 
   // Safety is the one priority offered as a non-negotiable, so it acts as a
-  // dealbreaker rather than a soft boost: countries outside the world-class
-  // band never reach the recommendation slots. Missing safety data cannot
-  // satisfy it either (safetyScore returns 0).
+  // dealbreaker rather than a soft boost: countries outside the band never
+  // reach the recommendation slots. The strongest safety-only failures are
+  // surfaced as flagged near-misses instead (see calculateQuizResult).
+  // Missing safety data cannot satisfy it either (safetyScore returns 0).
   if (!dropped.safety && selections.safetyRequired && safetyScore(c) < SAFETY_PRIORITY_MIN) {
     fails.push('safety');
   }
@@ -731,7 +738,8 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
     if (priority === 'safety') {
       const sVal = safetyScore(country);
       if (sVal >= 9.0) { awarded = 25; reasons.unshift(t('reason.priority.safety', { value: country.safety })); }
-      else if (sVal >= SAFETY_PRIORITY_MIN) { awarded = 18; }
+      else if (sVal >= 8.0) { awarded = 18; }
+      else if (sVal >= SAFETY_PRIORITY_MIN) { awarded = 12; }
     } else if (priority === 'foodie') {
       if (country.tags.includes('foodie')) { awarded = 25; reasons.unshift(t('reason.priority.foodie')); }
       else { awarded = 12; }
@@ -897,6 +905,19 @@ function calculateQuizResult() {
   }
   const relaxedDealbreakers = RELAX_ORDER.filter(key => dropped[key]);
 
+  // Safety near-miss candidates: when the safety non-negotiable is enforced,
+  // countries that fail only the safety band are scored anyway so the
+  // strongest ones can be surfaced as flagged near-misses instead of
+  // silently disappearing (mirrors the rights-must-have treatment).
+  const safetyNearMissPool = selections.safetyRequired && !dropped.safety
+    ? (() => {
+        const eligibleNames = new Set(eligibleCountries.map(c => c.name));
+        return allCountries.filter(c => !eligibleNames.has(c.name)
+          && Number.isFinite(parseFloat(c.safety))
+          && hardConflicts(c, selections, { ...dropped, safety: true }).length === 0);
+      })()
+    : [];
+
   // Rights must-have flagging: a failing country is scored but tagged, so it
   // can be reported as a near-miss instead of silently disappearing.
   const rightsSelection = selectedValues('socialRights');
@@ -936,6 +957,30 @@ function calculateQuizResult() {
   // Sort descending by score
   scoredCountries.sort((a, b) => b.score - a.score);
 
+  // Safety near-misses are scored against the same answer set but kept out of
+  // scoredCountries: they failed a hard dealbreaker, so they must not affect
+  // match colors, slot ranking, or the fit panel. Only those whose score
+  // would place them top-3 overall are surfaced.
+  const safetyNearMisses: ScoredCountry[] = [];
+  if (safetyNearMissPool.length && scoredCountries.length) {
+    const top3Cutoff = scoredCountries.length >= 3 ? scoredCountries[2].score : scoredCountries[scoredCountries.length - 1].score;
+    for (const country of safetyNearMissPool) {
+      const fit = scoreCountry(country, userAnswers);
+      if (!fit || fit.score < top3Cutoff) continue;
+      safetyNearMisses.push({
+        country,
+        score: fit.score,
+        matchPercent: fit.matchPercent,
+        reasons: fit.reasons.slice(0, 3),
+        profileEvidence: fit.profileEvidence.filter(e => e.text).slice(0, 3),
+        realityCheck: country.realityCheck || t('quiz.realityCheckFallback'),
+        safetyNearMiss: true,
+      });
+    }
+    safetyNearMisses.sort((a, b) => b.score - a.score);
+    safetyNearMisses.length = Math.min(safetyNearMisses.length, 3);
+  }
+
   const colors = new Map<string, string>();
   scoredCountries.forEach((item, index) => colors.set(item.country.name, index < 5 ? '#d9f2e3' : item.matchPercent >= 80 ? '#fff0c2' : '#f1f3f4'));
   setMatchColors(colors);
@@ -951,7 +996,9 @@ function calculateQuizResult() {
   }
 
   // Recommendation slots come only from countries that satisfy every selected
-  // rights must-have; flagged countries stay visible via flaggedTop.
+  // rights must-have; flagged countries stay visible via flaggedTop. Safety
+  // near-misses live outside scoredCountries (they failed a hard dealbreaker)
+  // and never occupy slots — renderResultsView reports them separately.
   const passing = scoredCountries.filter(s => !s.rightsFlags?.length);
   const ranked = passing.length ? passing : scoredCountries;
   const bestMatch = ranked[0];
@@ -966,7 +1013,7 @@ function calculateQuizResult() {
     && s.country.name !== runnerUp?.country.name
     && s.country.name !== wildcard?.country.name);
 
-  renderResultsView(bestMatch, runnerUp, wildcard, flaggedTop, relaxedDealbreakers);
+  renderResultsView(bestMatch, runnerUp, wildcard, flaggedTop, relaxedDealbreakers, safetyNearMisses);
 }
 
 function firstSentence(text?: string): string | undefined {
@@ -1084,7 +1131,7 @@ function buildShareCard(best: ScoredCountry, runner: ScoredCountry | undefined, 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="#e8f0fe"/><rect x="24" y="24" width="${W - 48}" height="${H - 48}" rx="24" fill="#ffffff"/>${parts.join('')}</svg>`;
 }
 
-function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefined, wildcard: ScoredCountry | undefined, flaggedTop: ScoredCountry[] = [], relaxedDealbreakers: DealbreakerKey[] = []) {
+function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefined, wildcard: ScoredCountry | undefined, flaggedTop: ScoredCountry[] = [], relaxedDealbreakers: DealbreakerKey[] = [], safetyNearMisses: ScoredCountry[] = []) {
   const c = best.country;
   const dim = c.dimensions;
   const weatherSummary = describeClimateProfile(c.climateProfile);
@@ -1101,10 +1148,20 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
   const rawVisaAnswers: string[] = Array.isArray(userAnswers.visaPath) ? userAnswers.visaPath : userAnswers.visaPath ? [userAnswers.visaPath] : [];
   const visaCell = (country: CountryData): string => {
     if (rawVisaAnswers.includes('residency') && rawVisaAnswers.length === 1) return t('quiz.visaResidency');
-    const cells = rawVisaAnswers
-      .filter(v => v !== 'residency')
-      .map(v => country.practical?.visaRoutes?.[v as 'remote' | 'mobility' | 'sponsored'] || country.practical?.visaFit || t('dossier.notSourced'));
-    return cells.length ? [...new Set(cells)].join(' / ') : t('quiz.visaNotAnswered');
+    const routes = rawVisaAnswers.filter(v => v !== 'residency') as ('remote' | 'mobility' | 'sponsored')[];
+    if (!routes.length) return t('quiz.visaNotAnswered');
+    const practical = country.practical;
+    // Restrict to the answered paths, then keep the labeled composition for
+    // each; a path with no sourced status falls back to the general visaFit.
+    const sourced = routes.filter(v => practical?.visaRoutes?.[v]);
+    if (sourced.length) {
+      const sliced: PracticalFactors = {
+        ...practical,
+        visaRoutes: Object.fromEntries(sourced.map(v => [v, practical.visaRoutes![v]])),
+      };
+      return labeledVisaCell(sliced, true);
+    }
+    return practical?.visaFit ? localizedFactorLabel(practical.visaFit) : t('dossier.notSourced');
   };
 
   ga?.('event', 'quiz_complete', {
@@ -1133,12 +1190,11 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
       ${relaxedNote}
 
       <!-- Partner Spotlight -->
-      <a id="partner-link" href="https://www.instagram.com/hikarukako" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white border border-[#dadce0] rounded-xl px-3.5 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)] hover:bg-[#f8f9fa] hover:border-[#c4c7c5] transition-colors text-left">
-        <span class="w-8 h-8 shrink-0 rounded-full bg-[#f3e8fd] text-[#8430ce] flex items-center justify-center text-xs">
-          <i class="fa-solid fa-gem"></i>
-        </span>
-        <span class="text-xs text-[#5f6368] leading-relaxed">
-          ${t('quiz.jewelleryNote')} <span class="font-medium text-[#1a73e8]">${t('quiz.jewelleryLink')} →</span>
+      <a id="partner-link" href="https://www.instagram.com/hikarukako" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 rounded-xl px-4 py-3.5 bg-gradient-to-r from-[#f3e8fd] via-[#f8eefc] to-[#fdf0f7] border border-[#e2c8f5] shadow-[0_2px_8px_rgba(132,48,206,0.12)] hover:shadow-[0_4px_14px_rgba(132,48,206,0.22)] hover:border-[#c98ff0] hover:-translate-y-px transition-all text-left">
+        <img src="/hikarukako.svg" alt="Hikaru Kako" width="44" height="44" class="w-11 h-11 shrink-0 rounded-full object-cover ring-2 ring-white shadow-[0_1px_4px_rgba(132,48,206,0.3)]" />
+        <span class="text-xs sm:text-sm text-[#4a235f] leading-snug">
+          ${t('quiz.jewelleryNote')}
+          <span class="block mt-0.5 font-semibold text-[#8430ce] underline decoration-2 decoration-[#d8b4fe] underline-offset-2">${t('quiz.jewelleryLink')} →</span>
         </span>
       </a>
 
@@ -1223,11 +1279,11 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
         </p>
       </div>
 
-      ${flaggedTop.length ? `
-      <!-- Rights Near-Miss Report -->
+      ${(flaggedTop.length || safetyNearMisses.length) ? `
+      <!-- Flagged Near-Miss Report -->
       <div class="bg-[#fce8e6] border border-[#f6aea9] rounded-2xl p-3.5 space-y-1.5">
         <div class="text-xs font-semibold uppercase tracking-wider text-[#c5221f] flex items-center gap-1.5">
-          <i class="fa-solid fa-ban text-[#ea4335]"></i> ${t('quiz.rightsFlaggedTitle')}
+          <i class="fa-solid fa-ban text-[#ea4335]"></i> ${t('quiz.flaggedTitle')}
         </div>
         ${flaggedTop.map(f => `
         <div class="text-xs text-[#3c4043] flex flex-wrap items-center gap-x-2 gap-y-0.5">
@@ -1235,6 +1291,12 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
           <span class="font-medium">${getLocalizedName(f.country.name, getLocale())}</span>
           <span class="text-[#5f6368]">— ${f.rightsFlags!.map(({ key, tier }) =>
             `${t(`dossier.rights.${key}`)}: ${t((`badge.rights.tier${tier}`) as Parameters<typeof t>[0])}`).join(' · ')}</span>
+        </div>`).join('')}
+        ${safetyNearMisses.map(f => `
+        <div class="text-xs text-[#3c4043] flex flex-wrap items-center gap-x-2 gap-y-0.5">
+          <i class="${f.country.icon} text-[#5f6368]"></i>
+          <span class="font-medium">${getLocalizedName(f.country.name, getLocale())}</span>
+          <span class="text-[#5f6368]">— ${t('quiz.safetyFlaggedLine', { value: f.country.safety })}</span>
         </div>`).join('')}
       </div>
       `.trim() : ''}
