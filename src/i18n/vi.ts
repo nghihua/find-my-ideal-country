@@ -41,6 +41,14 @@ export const vi: UIStrings = {
   'quiz.resultSubtitle': 'Những điểm đến phù hợp với bạn',
   'quiz.emptyFilters':
     'Không tìm thấy điểm đến nào phù hợp với các tiêu chí bạn đã chọn. Hãy làm lại trắc nghiệm và nới lỏng một vài điều kiện loại trừ.',
+  'quiz.relaxedNoteTitle': 'Kết quả gần đúng nhất',
+  'quiz.relaxedNote':
+    'Không có điểm đến nào đáp ứng mọi điều kiện bạn muốn, nên mình đã bỏ bớt các yêu cầu sau đây: {items}.',
+  'quiz.relaxed.safety': 'An toàn từ 8/10 trở lên',
+  'quiz.relaxed.transit': 'Sống không cần ô tô',
+  'quiz.relaxed.budget': 'Chí phí sống',
+  'quiz.relaxed.timezone': 'Múi giờ',
+  'quiz.relaxed.continent': 'Châu lục',
   'quiz.matchPercent': 'Mức độ phù hợp: {percent}%',
   'quiz.youShouldLiveIn': 'Có vẻ {name} là nơi dành cho bạn!',
   'quiz.monthlyBudget': 'Ngân sách hàng tháng',

@@ -11,6 +11,15 @@ import { getLocalizedName } from '../i18n/countryNames';
  *  Safety" non-negotiable. Below this band the priority is treated as a
  *  dealbreaker rather than a soft boost. Missing data never qualifies. */
 const SAFETY_PRIORITY_MIN = 8;
+
+/** Hard-filter dealbreakers, ordered by relaxation priority: when a quiz answer
+ *  combination eliminates every country, dealbreakers are dropped front-to-back
+ *  until matches exist — the safety non-negotiable yields first, and the
+ *  user's own continent choice is kept longest. Each dropped key is named in
+ *  the results note. */
+type DealbreakerKey = 'safety' | 'transit' | 'budget' | 'timezone' | 'continent';
+const RELAX_ORDER: DealbreakerKey[] = ['safety', 'transit', 'budget', 'timezone', 'continent'];
+
 // GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
 // time; every call site must no-op through the optional call.
 const ga = (window as any).gtag as ((...args: any[]) => void) | undefined;
@@ -213,50 +222,69 @@ function calculateQuizResult() {
   const allCountries = getCountriesCatalog();
   const scoredCountries: ScoredCountry[] = [];
 
-  // 1. Phase 1: Hard Filtering
-  const eligibleCountries = allCountries.filter(c => {
-    const dim = c.dimensions;
-    if (!dim) return true;
-    const region = c.practical?.continent || inferContinent(c.region);
-    if (Array.isArray(userAnswers.continent) && !userAnswers.continent.includes('all') && userAnswers.continent.length && region && !userAnswers.continent.includes(region)) return false;
-    const tz = c.practical?.timezoneRegion || (region === 'North America' || region === 'South America' ? 'Americas' : region === 'Europe' || region === 'Africa' ? 'Europe/Africa' : region ? 'Asia/Oceania' : undefined);
-    const timezoneAnswers = selectedValues('timezoneOverlap');
-    if (timezoneAnswers.length && tz && !timezoneAnswers.includes(tz)) return false;
+  // 1. Phase 1: Hard Filtering with a cascade fallback. Every dealbreaker is
+  //    enforced on the first pass; if the combined filters eliminate every
+  //    country, they are dropped one at a time (most recently-introduced intent
+  //    first) so the results screen always renders matches instead of a dead
+  //    end. Each dropped dealbreaker is surfaced in renderResultsView.
+  const continentSelection = Array.isArray(userAnswers.continent) && !userAnswers.continent.includes('all')
+    ? userAnswers.continent.filter(v => v !== 'all')
+    : [];
+  const timezoneSelection = selectedValues('timezoneOverlap');
+  const budgetSelection = selectedValues('budget');
+  // Transit: the car-free dealbreaker applies only when walkable-rail is the
+  // sole selection; adding any second style means the user relaxed it.
+  const transitSelection = selectedValues('transit');
+  const carFreeOnly = transitSelection.length === 1 && transitSelection[0] === 'walkable-rail';
+  const safetyRequired = userAnswers.priority === 'safety';
 
-    // Social Rights must-haves are NOT a silent exclusion: countries that fail
-    // are scored anyway, kept out of the recommendation slots, and surfaced in
-    // the results as flagged near-misses when they would otherwise rank top-3
-    // overall (see flaggedTop in renderResultsView). Coverage is complete for
-    // all catalog countries (enforced by scripts/qc-social-rights.mjs).
+  const hardPool = (dropped: Record<DealbreakerKey, boolean>): CountryData[] =>
+    allCountries.filter(c => {
+      const dim = c.dimensions;
+      if (!dim) return true;
+      const region = c.practical?.continent || inferContinent(c.region);
+      if (!dropped.continent && continentSelection.length && region && !continentSelection.includes(region)) return false;
+      const tz = c.practical?.timezoneRegion || (region === 'North America' || region === 'South America' ? 'Americas' : region === 'Europe' || region === 'Africa' ? 'Europe/Africa' : region ? 'Asia/Oceania' : undefined);
+      if (!dropped.timezone && timezoneSelection.length && tz && !timezoneSelection.includes(tz)) return false;
 
-    // Budget Ceiling Filter — a country stays eligible if it fits ANY selected
-    // budget tier; the most generous selection sets the effective ceiling.
-    const budgetSelection = selectedValues('budget');
-    if (budgetSelection.length) {
-      const fitsSelectedBudget = budgetSelection.some(ans =>
-        ans === 'premium' || (ans === 'moderate' && dim.costIndex <= 3) || (ans === 'lean' && dim.costIndex <= 1));
-      if (!fitsSelectedBudget) return false;
-    }
+      // Social Rights must-haves are NOT a silent exclusion: countries that fail
+      // are scored anyway, kept out of the recommendation slots, and surfaced in
+      // the results as flagged near-misses when they would otherwise rank top-3
+      // overall (see flaggedTop in renderResultsView). Coverage is complete for
+      // all catalog countries (enforced by scripts/qc-social-rights.mjs).
 
-    // Transit Filter — the car-free dealbreaker applies only when walkable-rail
-    // is the sole selection; adding any second style means the user relaxed it.
-    const transitSelection = selectedValues('transit');
-    if (transitSelection.length === 1 && transitSelection[0] === 'walkable-rail' && dim.transit === 'car-dependent') {
-      return false;
-    }
+      // Budget Ceiling Filter — a country stays eligible if it fits ANY selected
+      // budget tier; the most generous selection sets the effective ceiling.
+      if (!dropped.budget && budgetSelection.length) {
+        const fitsSelectedBudget = budgetSelection.some(ans =>
+          ans === 'premium' || (ans === 'moderate' && dim.costIndex <= 3) || (ans === 'lean' && dim.costIndex <= 1));
+        if (!fitsSelectedBudget) return false;
+      }
 
-    // Safety is the one priority offered as a non-negotiable, so it acts as a
-    // dealbreaker rather than a soft boost: countries outside the world-class
-    // band never reach the recommendation slots. Missing safety data cannot
-    // satisfy it either (safetyScore returns 0).
-    if (userAnswers.priority === 'safety' && safetyScore(c) < SAFETY_PRIORITY_MIN) {
-      return false;
-    }
+      if (!dropped.transit && carFreeOnly && dim.transit === 'car-dependent') {
+        return false;
+      }
 
-    return true;
-  });
+      // Safety is the one priority offered as a non-negotiable, so it acts as a
+      // dealbreaker rather than a soft boost: countries outside the world-class
+      // band never reach the recommendation slots. Missing safety data cannot
+      // satisfy it either (safetyScore returns 0).
+      if (!dropped.safety && safetyRequired && safetyScore(c) < SAFETY_PRIORITY_MIN) {
+        return false;
+      }
 
-  // Fallback if filters were too restrictive
+      return true;
+    });
+
+  const dropped: Record<DealbreakerKey, boolean> = { safety: false, transit: false, budget: false, timezone: false, continent: false };
+  let eligibleCountries = hardPool(dropped);
+  for (const key of RELAX_ORDER) {
+    if (eligibleCountries.length) break;
+    dropped[key] = true;
+    eligibleCountries = hardPool(dropped);
+  }
+  const relaxedDealbreakers = RELAX_ORDER.filter(key => dropped[key]);
+
   // Rights must-have flagging: a failing country is scored but tagged, so it
   // can be reported as a near-miss instead of silently disappearing.
   const rightsSelection = selectedValues('socialRights');
@@ -759,7 +787,7 @@ function calculateQuizResult() {
   const wildcard = ranked.find((item, idx) => idx > 1 && item.country.region !== bestMatch.country.region) || ranked[2] || runnerUp;
   const flaggedTop = scoredCountries.slice(0, 3).filter(s => s.rightsFlags?.length && s.country.name !== bestMatch.country.name);
 
-  renderResultsView(bestMatch, runnerUp, wildcard, flaggedTop);
+  renderResultsView(bestMatch, runnerUp, wildcard, flaggedTop, relaxedDealbreakers);
 }
 
 function firstSentence(text?: string): string | undefined {
@@ -872,10 +900,20 @@ function buildShareCard(best: ScoredCountry, runner: ScoredCountry, wildcard: Sc
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="#e8f0fe"/><rect x="24" y="24" width="${W - 48}" height="${H - 48}" rx="24" fill="#ffffff"/>${parts.join('')}</svg>`;
 }
 
-function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry, flaggedTop: ScoredCountry[] = []) {
+function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry, flaggedTop: ScoredCountry[] = [], relaxedDealbreakers: DealbreakerKey[] = []) {
   const c = best.country;
   const dim = c.dimensions;
   const weatherSummary = describeClimateProfile(c.climateProfile);
+  const relaxedNote = relaxedDealbreakers.length
+    ? `<div class="bg-[#fef7e0] border border-[#fce8b2] border-l-4 border-l-[#fbbc04] rounded-2xl p-4 space-y-1.5">
+        <div class="text-xs font-semibold uppercase tracking-wider text-[#b06000] flex items-center gap-1.5">
+          <i class="fa-solid fa-scale-unbalanced text-[#f29900]"></i> ${t('quiz.relaxedNoteTitle')}
+        </div>
+        <p class="text-xs sm:text-sm text-[#3c4043] leading-relaxed">
+          ${t('quiz.relaxedNote', { items: relaxedDealbreakers.map(key => t(`quiz.relaxed.${key}` as Parameters<typeof t>[0])).join(', ') })}
+        </p>
+      </div>`.trim()
+    : '';
   const rawVisaAnswers: string[] = Array.isArray(userAnswers.visaPath) ? userAnswers.visaPath : userAnswers.visaPath ? [userAnswers.visaPath] : [];
   const visaCell = (country: CountryData): string => {
     if (rawVisaAnswers.includes('residency') && rawVisaAnswers.length === 1) return t('quiz.visaResidency');
@@ -907,6 +945,8 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
           <p class="text-xs sm:text-sm text-[#5f6368] max-w-lg mx-auto mt-1 font-normal leading-relaxed">"${c.tagline}"</p>
         </div>
       </div>
+
+      ${relaxedNote}
 
       <!-- Partner Spotlight -->
       <a id="partner-link" href="https://www.instagram.com/hikarukako" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white border border-[#dadce0] rounded-xl px-3.5 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)] hover:bg-[#f8f9fa] hover:border-[#c4c7c5] transition-colors text-left">
