@@ -783,9 +783,16 @@ function calculateQuizResult() {
   const passing = scoredCountries.filter(s => !s.rightsFlags?.length);
   const ranked = passing.length ? passing : scoredCountries;
   const bestMatch = ranked[0];
-  const runnerUp = ranked[1] || bestMatch;
-  const wildcard = ranked.find((item, idx) => idx > 1 && item.country.region !== bestMatch.country.region) || ranked[2] || runnerUp;
-  const flaggedTop = scoredCountries.slice(0, 3).filter(s => s.rightsFlags?.length && s.country.name !== bestMatch.country.name);
+  // Slots must never repeat a country: when the passing pool is tiny (rights
+  // must-haves can cut it to one or two), the missing slot is left undefined
+  // and its UI button is hidden instead of duplicating another pick.
+  const runnerUp = ranked.find(s => s !== bestMatch);
+  const wildcard = ranked.find((item, idx) => idx > 1 && item.country.region !== bestMatch.country.region)
+    ?? ranked.find(item => item !== bestMatch && item !== runnerUp);
+  const flaggedTop = scoredCountries.slice(0, 3).filter(s => s.rightsFlags?.length
+    && s.country.name !== bestMatch.country.name
+    && s.country.name !== runnerUp?.country.name
+    && s.country.name !== wildcard?.country.name);
 
   renderResultsView(bestMatch, runnerUp, wildcard, flaggedTop, relaxedDealbreakers);
 }
@@ -861,8 +868,9 @@ function svgWrap(text: string, maxChars: number, maxLines: number): string[] {
 }
 
 /** Builds the downloadable/shareable persona card: match result, persona,
- *  why-it-fits reasons, reality check, and the runner-up/wildcard picks. */
-function buildShareCard(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry, persona: string): string {
+ *  why-it-fits reasons, reality check, and the runner-up/wildcard picks
+ *  (omitted from the footer line when the passing pool was too small). */
+function buildShareCard(best: ScoredCountry, runner: ScoredCountry | undefined, wildcard: ScoredCountry | undefined, persona: string): string {
   const c = best.country;
   const W = 1200;
   const H = 760;
@@ -895,12 +903,16 @@ function buildShareCard(best: ScoredCountry, runner: ScoredCountry, wildcard: Sc
     y += 30;
   }
 
-  text(M, H - 44, 20, '#5f6368', `${t('quiz.runnerUp', { name: getLocalizedName(runner.country.name, getLocale()), percent: runner.matchPercent })}  ·  ${t('quiz.wildcard', { name: getLocalizedName(wildcard.country.name, getLocale()), percent: wildcard.matchPercent })}`);
+  const picks = [runner, wildcard]
+    .filter(p => p)
+    .map(p => `${p === runner ? t('quiz.runnerUp', { name: getLocalizedName(p!.country.name, getLocale()), percent: p!.matchPercent }) : t('quiz.wildcard', { name: getLocalizedName(p!.country.name, getLocale()), percent: p!.matchPercent })}`)
+    .join('  ·  ');
+  if (picks) text(M, H - 44, 20, '#5f6368', picks);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="100%" height="100%" fill="#e8f0fe"/><rect x="24" y="24" width="${W - 48}" height="${H - 48}" rx="24" fill="#ffffff"/>${parts.join('')}</svg>`;
 }
 
-function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard: ScoredCountry, flaggedTop: ScoredCountry[] = [], relaxedDealbreakers: DealbreakerKey[] = []) {
+function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefined, wildcard: ScoredCountry | undefined, flaggedTop: ScoredCountry[] = [], relaxedDealbreakers: DealbreakerKey[] = []) {
   const c = best.country;
   const dim = c.dimensions;
   const weatherSummary = describeClimateProfile(c.climateProfile);
@@ -926,7 +938,7 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
   ga?.('event', 'quiz_complete', {
     country: c.name,
     match_percent: best.matchPercent,
-    runner_up: runner.country.name,
+    runner_up: runner?.country.name,
   });
 
   document.getElementById('quiz-body')!.innerHTML = `
@@ -1062,25 +1074,28 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
           <i class="fa-solid fa-arrow-right"></i>
         </button>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        ${runner ? `
+        <div class="grid grid-cols-1 ${wildcard ? 'sm:grid-cols-2' : ''} gap-2.5">
           <button id="fly-runner-btn" class="py-2.5 px-3 rounded-full bg-white hover:bg-[#f8f9fa] border border-[#dadce0] text-[#202124] font-medium text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
             <i class="${runner.country.icon} text-[#1a73e8]"></i>
             <span>${t('quiz.runnerUp', { name: getLocalizedName(runner.country.name, getLocale()), percent: runner.matchPercent })}</span>
           </button>
-
+          ${wildcard ? `
           <button id="fly-wildcard-btn" class="py-2.5 px-3 rounded-full bg-white hover:bg-[#f8f9fa] border border-[#dadce0] text-[#202124] font-medium text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
             <i class="fa-solid fa-compass text-[#ea4335]"></i>
             <span>${t('quiz.wildcard', { name: getLocalizedName(wildcard.country.name, getLocale()), percent: wildcard.matchPercent })}</span>
           </button>
-        </div>
+          ` : ''}
+        </div>` : ''}
       </div>
 
       <div class="text-center pt-1">
         <div class="flex flex-wrap gap-2 justify-center mb-3">
-          <button id="compare-btn" class="text-xs px-3 py-2 rounded-full border border-[#dadce0]">${t('quiz.compareTopTwo')}</button>
           <button id="share-card-btn" class="text-xs px-3 py-2 rounded-full border border-[#dadce0]">${t('quiz.downloadCard')}</button>
           <button id="explore-results-btn" class="text-xs px-3 py-2 rounded-full bg-[#e8f0fe] text-[#1a73e8]">${t('quiz.exploreAllMatches')}</button>
         </div>
+        ${runner ? `
+        <button id="compare-btn" class="text-xs px-3 py-2 rounded-full border border-[#dadce0]">${t('quiz.compareTopTwo')}</button>
         <div id="comparison-card" class="hidden text-left bg-[#f8f9fa] border border-[#dadce0] rounded-2xl p-4 mb-3">
           <h4 class="font-medium text-sm mb-2">${t('quiz.comparisonTitle', { a: getLocalizedName(c.name, getLocale()), b: getLocalizedName(runner.country.name, getLocale()) })}</h4>
           <div class="grid grid-cols-3 gap-2 text-xs"><b>${t('quiz.comparisonFactor')}</b><b>${c.name}</b><b>${runner.country.name}</b>
@@ -1100,6 +1115,7 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
           <p class="text-[10px] text-[#5f6368] mt-3">${t('quiz.comparisonNote')}</p>
           <div class="text-[10px] mt-2 space-y-1">${[...new Set([...(c.practical?.sources || []), ...(runner.country.practical?.sources || [])])].map((source, i) => `<a class="block text-[#1a73e8] underline" href="${source}" target="_blank" rel="noopener noreferrer">${t('quiz.sourceN', { n: i + 1 })}</a>`).join('')}</div>
         </div>
+        `.trim() : ''}
         <button id="retake-quiz-btn" class="text-xs font-medium text-[#1a73e8] hover:underline">
           ${t('quiz.retake')}
         </button>
@@ -1115,10 +1131,10 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
     });
   });
   document.getElementById('fly-best-btn')!.addEventListener('click', () => onFlyToCountry(c.name));
-  document.getElementById('fly-runner-btn')!.addEventListener('click', () => onFlyToCountry(runner.country.name));
-  document.getElementById('fly-wildcard-btn')!.addEventListener('click', () => onFlyToCountry(wildcard.country.name));
+  document.getElementById('fly-runner-btn')?.addEventListener('click', () => onFlyToCountry(runner!.country.name));
+  document.getElementById('fly-wildcard-btn')?.addEventListener('click', () => onFlyToCountry(wildcard!.country.name));
   document.getElementById('explore-results-btn')!.addEventListener('click', closeQuiz);
-  document.getElementById('compare-btn')!.addEventListener('click', () => document.getElementById('comparison-card')!.classList.toggle('hidden'));
+  document.getElementById('compare-btn')?.addEventListener('click', () => document.getElementById('comparison-card')!.classList.toggle('hidden'));
   document.getElementById('share-card-btn')!.addEventListener('click', async () => {
     const persona = c.dimensions.transit === 'walkable-rail' ? t('quiz.persona.carFree') : c.dimensions.transit === 'motorbike-active' ? t('quiz.persona.streetLife') : t('quiz.persona.globalCitizen');
     const svgCard = buildShareCard(best, runner, wildcard, persona);
