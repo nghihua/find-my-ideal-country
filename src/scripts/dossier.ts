@@ -6,6 +6,9 @@ import { socialWarmthBandLabel } from '../data/socialWarmth';
 import type { Locale } from '../i18n';
 import { t, getLocale } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
+import { showToast } from './toast';
+import { loadQuizAnswers, clearQuizAnswers } from './quizStore';
+import { scoreCountry, getHardConflicts } from './quiz';
 
 // GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
 // time; every call site must no-op through the optional call.
@@ -74,6 +77,19 @@ export function renderCountryDossier(data: CountryData) {
   const content = document.getElementById('panel-content')!;
   content.scrollTop = 0;
   content.innerHTML = buildDossierHTML(data);
+
+  // Fit panel: GA view event + "clear saved answers" escape hatch (re-renders
+  // the dossier without the card; no reload needed).
+  const fitCard = document.getElementById('fit-card');
+  if (fitCard) {
+    ga?.('event', 'quiz_fit_view', { country: data.name, percent: fitCard.dataset.percent });
+    document.getElementById('fit-clear-btn')?.addEventListener('click', () => {
+      clearQuizAnswers();
+      ga?.('event', 'quiz_fit_clear', { country: data.name });
+      showToast(t('fit.clearedToast'));
+      content.innerHTML = buildDossierHTML(data);
+    });
+  }
 
   document.getElementById('country-panel')!.classList.remove('translate-x-full');
 }
@@ -269,6 +285,90 @@ function getWeekendBadge(w?: string) {
   }
 }
 
+/** "Fit vs. your answers" card: scores the opened country against the saved
+ *  quiz snapshot (quizStore) with the exact evaluator the results screen uses
+ *  (scoreCountry), plus the hard-dealbreaker conflicts (getHardConflicts).
+ *  Returns '' when no completed quiz is stored, so the dossier stays
+ *  byte-identical for first-time visitors and cleared users. */
+function buildFitPanelHTML(data: CountryData): string {
+  const saved = loadQuizAnswers();
+  if (!saved || !Object.keys(saved.answers).length) return '';
+  const fit = scoreCountry(data, saved.answers);
+  if (!fit) return '';
+  const conflicts = getHardConflicts(data, saved.answers);
+
+  // Same banding spirit as the results screen: strong green, partial amber,
+  // weak red.
+  const band = fit.matchPercent >= 80
+    ? { bg: 'bg-[#e6f4ea]', text: 'text-[#137333]', bar: 'bg-[#34a853]' }
+    : fit.matchPercent >= 60
+      ? { bg: 'bg-[#fef7e0]', text: 'text-[#b06000]', bar: 'bg-[#fbbc04]' }
+      : { bg: 'bg-[#fce8e6]', text: 'text-[#c5221f]', bar: 'bg-[#ea4335]' };
+
+  // Weakest dimensions only — a mismatch panel, not a full re-score table.
+  // The generic "Top priority" row is labeled with the user's actual choice
+  // (compact fit.priority.* labels); if they picked no priority, the row was
+  // never scored, so nothing shows — filter defensively anyway.
+  const priorityAnswer = typeof saved.answers['priority'] === 'string' ? saved.answers['priority'] : undefined;
+  const priorityLabel = priorityAnswer && priorityAnswer !== 'no-preference'
+    ? t(`fit.priority.${priorityAnswer}` as Parameters<typeof t>[0])
+    : undefined;
+  const weakest = [...fit.dimensionResults]
+    .filter(row => row.max > 0 && row.score / row.max < 0.6)
+    .filter(row => row.key !== 'priority' || priorityLabel)
+    .sort((a, b) => a.score / a.max - b.score / b.max)
+    .slice(0, 3);
+
+  return `
+    <section id="fit-card" data-percent="${fit.matchPercent}" class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 space-y-3 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0">
+          <h3 class="font-display font-medium text-xs uppercase tracking-wider text-[#1a73e8] flex items-center gap-2">
+            <i class="fa-solid fa-bullseye text-[#1a73e8]"></i> ${t('fit.title')}
+          </h3>
+          <p class="text-[10px] text-[#5f6368] mt-0.5">${t('fit.subtitle')}</p>
+        </div>
+        <span class="${band.bg} ${band.text} text-sm font-semibold rounded-full px-3 py-1 shrink-0">${fit.matchPercent}%</span>
+      </div>
+
+      <div class="h-1.5 rounded-full bg-[#f1f3f4] overflow-hidden">
+        <div class="h-full ${band.bar}" style="width:${fit.matchPercent}%"></div>
+      </div>
+
+      ${conflicts.length ? `
+      <div class="space-y-1.5">
+        <div class="text-[10px] font-semibold uppercase tracking-wider text-[#c5221f] flex items-center gap-1.5">
+          <i class="fa-solid fa-ban text-[#ea4335]"></i> ${t('fit.conflictsTitle')}
+        </div>
+        <ul class="space-y-1 text-xs text-[#3c4043] leading-relaxed">
+          ${conflicts.map(key => `<li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-[#ea4335] text-[10px] mt-1 shrink-0"></i><span>${t(`fit.conflict.${key}` as Parameters<typeof t>[0])}</span></li>`).join('')}
+        </ul>
+      </div>` : ''}
+
+      ${weakest.length ? `
+      <div class="space-y-1.5">
+        <div class="text-[10px] font-semibold uppercase tracking-wider text-[#5f6368] flex items-center gap-1.5">
+          <i class="fa-solid fa-gauge-simple-high text-[#5f6368]"></i> ${t('fit.mismatchesTitle')}
+        </div>
+        <div class="space-y-2">
+          ${weakest.map(row => `
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-0.5">
+                <span class="text-[#3c4043]">${row.key === 'priority' && priorityLabel ? priorityLabel : t(`fit.dim.${row.key}` as Parameters<typeof t>[0])}</span>
+                <span class="text-[#5f6368] tabular-nums">${Math.round(row.score)}/${Math.round(row.max)}</span>
+              </div>
+              <div class="h-1 rounded-full bg-[#f1f3f4] overflow-hidden">
+                <div class="h-full bg-[#ea4335]" style="width:${Math.round((row.score / row.max) * 100)}%"></div>
+              </div>
+            </div>`).join('')}
+        </div>
+      </div>` : ''}
+
+      <button id="fit-clear-btn" class="text-[10px] text-[#5f6368] hover:text-[#1a73e8] underline">${t('fit.clear')}</button>
+    </section>
+  `;
+}
+
 function buildDossierHTML(data: CountryData): string {
   const wikiUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(data.name.replace(/ /g, '_'))}`;
   const dim = data.dimensions;
@@ -284,6 +384,8 @@ function buildDossierHTML(data: CountryData): string {
     : practical?.hazardLevel;
 
   return `
+    ${buildFitPanelHTML(data)}
+
     <!-- Lifestyle Scorecard Strip (Google Travel Metric Card) -->
     <section class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 space-y-3 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
       <div class="flex items-center justify-between">

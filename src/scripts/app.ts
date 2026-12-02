@@ -13,7 +13,8 @@ import {
   svg,
 } from './map';
 import { renderCountryDossier, closeCountryPanel } from './dossier';
-import { initQuiz, openQuiz, closeQuiz } from './quiz';
+import { initQuiz, openQuiz, closeQuiz, restoreQuizResults } from './quiz';
+import { loadQuizAnswers } from './quizStore';
 import { initSearch } from './search';
 import type { SearchEntry } from './search';
 import { showToast } from './toast';
@@ -161,6 +162,12 @@ window.addEventListener('load', async () => {
   document.getElementById('reset-zoom-btn')!.addEventListener('click', resetZoom);
   document.getElementById('open-quiz-btn')!.addEventListener('click', openQuiz);
   document.getElementById('close-quiz-btn')!.addEventListener('click', closeQuiz);
+
+  // Refresh persistence: re-render the results screen from the last completed
+  // quiz (quizStore). Runs after the map loads so world-only extras (scored by
+  // the original run) are in the catalog and the restored ranking matches.
+  const savedQuiz = loadQuizAnswers();
+  if (savedQuiz) restoreQuizResults(savedQuiz.answers);
 
   // Scroll affordance: faded edges stand in for mobile auto-hiding scrollbars.
   watchScrollFade(document.getElementById('quiz-body')!);

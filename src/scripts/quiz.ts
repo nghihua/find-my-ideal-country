@@ -6,6 +6,7 @@ import { setMatchColors } from './map';
 import { localizedFactorLabel, localizedRegionLabel } from './dossier';
 import { t, getLocale } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
+import { saveQuizAnswers, type QuizAnswers } from './quizStore';
 
 /** Minimum safety score (out of 10) that can satisfy the "World-Class Public
  *  Safety" non-negotiable. Below this band the priority is treated as a
@@ -26,6 +27,10 @@ const ga = (window as any).gtag as ((...args: any[]) => void) | undefined;
 
 let currentQuizStep = 0;
 let userAnswers: Record<string, string | string[]> = {};
+// Answers the evaluator (scoreCountry / selectedValues) currently runs
+// against: set from userAnswers during the quiz, and from the localStorage
+// snapshot when the dossier fit panel scores an arbitrary country.
+let activeAnswers: QuizAnswers = {};
 let QUIZ_QUESTIONS_REF: QuizQuestion[] = [];
 let getCountriesCatalog: () => CountryData[] = () => getAllGlobalCountries(getLocale());
 let onFlyToCountry: (name: string) => void = () => {};
@@ -49,6 +54,7 @@ export function initQuiz(
 export function openQuiz() {
   currentQuizStep = 0;
   userAnswers = {};
+  delete document.getElementById('quiz-modal')!.dataset.restored;
   ga?.('event', 'quiz_start');
   const modal = document.getElementById('quiz-modal')!;
   modal.classList.remove('hidden');
@@ -61,6 +67,22 @@ export function closeQuiz() {
   const modal = document.getElementById('quiz-modal')!;
   modal.classList.add('hidden');
   modal.classList.remove('flex');
+  delete modal.dataset.restored;
+}
+
+/** Re-renders the results screen from a saved answer snapshot (see
+ *  quizStore.loadQuizAnswers) so a page refresh doesn't erase the user's
+ *  result. The answer set is deterministic, so the rebuilt ranking, match
+ *  colors, and percentages equal the original run. Runs on every boot that
+ *  has a saved quiz — closing the modal never suppresses it. */
+export function restoreQuizResults(answers: QuizAnswers): void {
+  userAnswers = answers;
+  calculateQuizResult();
+  ga?.('event', 'quiz_restore');
+  const modal = document.getElementById('quiz-modal')!;
+  modal.dataset.restored = '1';
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
 }
 
 function renderQuizStep() {
@@ -214,6 +236,598 @@ interface ScoredCountry {
   rightsFlags?: { key: SocialRightsKey; tier: 1 | 2 }[];
 }
 
+/** One scored quiz dimension, surfaced by the dossier fit panel. `max` mirrors
+ *  the per-dimension slice of the scoring denominator, so score/max is the
+ *  dimension-level match even though the headline percentage blends them. */
+export interface DimensionResult {
+  key: string;
+  score: number;
+  max: number;
+}
+
+/** Full soft-scoring result for one country against one answer set. */
+export interface CountryFit {
+  score: number;
+  matchPercent: number;
+  reasons: string[];
+  profileEvidence: ProfileEvidence[];
+  dimensionResults: DimensionResult[];
+}
+
+/** Answers for the dealbreaker filter cascade. */
+interface HardFilterSelections {
+  continentSelection: string[];
+  timezoneSelection: string[];
+  budgetSelection: string[];
+  carFreeOnly: boolean;
+  safetyRequired: boolean;
+}
+
+function hardFilterSelections(answers: QuizAnswers): HardFilterSelections {
+  const continentSelection = Array.isArray(answers.continent) && !answers.continent.includes('all')
+    ? answers.continent.filter(v => v !== 'all')
+    : [];
+  // Transit: the car-free dealbreaker applies only when walkable-rail is the
+  // sole selection; adding any second style means the user relaxed it.
+  const transitSelection = selectedValues('transit');
+  return {
+    continentSelection,
+    timezoneSelection: selectedValues('timezoneOverlap'),
+    budgetSelection: selectedValues('budget'),
+    carFreeOnly: transitSelection.length === 1 && transitSelection[0] === 'walkable-rail',
+    safetyRequired: answers.priority === 'safety',
+  };
+}
+
+/** The five dealbreaker checks, shared verbatim between the quiz filter
+ *  cascade and the dossier fit panel. `dropped` mirrors the relax cascade:
+ *  a dropped key no longer fails. */
+function hardConflicts(c: CountryData, selections: HardFilterSelections, dropped: Record<DealbreakerKey, boolean>): DealbreakerKey[] {
+  const dim = c.dimensions;
+  if (!dim) return [];
+  const fails: DealbreakerKey[] = [];
+  const region = c.practical?.continent || inferContinent(c.region);
+  if (!dropped.continent && selections.continentSelection.length && region && !selections.continentSelection.includes(region)) fails.push('continent');
+  const tz = c.practical?.timezoneRegion || (region === 'North America' || region === 'South America' ? 'Americas' : region === 'Europe' || region === 'Africa' ? 'Europe/Africa' : region ? 'Asia/Oceania' : undefined);
+  if (!dropped.timezone && selections.timezoneSelection.length && tz && !selections.timezoneSelection.includes(tz)) fails.push('timezone');
+
+  // Social Rights must-haves are NOT a silent exclusion: countries that fail
+  // are scored anyway, kept out of the recommendation slots, and surfaced in
+  // the results as flagged near-misses when they would otherwise rank top-3
+  // overall (see flaggedTop in renderResultsView). Coverage is complete for
+  // all catalog countries (enforced by scripts/qc-social-rights.mjs).
+
+  // Budget Ceiling Filter — a country stays eligible if it fits ANY selected
+  // budget tier; the most generous selection sets the effective ceiling.
+  if (!dropped.budget && selections.budgetSelection.length) {
+    const fitsSelectedBudget = selections.budgetSelection.some(ans =>
+      ans === 'premium' || (ans === 'moderate' && dim.costIndex <= 3) || (ans === 'lean' && dim.costIndex <= 1));
+    if (!fitsSelectedBudget) fails.push('budget');
+  }
+
+  if (!dropped.transit && selections.carFreeOnly && dim.transit === 'car-dependent') {
+    fails.push('transit');
+  }
+
+  // Safety is the one priority offered as a non-negotiable, so it acts as a
+  // dealbreaker rather than a soft boost: countries outside the world-class
+  // band never reach the recommendation slots. Missing safety data cannot
+  // satisfy it either (safetyScore returns 0).
+  if (!dropped.safety && selections.safetyRequired && safetyScore(c) < SAFETY_PRIORITY_MIN) {
+    fails.push('safety');
+  }
+
+  return fails;
+}
+
+function hardPool(allCountries: CountryData[], selections: HardFilterSelections, dropped: Record<DealbreakerKey, boolean>): CountryData[] {
+  // Countries without dimension data can never fail a dimension check.
+  return allCountries.filter(c => hardConflicts(c, selections, dropped).length === 0);
+}
+
+/** Dealbreakers the country fails against a saved answer set, with none
+ *  relaxed — used by the dossier fit panel to explain hard mismatches. */
+export function getHardConflicts(country: CountryData, answers: QuizAnswers): DealbreakerKey[] {
+  activeAnswers = answers;
+  return hardConflicts(country, hardFilterSelections(answers), { safety: false, transit: false, budget: false, timezone: false, continent: false });
+}
+
+/** Soft-scores one country against one answer set. Returns null when the
+ *  country has no dimension data (nothing to score). Pure evaluator: no DOM,
+ *  no catalog access — the quiz loop and the dossier fit panel share it so a
+ *  dossier percentage always equals the quiz-screen percentage. */
+export function scoreCountry(country: CountryData, answers: QuizAnswers): CountryFit | null {
+  const dim = country.dimensions;
+  if (!dim) return null;
+  activeAnswers = answers;
+
+  let totalScore = 0;
+  let maxPossible = 0;
+  const reasons: string[] = [];
+  const profileEvidence: ProfileEvidence[] = [];
+  const dimensionResults: DimensionResult[] = [];
+
+  // Dimension 1: Budget (best-match across selected ceilings)
+  const budgetAnswers = selectedValues('budget');
+  if (budgetAnswers.length) {
+    maxPossible += 10;
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    let bestEvidence = false;
+    for (const ans of budgetAnswers) {
+      let score = 0;
+      const rs: string[] = [];
+      let evidence = false;
+      if (ans === 'lean') {
+        if (dim.costIndex === 1) { score = 10; rs.push(t('reason.budget.lean')); evidence = true; }
+        else if (dim.costIndex === 2) { score = 7; }
+      } else if (ans === 'moderate') {
+        if (dim.costIndex === 2 || dim.costIndex === 3) { score = 10; rs.push(t('reason.budget.moderate', { cost: country.cost })); evidence = true; }
+        else if (dim.costIndex === 1) { score = 8; }
+        else if (dim.costIndex === 4) { score = 4; }
+      } else if (ans === 'premium') {
+        if (dim.costIndex >= 4) { score = 10; rs.push(t('reason.budget.premium')); evidence = true; }
+        else if (dim.costIndex === 3) { score = 8; }
+      }
+      if (score > bestScore) { bestScore = score; bestReasons = rs; bestEvidence = evidence; }
+    }
+    totalScore += bestScore;
+    dimensionResults.push({ key: 'budget', score: bestScore, max: 10 });
+    reasons.push(...bestReasons);
+    if (bestEvidence) profileEvidence.push({ label: t('evidence.costOfLiving'), text: firstSentence(country.costOfLiving) });
+  }
+
+  // Dimension: Social Rights Priorities — scored as the mean across all
+  // selected rights, so strength on one right cannot mask weakness on
+  // another. Coverage is complete (enforced by scripts/qc-social-rights.mjs).
+  const rightsAnswers = selectedValues('socialRights').filter(v => v !== 'no-preference');
+  if (rightsAnswers.length) {
+    maxPossible += 10;
+    const rs: string[] = [];
+    let sum = 0;
+    for (const key of rightsAnswers) {
+      const tier = getSocialRightScore(dim, key as SocialRightsKey) ?? 3;
+      sum += tier >= 5 ? 10 : tier === 4 ? 8 : tier === 3 ? 5 : tier === 2 ? 2 : 0;
+      if (tier >= 4) rs.push(t(`reason.rights.${key}` as Parameters<typeof t>[0]));
+    }
+    const rightsScore = Math.round(sum / rightsAnswers.length);
+    totalScore += rightsScore;
+    dimensionResults.push({ key: 'rights', score: rightsScore, max: 10 });
+    reasons.push(...new Set(rs));
+  }
+
+  // Dimension 3: Transit (best-match across selected styles)
+  const transitAnswers = selectedValues('transit');
+  if (transitAnswers.length) {
+    maxPossible += 10;
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    for (const ans of transitAnswers) {
+      let score = 0;
+      const rs: string[] = [];
+      if (ans === dim.transit) {
+        score = 10;
+        if (dim.transit === 'walkable-rail') rs.push(t('reason.transit.walkableRail'));
+        else if (dim.transit === 'motorbike-active') rs.push(t('reason.transit.motorbike'));
+        else if (dim.transit === 'car-dependent') rs.push(t('reason.transit.car'));
+      } else if (dim.transit === 'mixed-transit') {
+        score = 6;
+      }
+      if (score > bestScore) { bestScore = score; bestReasons = rs; }
+    }
+    totalScore += bestScore;
+    dimensionResults.push({ key: 'transit', score: bestScore, max: 10 });
+    reasons.push(...bestReasons);
+  }
+
+  // Dimension 4: Daily Convenience vs DIY
+  if (activeAnswers['convenience'] && activeAnswers['convenience'] !== 'no-preference') {
+    maxPossible += 10;
+    let awarded = 0;
+    if (activeAnswers['convenience'] === 'high-convenience') {
+      if (dim.convenienceScore >= 5) { awarded = 10; reasons.push(t('reason.convenience.high')); }
+      else if (dim.convenienceScore === 4) { awarded = 8; }
+      else if (dim.convenienceScore === 3) { awarded = 4; }
+    } else if (activeAnswers['convenience'] === 'diy') {
+      if (dim.convenienceScore <= 2) { awarded = 10; reasons.push(t('reason.convenience.diy')); }
+      else if (dim.convenienceScore === 3) { awarded = 8; }
+    }
+    totalScore += awarded;
+    dimensionResults.push({ key: 'convenience', score: awarded, max: 10 });
+  }
+
+  // Dimension 5: Weekend Rhythms (best-match across selected vibes)
+  const weekendAnswers = selectedValues('weekend');
+  if (weekendAnswers.length) {
+    maxPossible += 10;
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    for (const ans of weekendAnswers) {
+      let score = 0;
+      const rs: string[] = [];
+      if (ans === dim.weekendRhythm) {
+        score = 10;
+        if (dim.weekendRhythm === 'vibrant-24-7') rs.push(t('reason.weekend.vibrant'));
+        else if (dim.weekendRhythm === 'quiet-sunday') rs.push(t('reason.weekend.quiet'));
+      } else if (dim.weekendRhythm === 'standard') {
+        score = 6;
+      }
+      if (score > bestScore) { bestScore = score; bestReasons = rs; }
+    }
+    totalScore += bestScore;
+    dimensionResults.push({ key: 'weekend', score: bestScore, max: 10 });
+    reasons.push(...bestReasons);
+    if (bestScore === 10) profileEvidence.push({ label: t('evidence.eveningRhythm'), text: firstSentence(country.evening) });
+  }
+
+  // Dimension 6: Climate (best-match across selected climates)
+  const climateAnswers = selectedValues('climate');
+  if (climateAnswers.length) {
+    maxPossible += 10;
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    for (const ans of climateAnswers) {
+      let score = 0;
+      const rs: string[] = [];
+      if (ans === 'tropical') {
+        if (dim.climate === 'tropical') { score = 10; rs.push(t('reason.climate.tropical')); }
+        else if (dim.climate === 'warm-sun') { score = 8; }
+      } else if (ans === 'four-seasons') {
+        if (dim.climate === 'four-seasons') { score = 10; rs.push(t('reason.climate.fourSeasons')); }
+        else if (dim.climate === 'cold-winter') { score = 8; }
+      } else if (ans === 'mild-coastal') {
+        if (dim.climate === 'mild-coastal') { score = 10; rs.push(t('reason.climate.mildCoastal')); }
+        else if (dim.climate === 'warm-sun') { score = 7; }
+      }
+      if (score > bestScore) { bestScore = score; bestReasons = rs; }
+    }
+    totalScore += bestScore;
+    dimensionResults.push({ key: 'climate', score: bestScore, max: 10 });
+    reasons.push(...bestReasons);
+  }
+
+  // Country-level weather preferences: each question contributes up to five
+  // points, taking the best match across the selected bands.
+  let weatherScore = 0;
+  let weatherMax = 0;
+  const temperatureAnswers = selectedValues('temperature');
+  const temperatureRange = country.climateProfile?.temperatureRangeCelsius;
+  if (temperatureAnswers.length && temperatureRange) {
+    const preferredTemperatureBands: Record<string, [number, number]> = {
+      'very-cold': [-Infinity, 10],
+      cool: [10, 18],
+      temperate: [18, 25],
+      warm: [25, 31],
+      hot: [31, Infinity],
+    };
+    const countryMidpoint = (temperatureRange[0] + temperatureRange[1]) / 2;
+    let bestPoints = 0;
+    for (const ans of temperatureAnswers) {
+      const preferredBand = preferredTemperatureBands[ans];
+      if (!preferredBand) continue;
+      const distanceFromBand = countryMidpoint < preferredBand[0]
+        ? preferredBand[0] - countryMidpoint
+        : countryMidpoint > preferredBand[1] ? countryMidpoint - preferredBand[1] : 0;
+      bestPoints = Math.max(bestPoints, Math.max(0, 5 - distanceFromBand * 0.5));
+    }
+    maxPossible += 5;
+    totalScore += bestPoints;
+    weatherScore += bestPoints;
+    weatherMax += 5;
+  }
+
+  const weatherPreferences = [
+    { key: 'humidity', value: country.climateProfile?.humidity, scale: ['dry', 'moderate', 'humid'] },
+    { key: 'rainfall', value: country.climateProfile?.rainfall, scale: ['low', 'seasonal', 'frequent'] },
+    { key: 'snowfall', value: country.climateProfile?.snowfall, scale: ['rare', 'seasonal', 'frequent'] },
+  ];
+  weatherPreferences.forEach(({ key, value, scale }) => {
+    const answers = selectedValues(key);
+    if (!answers.length || !value) return;
+    const countryLevel = scale.indexOf(value);
+    if (countryLevel < 0) return;
+    let bestPoints = 0;
+    for (const answer of answers) {
+      const preferredLevel = scale.indexOf(answer);
+      if (preferredLevel < 0) continue;
+      bestPoints = Math.max(bestPoints, 5 * (1 - Math.abs(preferredLevel - countryLevel) / (scale.length - 1)));
+    }
+    maxPossible += 5;
+    totalScore += bestPoints;
+    weatherScore += bestPoints;
+    weatherMax += 5;
+  });
+  if (weatherMax > 0) dimensionResults.push({ key: 'weather', score: weatherScore, max: weatherMax });
+
+  // Dimension 7: Religion & Secularity (best-match across selected roles)
+  const religionAnswers = selectedValues('religion');
+  if (religionAnswers.length) {
+    maxPossible += 10;
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    for (const rAns of religionAnswers) {
+      let score = 0;
+      const rs: string[] = [];
+      if (rAns === 'secular') {
+        if (dim.religionRole === 'secular') { score = 10; rs.push(t('reason.religion.secular')); }
+        else if (dim.religionRole === 'cultural-tradition') { score = 7; }
+      } else if (rAns === 'cultural-tradition') {
+        if (dim.religionRole === 'cultural-tradition') { score = 10; rs.push(t('reason.religion.tradition')); }
+        else if (dim.religionRole === 'secular') { score = 7; }
+        else if (dim.religionRole === 'moderate') { score = 6; }
+      } else if (rAns === 'prominent') {
+        if (dim.religionRole === 'prominent' || dim.religionRole === 'moderate') { score = 10; rs.push(t('reason.religion.prominent')); }
+        else { score = 3; }
+      }
+      if (score > bestScore) { bestScore = score; bestReasons = rs; }
+    }
+    totalScore += bestScore;
+    dimensionResults.push({ key: 'religion', score: bestScore, max: 10 });
+    reasons.push(...bestReasons);
+  }
+
+  // Dimension 8: Social Openness & Expat Ease
+  if (activeAnswers['openness'] && activeAnswers['openness'] !== 'no-preference') {
+    maxPossible += 10;
+    const oAns = activeAnswers['openness'];
+    let awarded = 0;
+    if (oAns === 'cosmopolitan') {
+      if (dim.foreignerOpenness >= 5) {
+        awarded = 10;
+        reasons.push(t('reason.openness.cosmopolitan'));
+        profileEvidence.push({ label: t('evidence.people'), text: firstSentence(country.people) });
+      }
+      else if (dim.foreignerOpenness === 4) { awarded = 8; }
+      else if (dim.foreignerOpenness === 3) { awarded = 4; }
+    } else if (oAns === 'reserved') {
+      if (dim.foreignerOpenness <= 3 || country.tags.includes('reserved')) {
+        awarded = 10;
+        reasons.push(t('reason.openness.reserved'));
+        profileEvidence.push({ label: t('evidence.people'), text: firstSentence(country.people) });
+      } else { awarded = 6; }
+    }
+    totalScore += awarded;
+    dimensionResults.push({ key: 'openness', score: awarded, max: 10 });
+  }
+
+  // Dimension: Social Fabric & Warmth (multi-select best match)
+  const fabricAnswers = selectedValues('socialFabric');
+  if (fabricAnswers.length) {
+    maxPossible += 10;
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    const warmth = country.socialWarmth ?? 3;
+    for (const fAns of fabricAnswers) {
+      let score = 0;
+      const rs: string[] = [];
+      if (fAns === 'woven') {
+        if (warmth === 5) {
+          score = 10;
+          rs.push(t('reason.fabric.woven5'));
+        } else if (warmth === 4) {
+          score = 8;
+          rs.push(t('reason.fabric.woven4'));
+        } else if (warmth === 3) {
+          score = 5;
+        } else {
+          score = 0;
+        }
+      } else if (fAns === 'balanced') {
+        if (warmth === 3) {
+          score = 10;
+          rs.push(t('reason.fabric.balanced3'));
+        } else if (warmth === 2 || warmth === 4) {
+          score = 7;
+        } else {
+          score = 4;
+        }
+      } else if (fAns === 'private') {
+        if (warmth === 1) {
+          score = 10;
+          rs.push(t('reason.fabric.private1'));
+        } else if (warmth === 2) {
+          score = 8;
+          rs.push(t('reason.fabric.private2'));
+        } else if (warmth === 3) {
+          score = 5;
+        } else {
+          score = 0;
+        }
+      }
+      if (score > bestScore) {
+        bestScore = score;
+        bestReasons = rs;
+      }
+    }
+    totalScore += bestScore;
+    dimensionResults.push({ key: 'fabric', score: bestScore, max: 10 });
+    reasons.push(...bestReasons);
+    if (bestScore >= 8 && country.socialWarmthNote) {
+      profileEvidence.push({ label: t('evidence.people'), text: country.socialWarmthNote });
+    }
+  }
+
+  // Dimension 9: Population Density & Demographic Vibe
+  if (activeAnswers['density'] && activeAnswers['density'] !== 'no-preference') {
+    maxPossible += 10;
+    const dAns = activeAnswers['density'];
+    let awarded = 0;
+    if (dAns === 'bustling') {
+      if (dim.paceScore >= 4) { awarded = 10; reasons.push(t('reason.density.bustling')); }
+      else if (dim.paceScore === 3) { awarded = 6; }
+    } else if (dAns === 'spacious') {
+      if (dim.paceScore <= 3 && dim.natureScore >= 4) { awarded = 10; reasons.push(t('reason.density.spacious')); }
+      else if (dim.paceScore <= 3) { awarded = 8; }
+    }
+    totalScore += awarded;
+    dimensionResults.push({ key: 'density', score: awarded, max: 10 });
+  }
+
+  // Dimension 10: Career & Work Market (best-match across selected arrangements)
+  const careerAnswers = selectedValues('career');
+  if (careerAnswers.length) {
+    maxPossible += 10;
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    let bestEvidence = false;
+    for (const cAns of careerAnswers) {
+      let score = 0;
+      const rs: string[] = [];
+      let evidence = false;
+      if (cAns === 'nomad') {
+        // Scored from the sourced visa-routes data: an official remote-work route
+        // is the strongest signal; lifestyle fit alone only earns partial credit.
+        const remoteRoute = country.practical?.visaRoutes?.remote;
+        if (remoteRoute === 'available') {
+          score = 10;
+          rs.push(t('reason.career.nomadRemote'));
+          evidence = true;
+        } else if (remoteRoute === 'limited') {
+          score = 7;
+          rs.push(t('reason.career.nomadLimited'));
+        } else if (dim.costIndex <= 3 && dim.convenienceScore >= 4) {
+          score = 6;
+        } else {
+          score = 3;
+        }
+      } else if (cAns === 'corporate') {
+        if (country.tags.includes('corporate-hub')) {
+          score = 10;
+          rs.push(t('reason.career.corporate'));
+          evidence = true;
+        } else if (dim.costIndex >= 3) { score = 7; }
+      } else if (cAns === 'local') {
+        score = 8;
+      }
+      if (score > bestScore) { bestScore = score; bestReasons = rs; bestEvidence = evidence; }
+    }
+    totalScore += bestScore;
+    dimensionResults.push({ key: 'career', score: bestScore, max: 10 });
+    reasons.push(...bestReasons);
+    if (bestEvidence) profileEvidence.push({ label: t('evidence.workday'), text: firstSentence(country.workday) });
+  }
+
+  // Dimension 7: Priority Boost (2.5x Multiplier = 25 pts)
+  const priority = activeAnswers['priority'];
+  if (priority && priority !== 'no-preference') {
+    maxPossible += 25;
+    let awarded = 0;
+    if (priority === 'safety') {
+      const sVal = safetyScore(country);
+      if (sVal >= 9.0) { awarded = 25; reasons.unshift(t('reason.priority.safety', { value: country.safety })); }
+      else if (sVal >= SAFETY_PRIORITY_MIN) { awarded = 18; }
+    } else if (priority === 'foodie') {
+      if (country.tags.includes('foodie')) { awarded = 25; reasons.unshift(t('reason.priority.foodie')); }
+      else { awarded = 12; }
+    } else if (priority === 'wlb') {
+      const wVal = parseFloat(country.wlb) || 8.0;
+      if (wVal >= 8.8) { awarded = 25; reasons.unshift(t('reason.priority.wlb', { value: country.wlb })); }
+      else if (wVal >= 8.0) { awarded = 18; }
+    } else if (priority === 'nature') {
+      if (dim.natureScore >= 5) { awarded = 25; reasons.unshift(t('reason.priority.nature')); }
+      else if (dim.natureScore === 4) { awarded = 18; }
+    } else if (priority === 'warmth') {
+      const warmth = country.socialWarmth ?? 3;
+      if (warmth >= 4) {
+        awarded = 25;
+        reasons.unshift(t('reason.priority.warmth'));
+        if (country.socialWarmthNote) profileEvidence.push({ label: t('evidence.people'), text: country.socialWarmthNote });
+      } else if (warmth === 3) {
+        awarded = 18;
+      }
+    }
+    totalScore += awarded;
+    dimensionResults.push({ key: 'priority', score: awarded, max: 25 });
+  }
+
+  // Include the baseline openness score in the denominator for a truthful percentage.
+  maxPossible += 4;
+  totalScore += dim.foreignerOpenness * 0.8;
+  dimensionResults.push({ key: 'baseline', score: dim.foreignerOpenness * 0.8, max: 4 });
+
+  const practical = country.practical;
+  // 'residency' means the user already holds the right to live there; there is
+  // no route data to score, so it stays informational instead of distorting the
+  // match percentage through a generic visaFit fallback. With multiple routes
+  // selected, the best available route wins.
+  const visaAnswers = selectedValues('visaPath').filter(v => v !== 'residency');
+  if (visaAnswers.length && practical) {
+    let bestScore = 0;
+    let bestReasons: string[] = [];
+    let scored = false;
+    for (const ans of visaAnswers) {
+      const route = practical.visaRoutes?.[ans as 'remote' | 'mobility' | 'sponsored'];
+      let score = 0;
+      const rs: string[] = [];
+      if (route === 'available' || route === 'limited') {
+        score = route === 'available' ? 10 : 6;
+        rs.push(route === 'available'
+          ? t('reason.visa.available')
+          : t('reason.visa.limited'));
+        scored = true;
+      } else if (practical.visaFit && practical.visaFit !== 'unknown') {
+        score = practical.visaFit === 'easy' ? 10 : practical.visaFit === 'moderate' ? 6 : 2;
+        scored = true;
+      }
+      if (score > bestScore) { bestScore = score; bestReasons = rs; }
+    }
+    if (scored) {
+      maxPossible += 10;
+      totalScore += bestScore;
+      dimensionResults.push({ key: 'visa', score: bestScore, max: 10 });
+      reasons.push(...bestReasons);
+    }
+  }
+  if (activeAnswers.languageComfort && activeAnswers.languageComfort !== 'no-preference' && practical?.englishEase) {
+    maxPossible += 10;
+    const awarded = activeAnswers.languageComfort === 'english' ? practical.englishEase * 2 : (6 - practical.englishEase) * 2;
+    totalScore += awarded;
+    dimensionResults.push({ key: 'language', score: awarded, max: 10 });
+  }
+  const healthcareAnswers = selectedValues('healthcarePreference');
+  if (healthcareAnswers.length && practical?.healthcare && practical.healthcare !== 'unknown') {
+    maxPossible += 8;
+    let best = 0;
+    for (const preference of healthcareAnswers) {
+      best = Math.max(best, practical.healthcare === preference ? 8 : practical.healthcare === 'mixed' ? 5 : 2);
+    }
+    totalScore += best;
+    dimensionResults.push({ key: 'healthcare', score: best, max: 8 });
+  }
+  const taxAnswers = selectedValues('taxPreference');
+  if (taxAnswers.length && practical?.taxProfile && practical.taxProfile !== 'unknown') {
+    maxPossible += 8;
+    let best = 0;
+    for (const preference of taxAnswers) {
+      best = Math.max(best, practical.taxProfile === preference ? 8 : practical.taxProfile === 'mixed' ? 5 : 2);
+    }
+    totalScore += best;
+    dimensionResults.push({ key: 'tax', score: best, max: 8 });
+  }
+  const environmentAnswers = selectedValues('environmentPreference');
+  if (environmentAnswers.length && practical) {
+    const indicators = [practical.tapWater, practical.airQuality, practical.hazardLevel];
+    const known = indicators.filter(value => value && value !== 'unknown');
+    const issues = Number(practical.tapWater === 'regional' || practical.tapWater === 'generally-not-potable') + Number(practical.airQuality === 'seasonal-issues' || practical.airQuality === 'frequent-issues') + Number(practical.hazardLevel === 'higher');
+    if (known.length) {
+      const knownWeight = 8 / indicators.length;
+      const envMax = knownWeight * known.length;
+      maxPossible += envMax;
+      let best = 0;
+      for (const preference of environmentAnswers) {
+        best = Math.max(best, preference === 'lower' ? knownWeight * (known.length - issues) : knownWeight * known.length);
+      }
+      totalScore += best;
+      dimensionResults.push({ key: 'environment', score: best, max: envMax });
+    }
+  }
+
+  // Calculate normalized percentage
+  const matchPercent = maxPossible > 0 ? Math.min(100, Math.round((totalScore / maxPossible) * 100)) : 0;
+
+  return { score: totalScore, matchPercent, reasons, profileEvidence, dimensionResults };
+}
+
 function calculateQuizResult() {
   document.getElementById('quiz-body')!.scrollTop = 0;
   document.getElementById('quiz-progress')!.style.width = "100%";
@@ -227,61 +841,15 @@ function calculateQuizResult() {
   //    country, they are dropped one at a time (most recently-introduced intent
   //    first) so the results screen always renders matches instead of a dead
   //    end. Each dropped dealbreaker is surfaced in renderResultsView.
-  const continentSelection = Array.isArray(userAnswers.continent) && !userAnswers.continent.includes('all')
-    ? userAnswers.continent.filter(v => v !== 'all')
-    : [];
-  const timezoneSelection = selectedValues('timezoneOverlap');
-  const budgetSelection = selectedValues('budget');
-  // Transit: the car-free dealbreaker applies only when walkable-rail is the
-  // sole selection; adding any second style means the user relaxed it.
-  const transitSelection = selectedValues('transit');
-  const carFreeOnly = transitSelection.length === 1 && transitSelection[0] === 'walkable-rail';
-  const safetyRequired = userAnswers.priority === 'safety';
-
-  const hardPool = (dropped: Record<DealbreakerKey, boolean>): CountryData[] =>
-    allCountries.filter(c => {
-      const dim = c.dimensions;
-      if (!dim) return true;
-      const region = c.practical?.continent || inferContinent(c.region);
-      if (!dropped.continent && continentSelection.length && region && !continentSelection.includes(region)) return false;
-      const tz = c.practical?.timezoneRegion || (region === 'North America' || region === 'South America' ? 'Americas' : region === 'Europe' || region === 'Africa' ? 'Europe/Africa' : region ? 'Asia/Oceania' : undefined);
-      if (!dropped.timezone && timezoneSelection.length && tz && !timezoneSelection.includes(tz)) return false;
-
-      // Social Rights must-haves are NOT a silent exclusion: countries that fail
-      // are scored anyway, kept out of the recommendation slots, and surfaced in
-      // the results as flagged near-misses when they would otherwise rank top-3
-      // overall (see flaggedTop in renderResultsView). Coverage is complete for
-      // all catalog countries (enforced by scripts/qc-social-rights.mjs).
-
-      // Budget Ceiling Filter — a country stays eligible if it fits ANY selected
-      // budget tier; the most generous selection sets the effective ceiling.
-      if (!dropped.budget && budgetSelection.length) {
-        const fitsSelectedBudget = budgetSelection.some(ans =>
-          ans === 'premium' || (ans === 'moderate' && dim.costIndex <= 3) || (ans === 'lean' && dim.costIndex <= 1));
-        if (!fitsSelectedBudget) return false;
-      }
-
-      if (!dropped.transit && carFreeOnly && dim.transit === 'car-dependent') {
-        return false;
-      }
-
-      // Safety is the one priority offered as a non-negotiable, so it acts as a
-      // dealbreaker rather than a soft boost: countries outside the world-class
-      // band never reach the recommendation slots. Missing safety data cannot
-      // satisfy it either (safetyScore returns 0).
-      if (!dropped.safety && safetyRequired && safetyScore(c) < SAFETY_PRIORITY_MIN) {
-        return false;
-      }
-
-      return true;
-    });
+  activeAnswers = userAnswers;
+  const selections = hardFilterSelections(userAnswers);
 
   const dropped: Record<DealbreakerKey, boolean> = { safety: false, transit: false, budget: false, timezone: false, continent: false };
-  let eligibleCountries = hardPool(dropped);
+  let eligibleCountries = hardPool(allCountries, selections, dropped);
   for (const key of RELAX_ORDER) {
     if (eligibleCountries.length) break;
     dropped[key] = true;
-    eligibleCountries = hardPool(dropped);
+    eligibleCountries = hardPool(allCountries, selections, dropped);
   }
   const relaxedDealbreakers = RELAX_ORDER.filter(key => dropped[key]);
 
@@ -304,464 +872,18 @@ function calculateQuizResult() {
   }
   const candidates = eligibleCountries;
 
-  // 2. Phase 2: Multi-Dimensional Soft Scoring
+  // 2. Phase 2: Multi-Dimensional Soft Scoring — delegated to scoreCountry,
+  //    which also backs the dossier fit panel for any country the user opens
+  //    later (see quizStore + dossier.ts).
   candidates.forEach(country => {
-    const dim = country.dimensions;
-    if (!dim) return;
-
-    let totalScore = 0;
-    let maxPossible = 0;
-    const reasons: string[] = [];
-    const profileEvidence: ProfileEvidence[] = [];
-
-    // Dimension 1: Budget (best-match across selected ceilings)
-    const budgetAnswers = selectedValues('budget');
-    if (budgetAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      let bestEvidence = false;
-      for (const ans of budgetAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        let evidence = false;
-        if (ans === 'lean') {
-          if (dim.costIndex === 1) { score = 10; rs.push(t('reason.budget.lean')); evidence = true; }
-          else if (dim.costIndex === 2) { score = 7; }
-        } else if (ans === 'moderate') {
-          if (dim.costIndex === 2 || dim.costIndex === 3) { score = 10; rs.push(t('reason.budget.moderate', { cost: country.cost })); evidence = true; }
-          else if (dim.costIndex === 1) { score = 8; }
-          else if (dim.costIndex === 4) { score = 4; }
-        } else if (ans === 'premium') {
-          if (dim.costIndex >= 4) { score = 10; rs.push(t('reason.budget.premium')); evidence = true; }
-          else if (dim.costIndex === 3) { score = 8; }
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; bestEvidence = evidence; }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
-      if (bestEvidence) profileEvidence.push({ label: t('evidence.costOfLiving'), text: firstSentence(country.costOfLiving) });
-    }
-
-    // Dimension: Social Rights Priorities — scored as the mean across all
-    // selected rights, so strength on one right cannot mask weakness on
-    // another. Coverage is complete (enforced by scripts/qc-social-rights.mjs).
-    const rightsAnswers = selectedValues('socialRights').filter(v => v !== 'no-preference');
-    if (rightsAnswers.length) {
-      maxPossible += 10;
-      const rs: string[] = [];
-      let sum = 0;
-      for (const key of rightsAnswers) {
-        const tier = getSocialRightScore(dim, key as SocialRightsKey) ?? 3;
-        sum += tier >= 5 ? 10 : tier === 4 ? 8 : tier === 3 ? 5 : tier === 2 ? 2 : 0;
-        if (tier >= 4) rs.push(t(`reason.rights.${key}` as Parameters<typeof t>[0]));
-      }
-      totalScore += Math.round(sum / rightsAnswers.length);
-      reasons.push(...new Set(rs));
-    }
-
-    // Dimension 3: Transit (best-match across selected styles)
-    const transitAnswers = selectedValues('transit');
-    if (transitAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      for (const ans of transitAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        if (ans === dim.transit) {
-          score = 10;
-          if (dim.transit === 'walkable-rail') rs.push(t('reason.transit.walkableRail'));
-          else if (dim.transit === 'motorbike-active') rs.push(t('reason.transit.motorbike'));
-          else if (dim.transit === 'car-dependent') rs.push(t('reason.transit.car'));
-        } else if (dim.transit === 'mixed-transit') {
-          score = 6;
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
-    }
-
-    // Dimension 4: Daily Convenience vs DIY
-    if (userAnswers['convenience'] && userAnswers['convenience'] !== 'no-preference') {
-      maxPossible += 10;
-      if (userAnswers['convenience'] === 'high-convenience') {
-        if (dim.convenienceScore >= 5) { totalScore += 10; reasons.push(t('reason.convenience.high')); }
-        else if (dim.convenienceScore === 4) { totalScore += 8; }
-        else if (dim.convenienceScore === 3) { totalScore += 4; }
-      } else if (userAnswers['convenience'] === 'diy') {
-        if (dim.convenienceScore <= 2) { totalScore += 10; reasons.push(t('reason.convenience.diy')); }
-        else if (dim.convenienceScore === 3) { totalScore += 8; }
-      }
-    }
-
-    // Dimension 5: Weekend Rhythms (best-match across selected vibes)
-    const weekendAnswers = selectedValues('weekend');
-    if (weekendAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      for (const ans of weekendAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        if (ans === dim.weekendRhythm) {
-          score = 10;
-          if (dim.weekendRhythm === 'vibrant-24-7') rs.push(t('reason.weekend.vibrant'));
-          else if (dim.weekendRhythm === 'quiet-sunday') rs.push(t('reason.weekend.quiet'));
-        } else if (dim.weekendRhythm === 'standard') {
-          score = 6;
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
-      if (bestScore === 10) profileEvidence.push({ label: t('evidence.eveningRhythm'), text: firstSentence(country.evening) });
-    }
-
-    // Dimension 6: Climate (best-match across selected climates)
-    const climateAnswers = selectedValues('climate');
-    if (climateAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      for (const ans of climateAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        if (ans === 'tropical') {
-          if (dim.climate === 'tropical') { score = 10; rs.push(t('reason.climate.tropical')); }
-          else if (dim.climate === 'warm-sun') { score = 8; }
-        } else if (ans === 'four-seasons') {
-          if (dim.climate === 'four-seasons') { score = 10; rs.push(t('reason.climate.fourSeasons')); }
-          else if (dim.climate === 'cold-winter') { score = 8; }
-        } else if (ans === 'mild-coastal') {
-          if (dim.climate === 'mild-coastal') { score = 10; rs.push(t('reason.climate.mildCoastal')); }
-          else if (dim.climate === 'warm-sun') { score = 7; }
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
-    }
-
-    // Country-level weather preferences: each question contributes up to five
-    // points, taking the best match across the selected bands.
-    const temperatureAnswers = selectedValues('temperature');
-    const temperatureRange = country.climateProfile?.temperatureRangeCelsius;
-    if (temperatureAnswers.length && temperatureRange) {
-      const preferredTemperatureBands: Record<string, [number, number]> = {
-        'very-cold': [-Infinity, 10],
-        cool: [10, 18],
-        temperate: [18, 25],
-        warm: [25, 31],
-        hot: [31, Infinity],
-      };
-      const countryMidpoint = (temperatureRange[0] + temperatureRange[1]) / 2;
-      let bestPoints = 0;
-      for (const ans of temperatureAnswers) {
-        const preferredBand = preferredTemperatureBands[ans];
-        if (!preferredBand) continue;
-        const distanceFromBand = countryMidpoint < preferredBand[0]
-          ? preferredBand[0] - countryMidpoint
-          : countryMidpoint > preferredBand[1] ? countryMidpoint - preferredBand[1] : 0;
-        bestPoints = Math.max(bestPoints, Math.max(0, 5 - distanceFromBand * 0.5));
-      }
-      maxPossible += 5;
-      totalScore += bestPoints;
-    }
-
-    const weatherPreferences = [
-      { key: 'humidity', value: country.climateProfile?.humidity, scale: ['dry', 'moderate', 'humid'] },
-      { key: 'rainfall', value: country.climateProfile?.rainfall, scale: ['low', 'seasonal', 'frequent'] },
-      { key: 'snowfall', value: country.climateProfile?.snowfall, scale: ['rare', 'seasonal', 'frequent'] },
-    ];
-    weatherPreferences.forEach(({ key, value, scale }) => {
-      const answers = selectedValues(key);
-      if (!answers.length || !value) return;
-      const countryLevel = scale.indexOf(value);
-      if (countryLevel < 0) return;
-      let bestPoints = 0;
-      for (const answer of answers) {
-        const preferredLevel = scale.indexOf(answer);
-        if (preferredLevel < 0) continue;
-        bestPoints = Math.max(bestPoints, 5 * (1 - Math.abs(preferredLevel - countryLevel) / (scale.length - 1)));
-      }
-      maxPossible += 5;
-      totalScore += bestPoints;
-    });
-
-    // Dimension 7: Religion & Secularity (best-match across selected roles)
-    const religionAnswers = selectedValues('religion');
-    if (religionAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      for (const rAns of religionAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        if (rAns === 'secular') {
-          if (dim.religionRole === 'secular') { score = 10; rs.push(t('reason.religion.secular')); }
-          else if (dim.religionRole === 'cultural-tradition') { score = 7; }
-        } else if (rAns === 'cultural-tradition') {
-          if (dim.religionRole === 'cultural-tradition') { score = 10; rs.push(t('reason.religion.tradition')); }
-          else if (dim.religionRole === 'secular') { score = 7; }
-          else if (dim.religionRole === 'moderate') { score = 6; }
-        } else if (rAns === 'prominent') {
-          if (dim.religionRole === 'prominent' || dim.religionRole === 'moderate') { score = 10; rs.push(t('reason.religion.prominent')); }
-          else { score = 3; }
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
-    }
-
-    // Dimension 8: Social Openness & Expat Ease
-    if (userAnswers['openness'] && userAnswers['openness'] !== 'no-preference') {
-      maxPossible += 10;
-      const oAns = userAnswers['openness'];
-      if (oAns === 'cosmopolitan') {
-        if (dim.foreignerOpenness >= 5) {
-          totalScore += 10;
-          reasons.push(t('reason.openness.cosmopolitan'));
-          profileEvidence.push({ label: t('evidence.people'), text: firstSentence(country.people) });
-        }
-        else if (dim.foreignerOpenness === 4) { totalScore += 8; }
-        else if (dim.foreignerOpenness === 3) { totalScore += 4; }
-      } else if (oAns === 'reserved') {
-        if (dim.foreignerOpenness <= 3 || country.tags.includes('reserved')) {
-          totalScore += 10;
-          reasons.push(t('reason.openness.reserved'));
-          profileEvidence.push({ label: t('evidence.people'), text: firstSentence(country.people) });
-        } else { totalScore += 6; }
-      }
-    }
-
-    // Dimension: Social Fabric & Warmth (multi-select best match)
-    const fabricAnswers = selectedValues('socialFabric');
-    if (fabricAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      const warmth = country.socialWarmth ?? 3;
-      for (const fAns of fabricAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        if (fAns === 'woven') {
-          if (warmth === 5) {
-            score = 10;
-            rs.push(t('reason.fabric.woven5'));
-          } else if (warmth === 4) {
-            score = 8;
-            rs.push(t('reason.fabric.woven4'));
-          } else if (warmth === 3) {
-            score = 5;
-          } else {
-            score = 0;
-          }
-        } else if (fAns === 'balanced') {
-          if (warmth === 3) {
-            score = 10;
-            rs.push(t('reason.fabric.balanced3'));
-          } else if (warmth === 2 || warmth === 4) {
-            score = 7;
-          } else {
-            score = 4;
-          }
-        } else if (fAns === 'private') {
-          if (warmth === 1) {
-            score = 10;
-            rs.push(t('reason.fabric.private1'));
-          } else if (warmth === 2) {
-            score = 8;
-            rs.push(t('reason.fabric.private2'));
-          } else if (warmth === 3) {
-            score = 5;
-          } else {
-            score = 0;
-          }
-        }
-        if (score > bestScore) {
-          bestScore = score;
-          bestReasons = rs;
-        }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
-      if (bestScore >= 8 && country.socialWarmthNote) {
-        profileEvidence.push({ label: t('evidence.people'), text: country.socialWarmthNote });
-      }
-    }
-
-    // Dimension 9: Population Density & Demographic Vibe
-    if (userAnswers['density'] && userAnswers['density'] !== 'no-preference') {
-      maxPossible += 10;
-      const dAns = userAnswers['density'];
-      if (dAns === 'bustling') {
-        if (dim.paceScore >= 4) { totalScore += 10; reasons.push(t('reason.density.bustling')); }
-        else if (dim.paceScore === 3) { totalScore += 6; }
-      } else if (dAns === 'spacious') {
-        if (dim.paceScore <= 3 && dim.natureScore >= 4) { totalScore += 10; reasons.push(t('reason.density.spacious')); }
-        else if (dim.paceScore <= 3) { totalScore += 8; }
-      }
-    }
-
-    // Dimension 10: Career & Work Market (best-match across selected arrangements)
-    const careerAnswers = selectedValues('career');
-    if (careerAnswers.length) {
-      maxPossible += 10;
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      let bestEvidence = false;
-      for (const cAns of careerAnswers) {
-        let score = 0;
-        const rs: string[] = [];
-        let evidence = false;
-        if (cAns === 'nomad') {
-          // Scored from the sourced visa-routes data: an official remote-work route
-          // is the strongest signal; lifestyle fit alone only earns partial credit.
-          const remoteRoute = country.practical?.visaRoutes?.remote;
-          if (remoteRoute === 'available') {
-            score = 10;
-            rs.push(t('reason.career.nomadRemote'));
-            evidence = true;
-          } else if (remoteRoute === 'limited') {
-            score = 7;
-            rs.push(t('reason.career.nomadLimited'));
-          } else if (dim.costIndex <= 3 && dim.convenienceScore >= 4) {
-            score = 6;
-          } else {
-            score = 3;
-          }
-        } else if (cAns === 'corporate') {
-          if (country.tags.includes('corporate-hub')) {
-            score = 10;
-            rs.push(t('reason.career.corporate'));
-            evidence = true;
-          } else if (dim.costIndex >= 3) { score = 7; }
-        } else if (cAns === 'local') {
-          score = 8;
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; bestEvidence = evidence; }
-      }
-      totalScore += bestScore;
-      reasons.push(...bestReasons);
-      if (bestEvidence) profileEvidence.push({ label: t('evidence.workday'), text: firstSentence(country.workday) });
-    }
-
-    // Dimension 7: Priority Boost (2.5x Multiplier = 25 pts)
-    const priority = userAnswers['priority'];
-    if (priority && priority !== 'no-preference') {
-      maxPossible += 25;
-      if (priority === 'safety') {
-        const sVal = safetyScore(country);
-        if (sVal >= 9.0) { totalScore += 25; reasons.unshift(t('reason.priority.safety', { value: country.safety })); }
-        else if (sVal >= SAFETY_PRIORITY_MIN) { totalScore += 18; }
-      } else if (priority === 'foodie') {
-        if (country.tags.includes('foodie')) { totalScore += 25; reasons.unshift(t('reason.priority.foodie')); }
-        else { totalScore += 12; }
-      } else if (priority === 'wlb') {
-        const wVal = parseFloat(country.wlb) || 8.0;
-        if (wVal >= 8.8) { totalScore += 25; reasons.unshift(t('reason.priority.wlb', { value: country.wlb })); }
-        else if (wVal >= 8.0) { totalScore += 18; }
-      } else if (priority === 'nature') {
-        if (dim.natureScore >= 5) { totalScore += 25; reasons.unshift(t('reason.priority.nature')); }
-        else if (dim.natureScore === 4) { totalScore += 18; }
-      } else if (priority === 'warmth') {
-        const warmth = country.socialWarmth ?? 3;
-        if (warmth >= 4) {
-          totalScore += 25;
-          reasons.unshift(t('reason.priority.warmth'));
-          if (country.socialWarmthNote) profileEvidence.push({ label: t('evidence.people'), text: country.socialWarmthNote });
-        } else if (warmth === 3) {
-          totalScore += 18;
-        }
-      }
-    }
-
-    // Include the baseline openness score in the denominator for a truthful percentage.
-    maxPossible += 4;
-    totalScore += dim.foreignerOpenness * 0.8;
-
-    const practical = country.practical;
-    // 'residency' means the user already holds the right to live there; there is
-    // no route data to score, so it stays informational instead of distorting the
-    // match percentage through a generic visaFit fallback. With multiple routes
-    // selected, the best available route wins.
-    const visaAnswers = selectedValues('visaPath').filter(v => v !== 'residency');
-    if (visaAnswers.length && practical) {
-      let bestScore = 0;
-      let bestReasons: string[] = [];
-      let scored = false;
-      for (const ans of visaAnswers) {
-        const route = practical.visaRoutes?.[ans as 'remote' | 'mobility' | 'sponsored'];
-        let score = 0;
-        const rs: string[] = [];
-        if (route === 'available' || route === 'limited') {
-          score = route === 'available' ? 10 : 6;
-          rs.push(route === 'available'
-            ? t('reason.visa.available')
-            : t('reason.visa.limited'));
-          scored = true;
-        } else if (practical.visaFit && practical.visaFit !== 'unknown') {
-          score = practical.visaFit === 'easy' ? 10 : practical.visaFit === 'moderate' ? 6 : 2;
-          scored = true;
-        }
-        if (score > bestScore) { bestScore = score; bestReasons = rs; }
-      }
-      if (scored) {
-        maxPossible += 10;
-        totalScore += bestScore;
-        reasons.push(...bestReasons);
-      }
-    }
-    if (userAnswers.languageComfort && userAnswers.languageComfort !== 'no-preference' && practical?.englishEase) {
-      maxPossible += 10;
-      totalScore += userAnswers.languageComfort === 'english' ? practical.englishEase * 2 : (6 - practical.englishEase) * 2;
-    }
-    const healthcareAnswers = selectedValues('healthcarePreference');
-    if (healthcareAnswers.length && practical?.healthcare && practical.healthcare !== 'unknown') {
-      maxPossible += 8;
-      let best = 0;
-      for (const preference of healthcareAnswers) {
-        best = Math.max(best, practical.healthcare === preference ? 8 : practical.healthcare === 'mixed' ? 5 : 2);
-      }
-      totalScore += best;
-    }
-    const taxAnswers = selectedValues('taxPreference');
-    if (taxAnswers.length && practical?.taxProfile && practical.taxProfile !== 'unknown') {
-      maxPossible += 8;
-      let best = 0;
-      for (const preference of taxAnswers) {
-        best = Math.max(best, practical.taxProfile === preference ? 8 : practical.taxProfile === 'mixed' ? 5 : 2);
-      }
-      totalScore += best;
-    }
-    const environmentAnswers = selectedValues('environmentPreference');
-    if (environmentAnswers.length && practical) {
-      const indicators = [practical.tapWater, practical.airQuality, practical.hazardLevel];
-      const known = indicators.filter(value => value && value !== 'unknown');
-      const issues = Number(practical.tapWater === 'regional' || practical.tapWater === 'generally-not-potable') + Number(practical.airQuality === 'seasonal-issues' || practical.airQuality === 'frequent-issues') + Number(practical.hazardLevel === 'higher');
-      if (known.length) {
-        const knownWeight = 8 / indicators.length;
-        maxPossible += knownWeight * known.length;
-        let best = 0;
-        for (const preference of environmentAnswers) {
-          best = Math.max(best, preference === 'lower' ? knownWeight * (known.length - issues) : knownWeight * known.length);
-        }
-        totalScore += best;
-      }
-    }
-
-    // Calculate normalized percentage
-    const matchPercent = maxPossible > 0 ? Math.min(100, Math.round((totalScore / maxPossible) * 100)) : 0;
-
+    const fit = scoreCountry(country, userAnswers);
+    if (!fit) return;
     scoredCountries.push({
       country,
-      score: totalScore,
-      matchPercent,
-      reasons: reasons.slice(0, 3),
-      profileEvidence: profileEvidence.filter(e => e.text).slice(0, 3),
+      score: fit.score,
+      matchPercent: fit.matchPercent,
+      reasons: fit.reasons.slice(0, 3),
+      profileEvidence: fit.profileEvidence.filter(e => e.text).slice(0, 3),
       realityCheck: country.realityCheck || t('quiz.realityCheckFallback'),
       rightsFlags: rightsFlags.get(country.name)
     });
@@ -773,6 +895,12 @@ function calculateQuizResult() {
   const colors = new Map<string, string>();
   scoredCountries.forEach((item, index) => colors.set(item.country.name, index < 5 ? '#d9f2e3' : item.matchPercent >= 80 ? '#fff0c2' : '#f1f3f4'));
   setMatchColors(colors);
+
+  // The completed answer set feeds the dossier fit panel for any country the
+  // user opens afterwards (quizStore.loadQuizAnswers). Saved only on full
+  // completion, never mid-quiz, so an abandoned retake keeps the previous
+  // result intact.
+  saveQuizAnswers(userAnswers);
   if (!scoredCountries.length) {
     document.getElementById('quiz-body')!.innerHTML = `<p class="px-5 py-5 sm:px-8 sm:py-6">${t('quiz.emptyFilters')}</p>`;
     return;
@@ -814,7 +942,7 @@ function safetyScore(country: CountryData): number {
 /** Multi-select answers are string arrays. Returns the real selections — a bare
  *  "no preference"/"all" pick means the dimension should not be scored. */
 function selectedValues(key: string): string[] {
-  const answer = userAnswers[key];
+  const answer = activeAnswers[key];
   if (!answer) return [];
   const values = Array.isArray(answer) ? answer : [answer];
   return values.filter(v => v !== 'no-preference' && v !== 'all');
@@ -1090,12 +1218,13 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
       </div>
 
       <div class="text-center pt-1">
-        <div class="flex flex-wrap gap-2 justify-center mb-3">
+        <div class="flex flex-wrap gap-2 justify-center mb-4">
           <button id="share-card-btn" class="text-xs px-3 py-2 rounded-full border border-[#dadce0]">${t('quiz.downloadCard')}</button>
           <button id="explore-results-btn" class="text-xs px-3 py-2 rounded-full bg-[#e8f0fe] text-[#1a73e8]">${t('quiz.exploreAllMatches')}</button>
+          <button id="random-country-btn" class="text-xs px-3 py-2 rounded-full border border-[#dadce0]">${t('quiz.randomCountry')}</button>
+          ${runner ? `<button id="compare-btn" class="text-xs px-3 py-2 rounded-full border border-[#dadce0]">${t('quiz.compareTopTwo')}</button>` : ''}
         </div>
         ${runner ? `
-        <button id="compare-btn" class="text-xs px-3 py-2 rounded-full border border-[#dadce0]">${t('quiz.compareTopTwo')}</button>
         <div id="comparison-card" class="hidden text-left bg-[#f8f9fa] border border-[#dadce0] rounded-2xl p-4 mb-3">
           <h4 class="font-medium text-sm mb-2">${t('quiz.comparisonTitle', { a: getLocalizedName(c.name, getLocale()), b: getLocalizedName(runner.country.name, getLocale()) })}</h4>
           <div class="grid grid-cols-3 gap-2 text-xs"><b>${t('quiz.comparisonFactor')}</b><b>${c.name}</b><b>${runner.country.name}</b>
@@ -1116,9 +1245,11 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
           <div class="text-[10px] mt-2 space-y-1">${[...new Set([...(c.practical?.sources || []), ...(runner.country.practical?.sources || [])])].map((source, i) => `<a class="block text-[#1a73e8] underline" href="${source}" target="_blank" rel="noopener noreferrer">${t('quiz.sourceN', { n: i + 1 })}</a>`).join('')}</div>
         </div>
         `.trim() : ''}
-        <button id="retake-quiz-btn" class="text-xs font-medium text-[#1a73e8] hover:underline">
-          ${t('quiz.retake')}
-        </button>
+        <div class="pt-3 mt-1 border-t border-[#f1f3f4]">
+          <button id="retake-quiz-btn" class="text-xs px-4 py-2 rounded-full border border-[#dadce0] text-[#5f6368] hover:bg-[#f8f9fa] hover:text-[#1a73e8] transition-colors">
+            <i class="fa-solid fa-rotate-right mr-1.5"></i>${t('quiz.retake')}
+          </button>
+        </div>
       </div>
     </div>
   `;
@@ -1134,6 +1265,16 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
   document.getElementById('fly-runner-btn')?.addEventListener('click', () => onFlyToCountry(runner!.country.name));
   document.getElementById('fly-wildcard-btn')?.addEventListener('click', () => onFlyToCountry(wildcard!.country.name));
   document.getElementById('explore-results-btn')!.addEventListener('click', closeQuiz);
+  // Random-country exploration: uniform pick from the full catalog minus the
+  // picks already spotlighted on this screen. onFlyToCountry closes the quiz
+  // and opens the dossier, where the fit panel shows the mismatches.
+  document.getElementById('random-country-btn')!.addEventListener('click', () => {
+    ga?.('event', 'quiz_random_country', { country: c.name });
+    const taken = new Set([c.name, runner?.country.name, wildcard?.country.name].filter(v => v !== undefined));
+    const pool = getCountriesCatalog().filter(country => !taken.has(country.name));
+    const pick = pool.length ? pool[Math.floor(Math.random() * pool.length)] : c;
+    onFlyToCountry(pick.name);
+  });
   document.getElementById('compare-btn')?.addEventListener('click', () => document.getElementById('comparison-card')!.classList.toggle('hidden'));
   document.getElementById('share-card-btn')!.addEventListener('click', async () => {
     const persona = c.dimensions.transit === 'walkable-rail' ? t('quiz.persona.carFree') : c.dimensions.transit === 'motorbike-active' ? t('quiz.persona.streetLife') : t('quiz.persona.globalCitizen');
