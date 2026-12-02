@@ -7,6 +7,10 @@ import { localizedFactorLabel, localizedRegionLabel } from './dossier';
 import { t, getLocale } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
 
+/** Minimum safety score (out of 10) that can satisfy the "World-Class Public
+ *  Safety" non-negotiable. Below this band the priority is treated as a
+ *  dealbreaker rather than a soft boost. Missing data never qualifies. */
+const SAFETY_PRIORITY_MIN = 8;
 let currentQuizStep = 0;
 let userAnswers: Record<string, string | string[]> = {};
 let QUIZ_QUESTIONS_REF: QuizQuestion[] = [];
@@ -232,6 +236,14 @@ function calculateQuizResult() {
     // is the sole selection; adding any second style means the user relaxed it.
     const transitSelection = selectedValues('transit');
     if (transitSelection.length === 1 && transitSelection[0] === 'walkable-rail' && dim.transit === 'car-dependent') {
+      return false;
+    }
+
+    // Safety is the one priority offered as a non-negotiable, so it acts as a
+    // dealbreaker rather than a soft boost: countries outside the world-class
+    // band never reach the recommendation slots. Missing safety data cannot
+    // satisfy it either (safetyScore returns 0).
+    if (userAnswers.priority === 'safety' && safetyScore(c) < SAFETY_PRIORITY_MIN) {
       return false;
     }
 
@@ -608,9 +620,9 @@ function calculateQuizResult() {
     if (priority && priority !== 'no-preference') {
       maxPossible += 25;
       if (priority === 'safety') {
-        const sVal = parseFloat(country.safety) || 8.0;
+        const sVal = safetyScore(country);
         if (sVal >= 9.0) { totalScore += 25; reasons.unshift(t('reason.priority.safety', { value: country.safety })); }
-        else if (sVal >= 8.0) { totalScore += 18; }
+        else if (sVal >= SAFETY_PRIORITY_MIN) { totalScore += 18; }
       } else if (priority === 'foodie') {
         if (country.tags.includes('foodie')) { totalScore += 25; reasons.unshift(t('reason.priority.foodie')); }
         else { totalScore += 12; }
@@ -749,6 +761,13 @@ function firstSentence(text?: string): string | undefined {
   const trimmed = text.trim();
   const match = trimmed.match(/[^.!?]+[.!?]/);
   return match ? match[0].trim() : trimmed;
+}
+
+/** Numeric safety score; countries with missing or malformed data score 0 so
+ *  they can never masquerade as safe. */
+function safetyScore(country: CountryData): number {
+  const value = parseFloat(country.safety);
+  return Number.isFinite(value) ? value : 0;
 }
 
 /** Multi-select answers are string arrays. Returns the real selections — a bare
