@@ -878,7 +878,7 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
       </div>
 
       <!-- Partner Spotlight -->
-      <a href="https://www.instagram.com/hikarukako" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white border border-[#dadce0] rounded-xl px-3.5 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)] hover:bg-[#f8f9fa] hover:border-[#c4c7c5] transition-colors text-left">
+      <a id="partner-link" href="https://www.instagram.com/hikarukako" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-white border border-[#dadce0] rounded-xl px-3.5 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)] hover:bg-[#f8f9fa] hover:border-[#c4c7c5] transition-colors text-left">
         <span class="w-8 h-8 shrink-0 rounded-full bg-[#f3e8fd] text-[#8430ce] flex items-center justify-center text-xs">
           <i class="fa-solid fa-gem"></i>
         </span>
@@ -1036,6 +1036,15 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
     </div>
   `;
 
+  // Outbound-link tracking: GA4 event when the partner spotlight is clicked.
+  // gtag is defined only when PUBLIC_GA4_ID is set at build time (Layout.astro).
+  const gtag = (window as any).gtag as ((...args: any[]) => void) | undefined;
+  document.getElementById('partner-link')!.addEventListener('click', () => {
+    gtag?.('event', 'partner_link_click', {
+      link_url: 'https://www.instagram.com/hikarukako',
+      country: c.name,
+    });
+  });
   document.getElementById('fly-best-btn')!.addEventListener('click', () => onFlyToCountry(c.name));
   document.getElementById('fly-runner-btn')!.addEventListener('click', () => onFlyToCountry(runner.country.name));
   document.getElementById('fly-wildcard-btn')!.addEventListener('click', () => onFlyToCountry(wildcard.country.name));
