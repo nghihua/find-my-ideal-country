@@ -285,6 +285,30 @@ function getWeekendBadge(w?: string) {
   }
 }
 
+/** Environment rows arrive per-indicator from scoreCountry (tapWater /
+ *  airQuality / hazard); label them with the existing localized dossier
+ *  strings instead of adding fit.dim.* duplicates. */
+const FIT_DIM_LABELS: Record<string, Parameters<typeof t>[0]> = {
+  tapWater: 'dossier.tapWater',
+  airQuality: 'dossier.airQuality',
+  hazard: 'dossier.naturalHazards',
+  remote: 'fit.visa.remote',
+  mobility: 'fit.visa.mobility',
+  sponsored: 'fit.visa.sponsored',
+  lgbtq: 'dossier.rights.lgbtq',
+  gender: 'dossier.rights.gender',
+  expression: 'dossier.rights.expression',
+  religious: 'dossier.rights.religious',
+  racialEthnic: 'dossier.rights.racialEthnic',
+  reproductive: 'dossier.rights.reproductive',
+  tropical: 'badge.climate.tropical',
+  'warm-sun': 'badge.climate.warmSun',
+  'four-seasons': 'badge.climate.fourSeasons',
+  'cold-winter': 'badge.climate.coldWinter',
+  'mild-coastal': 'badge.climate.mildCoastal',
+  standard: 'badge.climate.default',
+};
+
 /** "Fit vs. your answers" card: scores the opened country against the saved
  *  quiz snapshot (quizStore) with the exact evaluator the results screen uses
  *  (scoreCountry), plus the hard-dealbreaker conflicts (getHardConflicts).
@@ -316,6 +340,9 @@ function buildFitPanelHTML(data: CountryData): string {
   const weakest = [...fit.dimensionResults]
     .filter(row => row.max > 0 && row.score / row.max < 0.6)
     .filter(row => row.key !== 'priority' || priorityLabel)
+    // A mean can hide an individual failure (e.g. social rights averaging a
+    // must-have tier-2 LGBTQ+ record up to 6/10) — surface those too.
+    .concat([...fit.dimensionResults].filter(row => (row.parts ?? []).some(p => p.bad) && row.score / row.max >= 0.6))
     .sort((a, b) => a.score / a.max - b.score / b.max)
     .slice(0, 3);
 
@@ -351,16 +378,39 @@ function buildFitPanelHTML(data: CountryData): string {
           <i class="fa-solid fa-gauge-simple-high text-[#5f6368]"></i> ${t('fit.mismatchesTitle')}
         </div>
         <div class="space-y-2">
-          ${weakest.map(row => `
+          ${weakest.map(row => {
+            let detail = '';
+            if (row.key === 'climate' && row.parts?.length) {
+              const climateLabel = t((FIT_DIM_LABELS[row.parts[0].key] ?? 'badge.climate.default') as Parameters<typeof t>[0]);
+              detail = t('fit.climate.actual', { climate: climateLabel });
+            } else if (row.key === 'visa' && row.parts?.some(p => p.bad)) {
+              const flaggedParts = row.parts.filter(p => p.bad);
+              const items = flaggedParts
+                .map(p => t((FIT_DIM_LABELS[p.key] ?? `fit.dim.${p.key}`) as Parameters<typeof t>[0]))
+                .join(' · ');
+              // All flagged visa paths share the same cause: no sourced route,
+              // scored via the country's general visaFit fallback.
+              const difficulty = flaggedParts.find(p => p.fallback)?.fallback;
+              detail = t('fit.visa.missing', { items })
+                + (difficulty ? ` (${t('fit.visa.generalDifficulty', { difficulty: localizedFactorLabel(difficulty) })})` : '');
+            } else {
+              const flagged = (row.parts ?? []).filter(p => p.bad)
+                .map(p => t((FIT_DIM_LABELS[p.key] ?? `fit.dim.${p.key}`) as Parameters<typeof t>[0]))
+                .join(' · ');
+              if (flagged) detail = t('fit.env.flagged', { items: flagged });
+            }
+            return `
             <div>
               <div class="flex items-center justify-between text-[11px] mb-0.5">
-                <span class="text-[#3c4043]">${row.key === 'priority' && priorityLabel ? priorityLabel : t(`fit.dim.${row.key}` as Parameters<typeof t>[0])}</span>
+                <span class="text-[#3c4043]">${row.key === 'priority' && priorityLabel ? priorityLabel : t((FIT_DIM_LABELS[row.key] ?? `fit.dim.${row.key}`) as Parameters<typeof t>[0])}</span>
                 <span class="text-[#5f6368] tabular-nums">${Math.round(row.score)}/${Math.round(row.max)}</span>
               </div>
               <div class="h-1 rounded-full bg-[#f1f3f4] overflow-hidden">
                 <div class="h-full bg-[#ea4335]" style="width:${Math.round((row.score / row.max) * 100)}%"></div>
               </div>
-            </div>`).join('')}
+              ${detail ? `<p class="text-[10px] text-[#ea4335] mt-0.5">${detail}</p>` : ''}
+            </div>`;
+          }).join('')}
         </div>
       </div>` : ''}
 

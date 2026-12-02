@@ -296,7 +296,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     tagline:
       'Phố phường nhộn nhịp, quán cà phê khắp nơi, con người thân thiện, chịu khó buôn bán làm ăn.',
     realityCheck:
-      'Giao thông đông đúc, tiếng còi xe inh ỏi, thời tiết nóng ẩm và ô nhiễm không khí theo mùa là những điều khó tránh khỏi ở các thành phố lớn. Quy định về thị thực cũng có thể thay đổi.',
+      'Giao thông đông đúc, tiếng còi xe inh ỏi, thời tiết nóng ẩm và ô nhiễm không khí theo mùa là những điều khó tránh khỏi ở các thành phố lớn. Quy định về visa cũng có thể thay đổi.',
     culture:
       'Đời sống Việt Nam là sự giao thoa giữa nếp sống gia đình chịu ảnh hưởng Nho giáo, kiến trúc thời Pháp thuộc và tinh thần lạc quan trước sự phát triển của xã hội hiện đại. Sinh hoạt thường diễn ra ngoài phố, từ những buổi tập thái cực quyền trong công viên lúc sáng sớm đến cảnh mọi người quây quần bên những quán ăn vỉa hè. Tục thờ cúng tổ tiên, dịp sum họp ngày Tết và hình ảnh cha mẹ đưa đón con đi học bằng xe máy cho thấy gia đình luôn giữ vị trí quan trọng. Trong khi đó, ngày càng nhiều người trẻ mở quán cà phê và thử sức khởi nghiệp.',
     people:
@@ -313,7 +313,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
       'Kinh tế phát triển nhanh, hoạt động buôn bán, kinh doanh nhộn nhịp và người dân thân thiện.',
     ],
     downsides: [
-      'Giao thông đông đúc, tiếng còi xe inh ỏi, thời tiết nóng ẩm và ô nhiễm không khí theo mùa là những điều khó tránh khỏi ở các thành phố lớn. Quy định về thị thực cũng có thể thay đổi.',
+      'Giao thông đông đúc, tiếng còi xe inh ỏi, thời tiết nóng ẩm và ô nhiễm không khí theo mùa là những điều khó tránh khỏi ở các thành phố lớn. Quy định về visa cũng có thể thay đổi.',
       'Tiếng Anh chưa phổ biến ngoài các khu du lịch và nơi tập trung người nước ngoài; nhiều thủ tục hành chính cần sử dụng tiếng Việt.',
       'Mùa hè thường có mưa lớn, ngập lụt và bão, đặc biệt ở miền Trung và miền Bắc.',
     ],
@@ -348,7 +348,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     tagline:
       'Những ngôi chùa dát vàng, niềm đam mê ẩm thực trứ danh, những hòn đảo nhiệt đới tuyệt đẹp và xứ sở nụ cười.',
     realityCheck:
-      'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn thị thực dài hạn phức tạp.',
+      'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn visa dài hạn phức tạp.',
     culture:
       "Nhịp sống chịu ảnh hưởng của 'Sabai-Sabai' — sự thư thái, dễ chịu — và 'Sanuk' — tìm thấy niềm vui trong những điều thường ngày. Phật giáo Nam tông định hình sâu sắc các phép tắc ứng xử và lễ hội tại chùa. Những hình ảnh như nhà sư đi khất thực vào buổi sáng, miếu thờ thần linh trước cửa hàng hay các quy tắc nghiêm ngặt liên quan đến hoàng gia, đầu và chân đều là những nét văn hóa hiện diện phía sau vẻ ngoài du lịch sôi động.",
     people:
@@ -365,7 +365,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
       'Cộng đồng người nước ngoài và người làm việc từ xa đông đảo tại Bangkok, Chiang Mai và Phuket.',
     ],
     downsides: [
-      'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn thị thực dài hạn phức tạp.',
+      'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn visa dài hạn phức tạp.',
       'An toàn giao thông kém hơn nhiều nước trong khu vực; việc di chuyển bằng xe máy tiềm ẩn rủi ro đáng kể.',
       'Tiếng Anh ít phổ biến bên ngoài ngành du lịch; các thủ tục chính thức thường cần sử dụng tiếng Thái.',
     ],
@@ -523,7 +523,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     downsides: [
       'Sống ở đô thị đòi hỏi sự cảnh giác và khả năng xử lý tình huống trên đường phố; muốn vượt qua các dãy núi thường phải di chuyển bằng máy bay nội địa, trong khi tình trạng ùn tắc giao thông rất nghiêm trọng.',
       'Tiếng ồn và ô nhiễm không khí tập trung tại các trục giao thông đông đúc trong đô thị.',
-      'Các thủ tục ngân hàng và xác minh thị thực có thể rườm rà, khó đoán và mất nhiều thời gian.',
+      'Các thủ tục ngân hàng và xác minh visa có thể rườm rà, khó đoán và mất nhiều thời gian.',
     ],
   },
   Australia: {

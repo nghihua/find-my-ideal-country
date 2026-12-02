@@ -54,7 +54,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
     downsides: [
       'Thời tiết nóng, mùa mưa và khả năng tiếp cận dịch vụ y tế khác nhau đáng kể tùy từng nơi.',
       'An toàn giao thông là rủi ro thường trực: việc đội mũ bảo hiểm chưa được tuân thủ nghiêm trong thực tế, và tốt nhất nên tránh lái xe ban đêm bên ngoài đô thị.',
-      'Thị thực lưu trú dài hạn tương đối dễ xin ban đầu nhưng phải gia hạn theo từng đợt, nên việc làm thủ tục định kỳ là điều cần tính trước.',
+      'Visa lưu trú dài hạn tương đối dễ xin ban đầu nhưng phải gia hạn theo từng đợt, nên việc làm thủ tục định kỳ là điều cần tính trước.',
     ],
   },
   China: {
@@ -131,7 +131,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
     downsides: [
       'Ngoài các tuyến đường sắt trung tâm Kuala Lumpur, người dân phụ thuộc nhiều vào ô tô; luật liên bang cũng có những quy định bảo thủ liên quan đến LGBTQ+.',
       'Mùa gió mùa ở bờ biển phía đông thường gây ngập đường hằng năm, chủ yếu từ tháng Mười Một đến tháng Ba.',
-      'Quy định về thị thực lưu trú dài hạn đã thay đổi nhiều lần trong những năm gần đây, nên cần kiểm tra chính sách hiện hành trước khi lập kế hoạch.',
+      'Quy định về visa lưu trú dài hạn đã thay đổi nhiều lần trong những năm gần đây, nên cần kiểm tra chính sách hiện hành trước khi lập kế hoạch.',
     ],
   },
   Mongolia: {
@@ -398,7 +398,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
     tagline:
       'Đảo san hô đơn độc giữa đại dương, nơi cuộc sống cộng đồng đan xen cùng di sản khai thác phosphate.',
     realityCheck:
-      'Diện tích đất rất nhỏ; nước và điện phụ thuộc nhiều vào nguồn cung bên ngoài, còn số lượng khách được cấp thị thực bị giới hạn nghiêm ngặt.',
+      'Diện tích đất rất nhỏ; nước và điện phụ thuộc nhiều vào nguồn cung bên ngoài, còn số lượng khách được cấp visa bị giới hạn nghiêm ngặt.',
     culture:
       'Một con đường vòng quanh đảo nối gần như toàn bộ khu dân cư, và phần lớn sinh hoạt diễn ra dọc tuyến đường này. Khai thác phosphate từng bùng nổ đã khiến phần lớn nội đảo bị đào xới, để lại vùng cao nguyên đá san hô lởm chởm được gọi là topside. Vì thế, gần như toàn bộ nhà cửa tập trung ở dải đất ven biển, ngoại trừ một vùng xanh hiếm hoi quanh hồ Buada ở phía trong đảo. Với diện tích nhỏ như vậy, cộng đồng chính là trung tâm của đời sống xã hội: mọi người gần như đều biết nhau và gọi nhau bằng tên, kể cả các chính trị gia.',
     people:
@@ -415,7 +415,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
       'Đây là một quốc gia độc lập có diện tích nhỏ đến mức không cần đèn giao thông. Con đường vòng quanh đảo gần như quyết định toàn bộ nhịp điệu sinh hoạt.',
     ],
     downsides: [
-      'Diện tích đất rất nhỏ; nước và điện phụ thuộc nhiều vào nguồn cung bên ngoài, còn số lượng khách được cấp thị thực bị giới hạn nghiêm ngặt.',
+      'Diện tích đất rất nhỏ; nước và điện phụ thuộc nhiều vào nguồn cung bên ngoài, còn số lượng khách được cấp visa bị giới hạn nghiêm ngặt.',
       'Không có thị trường mua bán đất tự do vì toàn bộ đất đai thuộc các gia đình Nauru. Người nước ngoài muốn sinh sống tại đây thường phải tìm chỗ ở thông qua đơn vị tuyển dụng.',
       'Rau củ quả tươi thường nhanh chóng bán hết trước khi chuyến tàu hàng tiếp theo cập bến. Vì vậy, một đĩa salad rau xanh đôi khi cũng trở thành món khá xa xỉ.',
     ],

@@ -425,7 +425,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
     tagline:
       'Quốc gia trẻ nhất châu Âu, với không khí quán cà phê trẻ trung ở Pristina, những thị trấn miền núi mang dấu ấn Ottoman và các hẻm núi hoang sơ.',
     realityCheck:
-      'Việc được công nhận một phần gây rắc rối cho một số hộ chiếu, thị thực và chuyến bay; điện và bộ máy hành chính vẫn thất thường.',
+      'Việc được công nhận một phần gây rắc rối cho một số hộ chiếu, visa và chuyến bay; điện và bộ máy hành chính vẫn thất thường.',
     culture:
       "Kosovo có dân số trẻ nhất châu Âu với khoảng cách rất lớn so với các nước còn lại — độ tuổi trung vị chỉ khoảng ba mươi — và sức trẻ ấy có thể cảm nhận rõ trên đường phố Pristina. Gia đình là trung tâm của mọi hoạt động, còn mùa hè là thời điểm cộng đồng người Kosovo ở nước ngoài trở về quê, khiến đường sá tràn ngập ô tô mang biển số Đức và Thụy Sĩ, đồng thời dân số nhiều thị trấn tăng gấp đôi. 'Fli', món bánh nhiều lớp được nướng hàng giờ dưới lớp than hồng, là món ăn không thể thiếu trong các dịp lễ; sự hào phóng quanh bàn ăn vừa chân thành vừa có phần thi đua.",
     people:
@@ -442,7 +442,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
       'Dân số thuộc hàng trẻ nhất châu Âu giúp nhịp sống trong nước luôn sôi động: quán cà phê mới, lễ hội và các doanh nghiệp nhỏ liên tục xuất hiện.',
     ],
     downsides: [
-      'Việc được công nhận một phần gây rắc rối cho một số hộ chiếu, thị thực và chuyến bay; điện và bộ máy hành chính vẫn thất thường.',
+      'Việc được công nhận một phần gây rắc rối cho một số hộ chiếu, visa và chuyến bay; điện và bộ máy hành chính vẫn thất thường.',
       'Muốn đi ra ngoài khu vực thường phải nối chuyến qua các thủ đô lân cận, do số lượng chuyến bay thẳng và tuyến kết nối còn hạn chế.',
       'Vào mùa đông, thời tiết lạnh cùng việc nhiều hộ gia đình đốt nhiên liệu để sưởi ấm khiến ô nhiễm không khí tích tụ trên Pristina.',
     ],

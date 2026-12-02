@@ -243,6 +243,10 @@ export interface DimensionResult {
   key: string;
   score: number;
   max: number;
+  /** Optional per-indicator breakdown (environment/visa rows) for the fit
+   *  panel. Visa parts carry `fallback` = the general visaFit value used when
+   *  the country has no sourced route for that path. */
+  parts?: { key: string; bad: boolean; fallback?: string }[];
 }
 
 /** Full soft-scoring result for one country against one answer set. */
@@ -384,15 +388,20 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   if (rightsAnswers.length) {
     maxPossible += 10;
     const rs: string[] = [];
+    const rightsParts: { key: string; bad: boolean }[] = [];
     let sum = 0;
     for (const key of rightsAnswers) {
       const tier = getSocialRightScore(dim, key as SocialRightsKey) ?? 3;
       sum += tier >= 5 ? 10 : tier === 4 ? 8 : tier === 3 ? 5 : tier === 2 ? 2 : 0;
       if (tier >= 4) rs.push(t(`reason.rights.${key}` as Parameters<typeof t>[0]));
+      // Fit-panel detail: a right is flagged when it fails the must-have
+      // threshold (below 'partial & uneven'), matching the results screen's
+      // flagged near-miss rule.
+      rightsParts.push({ key, bad: tier < 3 });
     }
     const rightsScore = Math.round(sum / rightsAnswers.length);
     totalScore += rightsScore;
-    dimensionResults.push({ key: 'rights', score: rightsScore, max: 10 });
+    dimensionResults.push({ key: 'rights', score: rightsScore, max: 10, parts: rightsParts });
     reasons.push(...new Set(rs));
   }
 
@@ -482,7 +491,14 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       if (score > bestScore) { bestScore = score; bestReasons = rs; }
     }
     totalScore += bestScore;
-    dimensionResults.push({ key: 'climate', score: bestScore, max: 10 });
+    // Fit-panel detail: the country's actual climate type, flagged when no
+    // selected preference matched it decently.
+    dimensionResults.push({
+      key: 'climate',
+      score: bestScore,
+      max: 10,
+      parts: [{ key: dim.climate, bad: bestScore < 6 }],
+    });
     reasons.push(...bestReasons);
   }
 
@@ -752,6 +768,7 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   // selected, the best available route wins.
   const visaAnswers = selectedValues('visaPath').filter(v => v !== 'residency');
   if (visaAnswers.length && practical) {
+    const visaParts: { key: string; bad: boolean }[] = [];
     let bestScore = 0;
     let bestReasons: string[] = [];
     let scored = false;
@@ -769,12 +786,24 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
         score = practical.visaFit === 'easy' ? 10 : practical.visaFit === 'moderate' ? 6 : 2;
         scored = true;
       }
+      // Fit-panel detail: a path is flagged when it earns no real credit for
+      // this country (unsourced, falling back to a weak general difficulty).
+      // A sourced 'limited' route keeps partial credit, so it is not flagged.
+      // `fallback` records WHY: the general visaFit value used when the
+      // country has no sourced route for this path.
+      visaParts.push({
+        key: ans,
+        bad: score < 6,
+        fallback: (route === 'available' || route === 'limited')
+          ? undefined
+          : (practical.visaFit && practical.visaFit !== 'unknown' ? practical.visaFit : undefined),
+      });
       if (score > bestScore) { bestScore = score; bestReasons = rs; }
     }
     if (scored) {
       maxPossible += 10;
       totalScore += bestScore;
-      dimensionResults.push({ key: 'visa', score: bestScore, max: 10 });
+      dimensionResults.push({ key: 'visa', score: bestScore, max: 10, parts: visaParts });
       reasons.push(...bestReasons);
     }
   }
@@ -810,19 +839,30 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   }
   const environmentAnswers = selectedValues('environmentPreference');
   if (environmentAnswers.length && practical) {
-    const indicators = [practical.tapWater, practical.airQuality, practical.hazardLevel];
-    const known = indicators.filter(value => value && value !== 'unknown');
-    const issues = Number(practical.tapWater === 'regional' || practical.tapWater === 'generally-not-potable') + Number(practical.airQuality === 'seasonal-issues' || practical.airQuality === 'frequent-issues') + Number(practical.hazardLevel === 'higher');
-    if (known.length) {
-      const knownWeight = 8 / indicators.length;
-      const envMax = knownWeight * known.length;
+    // One blended row (same math as the original), plus a structured
+    // per-indicator breakdown so the fit panel can articulate which of
+    // water / air / hazards was flagged.
+    const indicatorStates = [
+      { key: 'tapWater', value: practical.tapWater, bad: practical.tapWater === 'regional' || practical.tapWater === 'generally-not-potable' },
+      { key: 'airQuality', value: practical.airQuality, bad: practical.airQuality === 'seasonal-issues' || practical.airQuality === 'frequent-issues' },
+      { key: 'hazard', value: practical.hazardLevel, bad: practical.hazardLevel === 'higher' },
+    ];
+    const knownStates = indicatorStates.filter(state => state.value && state.value !== 'unknown');
+    if (knownStates.length) {
+      const knownWeight = 8 / indicatorStates.length;
+      const envMax = knownWeight * knownStates.length;
       maxPossible += envMax;
       let best = 0;
       for (const preference of environmentAnswers) {
-        best = Math.max(best, preference === 'lower' ? knownWeight * (known.length - issues) : knownWeight * known.length);
+        best = Math.max(best, preference === 'lower' ? envMax - knownWeight * knownStates.filter(s => s.bad).length : envMax);
       }
       totalScore += best;
-      dimensionResults.push({ key: 'environment', score: best, max: envMax });
+      dimensionResults.push({
+        key: 'environment',
+        score: best,
+        max: envMax,
+        parts: knownStates.map(({ key, bad }) => ({ key, bad })),
+      });
     }
   }
 

@@ -595,7 +595,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     upsides: [
       'Những chuyến trekking ngắm khỉ đột tại Vườn quốc gia Núi lửa và các bãi biển bên hồ Kivu đều là lựa chọn thực tế cho kỳ nghỉ cuối tuần từ thủ đô.',
       'Cà phê specialty có giá gần với giá tại nguồn, cùng những quán cà phê chất lượng và các chuyến tham quan trạm sơ chế, rửa hạt để tìm hiểu quy trình.',
-      'Các hệ thống hành chính như thị thực điện tử, đăng ký và thanh toán hoạt động hiệu quả đáng ngạc nhiên so với mặt bằng khu vực.',
+      'Các hệ thống hành chính như thị thực điện tử (e-visa), đăng ký và thanh toán hoạt động hiệu quả đáng ngạc nhiên so với mặt bằng khu vực.',
     ],
     downsides: [
       'Dịch vụ tập trung chủ yếu tại Kigali; biết tiếng địa phương sẽ hữu ích khi sống bên ngoài thành phố.',
@@ -771,7 +771,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Những bữa trưa với cơm và đậu, nông sản ở chợ cùng xe buýt địa phương đều có giá rất phải chăng. Chi phí cao nhất thường thuộc về các hoạt động giải trí kiểu safari — phí vào vườn quốc gia và giá lưu trú tại các lodge thường được thiết kế cho ngân sách của du khách nước ngoài — cũng như nhà ở chất lượng tốt trên những con phố thoáng mát thuộc bán đảo Dar es Salaam, nơi giá thuê thường cao hơn đáng kể.',
     workday:
-      "Văn hóa uống chai — trà sữa ngọt — định hình nhịp sinh hoạt trong ngày: giờ nghỉ giữa buổi sáng để uống trà gần như là thông lệ không thể thiếu. Văn phòng thường làm việc khoảng 8:00–17:00, còn bữa trưa kéo dài và thong thả. Sự lịch thiệp theo phong cách Swahili chi phối cách các cuộc họp diễn ra, trong khi những chiếc dalla-dalla (xe buýt nhỏ) chở người lao động — cùng cả sự kiên nhẫn của họ — băng qua thành phố.",
+      'Văn hóa uống chai — trà sữa ngọt — định hình nhịp sinh hoạt trong ngày: giờ nghỉ giữa buổi sáng để uống trà gần như là thông lệ không thể thiếu. Văn phòng thường làm việc khoảng 8:00–17:00, còn bữa trưa kéo dài và thong thả. Sự lịch thiệp theo phong cách Swahili chi phối cách các cuộc họp diễn ra, trong khi những chiếc dalla-dalla (xe buýt nhỏ) chở người lao động — cùng cả sự kiên nhẫn của họ — băng qua thành phố.',
     evening:
       'Buổi tối ở Dar es Salaam thường hướng về những quầy nướng ven đường: xiên bò mishkaki chấm sốt pili-pili cay, hoặc một phần chipsi mayai (trứng chiên cùng khoai tây) mua ăn trên đường về. Nhiều người cũng tìm đến các quán nhỏ ven biển để tận hưởng gió mát. Những cuộc vui thường bắt đầu muộn và kết thúc khi chuyến dalla-dalla cuối cùng về nhà chuẩn bị rời bến.',
     upsides: [

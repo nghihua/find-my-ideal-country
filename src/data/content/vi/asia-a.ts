@@ -47,7 +47,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
     evening:
       'Buổi tối ở Yerevan thường xoay quanh những bậc thang Cascade, các cuộc dạo bộ trên phố Northern Avenue, những hàng hiên quán cà phê và các ván cờ backgammon trên vỉa hè. Dù vậy, phần lớn người dân vẫn về nhà trước 23:00. Bữa tối gia đình là sự kiện quan trọng nhất trong ngày; đời sống quán xá khá sôi động nhưng vẫn khiêm tốn nếu so với các đô thị lớn.',
     upsides: [
-      'Công dân nhiều quốc gia có thể lưu trú miễn thị thực đến 180 ngày mỗi năm, khiến việc thử sống tại đây trở nên linh hoạt và ít ràng buộc hơn thường thấy.',
+      'Công dân nhiều quốc gia có thể lưu trú miễn visa đến 180 ngày mỗi năm, khiến việc thử sống tại đây trở nên linh hoạt và ít ràng buộc hơn thường thấy.',
       'Các bãi tắm bên hồ Sevan và tuyến cáp treo Tatev nổi tiếng với chiều dài kỷ lục đều nằm trong tầm một chuyến đi cuối tuần với chi phí phải chăng từ thủ đô.',
       'Núi Ararat hiện lên trên đường chân trời Yerevan từ bên kia biên giới — một khung cảnh quen thuộc mà người dân địa phương vẫn thường dừng lại ngắm nhìn.',
     ],
@@ -106,7 +106,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
     downsides: [
       'Độ ẩm mùa hè rất cao, tuần làm việc nghỉ vào thứ Sáu và quy định áp dụng cho người bản địa khác biệt đáng kể so với người nước ngoài.',
       'Phần lớn nhà cho thuê đã cũ: các tòa chung cư lỗi thời và khu nhà ở khép kín xuống cấp khá phổ biến. Tìm được căn hộ tốt thường đòi hỏi sự kiên nhẫn và thông tin truyền miệng.',
-      'Giấy phép cư trú phụ thuộc vào chủ sử dụng lao động, vì vậy việc đổi việc, xuất cảnh hay xin thị thực cho người thân đều phải đi qua cùng một quy trình giấy tờ phức tạp.',
+      'Giấy phép cư trú phụ thuộc vào chủ sử dụng lao động, vì vậy việc đổi việc, xuất cảnh hay xin visa cho người thân đều phải đi qua cùng một quy trình giấy tờ phức tạp.',
     ],
   },
   Bangladesh: {
@@ -163,7 +163,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Georgia: {
     tagline:
-      'Cái nôi của rượu vang, những tháp canh cổ trên núi, các bữa tiệc Supra huyền thoại và chính sách thị thực rộng mở quanh năm.',
+      'Cái nôi của rượu vang, những tháp canh cổ trên núi, các bữa tiệc Supra huyền thoại và chính sách visa rộng mở quanh năm.',
     realityCheck:
       'Phong cách lái xe thất thường trên các tuyến đường núi ở vùng xa, cùng những quan niệm xã hội bảo thủ bên ngoài các cộng đồng cởi mở tại Tbilisi.',
     culture:
@@ -204,7 +204,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
       'Ẩm thực đường phố chiếm phần lớn sức hấp dẫn của buổi tối: các quầy chaat, xe bán pav bhaji và những xe đẩy momo. Khi trời nóng, người dân thường đi dạo trong trung tâm thương mại; vào mùa mát, các quán cà phê trên sân thượng lại trở nên đông đúc. Chủ nhật thường dành cho gia đình: những bữa trưa kéo dài, xem phim, dã ngoại trong công viên và gọi điện hỏi thăm họ hàng.',
     upsides: [
       'Hệ thống tàu điện ngầm liên tục mở rộng tại Delhi, Mumbai, Bangalore và nhiều thành phố khác, khiến việc sống ở đô thị lớn mà không cần ô tô ngày càng khả thi.',
-      'Sự đa dạng vùng miền cho phép bạn trải nghiệm khí hậu, ẩm thực và ngôn ngữ hoàn toàn khác nhau mà không cần rời khỏi đất nước hay xin thị thực mới.',
+      'Sự đa dạng vùng miền cho phép bạn trải nghiệm khí hậu, ẩm thực và ngôn ngữ hoàn toàn khác nhau mà không cần rời khỏi đất nước hay xin visa mới.',
       'Mạng lưới nghề nghiệp sử dụng tiếng Anh rất rộng trong các ngành công nghệ, tài chính và truyền thông, nên nhiều công việc không đòi hỏi phải thông thạo ngôn ngữ địa phương.',
     ],
     downsides: [
@@ -749,7 +749,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
       'Khi chạng vạng buông xuống, công viên và quán trà bắt đầu đông đúc: các gia đình đi dạo, trẻ em đạp xe thuê, còn khói kebab tỏa ra từ những dãy quầy nướng gần khu chợ. Trà luôn là thức uống khép lại mỗi bữa ăn và mỗi chuyến thăm. Vào mùa cưới, cả khu phố có thể biến thành một bữa tiệc ngoài trời.',
     upsides: [
       'Tàu cao tốc Afrosiyob đưa hành khách từ Tashkent đến Samarkand trong khoảng hai giờ, biến những chuyến đi cuối tuần khám phá các thành phố Con đường Tơ lụa thành lựa chọn quen thuộc.',
-      'Chính sách miễn thị thực cho công dân của hơn 90 quốc gia đã giúp Uzbekistan mở cửa nhanh chóng với du khách; với phần lớn hộ chiếu, những thủ tục nhập cảnh phức tạp trước đây giờ đã trở thành chuyện quá khứ.',
+      'Chính sách miễn visa cho công dân của hơn 90 quốc gia đã giúp Uzbekistan mở cửa nhanh chóng với du khách; với phần lớn hộ chiếu, những thủ tục nhập cảnh phức tạp trước đây giờ đã trở thành chuyện quá khứ.',
       'Các khu chợ như Chorsu và Siyob biến việc mua thực phẩm thành một trải nghiệm đầy hương vị và màu sắc, với mức giá khá dễ chịu.',
     ],
     downsides: [
