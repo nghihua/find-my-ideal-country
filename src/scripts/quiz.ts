@@ -778,9 +778,13 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       reasons.push(...bestReasons);
     }
   }
-  if (activeAnswers.languageComfort && activeAnswers.languageComfort !== 'no-preference' && practical?.englishEase) {
+  // Language comfort only discriminates when the user NEEDS day-one English
+  // ("learn" accepts a barrier, and we have no local-language-learnability
+  // data, so scoring it would invent a mismatch — same principle as the
+  // 'residency' visa answer staying informational).
+  if (activeAnswers.languageComfort === 'english' && practical?.englishEase) {
     maxPossible += 10;
-    const awarded = activeAnswers.languageComfort === 'english' ? practical.englishEase * 2 : (6 - practical.englishEase) * 2;
+    const awarded = practical.englishEase * 2;
     totalScore += awarded;
     dimensionResults.push({ key: 'language', score: awarded, max: 10 });
   }
