@@ -7,6 +7,10 @@ import type { Locale } from '../i18n';
 import { t, getLocale } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
 
+// GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
+// time; every call site must no-op through the optional call.
+const ga = (window as any).gtag as ((...args: any[]) => void) | undefined;
+
 // Region chips show the metadata region string (e.g. "Central Europe");
 // localize for display. Values stay canonical — matching/filter logic is
 // untouched.
@@ -55,6 +59,7 @@ export function localizedRegionLabel(region: string, locale: Locale = getLocale(
 }
 
 export function renderCountryDossier(data: CountryData) {
+  ga?.('event', 'dossier_open', { country: data.name });
   document.getElementById('panel-icon')!.innerHTML = `<i class="${data.icon}"></i>`;
   document.getElementById('panel-region')!.textContent = localizedRegionLabel(data.region);
   document.getElementById('panel-title')!.textContent = getLocalizedName(data.name, getLocale());

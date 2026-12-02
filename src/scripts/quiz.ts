@@ -11,6 +11,10 @@ import { getLocalizedName } from '../i18n/countryNames';
  *  Safety" non-negotiable. Below this band the priority is treated as a
  *  dealbreaker rather than a soft boost. Missing data never qualifies. */
 const SAFETY_PRIORITY_MIN = 8;
+// GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
+// time; every call site must no-op through the optional call.
+const ga = (window as any).gtag as ((...args: any[]) => void) | undefined;
+
 let currentQuizStep = 0;
 let userAnswers: Record<string, string | string[]> = {};
 let QUIZ_QUESTIONS_REF: QuizQuestion[] = [];
@@ -36,6 +40,7 @@ export function initQuiz(
 export function openQuiz() {
   currentQuizStep = 0;
   userAnswers = {};
+  ga?.('event', 'quiz_start');
   const modal = document.getElementById('quiz-modal')!;
   modal.classList.remove('hidden');
   modal.classList.add('flex');
@@ -157,6 +162,7 @@ function showQuizStep(step: number) {
 }
 
 function handleQuizAnswer(questionId: string, value: string) {
+  ga?.('event', 'quiz_answer', { question_id: questionId, value });
   const question = QUIZ_QUESTIONS_REF.find(q => q.id === questionId);
   if (question?.multiSelect) {
     const option = question.options.find(o => o.value === value);
@@ -879,6 +885,12 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
     return cells.length ? [...new Set(cells)].join(' / ') : t('quiz.visaNotAnswered');
   };
 
+  ga?.('event', 'quiz_complete', {
+    country: c.name,
+    match_percent: best.matchPercent,
+    runner_up: runner.country.name,
+  });
+
   document.getElementById('quiz-body')!.innerHTML = `
     <div class="space-y-5 px-5 py-5 sm:px-8 sm:py-6">
       <!-- Match Header Banner (Google Flights / Travel Styled Summary) -->
@@ -1056,10 +1068,8 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry, wildcard:
   `;
 
   // Outbound-link tracking: GA4 event when the partner spotlight is clicked.
-  // gtag is defined only when PUBLIC_GA4_ID is set at build time (Layout.astro).
-  const gtag = (window as any).gtag as ((...args: any[]) => void) | undefined;
   document.getElementById('partner-link')!.addEventListener('click', () => {
-    gtag?.('event', 'partner_link_click', {
+    ga?.('event', 'partner_link_click', {
       link_url: 'https://www.instagram.com/hikarukako',
       country: c.name,
     });

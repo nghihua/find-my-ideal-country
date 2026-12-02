@@ -852,30 +852,40 @@ export const GLOBAL_COUNTRY_METADATA: Record<string, CountryMetadata> = {
   "Pakistan": {
     name: "Pakistan", region: "South Asia", icon: "fa-solid fa-globe-asia",
     cost: "$300 – $425/mo",
+    wlb: "5.0 / 10",
+    safety: "4.0 / 10",
     dimensions: { costIndex: 1, climate: 'tropical', transit: 'motorbike-active', convenienceScore: 3, weekendRhythm: 'standard', natureScore: 4, lgbtqTier: 1, socialRights: { gender: 2, expression: 2, religious: 1, racialEthnic: 2, reproductive: 3 }, religionRole: 'prominent', foreignerOpenness: 2, paceScore: 3 },
     tags: ["culture", "food", "nature", "urban", "foodie"]
   },
   "Bangladesh": {
     name: "Bangladesh", region: "South Asia", icon: "fa-solid fa-globe-asia",
     cost: "$375 – $450/mo",
+    wlb: "5.0 / 10",
+    safety: "5.5 / 10",
     dimensions: { costIndex: 1, climate: 'tropical', transit: 'motorbike-active', convenienceScore: 3, weekendRhythm: 'standard', natureScore: 4, lgbtqTier: 1, socialRights: { gender: 3, expression: 2, religious: 2, racialEthnic: 3, reproductive: 4 }, religionRole: 'prominent', foreignerOpenness: 3, paceScore: 3 },
     tags: ["culture", "food", "nature", "urban"]
   },
   "Nigeria": {
     name: "Nigeria", region: "West Africa", icon: "fa-solid fa-globe-asia",
     cost: "$625 – $775/mo",
+    wlb: "4.5 / 10",
+    safety: "3.0 / 10",
     dimensions: { costIndex: 1, climate: 'tropical', transit: 'car-dependent', convenienceScore: 3, weekendRhythm: 'standard', natureScore: 4, lgbtqTier: 1, socialRights: { gender: 3, expression: 3, religious: 3, racialEthnic: 3, reproductive: 2 }, religionRole: 'prominent', foreignerOpenness: 3, paceScore: 3 },
     tags: ["culture", "food", "nature", "urban", "foodie"]
   },
   "Russia": {
     name: "Russia", region: "Eastern Europe", icon: "fa-solid fa-globe-asia",
     cost: "$850 – $1,050/mo",
+    wlb: "5.5 / 10",
+    safety: "4.5 / 10",
     dimensions: { costIndex: 2, climate: 'cold-winter', transit: 'mixed-transit', convenienceScore: 3, weekendRhythm: 'standard', natureScore: 4, lgbtqTier: 1, socialRights: { gender: 3, expression: 1, religious: 2, racialEthnic: 2, reproductive: 4 }, religionRole: 'cultural-tradition', foreignerOpenness: 2, paceScore: 3 },
     tags: ["culture", "food", "nature", "urban"]
   },
   "Saudi Arabia": {
     name: "Saudi Arabia", region: "West Asia", icon: "fa-solid fa-globe-asia",
     cost: "$1,050 – $1,300/mo",
+    wlb: "7.0 / 10",
+    safety: "8.0 / 10",
     dimensions: { costIndex: 3, climate: 'warm-sun', transit: 'car-dependent', convenienceScore: 3, weekendRhythm: 'standard', natureScore: 4, lgbtqTier: 1, socialRights: { gender: 2, expression: 1, religious: 1, racialEthnic: 2, reproductive: 2 }, religionRole: 'prominent', foreignerOpenness: 3, paceScore: 3 },
     tags: ["culture", "food", "nature", "urban"]
   },
