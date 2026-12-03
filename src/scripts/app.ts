@@ -169,7 +169,7 @@ window.addEventListener('load', async () => {
     const devBtn = document.createElement('button');
     devBtn.id = 'dev-follow-screen-btn';
     devBtn.textContent = 'DEV: Follow screen';
-    devBtn.className = 'fixed bottom-6 left-4 z-40 px-3 py-1.5 rounded-full bg-[#fbbc04] text-[#202124] text-xs font-semibold shadow-[0_2px_6px_rgba(0,0,0,0.3)] hover:bg-[#f9ab00] transition-colors';
+    devBtn.className = 'fixed bottom-20 left-4 z-40 px-3 py-1.5 rounded-full bg-[#fbbc04] text-[#202124] text-xs font-semibold shadow-[0_2px_6px_rgba(0,0,0,0.3)] hover:bg-[#f9ab00] transition-colors';
     devBtn.addEventListener('click', openFollowScreenDev);
     document.body.appendChild(devBtn);
   }

@@ -64,6 +64,32 @@ const t = tFor(Astro.currentLocale);
                 <h4 class="font-display text-xl font-medium text-[#202124]">Nghi Hua</h4>
             </div>
 
+            <!-- Follow the Project (same copy + links as the quiz follow interstitial) -->
+            <div class="space-y-3">
+                <p class="text-xs text-[#5f6368] leading-relaxed text-center">{t('quiz.followBody')}</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <a href="https://www.threads.com/@pi.nghe" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 py-3 rounded-full bg-[#202124] text-white hover:bg-[#3c4043] transition-colors">
+                        <i class="fa-brands fa-threads text-lg"></i>
+                        <span class="text-left leading-tight">
+                            <span class="block text-sm font-medium">{t('quiz.followThreads')}</span>
+                            <span class="block text-[11px] opacity-75">@pi.nghe</span>
+                        </span>
+                    </a>
+                    <a href="https://www.instagram.com/pi.nghe" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 py-3 rounded-full bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white hover:opacity-90 transition-opacity">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                        <span class="text-left leading-tight">
+                            <span class="block text-sm font-medium">{t('quiz.followInstagram')}</span>
+                            <span class="block text-[11px] opacity-75">@pi.nghe</span>
+                        </span>
+                    </a>
+                </div>
+                <div class="text-center">
+                    <a href="https://www.threads.com/@huanhatgianghi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs text-[#5f6368] hover:text-[#1a73e8] transition-colors">
+                        <i class="fa-brands fa-threads"></i> {t('quiz.followThreadsAlt')}
+                    </a>
+                </div>
+            </div>
+
             <!-- Author Links & Contacts -->
             <div class="space-y-3">
                 <!-- Website Link Card -->

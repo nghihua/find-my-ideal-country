@@ -44,8 +44,8 @@ export const vi: UIStrings = {
   'quiz.followTitle': 'Kết quả đã sẵn sàng',
   'quiz.followBody':
     'Follow mình để nhận update khi mình cải thiện website này, cũng như khi mình làm những trang hay ho khác nhé 🫶. Mình sẽ còn update thêm thông tin về du học, học bổng các nước, cơ hội đi làm,... nữa.',
-  'quiz.followThreads': 'Theo dõi trên Threads',
-  'quiz.followInstagram': 'Theo dõi trên Instagram',
+  'quiz.followThreads': 'Follow Threads',
+  'quiz.followInstagram': 'Follow Instagram',
   'quiz.followThreadsAlt': 'Hoặc Threads: @huanhatgianghi',
   'quiz.relaxedNoteTitle': 'Kết quả gần đúng nhất',
   'quiz.relaxedNote':
