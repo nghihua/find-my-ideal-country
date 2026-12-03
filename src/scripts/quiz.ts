@@ -972,6 +972,10 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   return { score: totalScore, matchPercent, reasons, profileEvidence, dimensionResults };
 }
 
+/** IntersectionObserver backing the follow screen's scroll cue; disconnected
+ *  and replaced on every interstitial render. */
+let followScrollObserver: IntersectionObserver | undefined;
+
 /** Dev-only shortcut (import.meta.env.DEV): jump straight to the follow
  *  interstitial without walking the quiz, so its layout can be checked
  *  quickly. Results computed afterwards run against empty answers. */
@@ -1017,19 +1021,38 @@ function showFollowScreen() {
             </span>
           </a>
         </div>
-        <a href="https://www.threads.com/@huanhatgianghi" target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-1.5 text-xs text-[#5f6368] hover:text-[#1a73e8] transition-colors">
-          <i class="fa-brands fa-threads"></i> ${t('quiz.followThreadsAlt')}
-        </a>
         <button id="follow-results-btn" class="w-full py-3 rounded-full bg-[#1a73e8] text-white hover:bg-[#1557b0] transition-colors">${t('quiz.seeResults')}</button>
         <button id="follow-back-btn" class="text-xs font-medium text-[#5f6368] hover:text-[#1a73e8] flex items-center gap-1.5 mx-auto transition-colors">
           <i class="fa-solid fa-arrow-left"></i> ${t('quiz.prevQuestion')}
         </button>
       </div>
     </div>
+
+    <!-- Scroll cue: the result buttons are intentionally below the social
+         buttons so users scroll past them; this circle hides itself once the
+         results button is actually on screen (desktop short layouts). -->
+    <div class="sticky bottom-5 z-10 flex justify-center pointer-events-none">
+      <button id="follow-scroll-cue" aria-label="${t('quiz.scrollDownCue')}" class="relative overflow-hidden w-9 h-9 rounded-full bg-[#202124] text-white shadow-[0_2px_6px_rgba(0,0,0,0.3)] flex items-center justify-center hover:bg-[#3c4043] transition-colors pointer-events-auto">
+        <i class="fa-solid fa-arrow-down text-xs"></i>
+        <span aria-hidden="true" class="follow-cue-shine"></span>
+      </button>
+    </div>
   `;
   document.getElementById('follow-results-btn')?.addEventListener('click', calculateQuizResult);
   document.getElementById('follow-back-btn')?.addEventListener('click', () => showQuizStep(QUIZ_QUESTIONS_REF.length - 1));
+
+  // Hide the scroll cue once the results button is on screen (short desktop
+  // layouts never overflow, so the cue would just be noise there).
+  followScrollObserver?.disconnect();
+  const cue = document.getElementById('follow-scroll-cue');
+  const resultsBtn = document.getElementById('follow-results-btn');
+  if (cue && resultsBtn) {
+    followScrollObserver = new IntersectionObserver(([entry]) => {
+      cue.classList.toggle('hidden', !!entry?.isIntersecting);
+    }, { root: document.getElementById('quiz-body')!, threshold: 0.5 });
+    followScrollObserver.observe(resultsBtn);
+    cue.addEventListener('click', () => resultsBtn.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+  }
 }
 
 function calculateQuizResult() {

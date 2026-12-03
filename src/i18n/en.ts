@@ -51,7 +51,7 @@ export const en = {
     'Follow along for what comes next — study-abroad prospects, job-sector deep dives, and new relocation insights as this atlas grows.',
   'quiz.followThreads': 'Follow on Threads',
   'quiz.followInstagram': 'Follow on Instagram',
-  'quiz.followThreadsAlt': 'Also on Threads: @huanhatgianghi',
+  'quiz.scrollDownCue': 'Scroll down to see your results',
   'quiz.relaxedNoteTitle': 'Closest Matches Shown',
   'quiz.relaxedNote':
     'No destination met every dealbreaker, so these preferences were relaxed: {items}.',

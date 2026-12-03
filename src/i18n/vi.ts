@@ -46,7 +46,7 @@ export const vi: UIStrings = {
     'Follow mình để nhận update khi mình cải thiện website này, cũng như khi mình làm những trang hay ho khác nhé 🫶. Mình sẽ còn update thêm thông tin về du học, học bổng các nước, cơ hội đi làm,... nữa.',
   'quiz.followThreads': 'Follow Threads',
   'quiz.followInstagram': 'Follow Instagram',
-  'quiz.followThreadsAlt': 'Hoặc Threads: @huanhatgianghi',
+  'quiz.scrollDownCue': 'Cuộn xuống để xem kết quả của bạn',
   'quiz.relaxedNoteTitle': 'Kết quả gần đúng nhất',
   'quiz.relaxedNote':
     'Không có điểm đến nào đáp ứng mọi điều kiện bạn muốn, nên mình đã bỏ bớt các yêu cầu sau đây: {items}.',
