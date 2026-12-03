@@ -228,6 +228,108 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     ],
   },
   {
+    id: 'ageBand',
+    stage: 1,
+    stageName: 'Điều kiện tiên quyết',
+    question: 'Bạn bao nhiêu tuổi?',
+    subtitle:
+      'Chỉ dùng cho các diện visa giới hạn độ tuổi như chương trình du lịch kết hợp làm việc. Trả lời là tự nguyện; dữ liệu chỉ lưu trong trình duyệt này.',
+    category: 'aboutYou',
+    options: [
+      {
+        label: 'Dưới 18 tuổi',
+        desc: 'Dưới độ tuổi tối thiểu thường thấy của các chương trình du lịch kết hợp làm việc.',
+        value: 'under-18',
+        icon: 'fa-solid fa-seedling',
+      },
+      {
+        label: '18–25',
+        desc: 'Nằm trong hầu như mọi khoảng độ tuổi du lịch kết hợp làm việc.',
+        value: '18-25',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '26–30',
+        desc: 'Nằm trong phần lớn khoảng độ tuổi du lịch kết hợp làm việc.',
+        value: '26-30',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '31–35',
+        desc: 'Chỉ đủ điều kiện ở các chương trình mở tới 35 tuổi.',
+        value: '31-35',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '36–45',
+        desc: 'Trên mức trần độ tuổi của phần lớn chương trình.',
+        value: '36-45',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '46 tuổi trở lên',
+        desc: 'Trên mọi mức trần độ tuổi du lịch kết hợp làm việc.',
+        value: '46-plus',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: 'Không muốn cung cấp',
+        desc: 'Bỏ qua việc cá nhân hóa theo độ tuổi.',
+        value: 'prefer-not',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'incomeBandUsd',
+    stage: 1,
+    stageName: 'Điều kiện tiên quyết',
+    question: 'Thu nhập hằng tháng của hộ bạn khoảng bao nhiêu (USD)?',
+    subtitle:
+      'Chỉ dùng cho các diện visa yêu cầu chứng minh thu nhập như visa làm việc từ xa. Khoảng chọn thô; dữ liệu chỉ lưu trong trình duyệt này.',
+    category: 'aboutYou',
+    options: [
+      {
+        label: 'Dưới $1,000',
+        desc: 'Thấp hơn rõ rệt so với mức sàn thu nhập của phần lớn visa làm việc từ xa.',
+        value: 'under-1k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$1,000 – $2,000',
+        desc: 'Thấp hơn các mức sàn thu nhập cao của visa làm việc từ xa.',
+        value: '1k-2k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$2,000 – $3,000',
+        desc: 'Xấp xỉ các mức sàn thu nhập phổ biến.',
+        value: '2k-3k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$3,000 – $5,000',
+        desc: 'Cao hơn phần lớn mức sàn thu nhập của visa làm việc từ xa.',
+        value: '3k-5k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$5,000 trở lên',
+        desc: 'Cao hơn mọi mức sàn thu nhập đã được đối soát.',
+        value: '5k-plus',
+        icon: 'fa-solid fa-sack-dollar',
+      },
+      {
+        label: 'Không muốn cung cấp',
+        desc: 'Bỏ qua việc cá nhân hóa theo thu nhập.',
+        value: 'prefer-not',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
     id: 'languageComfort',
     stage: 1,
     stageName: 'Điều kiện tiên quyết',

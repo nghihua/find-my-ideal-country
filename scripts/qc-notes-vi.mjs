@@ -114,6 +114,43 @@ if (PVI) {
   }
 }
 
+// ---------- Visa route notes (per-route strings; absent only when EN is absent) ----------
+if (PVI) {
+  for (const k of Object.keys(pf).filter((k) => PVI[k])) {
+    const where = `${k}.visaRouteNotes`;
+    const en = pf[k]?.visaRouteNotes;
+    const vi = PVI[k]?.visaRouteNotes;
+    if (!en) {
+      if (vi) err(where, 'present in vi but the English entry has no visaRouteNotes');
+      continue;
+    }
+    if (!vi || typeof vi !== 'object') { err(where, 'missing/not an object while English has visaRouteNotes'); continue; }
+    const enRoutes = Object.keys(en).sort();
+    const viRoutes = Object.keys(vi).sort();
+    if (enRoutes.join(',') !== viRoutes.join(',')) {
+      err(where, `route keys must mirror English exactly (EN: ${enRoutes.join(', ')})`);
+      continue;
+    }
+    for (const [route, note] of Object.entries(vi)) {
+      const at = `${where}.${route}`;
+      if (typeof note !== 'string' || !note) { err(at, 'missing/not a string'); continue; }
+      const len = note.length;
+      if (len < RANGE.practical[0]) err(at, `too short (${len} < ${RANGE.practical[0]})`);
+      if (len > RANGE.practical[1]) err(at, `too long (${len} > ${RANGE.practical[1]})`);
+      if (!/\.\s*$/.test(note)) err(at, 'does not end with a period');
+      if (note.includes('"') || /[“”]/.test(note)) err(at, 'contains a double-quote character');
+      if (note.includes("'")) err(at, "contains a straight apostrophe (house style is typographic ’ or none)");
+      if (note === en[route]) err(at, 'untranslated (identical to English)');
+      for (const b of BANNED) {
+        if (note.toLowerCase().includes(b.toLowerCase())) err(at, `contains banned token: ${b}`);
+      }
+      for (const g of GLOSSARY) {
+        if (en[route].toLowerCase().includes(g.en.toLowerCase()) && !note.toLowerCase().includes(g.vi.toLowerCase())) err(at, `locked glossary phrase missing: EN '${g.en}' must render as '${g.vi}'`);
+      }
+    }
+  }
+}
+
 // ---------- Social warmth notes ----------
 if (SVI) {
   const enKeys = Object.keys(sw);

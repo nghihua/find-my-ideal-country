@@ -13,7 +13,7 @@ import {
   svg,
 } from './map';
 import { renderCountryDossier, closeCountryPanel } from './dossier';
-import { initQuiz, openQuiz, closeQuiz, restoreQuizResults } from './quiz';
+import { initQuiz, openQuiz, closeQuiz, restoreQuizResults, openFollowScreenDev } from './quiz';
 import { loadQuizAnswers } from './quizStore';
 import { initSearch } from './search';
 import type { SearchEntry } from './search';
@@ -162,6 +162,17 @@ window.addEventListener('load', async () => {
   document.getElementById('reset-zoom-btn')!.addEventListener('click', resetZoom);
   document.getElementById('open-quiz-btn')!.addEventListener('click', openQuiz);
   document.getElementById('close-quiz-btn')!.addEventListener('click', closeQuiz);
+
+  // Dev-only: floating shortcut that opens the quiz's follow interstitial
+  // directly, skipping the question flow. Never ships in a production build.
+  if (import.meta.env.DEV) {
+    const devBtn = document.createElement('button');
+    devBtn.id = 'dev-follow-screen-btn';
+    devBtn.textContent = 'DEV: Follow screen';
+    devBtn.className = 'fixed bottom-6 left-4 z-40 px-3 py-1.5 rounded-full bg-[#fbbc04] text-[#202124] text-xs font-semibold shadow-[0_2px_6px_rgba(0,0,0,0.3)] hover:bg-[#f9ab00] transition-colors';
+    devBtn.addEventListener('click', openFollowScreenDev);
+    document.body.appendChild(devBtn);
+  }
 
   // Refresh persistence: re-render the results screen from the last completed
   // quiz (quizStore). Runs after the map loads so world-only extras (scored by

@@ -220,6 +220,108 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
     ],
   },
   {
+    id: 'ageBand',
+    stage: 1,
+    stageName: 'Essentials & Dealbreakers',
+    question: 'How old are you?',
+    subtitle:
+      'Used only for age-gated routes such as working-holiday schemes. Answering is optional; this stays in your browser.',
+    category: 'aboutYou',
+    options: [
+      {
+        label: 'Under 18',
+        desc: 'Below the usual working-holiday minimum age.',
+        value: 'under-18',
+        icon: 'fa-solid fa-seedling',
+      },
+      {
+        label: '18–25',
+        desc: 'Inside nearly every working-holiday age range.',
+        value: '18-25',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '26–30',
+        desc: 'Inside most working-holiday age ranges.',
+        value: '26-30',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '31–35',
+        desc: 'Eligible only where schemes extend to 35.',
+        value: '31-35',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '36–45',
+        desc: 'Above most working-holiday age caps.',
+        value: '36-45',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: '46 or older',
+        desc: 'Above all working-holiday age caps.',
+        value: '46-plus',
+        icon: 'fa-solid fa-cake-candles',
+      },
+      {
+        label: 'Prefer not to say',
+        desc: 'Skip age-based route personalization.',
+        value: 'prefer-not',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'incomeBandUsd',
+    stage: 1,
+    stageName: 'Essentials & Dealbreakers',
+    question: 'What is your household monthly income, in USD?',
+    subtitle:
+      'Used only for routes with a proven income floor, such as remote-work visas. Coarse bands; this stays in your browser.',
+    category: 'aboutYou',
+    options: [
+      {
+        label: 'Under $1,000',
+        desc: 'Well below most remote-visa income floors.',
+        value: 'under-1k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$1,000 – $2,000',
+        desc: 'Below the higher remote-visa income floors.',
+        value: '1k-2k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$2,000 – $3,000',
+        desc: 'Near common remote-visa income floors.',
+        value: '2k-3k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$3,000 – $5,000',
+        desc: 'Above most remote-visa income floors.',
+        value: '3k-5k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$5,000 or more',
+        desc: 'Above the highest remote-visa income floors.',
+        value: '5k-plus',
+        icon: 'fa-solid fa-sack-dollar',
+      },
+      {
+        label: 'Prefer not to say',
+        desc: 'Skip income-based route personalization.',
+        value: 'prefer-not',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
     id: 'languageComfort',
     stage: 1,
     stageName: 'Essentials & Dealbreakers',

@@ -525,21 +525,33 @@ function buildFitPanelHTML(data: CountryData): string {
                 detail = t('fit.climate.actual', { climate: climateLabel });
               } else if (row.key === 'visa' && row.parts?.some((p) => p.bad)) {
                 const flaggedParts = row.parts.filter((p) => p.bad);
-                const items = flaggedParts
-                  .map((p) =>
-                    t(
-                      (FIT_DIM_LABELS[p.key] ??
-                        `fit.dim.${p.key}`) as Parameters<typeof t>[0],
-                    ),
-                  )
-                  .join(' · ');
-                // All flagged visa paths share the same cause: no sourced route,
-                // scored via the country's general visaFit fallback.
+                // Flagged paths group by cause: a personalized gate (passport/
+                // age/income) explains the exclusion; otherwise the cause is
+                // the generic visaFit fallback.
+                const gates = new Map<string, string[]>();
+                for (const p of flaggedParts) {
+                  const cause = 'flag' in p && p.flag ? p.flag : 'missing';
+                  const itemLabel = t(
+                    (FIT_DIM_LABELS[p.key] ??
+                      `fit.dim.${p.key}`) as Parameters<typeof t>[0],
+                  );
+                  gates.set(cause, [...(gates.get(cause) ?? []), itemLabel]);
+                }
                 const difficulty = flaggedParts.find(
                   (p) => p.fallback,
                 )?.fallback;
+                const causeText = [...gates.entries()]
+                  .map(([cause, items]) =>
+                    t(
+                      (cause === 'missing'
+                        ? 'fit.visa.missing'
+                        : `fit.visa.flag.${cause}`) as Parameters<typeof t>[0],
+                      { items: items.join(' · ') },
+                    ),
+                  )
+                  .join(' ');
                 detail =
-                  t('fit.visa.missing', { items }) +
+                  causeText +
                   (difficulty
                     ? ` (${t('fit.visa.generalDifficulty', { difficulty: localizedFactorLabel(difficulty) })})`
                     : '');

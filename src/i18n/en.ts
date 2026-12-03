@@ -46,6 +46,12 @@ export const en = {
   'quiz.resultSubtitle': 'Your Global Relocation Match',
   'quiz.emptyFilters':
     'No destinations match those filters. Retake the quiz and relax one or more dealbreakers.',
+  'quiz.followTitle': 'Your results are ready',
+  'quiz.followBody':
+    'Follow along for what comes next — study-abroad prospects, job-sector deep dives, and new relocation insights as this atlas grows.',
+  'quiz.followThreads': 'Follow on Threads',
+  'quiz.followInstagram': 'Follow on Instagram',
+  'quiz.followThreadsAlt': 'Also on Threads: @huanhatgianghi',
   'quiz.relaxedNoteTitle': 'Closest Matches Shown',
   'quiz.relaxedNote':
     'No destination met every dealbreaker, so these preferences were relaxed: {items}.',
@@ -187,6 +193,14 @@ export const en = {
     'An official route exists for this relocation path; eligibility still depends on your circumstances',
   'reason.visa.limited':
     'A restricted route exists for some applicants; check passport, age, income, and sponsor requirements',
+  'reason.visa.passportClosed':
+    'The official working-holiday partner list does not include this passport; check the current list on the official page',
+  'reason.visa.tooOld':
+    'This age band is above the scheme’s stated age cap; confirm the current limits on the official page',
+  'reason.visa.underAge':
+    'This age band is below the scheme’s stated minimum age; confirm the current limits on the official page',
+  'reason.visa.incomeShort':
+    'This income band is below the route’s stated floor on official guidance; thresholds change, so confirm the current figure',
 
   // Quiz evidence labels (quotes pulled from the country profile)
   'evidence.costOfLiving': 'Cost of living',
@@ -234,6 +248,9 @@ export const en = {
   'fit.env.flagged': 'Flagged: {items}',
   'fit.climate.actual': 'Actual climate: {climate}',
   'fit.visa.missing': 'No sourced route for: {items}',
+  'fit.visa.flag.passport': 'Closed to your passport: {items}',
+  'fit.visa.flag.age': 'Age outside the scheme limits: {items}',
+  'fit.visa.flag.income': 'Income below the route floor: {items}',
   'fit.visa.generalDifficulty': 'general difficulty: {difficulty}',
   'fit.visa.remote': 'Remote-work route',
   'fit.visa.mobility': 'Working-holiday route',

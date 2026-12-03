@@ -41,12 +41,18 @@ export const vi: UIStrings = {
   'quiz.resultSubtitle': 'Những điểm đến phù hợp với bạn',
   'quiz.emptyFilters':
     'Không tìm thấy điểm đến nào phù hợp với các tiêu chí bạn đã chọn. Hãy làm lại trắc nghiệm và nới lỏng một vài điều kiện loại trừ.',
+  'quiz.followTitle': 'Kết quả đã sẵn sàng',
+  'quiz.followBody':
+    'Follow mình để nhận update khi mình cải thiện website này, cũng như khi mình làm những trang hay ho khác nhé 🫶. Mình sẽ còn update thêm thông tin về du học, học bổng các nước, cơ hội đi làm,... nữa.',
+  'quiz.followThreads': 'Theo dõi trên Threads',
+  'quiz.followInstagram': 'Theo dõi trên Instagram',
+  'quiz.followThreadsAlt': 'Hoặc Threads: @huanhatgianghi',
   'quiz.relaxedNoteTitle': 'Kết quả gần đúng nhất',
   'quiz.relaxedNote':
     'Không có điểm đến nào đáp ứng mọi điều kiện bạn muốn, nên mình đã bỏ bớt các yêu cầu sau đây: {items}.',
   'quiz.relaxed.safety': 'An toàn từ 7.5/10 trở lên',
   'quiz.relaxed.transit': 'Sống không cần ô tô',
-  'quiz.relaxed.budget': 'Chí phí sống',
+  'quiz.relaxed.budget': 'Chi phí sống',
   'quiz.relaxed.timezone': 'Múi giờ',
   'quiz.relaxed.continent': 'Châu lục',
   'quiz.matchPercent': 'Mức độ phù hợp: {percent}%',
@@ -96,7 +102,7 @@ export const vi: UIStrings = {
   'quiz.visaNotAnswered': 'Chưa trả lời',
   'quiz.visaStatus.available': 'có diện chính thức',
   'quiz.visaStatus.limited': 'có diện bị hạn chế',
-  'quiz.visaStatus.unknown': 'chưa được xác nhận ở bước này',
+  'quiz.visaStatus.unknown': 'chưa được xác nhận trong đợt đối soát này',
   'quiz.shareHeading': 'ĐIỂM ĐẾN PHÙ HỢP VỚI TÔI',
   'quiz.sharePersonaLine': 'Phong cách sống: {persona}',
   'quiz.persona.carFree': 'Người sống ở thành phố không cần ô tô',
@@ -175,6 +181,14 @@ export const vi: UIStrings = {
     'Có diện visa phù hợp với mục đích định cư này; vẫn cần đáp ứng điều kiện',
   'reason.visa.limited':
     'Visa chỉ dành cho một số đối tượng; cần kiểm tra yêu cầu về quốc tịch, tuổi, thu nhập và người bảo lãnh',
+  'reason.visa.passportClosed':
+    'Danh sách đối tác du lịch kết hợp làm việc chính thức không bao gồm quốc tịch này; hãy kiểm tra danh sách hiện tại trên trang chính thức',
+  'reason.visa.tooOld':
+    'Khoảng độ tuổi này trên mức trần độ tuổi của chương trình; hãy xác nhận giới hạn hiện tại trên trang chính thức',
+  'reason.visa.underAge':
+    'Khoảng độ tuổi này dưới độ tuổi tối thiểu của chương trình; hãy xác nhận giới hạn hiện tại trên trang chính thức',
+  'reason.visa.incomeShort':
+    'Khoảng thu nhập này dưới mức sàn đã được đối soát của diện visa; ngưỡng thay đổi theo thời gian, hãy xác nhận con số hiện tại',
   'evidence.costOfLiving': 'Chi phí sinh hoạt',
   'evidence.eveningRhythm': 'Nhịp sống buổi tối',
   'evidence.people': 'Con người',
@@ -219,6 +233,9 @@ export const vi: UIStrings = {
   'fit.env.flagged': 'Điểm trừ: {items}',
   'fit.climate.actual': 'Khí hậu thực tế: {climate}',
   'fit.visa.missing': 'Chưa rõ thông tin về: {items}',
+  'fit.visa.flag.passport': 'Không áp dụng cho quốc tịch của bạn: {items}',
+  'fit.visa.flag.age': 'Độ tuổi ngoài giới hạn của chương trình: {items}',
+  'fit.visa.flag.income': 'Thu nhập dưới mức sàn của diện visa: {items}',
   'fit.visa.generalDifficulty': 'mức độ khó xin: {difficulty}',
   'fit.visa.remote': 'Visa làm việc remote',
   'fit.visa.mobility': 'Visa du lịch kết hợp làm việc',

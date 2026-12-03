@@ -1,6 +1,7 @@
 import type { CountryData, PracticalFactors, QuizQuestion, SocialRightsKey } from '../data/countries';
 import { getSocialRightScore } from '../data/countries';
 import { getAllGlobalCountries } from '../data/globalCountries';
+import { VISA_PERSONALIZATION_ENABLED, WORKING_HOLIDAY_SCHEMES } from '../data/visaPartners';
 import { describeClimateProfile } from '../data/climateProfiles';
 import { setMatchColors } from './map';
 import { labeledVisaCell, localizedFactorLabel, localizedRegionLabel } from './dossier';
@@ -176,7 +177,7 @@ function renderQuizStep() {
     if (currentQuizStep < total - 1) {
       showQuizStep(currentQuizStep + 1);
     } else {
-      calculateQuizResult();
+      showFollowScreen();
     }
   });
   document.getElementById('continue-selection-btn')?.addEventListener('click', () => showQuizStep(currentQuizStep + 1));
@@ -251,8 +252,9 @@ export interface DimensionResult {
   max: number;
   /** Optional per-indicator breakdown (environment/visa rows) for the fit
    *  panel. Visa parts carry `fallback` = the general visaFit value used when
-   *  the country has no sourced route for that path. */
-  parts?: { key: string; bad: boolean; fallback?: string }[];
+   *  the country has no sourced route for that path, and `flag` = the
+   *  personalized gate that excluded the route (passport/age/income). */
+  parts?: { key: string; bad: boolean; fallback?: string; flag?: VisaFlag }[];
 }
 
 /** Full soft-scoring result for one country against one answer set. */
@@ -342,6 +344,32 @@ export function getHardConflicts(country: CountryData, answers: QuizAnswers): De
   activeAnswers = answers;
   return hardConflicts(country, hardFilterSelections(answers), { safety: false, transit: false, budget: false, timezone: false, continent: false });
 }
+
+/** Age-band answer → inclusive age range. Only whole-band exclusions count:
+ *  a band overlapping the scheme's [ageMin, ageMax] stays unpenalized, because
+ *  a user near the boundary may still qualify. */
+const AGE_BAND_RANGES: Record<string, [number, number]> = {
+  'under-18': [0, 17],
+  '18-25': [18, 25],
+  '26-30': [26, 30],
+  '31-35': [31, 35],
+  '36-45': [36, 45],
+  '46-plus': [46, 200],
+};
+
+/** Income-band answer → the band's lower bound in USD/month. Comparisons use
+ *  this conservative floor: only "the whole band is below the route's floor"
+ *  demotes a route. */
+const INCOME_BAND_FLOORS: Record<string, number> = {
+  'under-1k': 0,
+  '1k-2k': 1000,
+  '2k-3k': 2000,
+  '3k-5k': 3000,
+  '5k-plus': 5000,
+};
+
+/** Why a sourced visa route earned no real credit for this user. */
+type VisaFlag = 'passport' | 'age' | 'income';
 
 /** Soft-scores one country against one answer set. Returns null when the
  *  country has no dimension data (nothing to score). Pure evaluator: no DOM,
@@ -700,11 +728,23 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       if (cAns === 'nomad') {
         // Scored from the sourced visa-routes data: an official remote-work route
         // is the strongest signal; lifestyle fit alone only earns partial credit.
+        // When the user's income band is known and sits below the route's sourced
+        // floor, the official route demotes to the restricted lane — it exists,
+        // but this user cannot plausibly use it as-is. (Gated by the temporary
+        // VISA_PERSONALIZATION_ENABLED switch.)
         const remoteRoute = country.practical?.visaRoutes?.remote;
-        if (remoteRoute === 'available') {
+        const incomeFloor = country.practical?.visaRouteFacts?.remote?.incomeFloorUsd;
+        const incomeBand = VISA_PERSONALIZATION_ENABLED && typeof activeAnswers.incomeBandUsd === 'string' ? activeAnswers.incomeBandUsd : undefined;
+        const incomeFloorKnown = incomeBand !== undefined && INCOME_BAND_FLOORS[incomeBand] !== undefined;
+        const incomeTooLow = incomeFloor !== undefined && incomeFloorKnown
+          && INCOME_BAND_FLOORS[incomeBand] < incomeFloor;
+        if (remoteRoute === 'available' && !incomeTooLow) {
           score = 10;
           rs.push(t('reason.career.nomadRemote'));
           evidence = true;
+        } else if (remoteRoute === 'available' && incomeTooLow) {
+          score = 7;
+          rs.push(t('reason.career.nomadLimited'));
         } else if (remoteRoute === 'limited') {
           score = 7;
           rs.push(t('reason.career.nomadLimited'));
@@ -776,35 +816,87 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   // selected, the best available route wins.
   const visaAnswers = selectedValues('visaPath').filter(v => v !== 'residency');
   if (visaAnswers.length && practical) {
-    const visaParts: { key: string; bad: boolean }[] = [];
+    const visaParts: { key: string; bad: boolean; fallback?: string; flag?: VisaFlag }[] = [];
     let bestScore = 0;
     let bestReasons: string[] = [];
     let scored = false;
+    // Personalization inputs; every check below is skipped when its input is
+    // unknown ('prefer-not', 'other', or absent from older saved quizzes), so
+    // results stay byte-identical for users who answer nothing here. All gated
+    // by the temporary VISA_PERSONALIZATION_ENABLED switch so stale saved
+    // answers cannot personalize while the questions are hidden.
+    const passport = VISA_PERSONALIZATION_ENABLED && typeof activeAnswers.passportCountry === 'string' ? activeAnswers.passportCountry : undefined;
+    const ageBand = VISA_PERSONALIZATION_ENABLED && typeof activeAnswers.ageBand === 'string' ? activeAnswers.ageBand : undefined;
+    const incomeBand = VISA_PERSONALIZATION_ENABLED && typeof activeAnswers.incomeBandUsd === 'string' ? activeAnswers.incomeBandUsd : undefined;
     for (const ans of visaAnswers) {
-      const route = practical.visaRoutes?.[ans as 'remote' | 'mobility' | 'sponsored'];
+      const routeKey = ans as 'remote' | 'mobility' | 'sponsored';
+      const route = practical.visaRoutes?.[routeKey];
       let score = 0;
       const rs: string[] = [];
+      let flag: VisaFlag | undefined;
       if (route === 'available' || route === 'limited') {
         score = route === 'available' ? 10 : 6;
         rs.push(route === 'available'
           ? t('reason.visa.available')
           : t('reason.visa.limited'));
         scored = true;
+        // Passport gate: only an officially enumerated partner list may exclude
+        // ('official-complete'); an unknown list never excludes. Skipped for
+        // 'other' passports and any route whose scheme data is absent.
+        if (ans === 'mobility' && passport && passport !== 'other') {
+          const scheme = WORKING_HOLIDAY_SCHEMES[country.name];
+          if (scheme?.listStatus === 'official-complete' && scheme.partners) {
+            if (!scheme.partners.includes(passport)) {
+              score = 0;
+              rs.length = 0;
+              rs.push(t('reason.visa.passportClosed'));
+              flag = 'passport';
+            } else {
+              // Age gate: only whole-band exclusions demote (see
+              // AGE_BAND_RANGES). Uses the scheme's uniform band; schemes whose
+              // band varies by nationality carry none and are never age-scored.
+              const band = AGE_BAND_RANGES[ageBand ?? ''];
+              if (band && (scheme.ageMin !== undefined || scheme.ageMax !== undefined)) {
+                const [bandLo, bandHi] = band;
+                const tooOld = scheme.ageMax !== undefined && bandLo > scheme.ageMax;
+                const tooYoung = scheme.ageMin !== undefined && bandHi < scheme.ageMin;
+                if (tooOld || tooYoung) {
+                  score = 0;
+                  rs.length = 0;
+                  rs.push(t(tooOld ? 'reason.visa.tooOld' : 'reason.visa.underAge'));
+                  flag = 'age';
+                }
+              }
+            }
+          }
+        }
+        // Income gate: the whole band below the sourced floor → the route earns
+        // no real credit for this user.
+        if (ans === 'remote' && score > 0) {
+          const fact = practical.visaRouteFacts?.remote;
+          if (fact?.incomeFloorUsd !== undefined && incomeBand && INCOME_BAND_FLOORS[incomeBand] !== undefined
+            && INCOME_BAND_FLOORS[incomeBand] < fact.incomeFloorUsd) {
+            score = 1;
+            rs.length = 0;
+            rs.push(t('reason.visa.incomeShort'));
+            flag = 'income';
+          }
+        }
       } else if (practical.visaFit && practical.visaFit !== 'unknown') {
         score = practical.visaFit === 'easy' ? 10 : practical.visaFit === 'moderate' ? 6 : 2;
         scored = true;
       }
       // Fit-panel detail: a path is flagged when it earns no real credit for
-      // this country (unsourced, falling back to a weak general difficulty).
+      // this country — unsourced (falling back to a weak general difficulty),
+      // or excluded by a personalized gate (`flag` records which one).
       // A sourced 'limited' route keeps partial credit, so it is not flagged.
-      // `fallback` records WHY: the general visaFit value used when the
-      // country has no sourced route for this path.
       visaParts.push({
         key: ans,
         bad: score < 6,
         fallback: (route === 'available' || route === 'limited')
           ? undefined
           : (practical.visaFit && practical.visaFit !== 'unknown' ? practical.visaFit : undefined),
+        flag,
       });
       if (score > bestScore) { bestScore = score; bestReasons = rs; }
     }
@@ -878,6 +970,66 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   const matchPercent = maxPossible > 0 ? Math.min(100, Math.round((totalScore / maxPossible) * 100)) : 0;
 
   return { score: totalScore, matchPercent, reasons, profileEvidence, dimensionResults };
+}
+
+/** Dev-only shortcut (import.meta.env.DEV): jump straight to the follow
+ *  interstitial without walking the quiz, so its layout can be checked
+ *  quickly. Results computed afterwards run against empty answers. */
+export function openFollowScreenDev() {
+  openQuiz();
+  showFollowScreen();
+}
+
+/** Interstitial between the last quiz question and the results report: invites
+ *  the user to follow the author's social accounts for future content
+ *  expansions (study-abroad prospects, job sectors, …). calculateQuizResult
+ *  still owns the results render — this screen only delays it. Restored
+ *  results (restoreQuizResults) skip it so returning users go straight back to
+ *  their saved report. */
+function showFollowScreen() {
+  document.getElementById('quiz-body')!.scrollTop = 0;
+  document.getElementById('quiz-progress')!.style.width = '100%';
+  document.getElementById('quiz-subtitle')!.textContent = t('quiz.resultSubtitle');
+  ga?.('event', 'quiz_follow_screen');
+  document.getElementById('quiz-body')!.innerHTML = `
+    <div class="px-5 py-8 sm:px-8 sm:py-12">
+      <div class="mx-auto max-w-md space-y-5 text-center">
+        <span class="inline-flex w-14 h-14 rounded-full bg-[#e8f0fe] text-[#1a73e8] items-center justify-center text-2xl">
+          <i class="fa-solid fa-bell"></i>
+        </span>
+        <h3 class="font-display text-xl sm:text-2xl font-medium text-[#202124]">${t('quiz.followTitle')}</h3>
+        <p class="text-sm text-[#5f6368] leading-relaxed">${t('quiz.followBody')}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <a href="https://www.threads.com/@pi.nghe" target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2.5 py-3 rounded-full bg-[#202124] text-white hover:bg-[#3c4043] transition-colors">
+            <i class="fa-brands fa-threads text-lg"></i>
+            <span class="text-left leading-tight">
+              <span class="block text-sm font-medium">${t('quiz.followThreads')}</span>
+              <span class="block text-[11px] opacity-75">@pi.nghe</span>
+            </span>
+          </a>
+          <a href="https://www.instagram.com/pi.nghe" target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-center gap-2.5 py-3 rounded-full bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white hover:opacity-90 transition-opacity">
+            <i class="fa-brands fa-instagram text-lg"></i>
+            <span class="text-left leading-tight">
+              <span class="block text-sm font-medium">${t('quiz.followInstagram')}</span>
+              <span class="block text-[11px] opacity-75">@pi.nghe</span>
+            </span>
+          </a>
+        </div>
+        <a href="https://www.threads.com/@huanhatgianghi" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 text-xs text-[#5f6368] hover:text-[#1a73e8] transition-colors">
+          <i class="fa-brands fa-threads"></i> ${t('quiz.followThreadsAlt')}
+        </a>
+        <button id="follow-results-btn" class="w-full py-3 rounded-full bg-[#1a73e8] text-white hover:bg-[#1557b0] transition-colors">${t('quiz.seeResults')}</button>
+        <button id="follow-back-btn" class="text-xs font-medium text-[#5f6368] hover:text-[#1a73e8] flex items-center gap-1.5 mx-auto transition-colors">
+          <i class="fa-solid fa-arrow-left"></i> ${t('quiz.prevQuestion')}
+        </button>
+      </div>
+    </div>
+  `;
+  document.getElementById('follow-results-btn')?.addEventListener('click', calculateQuizResult);
+  document.getElementById('follow-back-btn')?.addEventListener('click', () => showQuizStep(QUIZ_QUESTIONS_REF.length - 1));
 }
 
 function calculateQuizResult() {

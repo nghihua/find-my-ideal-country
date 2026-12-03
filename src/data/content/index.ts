@@ -8,7 +8,8 @@
 // Per-field fallback ("Mixed Content Fallback", §7): a vi entry may translate
 // only some countries/fields yet; callers always merge localized ?? english.
 
-import type { CountryDossierProse, RegionalTemplate } from '../countries';
+import type { CountryDossierProse, PracticalFactors, RegionalTemplate } from '../countries';
+import type { FALLBACK_SENTENCES_VI } from './vi/templates';
 import { REGIONAL_TEMPLATES } from '../countries';
 import { CONTENT_EN } from './en';
 
@@ -29,7 +30,7 @@ export function getRegionalTemplateRegistry(): TemplateRegistry {
 
 /** Interpolated fallback scaffolds for map-only territories; undefined for en
  *  (the English scaffolds stay inline in globalCountries.ts). */
-const FALLBACK_SENTENCES: Record<string, typeof import('./vi/templates').FALLBACK_SENTENCES_VI> = {};
+const FALLBACK_SENTENCES: Record<string, typeof FALLBACK_SENTENCES_VI> = {};
 
 export function getRegionalFallbackSentences(locale: string) {
   return FALLBACK_SENTENCES[locale];
@@ -38,7 +39,7 @@ export function getRegionalFallbackSentences(locale: string) {
 // Relocation-note registries (Phase 3): localized practical-factor notes and
 // social-warmth newcomer notes register when their locale chunk loads; the
 // assembler overlays them per field over the English sources.
-type NotePick = Partial<Pick<import('../countries').PracticalFactors, 'englishEaseNote' | 'airQualityNote' | 'hazardNote' | 'tapWaterNote' | 'healthcareNote' | 'taxProfileNote'>>;
+type NotePick = Partial<Pick<PracticalFactors, 'englishEaseNote' | 'airQualityNote' | 'hazardNote' | 'tapWaterNote' | 'healthcareNote' | 'taxProfileNote' | 'visaRouteNotes'>>;
 const PRACTICAL_NOTES: Record<string, Record<string, NotePick>> = {};
 const SOCIAL_NOTES: Record<string, Record<string, { newcomerNote: string }>> = {};
 

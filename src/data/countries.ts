@@ -44,12 +44,30 @@ export interface LifestyleDimensions {
   paceScore: number; // 1 (slow/rural/aging) to 5 (energetic/youthful/hustle)
 }
 
+/** Machine-scoreable eligibility facts for one visa route, taken from an
+ *  official page. Every field is individually optional; a missing field is
+ *  unknown and must degrade to the generic status-based scoring. */
+export interface VisaRouteFact {
+  /** Approximate monthly income floor in USD, converted at extraction time
+   *  (local-currency amounts stay in the route note). */
+  incomeFloorUsd?: number;
+  /** Working-holiday age band; only when the scheme applies one uniform band. */
+  ageMin?: number;
+  ageMax?: number;
+  /** Initial grant length in months. */
+  durationMonths?: number;
+}
+
 /** Practical relocation indicators. Missing values remain unknown instead of being regionally inferred. */
 export interface PracticalFactors {
   visaFit?: 'easy' | 'moderate' | 'difficult' | 'unknown';
   visaRoutes?: Partial<Record<'remote' | 'mobility' | 'sponsored', 'available' | 'limited' | 'unknown'>>;
   /** One hedged eligibility sentence per sourced route ('available'/'limited' only). */
   visaRouteNotes?: Partial<Record<'remote' | 'mobility' | 'sponsored', string>>;
+  /** Structured eligibility facts from official pages; a fact may only exist
+   *  where the route status is 'available'/'limited', and absence always means
+   *  unknown (never inferred from prose). */
+  visaRouteFacts?: Partial<Record<'remote' | 'mobility' | 'sponsored', VisaRouteFact>>;
   healthcare?: 'public' | 'private-required' | 'affordable-private' | 'mixed' | 'unknown';
   healthcareNote?: string;
   englishEase?: 1 | 2 | 3 | 4 | 5;
@@ -924,7 +942,7 @@ export interface QuizQuestion {
   stageName: string;
   question: string;
   subtitle: string;
-  category: 'budget' | 'rights' | 'transit' | 'convenience' | 'weekend' | 'climate' | 'temperature' | 'humidity' | 'rainfall' | 'snowfall' | 'religion' | 'openness' | 'density' | 'career' | 'priority';
+  category: 'budget' | 'rights' | 'transit' | 'convenience' | 'weekend' | 'climate' | 'temperature' | 'humidity' | 'rainfall' | 'snowfall' | 'religion' | 'openness' | 'density' | 'career' | 'priority' | 'aboutYou';
   /** Multi-select questions toggle options, require Continue, and use best-match scoring. */
   multiSelect?: boolean;
   options: QuizOption[];
