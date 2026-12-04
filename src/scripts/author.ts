@@ -2,6 +2,11 @@ import { t } from '../i18n';
 
 import { showToast } from './toast';
 
+// GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
+// time; every call site must no-op through the optional call. Runtime check:
+// the property is untyped on window, so `in` + typeof is the validated access.
+const ga = 'gtag' in window && typeof window.gtag === 'function' ? window.gtag : undefined;
+
 export function openAuthorModal() {
   const modal = document.getElementById('author-modal');
   if (modal) {
@@ -25,6 +30,14 @@ export function initAuthorModal() {
   const closeFooterBtn = document.getElementById('close-author-modal-footer-btn');
   const modal = document.getElementById('author-modal');
   const copyEmailBtn = document.getElementById('copy-author-email-btn');
+
+  // Social follow clicks share the follow screen's data-social-platform
+  // contract; `source` distinguishes which surface was used.
+  modal?.querySelectorAll<HTMLAnchorElement>('a[data-social-platform]').forEach(link => {
+    link.addEventListener('click', () => {
+      ga?.('event', 'social_follow_click', { platform: link.dataset.socialPlatform, source: 'author_modal' });
+    });
+  });
 
   if (openChipBtn) {
     openChipBtn.addEventListener('click', (e) => {

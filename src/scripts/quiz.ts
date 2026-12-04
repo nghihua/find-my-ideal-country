@@ -1004,7 +1004,7 @@ function showFollowScreen() {
         <h3 class="font-display text-xl sm:text-2xl font-medium text-[#202124]">${t('quiz.followTitle')}</h3>
         <p class="text-sm text-[#5f6368] leading-relaxed">${t('quiz.followBody')}</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-          <a href="https://www.threads.com/@pi.nghe" target="_blank" rel="noopener noreferrer"
+          <a href="https://www.threads.com/@pi.nghe" target="_blank" rel="noopener noreferrer" data-social-platform="threads"
              class="flex items-center justify-center gap-2.5 py-3 rounded-full bg-[#202124] text-white hover:bg-[#3c4043] transition-colors">
             <i class="fa-brands fa-threads text-lg"></i>
             <span class="text-left leading-tight">
@@ -1012,7 +1012,7 @@ function showFollowScreen() {
               <span class="block text-[11px] opacity-75">@pi.nghe</span>
             </span>
           </a>
-          <a href="https://www.instagram.com/pi.nghe" target="_blank" rel="noopener noreferrer"
+          <a href="https://www.instagram.com/pi.nghe" target="_blank" rel="noopener noreferrer" data-social-platform="instagram"
              class="flex items-center justify-center gap-2.5 py-3 rounded-full bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white hover:opacity-90 transition-opacity">
             <i class="fa-brands fa-instagram text-lg"></i>
             <span class="text-left leading-tight">
@@ -1040,6 +1040,14 @@ function showFollowScreen() {
   `;
   document.getElementById('follow-results-btn')?.addEventListener('click', calculateQuizResult);
   document.getElementById('follow-back-btn')?.addEventListener('click', () => showQuizStep(QUIZ_QUESTIONS_REF.length - 1));
+
+  // Social follow clicks: the author modal's links share the same
+  // data-social-platform contract but report a different source.
+  document.querySelectorAll<HTMLAnchorElement>('#quiz-body a[data-social-platform]').forEach(link => {
+    link.addEventListener('click', () => {
+      ga?.('event', 'social_follow_click', { platform: link.dataset.socialPlatform, source: 'quiz_follow_screen' });
+    });
+  });
 
   // Hide the scroll cue once the results button is on screen (short desktop
   // layouts never overflow, so the cue would just be noise there).
