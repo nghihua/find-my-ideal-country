@@ -5,6 +5,8 @@
 // content pipeline, ever. Body is plain crawlable HTML; no client script and
 // no JS-gated content.
 import Layout from '../../../layouts/Layout.astro';
+import GuideNav from '../../../components/GuideNav.astro';
+import GuideFooter from '../../../components/GuideFooter.astro';
 import { tFor, initLocale } from '../../../i18n';
 import { getLocalizedName } from '../../../i18n/countryNames';
 import { loadContentLocale } from '../../../data/content';
@@ -100,29 +102,8 @@ const metrics = [
 ---
 
 <Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={`${locale}/countries/${slug}/`} jsonLd={jsonLd}>
-    <!-- Guide chrome: brand → app, index, and same-page language switch. -->
-    <header class="border-b border-[#dadce0] bg-white">
-        <nav class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3" aria-label={t('guide.backToMap')}>
-            <div class="flex items-center gap-4 min-w-0">
-                <a href={`/${locale}/`} class="flex items-center gap-2 shrink-0">
-                    <span class="w-8 h-8 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center">
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="2" y1="12" x2="22" y2="12"></line>
-                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                        </svg>
-                    </span>
-                    <span class="font-display font-medium text-sm text-[#202124] truncate">Tui đi đâu</span>
-                </a>
-                <a href={`/${locale}/countries/`} class="text-sm text-[#5f6368] hover:text-[#1a73e8] transition-colors truncate">{t('guide.allCountries')}</a>
-            </div>
-            <div class="flex items-center gap-2 shrink-0 text-sm">
-                <a href={`/en/countries/${slug}/`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class={locale === 'en' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>EN</a>
-                <span class="text-[#dadce0]" aria-hidden="true">/</span>
-                <a href={`/vi/countries/${slug}/`} lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class={locale === 'vi' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>VI</a>
-            </div>
-        </nav>
-    </header>
+    <!-- Guide chrome: brand → app, index, Blog/About, and same-page language switch. -->
+    <GuideNav locale={locale} switchPath={`countries/${slug}/`} leadHref={`/${locale}/countries/`} leadLabel={t('guide.allCountries')} />
 
     <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
         <!-- Title block -->
@@ -252,10 +233,5 @@ const metrics = [
         )}
     </main>
 
-    <footer class="border-t border-[#dadce0] bg-white">
-        <div class="max-w-3xl mx-auto px-4 py-4 text-sm text-[#5f6368] flex items-center justify-between gap-3">
-            <span>© {new Date().getFullYear()} Tui đi đâu</span>
-            <a href={`/${locale}/`} class="hover:text-[#1a73e8] transition-colors">{t('guide.backToMap')}</a>
-        </div>
-    </footer>
+    <GuideFooter locale={locale} />
 </Layout>

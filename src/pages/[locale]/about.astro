@@ -1,0 +1,130 @@
+---
+// About page (docs/seo-plan.md Phase 2): real author + project information —
+// who builds the site, how the data is gathered, and how to reach the author.
+// Static crawlable HTML with the shared guide chrome; no client script.
+import Layout from '../../layouts/Layout.astro';
+import GuideNav from '../../components/GuideNav.astro';
+import GuideFooter from '../../components/GuideFooter.astro';
+import { tFor, initLocale } from '../../i18n';
+
+export function getStaticPaths() {
+  return [
+    { params: { locale: 'en' } },
+    { params: { locale: 'vi' } },
+  ];
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+const t = tFor(locale);
+
+const title = t('about.docTitle');
+const description = t('about.subtitle');
+
+// Real author identity — same person as the in-app author modal and the
+// BlogPosting JSON-LD on every blog post.
+const author = {
+  name: 'Nghi Hua',
+  website: 'https://www.nghihua.io.vn/',
+  email: 'huanhatgianghi@gmail.com',
+  threads: 'https://www.threads.com/@pi.nghe',
+  instagram: 'https://www.instagram.com/pi.nghe',
+};
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: t('about.title'),
+    description,
+    url: new URL(`${locale}/about/`, Astro.site).href,
+    inLanguage: locale,
+    mainEntity: { '@type': 'Person', name: author.name, url: author.website },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: author.name,
+    url: author.website,
+    sameAs: [author.threads, author.instagram],
+    email: `mailto:${author.email}`,
+    description: t('about.authorBio'),
+  },
+];
+---
+
+<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={`${locale}/about/`} jsonLd={jsonLd}>
+    <GuideNav locale={locale} switchPath="about/" leadHref={`/${locale}/`} leadLabel={t('guide.backToMap')} />
+
+    <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
+        <div class="space-y-3">
+            <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-[#202124]">{t('about.title')}</h1>
+            <p class="text-base text-[#5f6368] leading-relaxed">{description}</p>
+        </div>
+
+        <section class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+            <h2 class="font-display text-lg font-medium text-[#202124]">{t('about.projectTitle')}</h2>
+            <p class="text-sm text-[#202124] leading-relaxed">{t('about.projectBody')}</p>
+            <p class="text-sm text-[#202124] leading-relaxed">
+                <a href={`/${locale}/countries/`} class="text-[#1a73e8] font-medium hover:underline">{t('guide.allCountries')}</a>
+                <span class="text-[#dadce0] mx-2" aria-hidden="true">·</span>
+                <a href={`/${locale}/blog/`} class="text-[#1a73e8] font-medium hover:underline">{t('header.blog')}</a>
+            </p>
+        </section>
+
+        <section class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+            <h2 class="font-display text-lg font-medium text-[#202124]">{t('about.methodTitle')}</h2>
+            <p class="text-sm text-[#202124] leading-relaxed">{t('about.methodBody')}</p>
+        </section>
+
+        <section class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-4 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+            <h2 class="font-display text-lg font-medium text-[#202124]">{t('about.authorTitle')}</h2>
+            <div class="flex items-center gap-3">
+                <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-[#1a73e8] to-[#4285f4] text-white flex items-center justify-center font-display font-semibold text-lg shrink-0">NH</div>
+                <div>
+                    <p class="font-display text-base font-medium text-[#202124]">{author.name}</p>
+                    <p class="text-xs text-[#5f6368]">{t('author.activeProjectTitle')} — tuididau.com</p>
+                </div>
+            </div>
+            <p class="text-sm text-[#202124] leading-relaxed">{t('about.authorBio')}</p>
+        </section>
+
+        <section class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-3 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+            <h2 class="font-display text-lg font-medium text-[#202124]">{t('about.contactTitle')}</h2>
+            <a href={author.website} target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between p-3.5 bg-[#f8f9fa] hover:bg-[#e8f0fe] border border-[#dadce0] hover:border-[#1a73e8] rounded-2xl transition-all">
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-9 h-9 rounded-xl bg-white border border-[#dadce0] group-hover:border-[#d2e3fc] flex items-center justify-center text-[#1a73e8] shrink-0">
+                        <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="text-[11px] font-medium text-[#5f6368] uppercase tracking-wider">{t('author.website')}</div>
+                        <div class="text-xs sm:text-sm font-medium text-[#202124] group-hover:text-[#1a73e8] transition-colors truncate">nghihua.io.vn</div>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-[#9aa0a6] group-hover:text-[#1a73e8] transition-colors" aria-hidden="true"></i>
+            </a>
+            <a href={`mailto:${author.email}`} class="group flex items-center justify-between p-3.5 bg-[#f8f9fa] hover:bg-[#e8f0fe] border border-[#dadce0] hover:border-[#1a73e8] rounded-2xl transition-all">
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-9 h-9 rounded-xl bg-white border border-[#dadce0] group-hover:border-[#d2e3fc] flex items-center justify-center text-[#1a73e8] shrink-0">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="text-[11px] font-medium text-[#5f6368] uppercase tracking-wider">{t('author.emailLabel')}</div>
+                        <div class="text-xs sm:text-sm font-medium text-[#202124] group-hover:text-[#1a73e8] transition-colors truncate">{author.email}</div>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-[#9aa0a6] group-hover:text-[#1a73e8] transition-colors" aria-hidden="true"></i>
+            </a>
+            <div class="flex items-center gap-2.5">
+                <a href={author.threads} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#202124] text-white hover:bg-[#3c4043] transition-colors text-xs font-medium">
+                    <i class="fa-brands fa-threads" aria-hidden="true"></i> Threads @pi.nghe
+                </a>
+                <a href={author.instagram} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white hover:opacity-90 transition-opacity text-xs font-medium">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram @pi.nghe
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <GuideFooter locale={locale} />
+</Layout>

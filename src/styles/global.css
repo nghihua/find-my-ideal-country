@@ -244,3 +244,124 @@ body {
         display: none;
     }
 }
+
+/* Blog article body (docs/seo-plan.md Phase 2): the content collection renders
+   raw Markdown, and no typography plugin ships — this scopes readable article
+   typography to .post-prose using the same tokens as the guide pages. */
+.post-prose > * + * {
+    margin-top: 1em;
+}
+
+.post-prose h2 {
+    font-family: 'Google Sans', 'Google Sans Text', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: #202124;
+    margin-top: 1.6em;
+    letter-spacing: -0.01em;
+}
+
+.post-prose h3 {
+    font-family: 'Google Sans', 'Google Sans Text', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: #202124;
+    margin-top: 1.4em;
+}
+
+.post-prose p,
+.post-prose li {
+    color: #3c4043;
+    line-height: 1.75;
+    font-size: 0.95rem;
+}
+
+.post-prose a {
+    color: #1a73e8;
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: rgba(26, 115, 232, 0.35);
+    text-underline-offset: 2px;
+}
+
+.post-prose a:hover {
+    text-decoration-color: #1a73e8;
+}
+
+.post-prose strong {
+    color: #202124;
+    font-weight: 600;
+}
+
+.post-prose ul,
+.post-prose ol {
+    padding-left: 1.25rem;
+}
+
+.post-prose ul {
+    list-style: disc;
+}
+
+.post-prose ol {
+    list-style: decimal;
+}
+
+.post-prose li + li {
+    margin-top: 0.4em;
+}
+
+.post-prose blockquote {
+    border-left: 4px solid #fbbc04;
+    background: #fef7e0;
+    border-radius: 0 0.75rem 0.75rem 0;
+    padding: 0.75rem 1rem;
+    color: #5f6368;
+}
+
+.post-prose code {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.85em;
+    background: #f1f3f4;
+    border-radius: 0.375rem;
+    padding: 0.15em 0.4em;
+}
+
+.post-prose table {
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.post-prose th,
+.post-prose td {
+    border: 1px solid #dadce0;
+    padding: 0.55rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    white-space: nowrap;
+}
+
+.post-prose th {
+    background: #f8f9fa;
+    font-weight: 600;
+    color: #202124;
+}
+
+.post-prose tbody tr:nth-child(even) {
+    background: #fafbfc;
+}
+
+/* The dossier cost strings carry a trailing "/mo" — keep it from breaking the
+   column rhythm on narrow screens while still allowing cell text to wrap. */
+.post-prose td:first-child {
+    white-space: normal;
+    min-width: 9rem;
+}
+
+.post-prose hr {
+    border: none;
+    border-top: 1px solid #e8eaed;
+    margin: 1.5em 0;
+}

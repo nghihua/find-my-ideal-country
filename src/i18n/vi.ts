@@ -17,6 +17,8 @@ export const vi: UIStrings = {
   'header.searchPlaceholder': 'Nhập tên quốc gia...',
   'header.langSwitch': 'Đổi ngôn ngữ',
   'header.countryGuides': 'Cẩm nang quốc gia',
+  'header.blog': 'Blog',
+  'header.about': 'Giới thiệu',
   'panel.regionFallback': 'Khu vực',
   'panel.titleFallback': 'Tên quốc gia',
   'panel.taglineFallback': 'Đôi nét về cuộc sống ở đây',
@@ -369,4 +371,27 @@ export const vi: UIStrings = {
     'Trên thang an toàn 10 điểm của trang, {name} đạt {safety}.',
   'guide.faqWlbQ': 'Cân bằng công việc – cuộc sống ở {name} thế nào?',
   'guide.faqWlbA': '{name} đạt {wlb}/10 về cân bằng công việc – cuộc sống.',
+
+  // Blog (docs/seo-plan.md Phase 2)
+  'blog.indexTitle': 'Blog',
+  'blog.indexSubtitle':
+    'Những bài viết thực tế về việc chọn quốc gia — dữ liệu nói gì, điều gì dữ liệu không nói được, và cách đọc chúng.',
+  'blog.backToBlog': 'Tất cả bài viết',
+  'blog.published': 'Đăng ngày {date}',
+
+  // About page (docs/seo-plan.md Phase 2)
+  'about.docTitle': 'Giới thiệu — Tui đi đâu',
+  'about.title': 'Giới thiệu Tui đi đâu',
+  'about.subtitle':
+    'Bản đồ định cư tương tác cho 200 quốc gia: ai xây dựng, dữ liệu được tổng hợp thế nào, và cách liên hệ tác giả.',
+  'about.projectTitle': 'Về dự án',
+  'about.projectBody':
+    'Tui đi đâu là một bản đồ thế giới tương tác, một bài trắc nghiệm lối sống và một hồ sơ định cư thẳng thắn cho từng quốc gia trong danh mục 200 điểm đến. Mỗi hồ sơ được tạo ra từ chính bộ dữ liệu mà ứng dụng đang dùng, nên các trang cẩm nang và bản đồ không bao giờ mâu thuẫn nhau.',
+  'about.methodTitle': 'Dữ liệu được xây dựng thế nào',
+  'about.methodBody':
+    'Chi phí là ngân sách hằng tháng tối giản cho một người. Cân bằng công việc – cuộc sống và an toàn là thang 10 điểm do trang tự lập, không phải chỉ số chính thức. Trình độ tiếng Anh, chất lượng không khí, thiên tai, nước máy và lộ trình visa đều neo vào các nguồn có tên (EF EPI, IQAir, ThinkHazard, CDC, các trang nhập cư chính thức) — và khi nguồn không bao phủ một quốc gia, hồ sơ ghi rõ chưa được xác nhận thay vì đoán. Các script kiểm tra nội dung tự động chặn mọi thay đổi sai lệch.',
+  'about.authorTitle': 'Tác giả',
+  'about.authorBio':
+    'Nghi Hua xây dựng và duy trì Tui đi đâu — bản đồ, bài trắc nghiệm và mọi hồ sơ quốc gia.',
+  'about.contactTitle': 'Liên hệ',
 };

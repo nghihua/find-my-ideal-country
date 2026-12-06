@@ -19,6 +19,8 @@ export const en = {
   'header.searchPlaceholder': 'Search destinations...',
   'header.langSwitch': 'Switch language',
   'header.countryGuides': 'Country guides',
+  'header.blog': 'Blog',
+  'header.about': 'About',
 
   // Country panel (side dossier sheet)
   'panel.regionFallback': 'Region',
@@ -395,6 +397,29 @@ export const en = {
     "On this site's 10-point safety scale, {name} scores {safety}.",
   'guide.faqWlbQ': 'How is the work-life balance in {name}?',
   'guide.faqWlbA': '{name} scores {wlb} out of 10 for work-life balance.',
+
+  // Blog (docs/seo-plan.md Phase 2)
+  'blog.indexTitle': 'Blog',
+  'blog.indexSubtitle':
+    'Practical essays on choosing a country — what the data says, what it cannot tell you, and how to read it.',
+  'blog.backToBlog': 'All posts',
+  'blog.published': 'Published {date}',
+
+  // About page (docs/seo-plan.md Phase 2)
+  'about.docTitle': 'About — Tui đi đâu',
+  'about.title': 'About Tui đi đâu',
+  'about.subtitle':
+    'An interactive relocation atlas for 200 countries: who builds it, how the data is gathered, and how to reach the author.',
+  'about.projectTitle': 'The project',
+  'about.projectBody':
+    'Tui đi đâu (Where should I go?) is an interactive world map, a lifestyle quiz, and an honest dossier for each of 200 countries. Every dossier is rendered from the same dataset the app uses, so the guide pages and the map can never disagree.',
+  'about.methodTitle': 'How the data is built',
+  'about.methodBody':
+    'Costs are modest single-person monthly budgets. Work-life and safety are this site’s own 10-point ordinal estimates, not official indices. English proficiency, air quality, natural hazards, tap water, and visa routes are anchored to named sources (EF EPI, IQAir, ThinkHazard, CDC, official immigration pages) — and when a source does not cover a country, the dossier says not confirmed instead of guessing. Automated QC scripts gate every content change.',
+  'about.authorTitle': 'The author',
+  'about.authorBio':
+    'Nghi Hua builds and maintains Tui đi đâu — the map, the quiz, and every country dossier.',
+  'about.contactTitle': 'Contact',
 } as const;
 
 export type UIStrings = typeof en;

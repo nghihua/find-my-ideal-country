@@ -1,0 +1,23 @@
+---
+// Shared guide-page footer (docs/seo-plan.md Phases 1–2): copyright plus
+// Blog / About / app links so every static page carries internal links.
+import { tFor } from '../i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const t = tFor(locale);
+---
+
+<footer class="border-t border-[#dadce0] bg-white">
+    <div class="max-w-3xl mx-auto px-4 py-4 text-sm text-[#5f6368] flex items-center justify-between gap-3 flex-wrap">
+        <span>© {new Date().getFullYear()} Tui đi đâu</span>
+        <div class="flex items-center gap-3">
+            <a href={`/${locale}/blog/`} class="hover:text-[#1a73e8] transition-colors">{t('header.blog')}</a>
+            <a href={`/${locale}/about/`} class="hover:text-[#1a73e8] transition-colors">{t('header.about')}</a>
+            <a href={`/${locale}/`} class="hover:text-[#1a73e8] transition-colors">{t('guide.backToMap')}</a>
+        </div>
+    </div>
+</footer>

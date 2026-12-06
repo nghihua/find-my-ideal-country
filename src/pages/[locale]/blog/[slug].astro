@@ -1,0 +1,102 @@
+---
+// Blog post page (docs/seo-plan.md Phase 2): one prerendered page per
+// collection entry per locale. Title/description come from the QC-free
+// frontmatter; the body is plain crawlable Markdown HTML — no client script
+// and no JS-gated content, same rules as the country dossier pages.
+import Layout from '../../../layouts/Layout.astro';
+import GuideNav from '../../../components/GuideNav.astro';
+import GuideFooter from '../../../components/GuideFooter.astro';
+import { tFor, initLocale } from '../../../i18n';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+
+type Post = CollectionEntry<'blog'>;
+
+export async function getStaticPaths() {
+  // Entries are stored as {locale}/{slug}.md, so the id is "{locale}/{slug}".
+  const paths: { params: { locale: string; slug: string }; props: { post: Post } }[] = [];
+  for (const locale of ['en', 'vi']) {
+    const posts = await getCollection('blog', ({ id }) => id.startsWith(`${locale}/`));
+    for (const post of posts) {
+      paths.push({
+        params: { locale, slug: post.id.slice(locale.length + 1) },
+        props: { post },
+      });
+    }
+  }
+  return paths;
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+const t = tFor(locale);
+
+const post = Astro.props.post;
+const slug = post.id.slice(locale.length + 1);
+const { Content } = await render(post);
+
+const title = post.data.title;
+const description = post.data.description;
+const canonicalPath = `${locale}/blog/${slug}/`;
+const pageUrl = new URL(canonicalPath, Astro.site).href;
+
+const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+const publishedLabel = t('blog.published', { date: dateFormat.format(post.data.pubDate) });
+
+// JSON-LD: BlogPosting with the real author identity (same Person as the
+// about page), so Google can attribute the article to the site's author.
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  datePublished: post.data.pubDate.toISOString().slice(0, 10),
+  dateModified: post.data.pubDate.toISOString().slice(0, 10),
+  url: pageUrl,
+  mainEntityOfPage: pageUrl,
+  inLanguage: locale,
+  image: new URL('og-image.png', Astro.site).href,
+  author: {
+    '@type': 'Person',
+    name: 'Nghi Hua',
+    url: 'https://www.nghihua.io.vn/',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'Tui đi đâu',
+    url: new URL('/', Astro.site).href,
+  },
+};
+---
+
+<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={canonicalPath} jsonLd={[jsonLd]}>
+    <GuideNav locale={locale} switchPath={`blog/${slug}/`} leadHref={`/${locale}/blog/`} leadLabel={t('blog.backToBlog')} />
+
+    <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
+        <article class="space-y-6">
+            <header class="space-y-3">
+                <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-[#202124]">{title}</h1>
+                <p class="text-sm text-[#5f6368] flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#1a73e8] to-[#4285f4] text-white flex items-center justify-center font-display font-semibold text-[10px] shrink-0">NH</span>
+                    <span>{t('author.byPrefix')} <span class="font-medium text-[#202124]">Nghi Hua</span></span>
+                    <span class="text-[#dadce0]" aria-hidden="true">·</span>
+                    <span>{publishedLabel}</span>
+                </p>
+            </header>
+
+            <div class="post-prose bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-8 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+                <Content />
+            </div>
+        </article>
+
+        <nav class="flex items-center justify-between gap-3 text-sm" aria-label={t('blog.indexTitle')}>
+            <a href={`/${locale}/blog/`} class="text-[#1a73e8] font-medium hover:underline">{t('blog.backToBlog')}</a>
+            <a href={`/${locale}/about/`} class="text-[#5f6368] hover:text-[#1a73e8] transition-colors">{t('header.about')}</a>
+        </nav>
+    </main>
+
+    <GuideFooter locale={locale} />
+</Layout>

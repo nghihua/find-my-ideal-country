@@ -1,0 +1,44 @@
+---
+// Shared guide-page navigation (docs/seo-plan.md Phases 1–2): brand → app, an
+// optional lead link (e.g. back to the map or to all posts), Blog / About
+// links, and the same-page EN/VI language switch. Every /{locale}/… guide,
+// blog, and about page renders this; `switchPath` is the path after the locale
+// prefix that the language switcher targets on the current page.
+import { tFor } from '../i18n';
+
+interface Props {
+  locale: string;
+  /** Path after /{locale}/ that the EN/VI switcher targets on this page. */
+  switchPath: string;
+  /** Optional lead link rendered next to the brand. */
+  leadHref?: string;
+  leadLabel?: string;
+}
+
+const { locale, switchPath, leadHref, leadLabel } = Astro.props;
+const t = tFor(locale);
+const section = switchPath.split('/')[0];
+---
+
+<header class="border-b border-[#dadce0] bg-white">
+    <nav class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3" aria-label={t('guide.backToMap')}>
+        <div class="flex items-center gap-4 min-w-0">
+            <a href={`/${locale}/`} class="flex items-center gap-2 shrink-0">
+                <span class="w-8 h-8 rounded-full bg-[#e8f0fe] flex items-center justify-center overflow-hidden">
+                    <img src="/logo.svg" alt="" width="32" height="32" class="w-6 h-6 object-contain" />
+                </span>
+                <span class="font-display font-medium text-sm text-[#202124] truncate">Tui đi đâu</span>
+            </a>
+            {leadHref && leadLabel && (
+                <a href={leadHref} class="text-sm text-[#5f6368] hover:text-[#1a73e8] transition-colors truncate">{leadLabel}</a>
+            )}
+        </div>
+        <div class="flex items-center gap-2.5 shrink-0 text-sm">
+            <a href={`/${locale}/blog/`} aria-current={section === 'blog' ? 'true' : undefined} class:list={['truncate', section === 'blog' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors']}>{t('header.blog')}</a>
+            <a href={`/${locale}/about/`} aria-current={section === 'about' ? 'true' : undefined} class:list={['hidden sm:inline truncate', section === 'about' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors']}>{t('header.about')}</a>
+            <a href={`/en/${switchPath}`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class={locale === 'en' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>EN</a>
+            <span class="text-[#dadce0]" aria-hidden="true">/</span>
+            <a href={`/vi/${switchPath}`} lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class={locale === 'vi' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>VI</a>
+        </div>
+    </nav>
+</header>

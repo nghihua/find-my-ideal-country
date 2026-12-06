@@ -1,0 +1,92 @@
+---
+// Blog index (docs/seo-plan.md Phase 2): founding editorial posts, both
+// locales prerendered from the content collection (src/content/blog/en|vi).
+// Static crawlable HTML, guide chrome shared with the dossier pages.
+import Layout from '../../../layouts/Layout.astro';
+import GuideNav from '../../../components/GuideNav.astro';
+import GuideFooter from '../../../components/GuideFooter.astro';
+import { tFor, initLocale } from '../../../i18n';
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  return [
+    { params: { locale: 'en' } },
+    { params: { locale: 'vi' } },
+  ];
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+const t = tFor(locale);
+
+// Entries are stored as {locale}/{slug}.md, so the locale directory is the id
+// prefix; sort newest first — getCollection order is platform-dependent.
+const posts = (await getCollection('blog', ({ id }) => id.startsWith(`${locale}/`))).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+
+const title = t('blog.indexTitle');
+const description = t('blog.indexSubtitle');
+const postUrl = (id: string) => `/${locale}/blog/${id.slice(locale.length + 1)}/`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: title,
+  description,
+  url: new URL(`${locale}/blog/`, Astro.site).href,
+  inLanguage: locale,
+  blogPost: posts.map((post) => ({
+    '@type': 'BlogPosting',
+    headline: post.data.title,
+    datePublished: post.data.pubDate.toISOString().slice(0, 10),
+    url: new URL(postUrl(post.id), Astro.site).href,
+  })),
+};
+
+const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+---
+
+<Layout locale={locale} appShell={false} title={`${title} — Tui đi đâu`} description={description} canonicalPath={`${locale}/blog/`} jsonLd={[jsonLd]}>
+    <GuideNav locale={locale} switchPath="blog/" leadHref={`/${locale}/`} leadLabel={t('guide.backToMap')} />
+
+    <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
+        <div class="space-y-2">
+            <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-[#202124]">{title}</h1>
+            <p class="text-base text-[#5f6368] leading-relaxed">{description}</p>
+        </div>
+
+        <ul class="space-y-3">
+            {posts.map((post) => (
+                <li>
+                    <a
+                        href={postUrl(post.id)}
+                        class="group block bg-white border border-[#dadce0] hover:border-[#1a73e8] rounded-2xl p-5 sm:p-6 space-y-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)] hover:shadow-[0_4px_8px_3px_rgba(60,64,67,0.15)] transition-all"
+                    >
+                        <span class="block text-[11px] uppercase tracking-wider text-[#5f6368] font-medium">
+                            {t('blog.published', { date: dateFormat.format(post.data.pubDate) })}
+                        </span>
+                        <span class="block font-display text-lg sm:text-xl font-medium text-[#202124] group-hover:text-[#1a73e8]">
+                            {post.data.title}
+                        </span>
+                        <span class="block text-sm text-[#5f6368] leading-relaxed">{post.data.description}</span>
+                    </a>
+                </li>
+            ))}
+        </ul>
+
+        <section class="bg-[#e8f0fe] border border-[#d2e3fc] rounded-2xl p-5 sm:p-6 space-y-2">
+            <p class="text-sm text-[#202124] leading-relaxed">
+                <a href={`/${locale}/countries/`} class="text-[#1a73e8] font-medium hover:underline">{t('guide.allCountries')}</a>
+                <span class="text-[#dadce0] mx-2" aria-hidden="true">·</span>
+                <a href={`/${locale}/about/`} class="text-[#1a73e8] font-medium hover:underline">{t('header.about')}</a>
+            </p>
+        </section>
+    </main>
+
+    <GuideFooter locale={locale} />
+</Layout>
