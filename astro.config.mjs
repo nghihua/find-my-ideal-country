@@ -1,9 +1,11 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://tuididau.com',
+  integrations: [sitemap({ i18n: { defaultLocale: 'en', locales: { en: 'en', vi: 'vi' } } })],
   // Native i18n routing: /en/ and /vi/ are pre-rendered from
   // src/pages/[locale]/index.astro (see docs/i18n-plan.md, Phase 0).
   // The root redirect is NOT delegated to redirectToDefaultLocale: that mode

@@ -18,6 +18,19 @@ const ogLocale = locale === 'vi' ? 'vi_VN' : 'en_US';
 const ga4Id = import.meta.env.PUBLIC_GA4_ID;
 const title = t('layout.title', undefined, locale);
 const description = t('layout.description', undefined, locale);
+const ogImage = new URL('og-image.png', Astro.site).href;
+// JSON-LD: WebApplication helps Google understand this is an interactive tool
+// rather than a plain article page.
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: title,
+  url: canonicalUrl,
+  description,
+  applicationCategory: 'TravelApplication',
+  operatingSystem: 'Web',
+  inLanguage: locale,
+});
 ---
 
 <!DOCTYPE html>
@@ -38,7 +51,13 @@ const description = t('layout.description', undefined, locale);
     <meta property="og:url" content={canonicalUrl}>
     <meta property="og:locale" content={ogLocale}>
     <meta property="og:locale:alternate" content={locale === 'vi' ? 'en_US' : 'vi_VN'}>
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content={ogImage}>
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content={title}>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content={ogImage}>
+    <script type="application/ld+json" set:html={jsonLd} />
     <!-- Tailwind is compiled at build time (tailwind.config.js + postcss.config.cjs);
          theme colors/fonts/shadows and the content globs live in tailwind.config.js. -->
     <!-- D3.js & TopoJSON for Interactive World Map -->
