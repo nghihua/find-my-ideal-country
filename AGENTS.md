@@ -42,6 +42,13 @@ The script is the source of truth. The checks most likely to bite:
 - Tailwind's JIT sorts utilities alphabetically, so a fallback class paired with a "smarter" sibling can never win (`h-dvh` sorts before `h-screen`). Viewport-unit overrides therefore live in the `@supports` blocks at the bottom of `src/styles/global.css`, winning by ID/element specificity instead; the markup keeps plain `h-screen` / `max-h-[90vh]` as the pre-2022 fallbacks.
 - D3 and topojson are `is:inline` CDN globals (declared `any` in TS), not npm dependencies.
 
+## Social preview (`og:image`)
+
+- The Open Graph image is `public/og-image-<YYYY-MM><suffix>.png` (e.g. `og-image-2026-12b.png`), 1200×630, exported from the editing source `public/thumbnail.png` (center-crop + resample; the logo is centered so a few % off top/bottom is safe). It is referenced in exactly two places: `ogImage` in `src/layouts/Layout.astro` and the BlogPosting JSON-LD `image` in `src/pages/[locale]/blog/[slug].astro` — update both together.
+- Social platforms cache previews **by URL**, never by content: changing the image bytes under the same name does nothing (or worse, leaves one platform showing the old image and another nothing). Any image tweak MUST bump the filename in the same change, then redeploy.
+- After deploying a new og image, force a rescrape: Facebook Sharing Debugger (developers.facebook.com/tools/debug → Scrape Again) and LinkedIn Post Inspector. Already-posted links may keep the stale thumbnail until the platform refreshes on its own; that is not fixable.
+- Facebook's og:image limits: max 8 MB, min 200×200, recommended 1200×630; keep the declared `og:image:width`/`height` tags in `Layout.astro` in sync with the actual file (a 2752×1536 4.3 MB export once shipped while the tags said 1200×630 — don't repeat that).
+
 ## Documentation
 
 Framework docs: https://docs.astro.build — see the [routing](https://docs.astro.build/en/guides/routing/) and [Astro components](https://docs.astro.build/en/basics/astro-components/) guides before changing pages or components.
