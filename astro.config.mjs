@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://tuididau.com',
   // Native i18n routing: /en/ and /vi/ are pre-rendered from
   // src/pages/[locale]/index.astro (see docs/i18n-plan.md, Phase 0).
   // The root redirect is NOT delegated to redirectToDefaultLocale: that mode

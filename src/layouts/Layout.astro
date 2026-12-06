@@ -9,8 +9,10 @@ interface Props {
 
 // Localized document head: <html lang>, <title>, and meta description resolve
 // through the i18n dictionary (see docs/i18n-plan.md, Phase 0). Canonical and
-// hreflang alternates are deferred until a `site` URL is configured.
+// hreflang alternates build on the `site` URL in astro.config.mjs.
 const { locale = DEFAULT_LOCALE } = Astro.props;
+const canonicalUrl = new URL(`${locale}/`, Astro.site).href;
+const ogLocale = locale === 'vi' ? 'vi_VN' : 'en_US';
 // Google Analytics 4 is opt-in: set PUBLIC_GA4_ID (e.g. "G-XXXXXXXXXX") at
 // build time to inject gtag.js; without it no GA script ships.
 const ga4Id = import.meta.env.PUBLIC_GA4_ID;
@@ -25,6 +27,18 @@ const description = t('layout.description', undefined, locale);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{title}</title>
     <meta name="description" content={description}>
+    <link rel="canonical" href={canonicalUrl}>
+    <link rel="alternate" hreflang="en" href={new URL('en/', Astro.site).href}>
+    <link rel="alternate" hreflang="vi" href={new URL('vi/', Astro.site).href}>
+    <link rel="alternate" hreflang="x-default" href={new URL('en/', Astro.site).href}>
+    <meta property="og:site_name" content="Tui đi đâu">
+    <meta property="og:title" content={title}>
+    <meta property="og:description" content={description}>
+    <meta property="og:type" content="website">
+    <meta property="og:url" content={canonicalUrl}>
+    <meta property="og:locale" content={ogLocale}>
+    <meta property="og:locale:alternate" content={locale === 'vi' ? 'en_US' : 'vi_VN'}>
+    <meta name="twitter:card" content="summary">
     <!-- Tailwind is compiled at build time (tailwind.config.js + postcss.config.cjs);
          theme colors/fonts/shadows and the content globs live in tailwind.config.js. -->
     <!-- D3.js & TopoJSON for Interactive World Map -->

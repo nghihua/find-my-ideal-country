@@ -7,12 +7,12 @@
 export const en = {
   // Layout / document head
   'layout.title':
-    'Find My Ideal Country — Interactive Global Lifestyle & Relocation Atlas',
+    'Tui đi đâu (Where Should I Go?) — Interactive Global Lifestyle & Relocation Atlas',
   'layout.description':
     'Compare 200 countries for your next move: an interactive world map, a lifestyle quiz, and honest relocation dossiers for every destination.',
 
   // Header
-  'header.brand.title': 'Find My Ideal Country',
+  'header.brand.title': 'Tui đi đâu (Where Should I Go?)',
   'header.brand.subtitle': 'Explore global relocation & living notes',
   'header.resetZoom': 'Reset map zoom',
   'header.searchLabel': 'Search destinations',
@@ -32,7 +32,7 @@ export const en = {
   'panel.metricCostNote': 'Solo renter · modest 1BR · local food',
 
   // Quiz
-  'quiz.fab': 'Find My Ideal Country',
+  'quiz.fab': 'Tui đi đâu (Where Should I Go?)',
   'quiz.modalTitle': 'Lifestyle & Relocation Matcher',
   'quiz.modalSubtitle': 'Find your ideal home across 170+ destinations',
   'quiz.closeTitle': 'Close',

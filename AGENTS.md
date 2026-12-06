@@ -1,4 +1,4 @@
-Single-page Astro app — "Find My Ideal Country": an interactive D3 world map, lifestyle quiz, and per-country relocation dossiers, rendered entirely client-side. No backend, no test suite; the substance of the repo is the country dataset in `src/data/` (~9k lines). `README.md` is still the stock Astro template — it does not describe this project.
+Single-page Astro app — "Tui đi đâu" (tuididau.com): an interactive D3 world map, lifestyle quiz, and per-country relocation dossiers, rendered entirely client-side. No backend, no test suite; the substance of the repo is the country dataset in `src/data/` (~9k lines). `README.md` is still the stock Astro template — it does not describe this project.
 
 ## Commands
 

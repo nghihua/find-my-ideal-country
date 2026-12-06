@@ -7,10 +7,10 @@ import type { UIStrings } from './en';
 
 export const vi: UIStrings = {
   'layout.title':
-    'Tui hợp ở đâu — Bản đồ tương tác về lối sống và cơ hội định cư',
+    'Tui đi đâu — Bản đồ tương tác về lối sống và cơ hội định cư',
   'layout.description':
     'So sánh 200 quốc gia để tìm nơi sống phù hợp với bạn. Khám phá bản đồ thế giới tương tác, làm trắc nghiệm lối sống và tìm hiểu thông tin thực tế về cuộc sống và định cư tại từng điểm đến.',
-  'header.brand.title': 'Tui hợp ở đâu?',
+  'header.brand.title': 'Tui đi đâu',
   'header.brand.subtitle':
     'Khám phá cuộc sống và cơ hội định cư trên khắp thế giới',
   'header.resetZoom': 'Đặt lại mức thu phóng bản đồ',
@@ -27,7 +27,7 @@ export const vi: UIStrings = {
   'panel.metricCostBasis':
     'Ước tính cho một người: căn hộ một phòng ngủ khiêm tốn ngoài trung tâm, đồ ăn địa phương, giao thông công cộng.',
   'panel.metricCostNote': 'Ở một mình · 1PN · ăn uống bình dân',
-  'quiz.fab': 'Trắc nghiệp xem tui hợp ở đâu?',
+  'quiz.fab': 'Tui đi đâu',
   'quiz.modalTitle': 'Tui hợp ở đâu?',
   'quiz.modalSubtitle': 'Khám phá nơi sống lý tưởng trong hơn 170 điểm đến',
   'quiz.closeTitle': 'Đóng',

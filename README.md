@@ -1,4 +1,4 @@
-# Find My Ideal Country
+# Tui đi đâu (tuididau.com)
 
 A single-page Astro app for comparing 200 countries as relocation destinations: an interactive D3 world map, a lifestyle quiz that scores every country against your answers, and a per-country relocation dossier. Entirely client-side — no backend, no database; the substance of the site is a ~10k-line country dataset that ships in the bundle.
 
