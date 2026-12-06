@@ -1,0 +1,100 @@
+---
+// Country-guides index (docs/seo-plan.md §6): all catalog countries grouped by
+// region, linking to every dossier page — a sitemap for humans that spreads
+// crawl equity to all ~200 static pages per locale. Reachable from the app
+// header ("Country guides").
+import Layout from '../../../layouts/Layout.astro';
+import { tFor, initLocale } from '../../../i18n';
+import { getLocalizedName } from '../../../i18n/countryNames';
+import { loadContentLocale } from '../../../data/content';
+import { getAllGlobalCountries } from '../../../data/globalCountries';
+import { localizedRegionLabel } from '../../../scripts/regionLabels';
+import { countrySlug } from '../../../scripts/countrySlug';
+import type { CountryData } from '../../../data/countries';
+
+export function getStaticPaths() {
+  return [
+    { params: { locale: 'en' } },
+    { params: { locale: 'vi' } },
+  ];
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+await loadContentLocale(locale);
+const t = tFor(locale);
+
+const countries = getAllGlobalCountries(locale);
+const title = t('guide.indexTitle');
+const description = t('guide.indexSubtitle', { count: countries.length });
+
+// Group by metadata region, preserving catalog order; region labels localize
+// through the same shared helper the client dossier uses.
+const regions: { region: string; label: string; countries: CountryData[] }[] = [];
+{
+  const byRegion = new Map<string, CountryData[]>();
+  for (const country of countries) {
+    const list = byRegion.get(country.region) ?? [];
+    list.push(country);
+    byRegion.set(country.region, list);
+  }
+  for (const [region, list] of byRegion) {
+    regions.push({ region, label: localizedRegionLabel(region, locale), countries: list });
+  }
+}
+---
+
+<Layout locale={locale} appShell={false} title={`${title} — Tui đi đâu`} description={description} canonicalPath={`${locale}/countries/`}>
+    <header class="border-b border-[#dadce0] bg-white">
+        <nav class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3" aria-label={t('guide.backToMap')}>
+            <div class="flex items-center gap-4 min-w-0">
+                <a href={`/${locale}/`} class="flex items-center gap-2 shrink-0">
+                    <span class="w-8 h-8 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </span>
+                    <span class="font-display font-medium text-sm text-[#202124] truncate">Tui đi đâu</span>
+                </a>
+                <a href={`/${locale}/`} class="text-sm text-[#5f6368] hover:text-[#1a73e8] transition-colors truncate">{t('guide.backToMap')}</a>
+            </div>
+            <div class="flex items-center gap-2 shrink-0 text-sm">
+                <a href="/en/countries/" lang="en" aria-current={locale === 'en' ? 'true' : undefined} class={locale === 'en' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>EN</a>
+                <span class="text-[#dadce0]" aria-hidden="true">/</span>
+                <a href="/vi/countries/" lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class={locale === 'vi' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>VI</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
+        <div class="space-y-2">
+            <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-[#202124]">{title}</h1>
+            <p class="text-base text-[#5f6368] leading-relaxed">{description}</p>
+        </div>
+
+        {regions.map(({ label, countries: group }) => (
+            <section class="space-y-3">
+                <h2 class="font-display text-lg font-medium text-[#1a73e8] uppercase tracking-wider text-sm">{label}</h2>
+                <ul class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+                    {group.map((country) => (
+                        <li>
+                            <a href={`/${locale}/countries/${countrySlug(country.name)}/`} class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white border border-[#dadce0] hover:bg-[#f1f3f4] text-sm text-[#202124] transition-colors">
+                                <i class={`${country.icon} text-[#5f6368] text-xs shrink-0`} aria-hidden="true"></i>
+                                <span class="truncate">{getLocalizedName(country.name, locale)}</span>
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </section>
+        ))}
+    </main>
+
+    <footer class="border-t border-[#dadce0] bg-white">
+        <div class="max-w-3xl mx-auto px-4 py-4 text-sm text-[#5f6368] flex items-center justify-between gap-3">
+            <span>© {new Date().getFullYear()} Tui đi đâu</span>
+            <a href={`/${locale}/`} class="hover:text-[#1a73e8] transition-colors">{t('guide.backToMap')}</a>
+        </div>
+    </footer>
+</Layout>

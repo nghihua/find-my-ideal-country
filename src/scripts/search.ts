@@ -1,4 +1,5 @@
-import { t } from '../i18n';
+import { t, getLocale } from '../i18n';
+import { countrySlug } from './countrySlug';
 
 export interface SearchEntry {
   /** Canonical selection key passed to the selection handler (English catalog name). */
@@ -9,6 +10,9 @@ export interface SearchEntry {
   icon?: string;
   /** Raw TopoJSON name kept as a searchable alias (e.g. "Viet Nam" → "Vietnam"). */
   rawName?: string;
+  /** True when the catalog country has a prerendered static guide page
+   *  (docs/seo-plan.md Phase 1); map-only territories get no guide link. */
+  guide?: boolean;
 }
 
 /** Accent-insensitive match key (docs/i18n-plan.md §3.5): Vietnamese users
@@ -103,13 +107,23 @@ export function initSearch(
       searchResults.innerHTML = `<div role="status" class="px-4 py-3 text-xs text-[#5f6368] font-sans">${t('search.noResults')}</div>`;
     } else {
       searchResults.innerHTML = matches.map(entry => {
+        const guideLink = entry.guide
+          ? `
+            <a href="/${getLocale()}/countries/${countrySlug(entry.name)}/" aria-label="${t('dossier.readFullGuide')}: ${entry.displayName ?? entry.name}" title="${t('dossier.readFullGuide')}" class="w-9 h-9 mr-0.5 rounded-xl flex items-center justify-center text-[#5f6368] hover:bg-[#e8f0fe] hover:text-[#1a73e8] shrink-0 transition-colors">
+              <i class="fa-solid fa-book-open text-xs" aria-hidden="true"></i>
+            </a>
+          `
+          : '';
         return `
-          <button type="button" role="option" aria-selected="false" class="w-full text-left px-3.5 py-2.5 text-sm rounded-xl hover:bg-[#f1f3f4] active:bg-[#e8eaed] flex items-center gap-3 transition-colors text-[#202124] group" data-country="${entry.name}">
-            <div class="search-option-icon w-6 h-6 rounded-full bg-[#f1f3f4] group-hover:bg-[#e8f0fe] text-[#5f6368] group-hover:text-[#1a73e8] flex items-center justify-center shrink-0 transition-colors">
-              <i class="${entry.icon || 'fa-solid fa-location-dot'} text-xs"></i>
-            </div>
-            <span class="font-medium truncate">${entry.displayName ?? entry.name}</span>
-          </button>
+          <div class="flex items-center gap-0.5">
+            <button type="button" role="option" aria-selected="false" class="flex-1 min-w-0 text-left px-3.5 py-2.5 text-sm rounded-xl hover:bg-[#f1f3f4] active:bg-[#e8eaed] flex items-center gap-3 transition-colors text-[#202124] group" data-country="${entry.name}">
+              <div class="search-option-icon w-6 h-6 rounded-full bg-[#f1f3f4] group-hover:bg-[#e8f0fe] text-[#5f6368] group-hover:text-[#1a73e8] flex items-center justify-center shrink-0 transition-colors">
+                <i class="${entry.icon || 'fa-solid fa-location-dot'} text-xs"></i>
+              </div>
+              <span class="font-medium truncate">${entry.displayName ?? entry.name}</span>
+            </button>
+            ${guideLink}
+          </div>
         `;
       }).join('');
     }

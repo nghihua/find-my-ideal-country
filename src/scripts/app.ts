@@ -18,6 +18,7 @@ import { loadQuizAnswers } from './quizStore';
 import { initSearch } from './search';
 import type { SearchEntry } from './search';
 import { showToast } from './toast';
+import { countrySlug } from './countrySlug';
 import { initAuthorModal } from './author';
 import { watchScrollFade } from './scrollAffordance';
 import { initLocale, localeFromDocument, getLocale, t } from '../i18n';
@@ -110,6 +111,7 @@ function getSearchEntries(): SearchEntry[] {
       displayName: localized === country.name ? undefined : localized,
       icon: country.icon,
       rawName: rawByDisplayName.get(country.name),
+      guide: true,
     });
     seen.add(country.name);
   }
@@ -156,6 +158,18 @@ window.addEventListener('load', async () => {
   initSearch(getSearchEntries, selectCountryByName);
 
   await initWorldMap(selectCountry, resetZoom);
+
+  // Deep link (docs/seo-plan.md Phase 1): the static country-guide pages CTA
+  // to /{locale}/?country={slug}; once the map geometry is loaded we resolve
+  // the slug back to its canonical catalog name and pre-select it. Unknown
+  // slugs are ignored — the app just opens in its default state.
+  const deepLinkSlug = new URLSearchParams(window.location.search).get('country');
+  if (deepLinkSlug) {
+    const match = getAllGlobalCountries(getLocale()).find(
+      (country) => countrySlug(country.name) === deepLinkSlug,
+    );
+    if (match) selectCountryByName(match.name);
+  }
 
   // Event listeners
   document.getElementById('close-panel-btn')!.addEventListener('click', closeCountryPanel);

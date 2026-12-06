@@ -60,6 +60,13 @@ const nameOf = (l: string) => LOCALE_DISPLAY_NAMES[l as keyof typeof LOCALE_DISP
             </div>
         </details>
 
+        <!-- Country-guides index (docs/seo-plan.md §6): one click from the app;
+             icon-only on mobile to fit the pill, full label from md up. -->
+        <a href={`/${current}/countries/`} title={t('header.countryGuides')} aria-label={t('header.countryGuides')} class="inline-flex items-center gap-1.5 px-2.5 h-8 rounded-full text-xs font-medium text-[#5f6368] hover:bg-[#f1f3f4] hover:text-[#1a73e8] whitespace-nowrap transition-colors">
+            <i class="fa-solid fa-book-open text-[10px]" aria-hidden="true"></i>
+            <span class="hidden md:inline">{t('header.countryGuides')}</span>
+        </a>
+
         <!-- Reset the map to its full-world view -->
         <button id="reset-zoom-btn" type="button" aria-label={t('header.resetZoom')} title={t('header.resetZoom')} class="w-8 h-8 rounded-full bg-transparent hover:bg-[#f1f3f4] active:bg-[#e8eaed] text-[#5f6368] hover:text-[#202124] flex items-center justify-center transition-colors">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

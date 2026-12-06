@@ -1,0 +1,261 @@
+---
+// Prerendered country dossier pages (docs/seo-plan.md Phase 1): one static
+// HTML page per catalog country × locale, built from the same
+// getCompleteCountryProfile() assembler the client app uses — no duplicate
+// content pipeline, ever. Body is plain crawlable HTML; no client script and
+// no JS-gated content.
+import Layout from '../../../layouts/Layout.astro';
+import { tFor, initLocale } from '../../../i18n';
+import { getLocalizedName } from '../../../i18n/countryNames';
+import { loadContentLocale } from '../../../data/content';
+import { getAllGlobalCountries } from '../../../data/globalCountries';
+import { describeClimateProfile } from '../../../data/climateProfiles';
+import { localizedRegionLabel } from '../../../scripts/regionLabels';
+import { countrySlug } from '../../../scripts/countrySlug';
+import type { CountryData } from '../../../data/countries';
+
+export async function getStaticPaths() {
+  // Every GLOBAL_COUNTRY_METADATA + COUNTRY_DATABASE key × both locales, so
+  // the page count grows automatically when countries are added.
+  const paths: { params: { locale: string; slug: string }; props: { country: CountryData } }[] = [];
+  for (const locale of ['en', 'vi']) {
+    await loadContentLocale(locale);
+    for (const country of getAllGlobalCountries(locale)) {
+      paths.push({
+        params: { locale, slug: countrySlug(country.name) },
+        props: { country },
+      });
+    }
+  }
+  return paths;
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+await loadContentLocale(locale);
+const t = tFor(locale);
+
+const country: CountryData = Astro.props.country;
+const name = country.name;
+const displayName = getLocalizedName(name, locale);
+const slug = countrySlug(name);
+
+const title = t('guide.docTitle', { name: displayName });
+// Meta description: the profile tagline, trimmed to ~155 chars on a word
+// boundary (taglines come from the QC-gated content layer).
+const rawDescription = country.tagline;
+const description = rawDescription.length <= 155
+  ? rawDescription
+  : `${rawDescription.slice(0, rawDescription.slice(0, 155).lastIndexOf(' '))}…`;
+
+const regionLabel = localizedRegionLabel(country.region, locale);
+const climateLine = describeClimateProfile(country.climateProfile, locale);
+
+// Cross-linking (docs/seo-plan.md §5): same-region neighbors, catalog order.
+const neighbors = getAllGlobalCountries(locale).filter(
+  (c) => c.region === country.region && c.name !== name,
+);
+
+// App deep link: ?country={slug} pre-selects the country in the interactive map.
+const mapUrl = `/${locale}/?country=${slug}`;
+
+// JSON-LD (docs/seo-plan.md §4): Country + FAQPage built from the profile —
+// the FAQ pairs are rendered visibly on the page too.
+const faqCostAnswer = `${t('guide.faqCostA', { name: displayName, cost: country.cost })} ${country.costOfLiving}`;
+const hazardNote = country.practical?.hazardNote;
+const faqSafetyAnswer = `${t('guide.faqSafetyA', { name: displayName, safety: country.safety })}${hazardNote ? ` ${hazardNote}` : ''}`;
+const faqWlbAnswer = `${t('guide.faqWlbA', { name: displayName, wlb: country.wlb })} ${country.workday}`;
+const faqEntries = [
+  { q: t('guide.faqCostQ', { name: displayName }), a: faqCostAnswer },
+  { q: t('guide.faqSafetyQ', { name: displayName }), a: faqSafetyAnswer },
+  { q: t('guide.faqWlbQ', { name: displayName }), a: faqWlbAnswer },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Country',
+    name,
+    url: new URL(`${locale}/countries/${slug}/`, Astro.site).href,
+    inLanguage: locale,
+    containedInPlace: { '@type': 'AdministrativeArea', name: country.region },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: locale,
+    mainEntity: faqEntries.map((entry) => ({
+      '@type': 'Question',
+      name: entry.q,
+      acceptedAnswer: { '@type': 'Answer', text: entry.a },
+    })),
+  },
+];
+
+const metrics = [
+  { label: t('panel.metricCost'), value: country.cost, icon: 'fa-solid fa-coins' },
+  { label: t('panel.metricWorkLife'), value: country.wlb, icon: 'fa-solid fa-scale-balanced' },
+  { label: t('panel.metricSafety'), value: country.safety, icon: 'fa-solid fa-shield-halved' },
+];
+---
+
+<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={`${locale}/countries/${slug}/`} jsonLd={jsonLd}>
+    <!-- Guide chrome: brand → app, index, and same-page language switch. -->
+    <header class="border-b border-[#dadce0] bg-white">
+        <nav class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3" aria-label={t('guide.backToMap')}>
+            <div class="flex items-center gap-4 min-w-0">
+                <a href={`/${locale}/`} class="flex items-center gap-2 shrink-0">
+                    <span class="w-8 h-8 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </span>
+                    <span class="font-display font-medium text-sm text-[#202124] truncate">Tui đi đâu</span>
+                </a>
+                <a href={`/${locale}/countries/`} class="text-sm text-[#5f6368] hover:text-[#1a73e8] transition-colors truncate">{t('guide.allCountries')}</a>
+            </div>
+            <div class="flex items-center gap-2 shrink-0 text-sm">
+                <a href={`/en/countries/${slug}/`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class={locale === 'en' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>EN</a>
+                <span class="text-[#dadce0]" aria-hidden="true">/</span>
+                <a href={`/vi/countries/${slug}/`} lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class={locale === 'vi' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>VI</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
+        <!-- Title block -->
+        <div class="space-y-3">
+            <p class="text-xs font-medium uppercase tracking-wider text-[#1a73e8] flex items-center gap-1.5">
+                <i class={country.icon}></i> {regionLabel}
+            </p>
+            <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-[#202124]">{displayName}</h1>
+            <p class="text-base text-[#5f6368] leading-relaxed">“{country.tagline}”</p>
+        </div>
+
+        <!-- Metrics strip -->
+        <section class="grid grid-cols-1 sm:grid-cols-3 gap-3" aria-label={t('dossier.scorecardTitle')}>
+            {metrics.map((metric) => (
+                <div class="bg-white border border-[#dadce0] rounded-2xl p-4 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
+                    <div class="flex items-center gap-2 text-[11px] uppercase tracking-wider text-[#5f6368] font-medium">
+                        <i class={metric.icon} aria-hidden="true"></i> {metric.label}
+                    </div>
+                    <div class="mt-1 font-display text-lg font-medium text-[#202124]">{metric.value}</div>
+                </div>
+            ))}
+        </section>
+
+        <!-- Climate line -->
+        <section class="space-y-1.5">
+            <h2 class="font-display font-medium text-sm text-[#202124] flex items-center gap-2">
+                <span class="w-7 h-7 rounded-full bg-[#fef7e0] text-[#b06000] flex items-center justify-center text-xs"><i class="fa-solid fa-temperature-half"></i></span>
+                {t('guide.climateTitle')}
+            </h2>
+            <p class="text-sm text-[#3c4043] leading-relaxed">{climateLine}</p>
+        </section>
+
+        <!-- Prose: culture, people, cost of living -->
+        <section class="space-y-3">
+            <article class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.08)]">
+                <h2 class="font-display font-medium text-base text-[#202124] mb-1.5">{t('dossier.cultureTitle')}</h2>
+                <p class="text-sm text-[#3c4043] leading-relaxed">{country.culture}</p>
+            </article>
+            <article class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.08)]">
+                <h2 class="font-display font-medium text-base text-[#202124] mb-1.5">{t('dossier.peopleTitle')}</h2>
+                <p class="text-sm text-[#3c4043] leading-relaxed">{country.people}</p>
+            </article>
+            <article class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.08)]">
+                <h2 class="font-display font-medium text-base text-[#202124] mb-1.5">{t('dossier.costOfLivingTitle')}</h2>
+                <p class="text-sm text-[#3c4043] leading-relaxed">{country.costOfLiving}</p>
+            </article>
+        </section>
+
+        <!-- Daily rhythm -->
+        <section class="space-y-3">
+            <article class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.08)]">
+                <h2 class="font-display font-medium text-base text-[#202124] mb-1.5">{t('dossier.workdayTitle')}</h2>
+                <p class="text-sm text-[#3c4043] leading-relaxed">{country.workday}</p>
+            </article>
+            <article class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.08)]">
+                <h2 class="font-display font-medium text-base text-[#202124] mb-1.5">{t('dossier.eveningTitle')}</h2>
+                <p class="text-sm text-[#3c4043] leading-relaxed">{country.evening}</p>
+            </article>
+        </section>
+
+        <!-- Upsides & downsides -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="bg-[#e6f4ea] border border-[#ceead6] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+                <h2 class="font-display font-medium text-sm text-[#137333] flex items-center gap-2 mb-3">
+                    <i class="fa-solid fa-circle-check text-[#34a853]"></i> {t('dossier.upsidesTitle')}
+                </h2>
+                <ul class="space-y-2.5 text-sm text-[#202124] leading-relaxed">
+                    {country.upsides.map((item) => (
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#34a853] text-xs mt-1 shrink-0"></i><span>{item}</span></li>
+                    ))}
+                </ul>
+            </div>
+            <div class="bg-[#fce8e6] border border-[#fad2cf] rounded-2xl p-4 sm:p-5 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+                <h2 class="font-display font-medium text-sm text-[#c5221f] flex items-center gap-2 mb-3">
+                    <i class="fa-solid fa-circle-exclamation text-[#ea4335]"></i> {t('dossier.downsidesTitle')}
+                </h2>
+                <ul class="space-y-2.5 text-sm text-[#202124] leading-relaxed">
+                    {country.downsides.map((item) => (
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-minus text-[#ea4335] text-xs mt-1 shrink-0"></i><span>{item}</span></li>
+                    ))}
+                </ul>
+            </div>
+        </section>
+
+        <!-- Reality check -->
+        <section class="bg-[#fef7e0] border border-[#fce8b2] border-l-4 border-l-[#fbbc04] rounded-2xl p-4 sm:p-5 space-y-1.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
+            <h2 class="text-xs font-semibold uppercase tracking-wider text-[#b06000] flex items-center gap-1.5">
+                <i class="fa-solid fa-triangle-exclamation text-[#f29900]"></i> {t('dossier.realityCheckTitle')}
+            </h2>
+            <p class="text-sm text-[#3c4043] leading-relaxed">{country.realityCheck || t('dossier.realityCheckFallback')}</p>
+        </section>
+
+        <!-- FAQ: rendered visibly, mirrored in the FAQPage JSON-LD above -->
+        <section class="space-y-3">
+            <h2 class="font-display text-xl font-medium text-[#202124]">{t('guide.faqTitle')}</h2>
+            {faqEntries.map((entry) => (
+                <details class="bg-white border border-[#dadce0] rounded-2xl p-4 shadow-[0_1px_2px_rgba(60,64,67,0.08)]">
+                    <summary class="font-medium text-sm text-[#202124] cursor-pointer">{entry.q}</summary>
+                    <p class="mt-2 text-sm text-[#3c4043] leading-relaxed">{entry.a}</p>
+                </details>
+            ))}
+        </section>
+
+        <!-- CTA back into the interactive app -->
+        <section class="bg-[#e8f0fe] border border-[#d2e3fc] rounded-2xl p-5 sm:p-6 space-y-3">
+            <h2 class="font-display text-lg font-medium text-[#174ea6]">{t('guide.exploreOnMap', { name: displayName })}</h2>
+            <p class="text-sm text-[#3c4043] leading-relaxed">{t('guide.ctaBody', { name: displayName })}</p>
+            <a href={mapUrl} class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1a73e8] hover:bg-[#174ea6] text-white text-sm font-medium transition-colors">
+                <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> {t('guide.backToMap')}
+            </a>
+        </section>
+
+        <!-- Dossier → dossier cross-links: same-region neighbors -->
+        {neighbors.length > 0 && (
+            <section class="space-y-3">
+                <h2 class="font-display text-xl font-medium text-[#202124]">{t('guide.neighbors', { region: regionLabel })}</h2>
+                <ul class="flex flex-wrap gap-2">
+                    {neighbors.map((neighbor) => (
+                        <li>
+                            <a href={`/${locale}/countries/${countrySlug(neighbor.name)}/`} class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-[#dadce0] hover:bg-[#f1f3f4] text-sm text-[#202124] transition-colors">
+                                <i class={`${neighbor.icon} text-[#5f6368] text-xs`} aria-hidden="true"></i> {getLocalizedName(neighbor.name, locale)}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </section>
+        )}
+    </main>
+
+    <footer class="border-t border-[#dadce0] bg-white">
+        <div class="max-w-3xl mx-auto px-4 py-4 text-sm text-[#5f6368] flex items-center justify-between gap-3">
+            <span>© {new Date().getFullYear()} Tui đi đâu</span>
+            <a href={`/${locale}/`} class="hover:text-[#1a73e8] transition-colors">{t('guide.backToMap')}</a>
+        </div>
+    </footer>
+</Layout>

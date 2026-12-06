@@ -6,8 +6,7 @@ import type { UIStrings } from './en';
 // build time).
 
 export const vi: UIStrings = {
-  'layout.title':
-    'Tui đi đâu — Bản đồ tương tác về lối sống và cơ hội định cư',
+  'layout.title': 'Tui đi đâu — Bản đồ tương tác về lối sống và cơ hội định cư',
   'layout.description':
     'So sánh 200 quốc gia để tìm nơi sống phù hợp với bạn. Khám phá bản đồ thế giới tương tác, làm trắc nghiệm lối sống và tìm hiểu thông tin thực tế về cuộc sống và định cư tại từng điểm đến.',
   'header.brand.title': 'Tui đi đâu',
@@ -17,6 +16,7 @@ export const vi: UIStrings = {
   'header.searchLabel': 'Tìm quốc gia hoặc điểm đến',
   'header.searchPlaceholder': 'Nhập tên quốc gia...',
   'header.langSwitch': 'Đổi ngôn ngữ',
+  'header.countryGuides': 'Cẩm nang quốc gia',
   'panel.regionFallback': 'Khu vực',
   'panel.titleFallback': 'Tên quốc gia',
   'panel.taglineFallback': 'Đôi nét về cuộc sống ở đây',
@@ -27,7 +27,7 @@ export const vi: UIStrings = {
   'panel.metricCostBasis':
     'Ước tính cho một người: căn hộ một phòng ngủ khiêm tốn ngoài trung tâm, đồ ăn địa phương, giao thông công cộng.',
   'panel.metricCostNote': 'Ở một mình · 1PN · ăn uống bình dân',
-  'quiz.fab': 'Tui đi đâu',
+  'quiz.fab': 'Tui hợp ở đâu?',
   'quiz.modalTitle': 'Tui hợp ở đâu?',
   'quiz.modalSubtitle': 'Khám phá nơi sống lý tưởng trong hơn 170 điểm đến',
   'quiz.closeTitle': 'Đóng',
@@ -57,7 +57,7 @@ export const vi: UIStrings = {
   'quiz.relaxed.continent': 'Châu lục',
   'quiz.matchPercent': 'Mức độ phù hợp: {percent}%',
   'quiz.youShouldLiveIn': 'Có vẻ {name} là nơi dành cho bạn!',
-  'quiz.monthlyBudget': 'Ngân sách hàng tháng',
+  'quiz.monthlyBudget': 'Chi phí sống (tháng)',
   'quiz.workLife': 'Cân bằng công việc và cuộc sống',
   'quiz.safetyScore': 'Điểm an toàn',
   'quiz.weatherIn': 'Thời tiết điển hình tại {name}',
@@ -311,6 +311,7 @@ export const vi: UIStrings = {
   'dossier.costOfLivingTitle': 'Chi tiết chi phí sinh hoạt',
   'dossier.learnMore': 'Tìm hiểu thêm về {name}',
   'dossier.onWikipedia': '{name} trên Wikipedia',
+  'dossier.readFullGuide': 'Đọc cẩm nang đầy đủ về quốc gia này',
   'search.noResults': 'Không tìm thấy quốc gia phù hợp',
   'map.loading': 'Đang tải bản đồ thế giới...',
   'map.loadError': 'Không thể tải bản đồ. Vui lòng kiểm tra kết nối mạng.',
@@ -344,4 +345,28 @@ export const vi: UIStrings = {
   'author.copiedToast': 'Đã sao chép email!',
   'author.emailFallbackToast': 'Email: {email}',
   'toast.default': 'Thông báo',
+
+  // Country guide pages (docs/seo-plan.md Phase 1)
+  'guide.docTitle':
+    'Sống ở {name}: chi phí, cân bằng công việc & ưu nhược điểm thẳng thắn — Tui đi đâu',
+  'guide.backToMap': 'Bản đồ tương tác',
+  'guide.allCountries': 'Toàn bộ cẩm nang quốc gia',
+  'guide.indexTitle': 'Cẩm nang quốc gia',
+  'guide.indexSubtitle':
+    'Chi phí sinh hoạt, cân bằng công việc – cuộc sống và ưu/nhược điểm thẳng thắn cho {count} điểm đến — chính những hồ sơ mà ứng dụng đang dùng.',
+  'guide.climateTitle': 'Khí hậu',
+  'guide.neighbors': 'Các quốc gia khác tại {region}',
+  'guide.exploreOnMap': 'Khám phá {name} trên bản đồ tương tác',
+  'guide.ctaBody':
+    'So sánh {name} với mọi điểm đến khác trên bản đồ, hoặc làm bài trắc nghiệm để xem nơi này hợp với lối sống của bạn đến đâu.',
+  'guide.faqTitle': 'Câu hỏi thường gặp',
+  'guide.faqCostQ': 'Sống ở {name} mỗi tháng tốn bao nhiêu?',
+  'guide.faqCostA':
+    'Chi phí sống cho một người ở {name} ước tính khoảng {cost} mỗi tháng.',
+  'guide.faqSafetyQ':
+    '{name} có an toàn cho người nước ngoài và người sống một mình không?',
+  'guide.faqSafetyA':
+    'Trên thang an toàn 10 điểm của trang, {name} đạt {safety}.',
+  'guide.faqWlbQ': 'Cân bằng công việc – cuộc sống ở {name} thế nào?',
+  'guide.faqWlbA': '{name} đạt {wlb}/10 về cân bằng công việc – cuộc sống.',
 };

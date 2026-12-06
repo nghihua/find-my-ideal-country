@@ -18,6 +18,7 @@ export const en = {
   'header.searchLabel': 'Search destinations',
   'header.searchPlaceholder': 'Search destinations...',
   'header.langSwitch': 'Switch language',
+  'header.countryGuides': 'Country guides',
 
   // Country panel (side dossier sheet)
   'panel.regionFallback': 'Region',
@@ -32,7 +33,7 @@ export const en = {
   'panel.metricCostNote': 'Solo renter · modest 1BR · local food',
 
   // Quiz
-  'quiz.fab': 'Tui đi đâu (Where Should I Go?)',
+  'quiz.fab': 'Find my ideal country',
   'quiz.modalTitle': 'Lifestyle & Relocation Matcher',
   'quiz.modalSubtitle': 'Find your ideal home across 170+ destinations',
   'quiz.closeTitle': 'Close',
@@ -327,6 +328,7 @@ export const en = {
   'dossier.costOfLivingTitle': 'Cost of Living Breakdown',
   'dossier.learnMore': 'Learn more about {name}',
   'dossier.onWikipedia': '{name} on Wikipedia',
+  'dossier.readFullGuide': 'Read the full country guide',
 
   // Search
   'search.noResults': 'No matching country found',
@@ -370,6 +372,29 @@ export const en = {
 
   // Toast default placeholder (overwritten by JS before display)
   'toast.default': 'Notification',
+
+  // Country guide pages (docs/seo-plan.md Phase 1)
+  'guide.docTitle':
+    'Living in {name}: costs, work-life & honest pros and cons — Tui đi đâu',
+  'guide.backToMap': 'Interactive map',
+  'guide.allCountries': 'All country guides',
+  'guide.indexTitle': 'Country Guides',
+  'guide.indexSubtitle':
+    'Living costs, work-life balance, and honest pros and cons for {count} destinations — the same dossiers the app uses.',
+  'guide.climateTitle': 'Climate',
+  'guide.neighbors': 'More countries in {region}',
+  'guide.exploreOnMap': 'Explore {name} on the interactive map',
+  'guide.ctaBody':
+    'Compare {name} against every other destination on the map, or take the quiz to see how well it fits your lifestyle.',
+  'guide.faqTitle': 'Frequently asked questions',
+  'guide.faqCostQ': 'How much does it cost to live in {name} per month?',
+  'guide.faqCostA':
+    "A modest single-person budget in {name} is estimated at {cost} per month.",
+  'guide.faqSafetyQ': 'Is {name} safe for foreigners and solo expats?',
+  'guide.faqSafetyA':
+    "On this site's 10-point safety scale, {name} scores {safety}.",
+  'guide.faqWlbQ': 'How is the work-life balance in {name}?',
+  'guide.faqWlbA': '{name} scores {wlb} out of 10 for work-life balance.',
 } as const;
 
 export type UIStrings = typeof en;

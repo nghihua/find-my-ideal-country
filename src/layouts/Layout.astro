@@ -5,32 +5,49 @@ import { t, DEFAULT_LOCALE } from '../i18n';
 
 interface Props {
   locale?: string;
+  /** Per-page <title>; falls back to the i18n dictionary app title. */
+  title?: string;
+  /** Per-page meta description; falls back to the i18n dictionary app description. */
+  description?: string;
+  /** Canonical path relative to the site root, trailing slash included
+   *  (e.g. "en/countries/portugal/"); defaults to the locale app shell. */
+  canonicalPath?: string;
+  /** JSON-LD objects for this page; replaces the default WebApplication block. */
+  jsonLd?: Record<string, unknown>[];
+  /** False on the static country-guide pages (docs/seo-plan.md Phase 1): no
+   *  app.ts boot script, no D3/topojson CDN, and a scrollable body — the app
+   *  shell locks body scroll for the full-screen map. */
+  appShell?: boolean;
 }
 
 // Localized document head: <html lang>, <title>, and meta description resolve
 // through the i18n dictionary (see docs/i18n-plan.md, Phase 0). Canonical and
 // hreflang alternates build on the `site` URL in astro.config.mjs.
-const { locale = DEFAULT_LOCALE } = Astro.props;
-const canonicalUrl = new URL(`${locale}/`, Astro.site).href;
+const { locale = DEFAULT_LOCALE, appShell = true } = Astro.props;
+const canonicalPath = Astro.props.canonicalPath ?? `${locale}/`;
+const canonicalUrl = new URL(canonicalPath, Astro.site).href;
 const ogLocale = locale === 'vi' ? 'vi_VN' : 'en_US';
 // Google Analytics 4 is opt-in: set PUBLIC_GA4_ID (e.g. "G-XXXXXXXXXX") at
 // build time to inject gtag.js; without it no GA script ships.
 const ga4Id = import.meta.env.PUBLIC_GA4_ID;
-const title = t('layout.title', undefined, locale);
-const description = t('layout.description', undefined, locale);
+const title = Astro.props.title ?? t('layout.title', undefined, locale);
+const description = Astro.props.description ?? t('layout.description', undefined, locale);
 const ogImage = new URL('og-image.png', Astro.site).href;
 // JSON-LD: WebApplication helps Google understand this is an interactive tool
-// rather than a plain article page.
-const jsonLd = JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'WebApplication',
-  name: title,
-  url: canonicalUrl,
-  description,
-  applicationCategory: 'TravelApplication',
-  operatingSystem: 'Web',
-  inLanguage: locale,
-});
+// rather than a plain article page; guide pages pass their own objects.
+const jsonLdObjects: Record<string, unknown>[] = Astro.props.jsonLd ?? [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: title,
+    url: canonicalUrl,
+    description,
+    applicationCategory: 'TravelApplication',
+    operatingSystem: 'Web',
+    inLanguage: locale,
+  },
+];
+const jsonLd = JSON.stringify(jsonLdObjects.length === 1 ? jsonLdObjects[0] : jsonLdObjects);
 ---
 
 <!DOCTYPE html>
@@ -41,9 +58,11 @@ const jsonLd = JSON.stringify({
     <title>{title}</title>
     <meta name="description" content={description}>
     <link rel="canonical" href={canonicalUrl}>
-    <link rel="alternate" hreflang="en" href={new URL('en/', Astro.site).href}>
-    <link rel="alternate" hreflang="vi" href={new URL('vi/', Astro.site).href}>
-    <link rel="alternate" hreflang="x-default" href={new URL('en/', Astro.site).href}>
+    {/* hreflang alternates mirror the canonical path with the other locale
+        prefix; guide pages pass their own canonicalPath, app pages default. */}
+    <link rel="alternate" hreflang="en" href={new URL(canonicalPath.replace(/^[^/]+/, 'en'), Astro.site).href}>
+    <link rel="alternate" hreflang="vi" href={new URL(canonicalPath.replace(/^[^/]+/, 'vi'), Astro.site).href}>
+    <link rel="alternate" hreflang="x-default" href={new URL(canonicalPath.replace(/^[^/]+/, 'en'), Astro.site).href}>
     <meta property="og:site_name" content="Tui đi đâu">
     <meta property="og:title" content={title}>
     <meta property="og:description" content={description}>
@@ -60,9 +79,13 @@ const jsonLd = JSON.stringify({
     <script type="application/ld+json" set:html={jsonLd} />
     <!-- Tailwind is compiled at build time (tailwind.config.js + postcss.config.cjs);
          theme colors/fonts/shadows and the content globs live in tailwind.config.js. -->
-    <!-- D3.js & TopoJSON for Interactive World Map -->
-    <script is:inline src="https://d3js.org/d3.v7.min.js"></script>
-    <script is:inline src="https://unpkg.com/topojson-client@3"></script>
+    {appShell && (
+      <>
+        <!-- D3.js & TopoJSON for Interactive World Map -->
+        <script is:inline src="https://d3js.org/d3.v7.min.js"></script>
+        <script is:inline src="https://unpkg.com/topojson-client@3"></script>
+      </>
+    )}
     <!-- Google Fonts: Google Sans Text, Roboto, Roboto Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,10 +113,12 @@ const jsonLd = JSON.stringify({
      with 100dvh where the browser supports it (see the @supports block there).
      Tailwind emits utilities alphabetically, so a "smarter" sibling class like
      h-dvh would sort before h-screen and never win — hence this single class. -->
-<body class="bg-paper-100 text-paper-900 overflow-hidden select-none h-screen w-screen relative font-sans">
+<body class={appShell
+  ? 'bg-paper-100 text-paper-900 overflow-hidden select-none h-screen w-screen relative font-sans'
+  : 'bg-paper-100 text-paper-900 font-sans'}>
     <slot />
 
     <Analytics />
-    <script src="../scripts/app.ts"></script>
+    {appShell && <script src="../scripts/app.ts"></script>}
 </body>
 </html>
