@@ -1,4 +1,4 @@
-// Vietnamese mirror of REGIONAL_TEMPLATES (src/data/countries.ts) — Phase 2.
+// Vietnamese mirror of REGIONAL_TEMPLATES (src/data/countries.ts), Phase 2.
 // Machine fields (cost, wlb, safety, dimensions) are copied verbatim from the
 // English templates; only the prose fields are translated. Loaded lazily by
 // loadContentLocale('vi') so English users never download this chunk. Any
@@ -59,7 +59,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
     people:
       'Ấm áp, hiếu khách và nặng nghĩa cộng đồng, tôn trọng người lớn tuổi, và mang theo một khí thế khởi nghiệp rất trẻ trung.',
     costOfLiving:
-      'Đáng tiền nổi tiếng — đồ ăn đường phố tươi, dịch vụ trong nước và phương tiện công cộng đều dễ chịu, trong khi hàng xa xỉ nhập khẩu thì đắt hơn.',
+      'Đáng tiền nổi tiếng, đồ ăn đường phố tươi, dịch vụ trong nước và phương tiện công cộng đều dễ chịu, trong khi hàng xa xỉ nhập khẩu thì đắt hơn.',
     workday:
       'Nhịp làm việc nhanh và tràn đầy năng lượng, thường bắt đầu sớm, có bữa trưa cùng đồng nghiệp và kết nối số mạnh mẽ.',
     evening:
@@ -95,7 +95,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
     safety: '7.2 / 10',
     culture:
       'Rực rỡ và đa dạng, in hằn dấu ảnh bản địa, châu Âu và các luồng nhập cư. Âm nhạc, tiệc nướng ngoài trời và những buổi quây quần gia đình là mấu chốt của đời sống cộng đồng.',
-    people: 'Cởi mở, hay trò chuyện và dễ mến — quen bạn mới đến rất tự nhiên.',
+    people: 'Cởi mở, hay trò chuyện và dễ mến, quen bạn mới đến rất tự nhiên.',
     costOfLiving:
       'Từ rất dễ chịu ở các đô thị Mỹ Latinh đến đắt đỏ ở các trung tâm đô thị Bắc Mỹ. Mua ô tô là chuyện thường thấy ngoài các lõi đô thị lớn.',
     workday:
@@ -132,7 +132,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
     wlb: '8.0 / 10',
     safety: '6.8 / 10',
     culture:
-      'Cộng đồng gắn bó sâu nặng, giàu chất kể chuyện, âm nhạc và lòng hiếu khách. Tinh thần Ubuntu — ta có vì ta là — là hiện thân của sự nâng đỡ lẫn nhau.',
+      'Cộng đồng gắn bó sâu nặng, giàu chất kể chuyện, âm nhạc và lòng hiếu khách. Tinh thần Ubuntu (ta có vì ta là) là hiện thân của sự nâng đỡ lẫn nhau.',
     people:
       'Ấm áp, bộc trực và niềm nở thật lòng với vị khách biết tôn trọng, giữa những cộng đồng đa ngôn ngữ rực rỡ.',
     costOfLiving:
@@ -182,7 +182,7 @@ export const REGIONAL_TEMPLATES_VI: Record<string, RegionalTemplate> = {
     upsides: [
       'Bãi biển, thiên nhiên và không khí trong lành thuộc nhóm tuyệt hảo thế giới.',
       'Chất lượng sống cao cùng nếp sống thảnh thơi.',
-      'Cân bằng công việc — cuộc sống rất chắc tay.',
+      'Cân bằng công việc, cuộc sống rất chắc tay.',
     ],
     downsides: [
       'Đường bay sang châu Âu, châu Á hay châu Mỹ xa và đắt.',

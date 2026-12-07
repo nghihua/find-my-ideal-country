@@ -18,7 +18,7 @@ Japan at 9.8 and Portugal at 9.3 sit in the same top band. The half-point betwee
 
 ## What the quiz measures
 
-The live quiz runs 23 questions across four named stages: Location & Practical Fit, Essentials & Dealbreakers, Daily Lifestyle & Rhythms (plus a Weather Preferences block), and Society, Religion & People, before finishing with Work & Core Priority. Most questions are multi-select with an explicit no-preference option.
+The live quiz runs 25 questions across six named stages: Location & Practical Fit, Essentials & Dealbreakers, Daily Lifestyle & Rhythms, Weather Preferences, and Society, Religion & People, before finishing with Work & Core Priority. Most questions are multi-select with an explicit no-preference option.
 
 A no-preference answer drops out of the denominator entirely, so the percentage runs only over what you told us. Multi-select scoring takes the best match, so if you select two budget tiers you're scored against the better-fitting curve, with no penalty for hedging.
 

@@ -1,6 +1,6 @@
 import type { CountryDossierProse } from '../../countries';
 
-// Vietnamese mirror of content/en/africa-b.ts — Phase 2: translated per
+// Vietnamese mirror of content/en/africa-b.ts, Phase 2: translated per
 // docs/i18n-plan.md; downsides[0] === realityCheck is enforced by
 // scripts/qc-profile-sections.mjs --locale vi.
 
@@ -11,15 +11,15 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tiếng Bồ Đào Nha gần như không thể thiếu khi sử dụng các dịch vụ thường ngày; chất lượng cơ sở hạ tầng khác nhau tùy vùng.',
     culture:
-      'Khuôn viên nhà ở của các gia đình là trung tâm sinh hoạt suốt tuần. Sáng Chủ nhật thường dành cho nhà thờ, sau đó là những bữa trưa gia đình kéo dài đến tận buổi chiều. Trong căn bếp, funge — món bột sắn nấu đặc — và muamba de galinha, món gà hầm dầu cọ, là những món ăn cả nhà quây quần thưởng thức. Mùa Carnival kéo cả thành phố Luanda vào những cuộc diễu hành đường phố, còn kuduro — dòng nhạc dance điện tử mạnh mẽ và phóng khoáng — gần như là âm thanh không thể thiếu trong những bữa tiệc đúng nghĩa.',
+      'Khuôn viên nhà ở của các gia đình là trung tâm sinh hoạt suốt tuần. Sáng Chủ nhật thường dành cho nhà thờ, sau đó là những bữa trưa gia đình kéo dài đến tận buổi chiều. Trong căn bếp, funge (món bột sắn nấu đặc) và muamba de galinha, món gà hầm dầu cọ, là những món ăn cả nhà quây quần thưởng thức. Mùa Carnival kéo cả thành phố Luanda vào những cuộc diễu hành đường phố, còn kuduro (dòng nhạc dance điện tử mạnh mẽ và phóng khoáng) gần như là âm thanh không thể thiếu trong những bữa tiệc đúng nghĩa.',
     people:
-      'Lời chào thường kéo dài và thân tình — một cái bắt tay có thể đi kèm động tác nắm vai và cả loạt câu hỏi thăm về gia đình. Niềm tin được xây dựng qua những bữa ăn và sự giúp đỡ lẫn nhau hơn là vài câu chuyện xã giao. Một khi đã được đón nhận vào một nhóm thân quen, bạn sẽ liên tục nhận được lời mời gặp gỡ. Ở đây, lòng hiếu khách là niềm tự hào của gia đình chứ không đơn thuần là phép lịch sự.',
+      'Lời chào thường kéo dài và thân tình, một cái bắt tay có thể đi kèm động tác nắm vai và cả loạt câu hỏi thăm về gia đình. Niềm tin được xây dựng qua những bữa ăn và sự giúp đỡ lẫn nhau hơn là vài câu chuyện xã giao. Một khi đã được đón nhận vào một nhóm thân quen, bạn sẽ liên tục nhận được lời mời gặp gỡ. Ở đây, lòng hiếu khách là niềm tự hào của gia đình chứ không đơn thuần là phép lịch sự.',
     costOfLiving:
-      'Nguồn thu từ dầu mỏ khiến Angola trở thành một đất nước có hai mặt bằng giá rất khác nhau: funge, cá nướng và taxi đi chung đều rẻ, trong khi hầu hết hàng nhập khẩu — từ phô mai đến đồ điện tử — đều có giá cao hơn đáng kể. Tiền thuê một căn hộ có chất lượng khá ở Luanda có thể ngốn phần lớn ngân sách của người có thu nhập trung bình khá trở lên. Dù vậy, nếu ăn uống theo cách của người địa phương, chi phí sinh hoạt hằng tuần vẫn có thể giữ ở mức thấp.',
+      'Nguồn thu từ dầu mỏ khiến Angola trở thành một đất nước có hai mặt bằng giá rất khác nhau: funge, cá nướng và taxi đi chung đều rẻ, trong khi hầu hết hàng nhập khẩu (từ phô mai đến đồ điện tử) đều có giá cao hơn đáng kể. Tiền thuê một căn hộ có chất lượng khá ở Luanda có thể ngốn phần lớn ngân sách của người có thu nhập trung bình khá trở lên. Dù vậy, nếu ăn uống theo cách của người địa phương, chi phí sinh hoạt hằng tuần vẫn có thể giữ ở mức thấp.',
     workday:
       'Tiếng Bồ Đào Nha chi phối môi trường làm việc, và ngày mới thường bắt đầu khá sớm. Giao thông Luanda nổi tiếng ùn tắc đến mức rời nhà trước 6 giờ sáng để tránh kẹt xe được xem là chuyện bình thường. Ngành dầu khí, ngân hàng và các tổ chức phi chính phủ là những nơi tuyển dụng phần lớn lao động văn phòng. Giờ hành chính thường kéo dài khoảng 8 giờ đến 17 giờ, nhưng chiều thứ Sáu thường kết thúc sớm hơn.',
     evening:
-      'Sau khi trời tối, các musseques — những khu dân cư đông đúc trải rộng trên các sườn đồi ở Luanda — trở nên náo nhiệt. Khói từ các quầy nướng cùng tiếng nhạc kizomba và semba tràn ra từ sân nhà và loa ô tô. Gần vịnh hơn, các quán bar ven biển trên bán đảo Ilha de Luanda đông kín những gia đình đến ăn cá, uống bia Cuca và tận hưởng buổi tối đến tận sau nửa đêm.',
+      'Sau khi trời tối, các musseques (những khu dân cư đông đúc trải rộng trên các sườn đồi ở Luanda) trở nên náo nhiệt. Khói từ các quầy nướng cùng tiếng nhạc kizomba và semba tràn ra từ sân nhà và loa ô tô. Gần vịnh hơn, các quán bar ven biển trên bán đảo Ilha de Luanda đông kín những gia đình đến ăn cá, uống bia Cuca và tận hưởng buổi tối đến tận sau nửa đêm.',
     upsides: [
       'Những đêm nhạc kuduro và sân khấu nhạc sống sôi động mang đến cho Luanda sức sống văn hóa vượt xa quy mô của thành phố.',
       'Cá Đại Tây Dương tươi được đưa đến các chợ trong đất liền mỗi ngày, giúp nguồn thực phẩm giàu đạm có giá phải chăng trên khắp đất nước.',
@@ -37,7 +37,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Khoảng cách giữa các thị trấn rất xa, nguồn nước hạn chế và nhiều dịch vụ tập trung ở Gaborone cùng Maun.',
     culture:
-      "Đời sống của người Setswana được định hình bởi 'botho' — chuẩn mực ứng xử đề cao sự tôn trọng, mở đầu bằng những lời chào thong thả và có đáp lời, rồi lan tới mọi thứ, từ cuộc họp đến đám tang. Đồng tiền nước này mang tên 'pula', nghĩa là mưa — điều quý giá nhất một quốc gia khô hạn có thể mong. Dàn hợp xướng nhà thờ cùng những đám tang đông người chiếm vị trí quan trọng trong lịch sinh hoạt. Đời sống xã hội xoay quanh đám cưới, thi hợp xướng và bóng đá trên radio hơn là giải trí về đêm.",
+      "Đời sống của người Setswana được định hình bởi 'botho' (chuẩn mực ứng xử đề cao sự tôn trọng, mở đầu bằng những lời chào thong thả và có đáp lời, rồi lan tới mọi thứ, từ cuộc họp đến đám tang. Đồng tiền nước này mang tên 'pula', nghĩa là mưa) điều quý giá nhất một quốc gia khô hạn có thể mong. Dàn hợp xướng nhà thờ cùng những đám tang đông người chiếm vị trí quan trọng trong lịch sinh hoạt. Đời sống xã hội xoay quanh đám cưới, thi hợp xướng và bóng đá trên radio hơn là giải trí về đêm.",
     people:
       'Người Batswana thường điềm đạm và lịch thiệp. Sự thân tình được xây dựng qua những lời trêu đùa nhẹ nhàng hơn là kiểu bỗ bã, ồn ào. Mọi cuộc trò chuyện đều nên mở đầu bằng một lời chào tử tế; bỏ qua bước này bị xem là thiếu tôn trọng chứ không phải nhanh gọn. Người mới thường dễ được đón nhận vào các nhóm sinh hoạt nhà thờ và khu dân cư, dù để xây dựng những mối quan hệ sâu sắc hơn cần có thời gian.',
     costOfLiving:
@@ -45,7 +45,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     workday:
       'Chính phủ là đơn vị tuyển dụng lớn nhất và cũng định hình nhịp làm việc chung: các văn phòng thường hoạt động từ 7:30 đến 12:45, nghỉ trưa rồi làm tiếp từ 13:45 đến 16:30; khu vực tư nhân thường theo lịch tương tự. Trung tâm thương mại của Gaborone nhanh chóng vắng vẻ khi các bộ ngành đóng cửa. Các cuộc họp thường bắt đầu bằng lời chào hỏi đúng phép, còn việc đến đúng giờ đơn giản là điều được mặc định.',
     evening:
-      'Buổi tối thường xoay quanh những bữa braai — tiệc nướng ngoài trời — cùng gia đình trong sân nhà, hoặc các khu mua sắm kết hợp ăn uống. Game City, Riverwalk và Airport Junction đóng vai trò như những không gian sinh hoạt chung của thành phố, với rạp chiếu phim và quán bar thể thao. Các cửa hàng thường kết thúc hoạt động mua sắm vào khoảng 13 giờ thứ Bảy, còn Chủ nhật thực sự yên tĩnh.',
+      'Buổi tối thường xoay quanh những bữa braai (tiệc nướng ngoài trời) cùng gia đình trong sân nhà, hoặc các khu mua sắm kết hợp ăn uống. Game City, Riverwalk và Airport Junction đóng vai trò như những không gian sinh hoạt chung của thành phố, với rạp chiếu phim và quán bar thể thao. Các cửa hàng thường kết thúc hoạt động mua sắm vào khoảng 13 giờ thứ Bảy, còn Chủ nhật thực sự yên tĩnh.',
     upsides: [
       'Nền hành chính công thuộc nhóm minh bạch và ít tham nhũng nhất châu Phi, nhờ đó các thủ tục giấy tờ thường ngày tương đối suôn sẻ.',
       'Chỉ cần một bình xăng đầy là bạn đã có thể dành cuối tuần giữa thiên nhiên hoang dã; nhiều khi cả điểm ngắm cảnh rộng lớn sẽ chỉ có riêng bạn.',
@@ -63,7 +63,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Căng thẳng chính trị, cơ sở hạ tầng còn thiếu thốn và mức thu nhập thuộc hàng thấp nhất thế giới.',
     culture:
-      'Chủ nhật thường dành cho nhà thờ — các dàn hợp xướng tập luyện suốt tuần, còn tôn giáo âm thầm hiện diện trong lời chào hỏi và trách nhiệm giữa các thành viên gia đình. Những cuộc trò chuyện thường đan xen nhiều câu tục ngữ; một câu nói đúng lúc đôi khi có sức nặng hơn cả một bài diễn văn dài. Đạp xe gần như là niềm đam mê chung của cả nước, và vào cuối tuần, những con đường đồi núi đông kín các nhóm đạp xe thuộc câu lạc bộ đang tập luyện.',
+      'Chủ nhật thường dành cho nhà thờ, các dàn hợp xướng tập luyện suốt tuần, còn tôn giáo âm thầm hiện diện trong lời chào hỏi và trách nhiệm giữa các thành viên gia đình. Những cuộc trò chuyện thường đan xen nhiều câu tục ngữ; một câu nói đúng lúc đôi khi có sức nặng hơn cả một bài diễn văn dài. Đạp xe gần như là niềm đam mê chung của cả nước, và vào cuối tuần, những con đường đồi núi đông kín các nhóm đạp xe thuộc câu lạc bộ đang tập luyện.',
     people:
       'Người Burundi thường nói năng nhỏ nhẹ và quan sát kỹ trước khi mở lòng với người lạ, nhưng một khi đã thân quen, họ đối đãi rất chân thành và rộng lượng. Lời chào thường kéo dài, đi kèm những câu hỏi thăm cặn kẽ về gia đình; nếu vội vàng bỏ qua, bạn sẽ dễ bị xem là thiếu lịch sự. Lời mời về nhà thường chỉ đến khi hai bên đã đủ thân thiết. Một khi được đón tiếp, bạn có thể sẽ được chủ nhà mời ăn đến no căng bụng.',
     costOfLiving:
@@ -89,15 +89,15 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tiếng Pháp và tiếng Anh là ngôn ngữ chính thức, nhưng mức độ phổ biến và khả năng sử dụng mỗi thứ tiếng khác nhau tùy vùng.',
     culture:
-      'Chơi pétanque dưới những tán xoài là một nét sinh hoạt đường phố quen thuộc, với sự nghiêm túc chẳng kém gì người Pháp. Bữa cơm thường có ndolé — món hầm từ lá đắng và đậu phộng, được xem như món ăn tiêu biểu của đất nước — còn những buổi sum họp gia đình có thể kéo dài hàng giờ. Chủ nhật thường dành cho nhà thờ và bóng đá. Ở Douala, âm thanh của những buổi tối thường là tiếng guitar dồn dập của nhạc bikutsi.',
+      'Chơi pétanque dưới những tán xoài là một nét sinh hoạt đường phố quen thuộc, với sự nghiêm túc chẳng kém gì người Pháp. Bữa cơm thường có ndolé (món hầm từ lá đắng và đậu phộng, được xem như món ăn tiêu biểu của đất nước) còn những buổi sum họp gia đình có thể kéo dài hàng giờ. Chủ nhật thường dành cho nhà thờ và bóng đá. Ở Douala, âm thanh của những buổi tối thường là tiếng guitar dồn dập của nhạc bikutsi.',
     people:
-      "Ồn ào, hài hước và hào sảng khi đã qua những lời chào hỏi ban đầu, người Cameroon coi trọng nghi thức chào hỏi và những biệt danh dí dỏm. Khả năng xoay xở trong mọi hoàn cảnh — 'la débrouille' — được xem là một tài lẻ đáng quý. Chỉ cần hỏi hàng xóm cách giải quyết một việc gì đó, bạn có thể được cuốn vào cả một kế hoạch chung. Người ngoài thường dễ dàng được bắt chuyện; quá khách sáo và giữ kẽ đôi khi lại bị xem là lạnh lùng.",
+      "Ồn ào, hài hước và hào sảng khi đã qua những lời chào hỏi ban đầu, người Cameroon coi trọng nghi thức chào hỏi và những biệt danh dí dỏm. Khả năng xoay xở trong mọi hoàn cảnh ('la débrouille') được xem là một tài lẻ đáng quý. Chỉ cần hỏi hàng xóm cách giải quyết một việc gì đó, bạn có thể được cuốn vào cả một kế hoạch chung. Người ngoài thường dễ dàng được bắt chuyện; quá khách sáo và giữ kẽ đôi khi lại bị xem là lạnh lùng.",
     costOfLiving:
-      'Taxi ghép chạy khắp Douala và Yaoundé với giá rất rẻ, còn bữa sáng ở các quầy hàng ven đường gần như chẳng đáng bao nhiêu. Hàng nhập khẩu và căn hộ tử tế tại những khu dân cư yên tĩnh có thể khá đắt, nhưng các dịch vụ và sản phẩm trong nước — từ rau củ, may đo đến sửa chữa — vẫn có giá phải chăng.',
+      'Taxi ghép chạy khắp Douala và Yaoundé với giá rất rẻ, còn bữa sáng ở các quầy hàng ven đường gần như chẳng đáng bao nhiêu. Hàng nhập khẩu và căn hộ tử tế tại những khu dân cư yên tĩnh có thể khá đắt, nhưng các dịch vụ và sản phẩm trong nước (từ rau củ, may đo đến sửa chữa) vẫn có giá phải chăng.',
     workday:
       'Tính song ngữ thể hiện cả trong thực tế công việc: công chức thường làm từ 7:30 đến 15:30, còn các cuộc họp có thể chuyển qua lại giữa tiếng Pháp và tiếng Anh ngay giữa câu. Doanh nghiệp tư nhân ở Douala thường làm việc khoảng 8:00–17:00. Thứ bậc trong công sở được coi trọng, và giờ nghỉ trưa dài là điều bình thường chứ không cần phải giải thích.',
     evening:
-      'Soya — những xiên thịt bò nướng than ăn kèm nước chấm ớt cay nồng — là món quen thuộc sau giờ làm, thường được thưởng thức tại các quầy nướng ven đường cùng một chai bia Castel ướp lạnh. Sau đó, người ta có thể ghé các quán buvette trong khu phố để nghe nhạc makossa ở khu Akwa của Douala, hoặc xem bóng đá trên màn hình TV tại các quán bar ở Yaoundé.',
+      'Soya (những xiên thịt bò nướng than ăn kèm nước chấm ớt cay nồng) là món quen thuộc sau giờ làm, thường được thưởng thức tại các quầy nướng ven đường cùng một chai bia Castel ướp lạnh. Sau đó, người ta có thể ghé các quán buvette trong khu phố để nghe nhạc makossa ở khu Akwa của Douala, hoặc xem bóng đá trên màn hình TV tại các quán bar ở Yaoundé.',
     upsides: [
       'Núi Cameroon, ngọn núi lửa cao gần 4.000 mét nhìn ra bờ biển, là điểm trekking cuối tuần hấp dẫn; bạn có thể tìm hướng dẫn viên ngay tại thị trấn.',
       'Ẩm thực vô cùng phong phú, kết hợp hương vị vùng duyên hải, rừng nhiệt đới và Sahel trong cùng một đất nước, khiến những bữa ăn tại nhà luôn có nhiều điều để khám phá.',
@@ -126,7 +126,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
       'Các chốt kiểm soát khiến mọi người phải để ý giờ giấc, vì vậy buổi tối thường kết thúc sớm. Tuy nhiên, khi tình hình an ninh cho phép, Bangui vẫn có những buổi tối sôi động: các quán bar ngoài trời dọc sông Ubangi phục vụ bia lạnh trong tiếng nhạc coupé-décalé, còn cá capitaine nướng là món ăn quen thuộc trên bàn.',
     upsides: [
       'Những khoảng rừng thưa ở Dzanga-Sangha là nơi voi rừng và khỉ đột đã quen với sự hiện diện của con người thường xuất hiện. Chuyến đi từ Bangui khá gian nan nhưng có thể trở thành trải nghiệm khó quên.',
-      'Cuộc sống dọc sông Ubangi — từ đánh cá, đi xuồng đến những quán ven sông — tạo nên nét sinh hoạt buổi tối bình dị với chi phí gần như không đáng kể.',
+      'Cuộc sống dọc sông Ubangi (từ đánh cá, đi xuồng đến những quán ven sông) tạo nên nét sinh hoạt buổi tối bình dị với chi phí gần như không đáng kể.',
       'Giúp việc gia đình, thực phẩm tươi và đồ thủ công ở chợ đều có giá phù hợp với túi tiền người dân địa phương.',
     ],
     downsides: [
@@ -141,15 +141,15 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Nắng nóng, cơ sở hạ tầng và tình hình an ninh khác biệt đáng kể giữa các khu vực; hãy tham khảo khuyến cáo chính thức hiện hành.',
     culture:
-      'Tiếng Ả Rập và tiếng Pháp cùng hiện diện trên đường phố: một cuộc mặc cả ở chợ có thể chuyển qua lại giữa hai thứ tiếng chỉ trong vài câu, bên cạnh những ngôn ngữ địa phương. Phép lịch thiệp của vùng Sahel chi phối nhiều tương tác thường ngày, từ những lời chào hỏi dài đến tục đùa vui giữa các nhóm dân tộc — một cách giao tiếp quen thuộc giúp hóa giải căng thẳng bằng những lời trêu chọc có chừng mực. Ở N’Djamena, tản bộ ven sông vào buổi chiều tối là một nếp sinh hoạt quen thuộc, khi các gia đình ra ngoài dạo chơi lúc cái nóng dịu đi.',
+      'Tiếng Ả Rập và tiếng Pháp cùng hiện diện trên đường phố: một cuộc mặc cả ở chợ có thể chuyển qua lại giữa hai thứ tiếng chỉ trong vài câu, bên cạnh những ngôn ngữ địa phương. Phép lịch thiệp của vùng Sahel chi phối nhiều tương tác thường ngày, từ những lời chào hỏi dài đến tục đùa vui giữa các nhóm dân tộc, một cách giao tiếp quen thuộc giúp hóa giải căng thẳng bằng những lời trêu chọc có chừng mực. Ở N’Djamena, tản bộ ven sông vào buổi chiều tối là một nếp sinh hoạt quen thuộc, khi các gia đình ra ngoài dạo chơi lúc cái nóng dịu đi.',
     people:
       'Ban đầu có vẻ kín đáo, nhưng người Chad thường trở nên cởi mở và hài hước khi đôi bên đã làm quen đúng phép. Hiếu khách không chỉ là phép lịch sự mà còn là điều người ta tự hào và sẵn lòng làm hơn cả mong đợi. Người nước ngoài không xuất hiện thường xuyên, nên họ thường được đón tiếp bằng sự lịch thiệp chân thành, có phần cổ điển.',
     costOfLiving:
-      'Các thực phẩm thiết yếu trong nước — kê, gạo, chà là và thịt nướng — có giá thấp, còn quần áo may đo cũng rẻ đến mức đây là lựa chọn phổ biến. Hầu hết hàng hóa công nghiệp phải được vận chuyển bằng đường bộ từ nước ngoài, nên giá hàng nhập khẩu khá cao so với các nước trong khu vực. Nhà ở đạt tiêu chuẩn tiện nghi dành cho người nước ngoài tại N’Djamena cũng nằm ở nhóm đắt đỏ hơn.',
+      'Các thực phẩm thiết yếu trong nước (kê, gạo, chà là và thịt nướng) có giá thấp, còn quần áo may đo cũng rẻ đến mức đây là lựa chọn phổ biến. Hầu hết hàng hóa công nghiệp phải được vận chuyển bằng đường bộ từ nước ngoài, nên giá hàng nhập khẩu khá cao so với các nước trong khu vực. Nhà ở đạt tiêu chuẩn tiện nghi dành cho người nước ngoài tại N’Djamena cũng nằm ở nhóm đắt đỏ hơn.',
     workday:
       'Các văn phòng thường làm việc từ thứ Hai đến thứ Năm, 7:00–15:30, và chỉ mở cửa vào sáng thứ Sáu; giờ nghỉ giữa ngày dành chỗ cho các buổi cầu nguyện. Hoạt động buôn bán cũng điều chỉnh theo cái nóng vùng Sahel: thường từ 8:00 đến 12:30, rồi tiếp tục từ 16:00 đến 20:00. Vì thế, N’Djamena nhộn nhịp nhất vào buổi sáng và khi nắng chiều đã dịu.',
     evening:
-      'Khi trời chạng vạng, những quầy trà bắt đầu đông khách: ghế nhựa, trà bạc hà ngọt được rót từ trên cao xuống và nghi thức thưởng trà thong thả qua ba lượt — ban đầu đắng, sau đó ngọt, rồi ngọt hơn nữa. Bên cạnh đó, những xiên thịt lạc đà nướng trên than cây keo tỏa khói thơm. Các quán shisha gần Đại Thánh đường Hồi giáo thường mở cửa đến khuya hơn những nơi khác.',
+      'Khi trời chạng vạng, những quầy trà bắt đầu đông khách: ghế nhựa, trà bạc hà ngọt được rót từ trên cao xuống và nghi thức thưởng trà thong thả qua ba lượt, ban đầu đắng, sau đó ngọt, rồi ngọt hơn nữa. Bên cạnh đó, những xiên thịt lạc đà nướng trên than cây keo tỏa khói thơm. Các quán shisha gần Đại Thánh đường Hồi giáo thường mở cửa đến khuya hơn những nơi khác.',
     upsides: [
       'Đàn voi tại Vườn quốc gia Zakouma đã phục hồi mạnh mẽ, trở thành một trong những câu chuyện thành công đáng chú ý về bảo tồn động vật hoang dã ở châu Phi. Công viên có thể đến được từ thủ đô trong một chuyến đi cuối tuần dài ngày.',
       'Việc sử dụng song song tiếng Pháp và tiếng Ả Rập trong công việc lẫn đời sống thường nhật là lợi thế mà không nhiều quốc gia có được.',
@@ -169,13 +169,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     culture:
       "'Grand mariage' là một sự kiện trọng đại trong đời người Comoros. Đàn ông có thể dành hàng chục năm tích lũy và gây dựng địa vị để tổ chức đám cưới công khai xa hoa, qua đó đạt được danh xưng xã hội đáng kính. Sự kiện này thường có sự tham gia của cả làng. Trang phục thường ngày kín đáo mà thanh lịch; phụ nữ thường quấn những tấm khăn choàng thêu, gợi nhắc di sản văn hóa Swahili và Ả Rập của quần đảo. Đời sống làng xã vừa gắn kết vừa đậm tính nghi lễ: một ca sinh, đám cưới hay grand mariage có thể khiến cả làng chung tay chuẩn bị nhiều ngày.",
     people:
-      'Sự lịch thiệp ở đây thể hiện qua những cử chỉ nhẹ nhàng — cái bắt tay khẽ, bàn tay đặt lên ngực và những cuộc trò chuyện không vội vã. Sự dè dặt ban đầu với người ngoài thường nhường chỗ cho lòng hiếu khách chân thành khi gia đình đã biết rõ bạn là ai. Xã hội khá bảo thủ, nên cách ăn mặc và chào hỏi đúng mực thường được coi trọng hơn tài ăn nói.',
+      'Sự lịch thiệp ở đây thể hiện qua những cử chỉ nhẹ nhàng, cái bắt tay khẽ, bàn tay đặt lên ngực và những cuộc trò chuyện không vội vã. Sự dè dặt ban đầu với người ngoài thường nhường chỗ cho lòng hiếu khách chân thành khi gia đình đã biết rõ bạn là ai. Xã hội khá bảo thủ, nên cách ăn mặc và chào hỏi đúng mực thường được coi trọng hơn tài ăn nói.',
     costOfLiving:
       'Cá, trái cây và các loại gia vị trồng tại đảo có giá rất rẻ, khiến cuộc sống ở các làng quê tương đối ít tốn kém. Tuy nhiên, hàng hóa vận chuyển bằng đường biển không đến đều đặn, nên thực phẩm và nhu yếu phẩm nhập khẩu thường đắt hơn, thậm chí có thể biến mất khỏi cửa hàng trong nhiều tuần. Nhà ở tiện nghi tại Moroni có giá tương đối phải chăng, dù lựa chọn không quá đa dạng.',
     workday:
-      'Lịch làm việc thường được chia thành hai buổi để tránh cái nóng: văn phòng mở cửa từ sớm, nghỉ vào giữa trưa rồi hoạt động trở lại vào giữa buổi chiều. Thứ Sáu chủ yếu dành cho việc đến nhà thờ Hồi giáo, nên nhiều hoạt động khác gần như ngưng lại. Phần lớn sinh kế vẫn gắn với vani, đinh hương và ngọc lan tây — quần đảo là một trong những nguồn cung lớn nhất thế giới về tinh dầu ngọc lan tây dùng trong ngành nước hoa. Vì vậy, công việc văn phòng không phổ biến; giấy tờ hành chính thường phải tranh thủ giải quyết vào buổi sáng.',
+      'Lịch làm việc thường được chia thành hai buổi để tránh cái nóng: văn phòng mở cửa từ sớm, nghỉ vào giữa trưa rồi hoạt động trở lại vào giữa buổi chiều. Thứ Sáu chủ yếu dành cho việc đến nhà thờ Hồi giáo, nên nhiều hoạt động khác gần như ngưng lại. Phần lớn sinh kế vẫn gắn với vani, đinh hương và ngọc lan tây, quần đảo là một trong những nguồn cung lớn nhất thế giới về tinh dầu ngọc lan tây dùng trong ngành nước hoa. Vì vậy, công việc văn phòng không phổ biến; giấy tờ hành chính thường phải tranh thủ giải quyết vào buổi sáng.',
     evening:
-      'Trà ngọt, những trận bóng đá trên bất kỳ khoảng đất trống nào và các cuộc trò chuyện bên bức tường cảng, nơi thuyền dhow gỗ neo đậu lúc hoàng hôn — buổi tối ở đây thường yên ả và xoay quanh gia đình. Moroni vắng dần từ sớm, còn tiếng gọi cầu nguyện từ nhà thờ Hồi giáo thường định hình nhịp sinh hoạt buổi tối rõ hơn cả đồng hồ.',
+      'Trà ngọt, những trận bóng đá trên bất kỳ khoảng đất trống nào và các cuộc trò chuyện bên bức tường cảng, nơi thuyền dhow gỗ neo đậu lúc hoàng hôn, buổi tối ở đây thường yên ả và xoay quanh gia đình. Moroni vắng dần từ sớm, còn tiếng gọi cầu nguyện từ nhà thờ Hồi giáo thường định hình nhịp sinh hoạt buổi tối rõ hơn cả đồng hồ.',
     upsides: [
       'Vành miệng núi lửa Karthala vẫn còn hoạt động, là điểm đến cho chuyến trekking qua đêm từ thủ đô, băng qua những khu rừng mây trên sườn núi.',
       'Quần đảo đón rất ít khách du lịch, nên ngay cả một tuần sinh hoạt bình thường cũng có thể mang lại cảm giác như vừa đặt chân đến một vùng đất mới.',
@@ -193,15 +193,15 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tình hình an ninh, dịch vụ y tế và giao thông khác biệt đáng kể giữa các tỉnh; hãy tham khảo khuyến cáo chính thức hiện hành.',
     culture:
-      "Kinshasa là một trong những thành phố nói tiếng Pháp đông dân nhất thế giới, và nhịp sống nơi đây sôi động tương xứng: từ đại giáo đoàn phúc âm, trào lưu thời trang đến ban nhạc đường phố với quy mô hiếm thủ đô nào sánh kịp. Tiếng Lingala là ngôn ngữ quen thuộc trên đường phố và sàn nhảy. Còn 'la Sape' — phong trào tôn vinh nghệ thuật ăn mặc thanh lịch — xem việc diện bộ vest chỉn chu như một thành tựu về phẩm giá. Ở các vùng xa thủ đô, nhịp sống chậm hơn và mang đậm bản sắc địa phương, còn sông ngòi vẫn là tuyến giao thông huyết mạch.",
+      "Kinshasa là một trong những thành phố nói tiếng Pháp đông dân nhất thế giới, và nhịp sống nơi đây sôi động tương xứng: từ đại giáo đoàn phúc âm, trào lưu thời trang đến ban nhạc đường phố với quy mô hiếm thủ đô nào sánh kịp. Tiếng Lingala là ngôn ngữ quen thuộc trên đường phố và sàn nhảy. Còn 'la Sape' (phong trào tôn vinh nghệ thuật ăn mặc thanh lịch) xem việc diện bộ vest chỉn chu như một thành tựu về phẩm giá. Ở các vùng xa thủ đô, nhịp sống chậm hơn và mang đậm bản sắc địa phương, còn sông ngòi vẫn là tuyến giao thông huyết mạch.",
     people:
       'Sự nồng hậu có phần phóng khoáng và đầy tính biểu cảm là nét dễ nhận thấy: lời chào hỏi thường có nhiều nghi thức, còn những cuộc trò chuyện luôn sôi nổi và giàu cảm xúc. Khiếu hài hước giúp mọi người vượt qua những tình huống trớ trêu trong cuộc sống. Người ngoài thường được đón tiếp bằng sự tò mò và lòng hiếu khách nhanh chóng. Niềm tin được xây dựng qua những cuộc gặp trực tiếp; các mối quan hệ chỉ duy trì qua điện thoại thường khó trở nên sâu sắc.',
     costOfLiving:
-      'Đồ ăn đường phố và taxi ghép có giá rẻ, còn thực phẩm ở chợ đủ để nuôi sống một gia đình với chi phí thấp. Ngược lại, bất cứ thứ gì phải nhập khẩu — từ đồ điện tử, sản phẩm chăm sóc cá nhân chất lượng tốt đến nội thất tử tế — đều đắt hơn so với các thủ đô lân cận. Nhà ở tiện nghi tại những khu vực an ninh tốt của Kinshasa cũng thuộc nhóm đắt đỏ nhất.',
+      'Đồ ăn đường phố và taxi ghép có giá rẻ, còn thực phẩm ở chợ đủ để nuôi sống một gia đình với chi phí thấp. Ngược lại, bất cứ thứ gì phải nhập khẩu (từ đồ điện tử, sản phẩm chăm sóc cá nhân chất lượng tốt đến nội thất tử tế) đều đắt hơn so với các thủ đô lân cận. Nhà ở tiện nghi tại những khu vực an ninh tốt của Kinshasa cũng thuộc nhóm đắt đỏ nhất.',
     workday:
       'Các văn phòng ở Kinshasa thường làm việc khoảng 8:00–17:00, với giờ nghỉ trưa khá dài. Tuy nhiên, khu vực kinh tế chính thức còn hạn chế: những quán ăn bình dân ven đường gọi là malewa, phục vụ các món hầm cá nấu trên bếp than, tạo việc làm cho nhiều người hơn cả một số bộ ngành. Ở miền Đông, hàng chục năm xung đột đã khiến nhịp sống thường ngày phụ thuộc vào hoạt động ở chợ, xe ôm và công tác hậu cần cứu trợ hơn là giờ giấc công sở.',
     evening:
-      'Các quán nướng ven sông phục vụ cá rô phi và pondu — món hầm từ lá sắn — ăn kèm bia Primus hoặc Skol. Đêm ở Kinshasa thường kéo dài theo nhịp rumba Congo, đến mức dường như chẳng ai bận tâm nhìn đồng hồ. Các quán bar ở Matonge mở cửa đến khuya, trong khi ở miền Đông, mọi người thường kết thúc buổi tối sớm hơn và luôn phải lưu tâm đến tình hình an ninh.',
+      'Các quán nướng ven sông phục vụ cá rô phi và pondu (món hầm từ lá sắn) ăn kèm bia Primus hoặc Skol. Đêm ở Kinshasa thường kéo dài theo nhịp rumba Congo, đến mức dường như chẳng ai bận tâm nhìn đồng hồ. Các quán bar ở Matonge mở cửa đến khuya, trong khi ở miền Đông, mọi người thường kết thúc buổi tối sớm hơn và luôn phải lưu tâm đến tình hình an ninh.',
     upsides: [
       'Mạng lưới sông Congo có những tuyến tàu chở khách mà hành trình kéo dài nhiều ngày, với cuộc sống trên thuyền chẳng khác nào một ngôi làng nổi.',
       'Nghệ thuật đương đại và thời trang ở Kinshasa phát triển sôi động, vượt xa những gì người ta có thể hình dung từ mức thu nhập chung của đất nước.',
@@ -219,7 +219,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Nắng nóng khắc nghiệt, hàng nhập khẩu đắt đỏ và ít hoạt động giải trí ngoài những chuyến lặn biển cuối tuần hay cắm trại ven bờ.',
     culture:
-      'Những quy tắc hiếu khách của đời sống du mục vẫn được gìn giữ giữa lòng đô thị: lời mời uống trà hiếm khi bị từ chối, và khách luôn được mời dùng bữa trước khi bắt đầu bất cứ việc gì khác. Di sản văn hóa Afar và Issa-Somali cùng hiện diện ở thủ đô, bên cạnh những biển hiệu đường phố bằng tiếng Pháp và tiếng Ả Rập. Hoạt động của cảng biển cũng chi phối nhịp sống toàn thành phố. Lahoh — loại bánh dẹt mềm, xốp và có nhiều lỗ nhỏ — là món ăn sáng quen thuộc của nhiều gia đình.',
+      'Những quy tắc hiếu khách của đời sống du mục vẫn được gìn giữ giữa lòng đô thị: lời mời uống trà hiếm khi bị từ chối, và khách luôn được mời dùng bữa trước khi bắt đầu bất cứ việc gì khác. Di sản văn hóa Afar và Issa-Somali cùng hiện diện ở thủ đô, bên cạnh những biển hiệu đường phố bằng tiếng Pháp và tiếng Ả Rập. Hoạt động của cảng biển cũng chi phối nhịp sống toàn thành phố. Lahoh (loại bánh dẹt mềm, xốp và có nhiều lỗ nhỏ) là món ăn sáng quen thuộc của nhiều gia đình.',
     people:
       'Người Djibouti sử dụng nhiều ngôn ngữ, điềm đạm và lịch thiệp với người lạ, nhưng lại thẳng thắn khi trò chuyện cùng bạn bè. Những cuộc chuyện trò bên ấm trà có thể chuyển từ tiếng Somali sang Afar rồi tiếng Pháp một cách tự nhiên, chẳng cần ai phải để ý. Khách phương xa không thường xuyên xuất hiện, nên mỗi vị khách có thể trở thành một sự kiện nho nhỏ; tuy vậy, lòng hiếu khách ở đây là chân thành chứ không phải phép xã giao.',
     costOfLiving:
@@ -227,7 +227,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     workday:
       'Buổi sáng mới là khoảng thời gian làm việc chính: văn phòng và ngân hàng thường hoạt động từ 7:30 đến 13:30. Buổi chiều, nhịp sống chậm hẳn khi những chuyến xe chở khat từ Ethiopia đến nơi và nhiều người dành thời gian nhai lá khat. Cuối tuần rơi vào thứ Sáu và thứ Bảy, vì vậy những thủ tục bắt đầu sau giờ ăn trưa thường khó mà giải quyết xong.',
     evening:
-      'Những buổi tụ tập uống trà và nhai khat trên ghế nhựa thấp là một phần quen thuộc của đời sống buổi tối, với những cuộc tranh luận về bóng đá và chính trị kéo dài đến khuya. Khi hoàng hôn buông xuống, các gia đình tản bộ dọc đường ven biển. Bữa tối thường diễn ra muộn, với cá nướng từ vịnh Tadjoura hoặc skudahkharis — món cơm nấu cùng thịt cừu và gia vị quen thuộc trong các bữa ăn gia đình.',
+      'Những buổi tụ tập uống trà và nhai khat trên ghế nhựa thấp là một phần quen thuộc của đời sống buổi tối, với những cuộc tranh luận về bóng đá và chính trị kéo dài đến khuya. Khi hoàng hôn buông xuống, các gia đình tản bộ dọc đường ven biển. Bữa tối thường diễn ra muộn, với cá nướng từ vịnh Tadjoura hoặc skudahkharis, món cơm nấu cùng thịt cừu và gia vị quen thuộc trong các bữa ăn gia đình.',
     upsides: [
       'Có thể lặn ngắm san hô và sinh vật biển trong làn nước ấm quanh năm, ngay gần thủ đô.',
       'Thủ đô có quy mô nhỏ gọn, giúp việc đi lại hằng ngày chỉ mất vài phút thay vì hàng giờ; sân bay cũng nằm khá gần trung tâm.',
@@ -235,7 +235,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     ],
     downsides: [
       'Nắng nóng khắc nghiệt, hàng nhập khẩu đắt đỏ và ít hoạt động giải trí ngoài những chuyến lặn biển cuối tuần hay cắm trại ven bờ.',
-      'Nước sinh hoạt chủ yếu được tạo ra bằng công nghệ khử mặn, có đồng hồ đo lượng tiêu thụ và giá khá cao — một khoản chi phí hằng tháng mà người mới đến thường không lường trước.',
+      'Nước sinh hoạt chủ yếu được tạo ra bằng công nghệ khử mặn, có đồng hồ đo lượng tiêu thụ và giá khá cao, một khoản chi phí hằng tháng mà người mới đến thường không lường trước.',
       'Thủ tục cư trú thường kéo dài và tiến triển chậm, còn việc xin giấy phép đòi hỏi phải kiên nhẫn theo sát.',
     ],
   },
@@ -245,7 +245,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Của cải phân bổ không đồng đều, thủ tục cấp phép rườm rà, còn tiếng Tây Ban Nha và tiếng Pháp cùng xuất hiện trong hoạt động hành chính.',
     culture:
-      'Truyền thống của người Fang định hình phần lớn đời sống văn hóa, trong khi người Bubi — cư dân bản địa của đảo Bioko — vẫn gìn giữ điệu múa balélé trong các lễ hội làng. Những ngày lễ Công giáo thực sự là dịp sinh hoạt cộng đồng lớn, và nhiều gia đình chia thời gian trong năm giữa căn hộ ở Malabo với nhà cửa tại quê. Ở vùng nội địa, cuối tuần thường diễn ra theo nhịp sinh hoạt chậm rãi, gắn với các nghi lễ truyền thống; đó cũng là nơi người thành phố tìm về để tạm rời xa nhịp sống đô thị.',
+      'Truyền thống của người Fang định hình phần lớn đời sống văn hóa, trong khi người Bubi (cư dân bản địa của đảo Bioko) vẫn gìn giữ điệu múa balélé trong các lễ hội làng. Những ngày lễ Công giáo thực sự là dịp sinh hoạt cộng đồng lớn, và nhiều gia đình chia thời gian trong năm giữa căn hộ ở Malabo với nhà cửa tại quê. Ở vùng nội địa, cuối tuần thường diễn ra theo nhịp sinh hoạt chậm rãi, gắn với các nghi lễ truyền thống; đó cũng là nơi người thành phố tìm về để tạm rời xa nhịp sống đô thị.',
     people:
       'Người Guinea Xích đạo thường khá nghiêm túc, cẩn trọng và kín đáo hơn so với cư dân nhiều nước láng giềng. Họ cần thời gian để làm quen và tin tưởng người mới đến. Lòng hiếu khách thường thể hiện trong phạm vi gia đình, lặng lẽ hơn là phô trương trước đám đông. Dù giấy tờ hành chính có thể phức tạp, việc cố gắng giao tiếp bằng tiếng Tây Ban Nha thường giúp bạn nhận được thiện cảm ở mọi sạp hàng ngoài chợ.',
     costOfLiving:
@@ -255,7 +255,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     evening:
       'Sau khi trời tối, khu Centro ở Malabo trở nên nhộn nhịp với sự góp mặt của người dân địa phương, thương nhân Cameroon và Nigeria, cùng những người nước ngoài làm việc trong ngành dầu khí. Các quán bar và câu lạc bộ ngoài trời bắt đầu đông khách. Màn hình đặt bên vỉa hè thu hút đám đông xem bóng đá, người bán chuối plantain vẫn tất bật trên phố, và buổi tối thường khép lại bên những món cá nướng cùng các cuộc trò chuyện thư thả.',
     upsides: [
-      'Bộ máy hành chính sử dụng ba ngôn ngữ chính thức — tiếng Tây Ban Nha, Pháp và Bồ Đào Nha — tạo lợi thế đáng kể cho những người làm việc trong môi trường đa ngôn ngữ.',
+      'Bộ máy hành chính sử dụng ba ngôn ngữ chính thức (tiếng Tây Ban Nha, Pháp và Bồ Đào Nha) tạo lợi thế đáng kể cho những người làm việc trong môi trường đa ngôn ngữ.',
       'Những bãi biển hình thành từ địa hình núi lửa chỉ cách thủ đô vài phút di chuyển và thường vắng khách vào các ngày trong tuần.',
       'Đảo Bioko có diện tích tương đối nhỏ, đủ để khám phá từ đầu này sang đầu kia trong một chuyến đi trong ngày.',
     ],
@@ -277,9 +277,9 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Chi phí sinh hoạt hằng ngày thực sự thấp: bánh mì, đậu lăng, vé xe buýt và rau củ ngoài chợ đều rất rẻ. Đổi lại, hàng hóa không có nhiều lựa chọn; kệ hàng thường thưa thớt, đồ nhập khẩu khan hiếm và tình trạng xếp hàng mua nhiên liệu thỉnh thoảng lại xảy ra. Vì vậy, các gia đình thường tranh thủ mua những gì có sẵn thay vì luôn mua sắm theo danh sách định trước.',
     workday:
-      'Lịch làm việc chịu sự chi phối lớn của nhà nước: chương trình nghĩa vụ quốc gia không xác định thời hạn kết thúc khiến phần lớn người trong độ tuổi lao động phải dành một phần đáng kể cuộc đời cho công việc phục vụ nhà nước. Các văn phòng thường chia ngày làm việc thành hai buổi với giờ nghỉ trưa dài. Trong khoảng thời gian ấy, những quán cà phê mang phong cách Ý từ thời thuộc địa ở Asmara vẫn đông khách với cappuccino và bánh ngọt — một di sản từ thập niên 1930 mà thành phố vẫn trân trọng gìn giữ.',
+      'Lịch làm việc chịu sự chi phối lớn của nhà nước: chương trình nghĩa vụ quốc gia không xác định thời hạn kết thúc khiến phần lớn người trong độ tuổi lao động phải dành một phần đáng kể cuộc đời cho công việc phục vụ nhà nước. Các văn phòng thường chia ngày làm việc thành hai buổi với giờ nghỉ trưa dài. Trong khoảng thời gian ấy, những quán cà phê mang phong cách Ý từ thời thuộc địa ở Asmara vẫn đông khách với cappuccino và bánh ngọt, một di sản từ thập niên 1930 mà thành phố vẫn trân trọng gìn giữ.',
     evening:
-      'Nếp passeggiata — thói quen đi dạo thư thả vào buổi chiều tối — vẫn được duy trì ở đây. Gia đình và bạn bè tản bộ dọc đại lộ Harnet khi nắng dịu, các quán espresso phục vụ những ly macchiato cuối cùng vào khoảng 20:00, còn các quán rượu trong khu phố rót suwa (bia lúa mạch nấu tại nhà) và mies (rượu mật ong). Buổi tối thường yên ả và kết thúc sớm, phần lớn là do nếp sinh hoạt đã thành thói quen.',
+      'Nếp passeggiata (thói quen đi dạo thư thả vào buổi chiều tối) vẫn được duy trì ở đây. Gia đình và bạn bè tản bộ dọc đại lộ Harnet khi nắng dịu, các quán espresso phục vụ những ly macchiato cuối cùng vào khoảng 20:00, còn các quán rượu trong khu phố rót suwa (bia lúa mạch nấu tại nhà) và mies (rượu mật ong). Buổi tối thường yên ả và kết thúc sớm, phần lớn là do nếp sinh hoạt đã thành thói quen.',
     upsides: [
       'Chỉ mất vài giờ đi qua những con đường đèo quanh co để rời thủ đô cao nguyên mát mẻ và đến Massawa, thành phố cảng nóng bức ngang mực nước biển.',
       'Tội phạm đường phố tương đối hiếm, nên việc ra ngoài buổi tối nhìn chung khá yên bình và ít phải đề phòng hơn so với nhiều nơi trong khu vực.',
@@ -307,7 +307,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     evening:
       'Mọi người thường về nhà sớm vì đường sá giữa các thị trấn vắng vẻ sau khi trời tối. Buổi tối thường dành cho bữa cơm gia đình, xem bóng đá trên TV hoặc những buổi nướng thịt cuối tuần. Tuy nhiên, khi đến mùa lễ hội truyền thống của vương quốc, cả gia đình lại trở về quê và lịch sinh hoạt thường ngày nhường chỗ cho các nghi lễ cộng đồng.',
     upsides: [
-      'Tại Khu bảo tồn thiên nhiên Mlilwane, bạn có thể tự đi bộ hoặc đạp xe giữa những đàn linh dương và ngựa vằn mà không cần hướng dẫn viên — một trải nghiệm hiếm có ở những vùng đất nổi tiếng với động vật hoang dã lớn.',
+      'Tại Khu bảo tồn thiên nhiên Mlilwane, bạn có thể tự đi bộ hoặc đạp xe giữa những đàn linh dương và ngựa vằn mà không cần hướng dẫn viên, một trải nghiệm hiếm có ở những vùng đất nổi tiếng với động vật hoang dã lớn.',
       'Đất nước có diện tích nhỏ, nên bạn có thể sống ở vùng nông thôn và đi làm tại thành phố mà không phải dành cả ngày cho việc di chuyển.',
       'Tiếng Anh được sử dụng rộng rãi trong chính quyền, giáo dục và kinh doanh, giúp giảm đáng kể rào cản ngôn ngữ trong công việc và sinh hoạt.',
     ],
@@ -329,7 +329,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Ăn uống ở Ethiopia nổi tiếng là rẻ: một bữa ăn thịnh soạn để nhiều người cùng chia sẻ tại quán địa phương có thể chỉ tốn vài chục nghìn ₫, còn nước ép trái cây là món giải khát hằng ngày với giá rất dễ chịu. Điểm tốn kém nhất là tiền thuê nhà ở Addis Ababa: căn hộ tiện nghi tại những khu vực thuận tiện đi bộ thường nằm ở nhóm giá cao, trong khi hàng nhập khẩu có giá bị đẩy lên bởi tỷ giá ngoại tệ.',
     workday:
-      'Thứ Bảy vẫn là buổi sáng làm việc của ngân hàng và nhiều văn phòng; Chủ nhật mới là ngày nghỉ chính. Vào thứ Sáu, giờ nghỉ trưa thường kéo dài từ 11:30 đến 13:30 để dành cho việc cầu nguyện. Giờ làm việc của cơ quan nhà nước thường là 8:30–17:30. Ethiopia sử dụng lịch riêng gồm 13 tháng, ngày mới bắt đầu từ sớm, và nghi thức buna tại văn phòng — rang cà phê rồi chậm rãi rót thành ba lượt — có thể kéo dài cả buổi chiều. Đây không phải khoảng nghỉ bị xem là lãng phí, mà là một phần được trân trọng trong sinh hoạt cộng đồng.',
+      'Thứ Bảy vẫn là buổi sáng làm việc của ngân hàng và nhiều văn phòng; Chủ nhật mới là ngày nghỉ chính. Vào thứ Sáu, giờ nghỉ trưa thường kéo dài từ 11:30 đến 13:30 để dành cho việc cầu nguyện. Giờ làm việc của cơ quan nhà nước thường là 8:30–17:30. Ethiopia sử dụng lịch riêng gồm 13 tháng, ngày mới bắt đầu từ sớm, và nghi thức buna tại văn phòng (rang cà phê rồi chậm rãi rót thành ba lượt) có thể kéo dài cả buổi chiều. Đây không phải khoảng nghỉ bị xem là lãng phí, mà là một phần được trân trọng trong sinh hoạt cộng đồng.',
     evening:
       'Buổi tối thuộc về văn hóa cà phê của Addis Ababa: từ những quầy phục vụ macchiato đến các tụ điểm nhạc jazz ở khu Kazanchis, như Fendika, nơi góp phần duy trì dòng nhạc Ethio-jazz. Những cuộc vui này thường bắt đầu sau khi các bữa trưa quây quần bên injera và wot đã kết thúc từ lâu. Về khuya, tella (rượu nấu thủ công) và tej (rượu mật ong) là những thức uống quen thuộc.',
     upsides: [
@@ -355,13 +355,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Mặt bằng giá thuộc nhóm cao trong khu vực, và chi phí sinh hoạt hằng ngày cũng phản ánh điều đó: nhà hàng ở Libreville và thực phẩm nhập khẩu có giá gần ngang châu Âu, trong khi taxi đi chung và nông sản ngoài chợ vẫn có mức giá đặc trưng châu Phi. Nhà ở tiện nghi ven biển nằm ở nhóm đắt đỏ nhất.',
     workday:
-      'Nhịp làm việc chủ yếu xoay quanh khu vực nhà nước và các tập đoàn dầu khí: thường từ 8:00 đến 17:00, với giờ nghỉ trưa khá dài. Những buổi uống cà phê hay trà được xem là dịp kết nối công việc thực sự — bỏ qua chúng có thể khiến bạn mất thiện cảm nhiều hơn là tiết kiệm được vài phút. Tiếng Pháp là ngôn ngữ chủ đạo trong công việc.',
+      'Nhịp làm việc chủ yếu xoay quanh khu vực nhà nước và các tập đoàn dầu khí: thường từ 8:00 đến 17:00, với giờ nghỉ trưa khá dài. Những buổi uống cà phê hay trà được xem là dịp kết nối công việc thực sự, bỏ qua chúng có thể khiến bạn mất thiện cảm nhiều hơn là tiết kiệm được vài phút. Tiếng Pháp là ngôn ngữ chủ đạo trong công việc.',
     evening:
       'Chiều xuống, Libreville thư thả dọc lối đi bộ ven biển: cá nướng, một chai Régab ướp lạnh và mặt biển Đại Tây Dương dần chìm vào bóng tối. Cuối tuần là dịp ra khơi: các gia đình đi thuyền qua cửa sông đến những bãi biển ở Pointe Denis, nơi đồ nướng và cát biển là tâm điểm của cả ngày.',
     upsides: [
       'Hệ thống vườn quốc gia chiếm khoảng một phần mười diện tích cả nước, đưa bạn đến môi trường sống của voi rừng chỉ trong một chuyến đi trong ngày từ thủ đô.',
       'Hạ tầng đô thị khá tốt so với mặt bằng khu vực: đường trục được trải nhựa, sân bay có thể sử dụng thuận tiện và các dịch vụ thiết yếu tương đối ổn định tại hai thành phố lớn.',
-      'Những chuyến khám phá rừng có thể bắt đầu ngay bên ngoài thành phố — một cuối tuần đủ để đến các khu vực sinh sống của khỉ đột hoặc voi rừng mà không cần bay nội địa.',
+      'Những chuyến khám phá rừng có thể bắt đầu ngay bên ngoài thành phố, một cuối tuần đủ để đến các khu vực sinh sống của khỉ đột hoặc voi rừng mà không cần bay nội địa.',
     ],
     downsides: [
       'Chi phí sinh hoạt cao so với mặt bằng khu vực, tiếng Pháp gần như không thể thiếu, và những đợt chuyển giao chính trị đã gây ra không ít xáo trộn.',
@@ -377,21 +377,21 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     culture:
       'M-Pesa, hệ thống tiền di động ra đời tại Kenya, không đơn thuần là một ứng dụng thanh toán mà gần như đã trở thành một phần thiết yếu của đời sống: từ tiền thuê nhà, học phí đến vài quả cà chua ngoài chợ đều thanh toán qua điện thoại. Nairobi là một trong số ít thủ đô trên thế giới có vườn quốc gia nằm ngay trong địa giới thành phố, và người dân xem nơi này như một khoảng thiên nhiên ngay sau nhà. Chạy đường dài cũng là phong trào cộng đồng thực thụ; sáng Chủ nhật, các cung đường mòn trong rừng đông nghịt nhóm chạy bộ và câu lạc bộ.',
     people:
-      'Người Kenya cởi mở, nhanh trí và có khiếu hài hước. Họ thường chuyển qua lại giữa tiếng Anh và tiếng Swahili ngay trong một câu chuyện, và đôi khi mong người đối diện cũng theo kịp. Cách trò chuyện khá thẳng thắn nhưng luôn giữ phép lịch sự — lời chào hỏi bao giờ cũng đi trước. Khách mới đến thường nhanh chóng được đón nhận trong môi trường công sở, các câu lạc bộ chạy bộ và cộng đồng tôn giáo.',
+      'Người Kenya cởi mở, nhanh trí và có khiếu hài hước. Họ thường chuyển qua lại giữa tiếng Anh và tiếng Swahili ngay trong một câu chuyện, và đôi khi mong người đối diện cũng theo kịp. Cách trò chuyện khá thẳng thắn nhưng luôn giữ phép lịch sự, lời chào hỏi bao giờ cũng đi trước. Khách mới đến thường nhanh chóng được đón nhận trong môi trường công sở, các câu lạc bộ chạy bộ và cộng đồng tôn giáo.',
     costOfLiving:
-      'Ăn ngoài khá rẻ — một bữa tối ở nhà hàng chỉ tốn một phần nhỏ so với mức giá tương đương tại châu Âu, còn rau củ tươi ngoài chợ có giá rất phải chăng. Tiền thuê nhà tại các khu dân cư tiện nghi của Nairobi nằm ở khoảng giữa thang chi phí, trong khi đồ điện tử và ô tô nhập khẩu phải chịu thuế rất cao. Vé vào các công viên safari thường được định giá cho khách du lịch, chứ không phải cư dân địa phương.',
+      'Ăn ngoài khá rẻ, một bữa tối ở nhà hàng chỉ tốn một phần nhỏ so với mức giá tương đương tại châu Âu, còn rau củ tươi ngoài chợ có giá rất phải chăng. Tiền thuê nhà tại các khu dân cư tiện nghi của Nairobi nằm ở khoảng giữa thang chi phí, trong khi đồ điện tử và ô tô nhập khẩu phải chịu thuế rất cao. Vé vào các công viên safari thường được định giá cho khách du lịch, chứ không phải cư dân địa phương.',
     workday:
       'Văn phòng ở Nairobi thường làm việc theo khung giờ khá nghiêm túc, từ 8:00 đến 17:00; riêng ngành công nghệ và các tổ chức phi chính phủ có thể kéo dài hơn. Nhưng thử thách hằng ngày thực sự là đường đi làm: những chiếc minibus matatu sặc sỡ, ồn ào len lỏi giữa dòng xe đông nghẹt, khiến quãng đường mười cây số có thể mất cả tiếng đồng hồ. Buổi sáng thường bắt đầu với trà chai và bánh mandazi mua từ xe đẩy ven đường. Bữa trưa được tranh thủ ăn nhanh để còn kịp về trước giờ cao điểm buổi tối.',
     evening:
       'Nyama choma là món ăn gắn liền với những buổi tối ở Kenya: thịt dê nướng than, ăn bằng tay, bên cạnh một chai bia Tusker và những câu chuyện mãi chưa dứt. Tối thứ Sáu thường kéo dài với các cuộc vui ở những câu lạc bộ tại Westlands; những ngày còn lại, nhiều người về nhà sớm để tránh cảnh tắc đường vào sáng hôm sau.',
     upsides: [
-      'Thanh toán gần như mọi thứ bằng điện thoại — từ trái cây mua ven đường đến tiền thuê nhà — giúp loại bỏ vô số phiền toái trong các giao dịch thường ngày.',
+      'Thanh toán gần như mọi thứ bằng điện thoại (từ trái cây mua ven đường đến tiền thuê nhà) giúp loại bỏ vô số phiền toái trong các giao dịch thường ngày.',
       'Văn hóa chạy bộ phát triển mạnh, cùng các câu lạc bộ luyện tập ở độ cao lớn, biến Kenya thành một trong những nơi lý tưởng nhất thế giới để bắt đầu các môn thể thao sức bền.',
       'Vườn quốc gia nằm ngay rìa Nairobi giúp bạn có thể bắt gặp sư tử và hươu cao cổ chỉ sau một chuyến lái xe ngắn vào buổi chiều.',
     ],
     downsides: [
       'Nairobi thường xuyên ùn tắc nghiêm trọng, trong khi pháp luật vẫn có những quy định bảo thủ đối với các mối quan hệ LGBTQ+.',
-      'Bạn phải hình thành những thói quen đề phòng an ninh — nhớ mã cổng, chú ý lối ra vào nhà và hạn chế sử dụng điện thoại giữa dòng xe — dù có muốn hay không.',
+      'Bạn phải hình thành những thói quen đề phòng an ninh (nhớ mã cổng, chú ý lối ra vào nhà và hạn chế sử dụng điện thoại giữa dòng xe) dù có muốn hay không.',
       'Mưa lớn theo mùa gây ngập những tuyến đường thấp trũng, biến cả những chuyến đi ngắn thành hành trình dài.',
     ],
   },
@@ -401,18 +401,18 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Mùa đông khắc nghiệt, giao thông đường núi khó khăn và sự phụ thuộc lớn vào Nam Phi về cả hàng hóa lẫn việc làm.',
     culture:
-      'Mùa đông đưa cả nước vào nhịp sống gắn với len và những chiếc chăn dày. Chăn Basotho là vật dụng quen thuộc hằng ngày, được người dân tự hào khoác ngoài cả vest lẫn bộ trang phục đẹp nhất khi đi lễ Chủ nhật. Famo, dòng nhạc với tiếng accordion và giọng hát khàn đặc trưng, là âm thanh quen thuộc trong đời sống giải trí ban đêm. Ở nhiều ngôi làng, các phiên xử tại khotla — nơi cộng đồng tụ họp dưới sự chủ trì của tù trưởng — vẫn giải quyết những tranh chấp thực tế. Nhà thờ Chủ nhật cũng là điểm hẹn quan trọng của cộng đồng mỗi tuần.',
+      'Mùa đông đưa cả nước vào nhịp sống gắn với len và những chiếc chăn dày. Chăn Basotho là vật dụng quen thuộc hằng ngày, được người dân tự hào khoác ngoài cả vest lẫn bộ trang phục đẹp nhất khi đi lễ Chủ nhật. Famo, dòng nhạc với tiếng accordion và giọng hát khàn đặc trưng, là âm thanh quen thuộc trong đời sống giải trí ban đêm. Ở nhiều ngôi làng, các phiên xử tại khotla (nơi cộng đồng tụ họp dưới sự chủ trì của tù trưởng) vẫn giải quyết những tranh chấp thực tế. Nhà thờ Chủ nhật cũng là điểm hẹn quan trọng của cộng đồng mỗi tuần.',
     people:
       'Người Basotho có phong thái đĩnh đạc và khiếu hài hước kín đáo. Họ vẫn dành cho nhau những lời chào trang trọng, ngay cả khi mới gặp lại người quen cách đó một giờ. Lòng hiếu khách rất chân thành và không cầu kỳ: khách đến nhà thường được mời ăn uống và nghỉ lại mà chẳng cần nghi thức rườm rà. Tiếng Anh được sử dụng trong giáo dục, nên việc trò chuyện với người nước ngoài thường khá thuận lợi bằng cả tiếng Anh lẫn tiếng địa phương.',
     costOfLiving:
-      'Bánh mì, bột ngô và nông sản địa phương có giá rất rẻ, còn tiền thuê nhà ở Maseru nằm khoảng giữa mặt bằng chi phí của khu vực. Tại các huyện miền núi, chi phí sinh hoạt có thể thấp đến mức gần như chỉ đủ đáp ứng những nhu cầu thiết yếu — càng ít tiện nghi, càng ít tốn kém.',
+      'Bánh mì, bột ngô và nông sản địa phương có giá rất rẻ, còn tiền thuê nhà ở Maseru nằm khoảng giữa mặt bằng chi phí của khu vực. Tại các huyện miền núi, chi phí sinh hoạt có thể thấp đến mức gần như chỉ đủ đáp ứng những nhu cầu thiết yếu, càng ít tiện nghi, càng ít tốn kém.',
     workday:
       'Nền kinh tế chính thức tập trung đáng kể vào các nhà máy. Từ 7:00 sáng, nhiều phụ nữ đã tập trung bên ngoài các nhà máy may mặc ở Maseru, nơi họ may quần jeans cho các thương hiệu Mỹ theo những ca làm có thể kéo dài khi đơn hàng tăng cao. Phần lớn việc làm chính thức còn lại nằm trong các cơ quan chính phủ, ngân hàng và hoạt động thương mại với Nam Phi.',
     evening:
       'Đời sống buổi tối chủ yếu diễn ra tại nhà: ăn papa (bột ngô nấu thành món đặc sệt) với rau morogo, đi nhà thờ vào Chủ nhật và xem bóng đá cuối tuần. Các trung tâm thương mại và cửa hàng bán rượu ở Maseru là nơi tập trung phần lớn hoạt động giải trí về đêm. Nhiều gia đình vẫn sống dựa vào khoản tiền người thân gửi về từ công việc ở bên kia biên giới, tại Nam Phi.',
     upsides: [
       'Thác Maletsunyane gần Semonkong đổ xuống gần 200 mét, tạo thành một hẻm núi bazan mà bạn có thể đi bộ đường dài để khám phá.',
-      'Tuyết rơi vào hầu hết các mùa đông — điều hiếm thấy ở châu Phi — và người dân địa phương đã xem đó là chuyện thường niên.',
+      'Tuyết rơi vào hầu hết các mùa đông (điều hiếm thấy ở châu Phi) và người dân địa phương đã xem đó là chuyện thường niên.',
       'Tiếng Anh được sử dụng trong trường học và các cơ quan chính phủ, giúp người mới đến dễ dàng thích nghi với môi trường ngôn ngữ.',
     ],
     downsides: [
@@ -427,13 +427,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Hạ tầng và dịch vụ y tế còn hạn chế ở nhiều khu vực; mùa bão có thể ảnh hưởng đáng kể đến việc đi lại.',
     culture:
-      'Cơm là trung tâm của mọi bữa ăn. Madagascar thuộc nhóm những nền văn hóa gắn bó với lúa gạo nhất thế giới: các gia đình Malagasy ăn cơm trong cả ba bữa, và một bữa ăn thiếu cơm gần như không được xem là trọn vẹn. Fady, những điều kiêng kỵ theo tập quán địa phương, vẫn âm thầm chi phối nhiều hành vi thường ngày — từ khu rừng nào được vào đến ngày nào nên làm một việc nhất định. Du khách tôn trọng văn hóa bản địa thường chủ động tìm hiểu những điều này. Valiha, nhạc cụ dây từ ống tre, tạo nên một trong những âm thanh đặc trưng nhất của hòn đảo.',
+      'Cơm là trung tâm của mọi bữa ăn. Madagascar thuộc nhóm những nền văn hóa gắn bó với lúa gạo nhất thế giới: các gia đình Malagasy ăn cơm trong cả ba bữa, và một bữa ăn thiếu cơm gần như không được xem là trọn vẹn. Fady, những điều kiêng kỵ theo tập quán địa phương, vẫn âm thầm chi phối nhiều hành vi thường ngày, từ khu rừng nào được vào đến ngày nào nên làm một việc nhất định. Du khách tôn trọng văn hóa bản địa thường chủ động tìm hiểu những điều này. Valiha, nhạc cụ dây từ ống tre, tạo nên một trong những âm thanh đặc trưng nhất của hòn đảo.',
     people:
       'Người Malagasy thường nói năng nhẹ nhàng và có xu hướng diễn đạt gián tiếp. Trong phép lịch sự của họ, lời từ chối thẳng thừng thường được tránh; người nghe cần tinh ý nhận ra ý nghĩa đằng sau một câu trả lời kiểu ‘có lẽ’. Nụ cười thường đến rất nhanh, và người dân vùng cao nguyên nhìn chung khá cởi mở, tò mò về khách phương xa. Dành thời gian chào hỏi và thể hiện sự kính trọng với người lớn tuổi sẽ giúp bạn dễ tạo thiện cảm hơn.',
     costOfLiving:
       'Gạo, rau củ ngoài chợ và đồ ăn vặt đường phố đều có giá rất rẻ; những chiếc xe kéo chở khách trong thủ đô cũng có mức giá phù hợp với túi tiền người dân địa phương. Hàng nhập khẩu mới là khoản khiến chi phí tăng mạnh: cước vận chuyển đường biển khiến mọi thứ từ đồ điện tử đến dầu gội đều đắt hơn so với đất liền. Nhà ở có chất lượng khá tại các khu đồi trung tâm nằm khoảng giữa thang chi phí.',
     workday:
-      'Antananarivo, thường được gọi là Tana, vận hành theo nhịp riêng: văn phòng thường làm việc từ khoảng 8:00 đến 17:00, nhưng đường phố dốc, giao thông di chuyển chậm chạp và hầu hết cửa hàng đóng cửa đúng 18:00. Bữa trưa thường là cơm với laoka — món ăn kèm từ thịt hoặc rau — tại một quán hotely bình dân, nơi thường dọn hàng từ đầu giờ chiều. Nhịp sống cả thành phố gói gọn trong câu ‘mora mora’, nghĩa là cứ từ từ, chậm rãi — cho đến khi mọi thứ đột ngột trở nên vội vã.',
+      'Antananarivo, thường được gọi là Tana, vận hành theo nhịp riêng: văn phòng thường làm việc từ khoảng 8:00 đến 17:00, nhưng đường phố dốc, giao thông di chuyển chậm chạp và hầu hết cửa hàng đóng cửa đúng 18:00. Bữa trưa thường là cơm với laoka (món ăn kèm từ thịt hoặc rau) tại một quán hotely bình dân, nơi thường dọn hàng từ đầu giờ chiều. Nhịp sống cả thành phố gói gọn trong câu ‘mora mora’, nghĩa là cứ từ từ, chậm rãi (cho đến khi mọi thứ đột ngột trở nên vội vã.',
     evening:
       'Khi hoàng hôn buông xuống, đại lộ de l’Indépendance chuyển mình từ tuyến phố đông nghịt người đi làm thành dãy hàng ăn ven đường. Bánh gạo mofo gasy được nướng xèo xèo bên cạnh những xiên thịt bò u zebu và những ly trà đen pha ngọt. Phần lớn người dân nhanh chóng trở về nhà sau khi trời tối; cuộc sống buổi tối tiếp tục bên trong những ngôi nhà, nơi tiếng nhạc từ các loa khác nhau vang vọng qua cửa sổ.',
     upsides: [
@@ -455,13 +455,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     culture:
       'Danh xưng ‘trái tim ấm áp của châu Phi’ được thể hiện qua những hành động rất đời thường: người lạ sẵn lòng dẫn bạn đến tận nơi cần đến, lời chào trên xe minibus thường kéo cả hành khách cùng tham gia, và khách ghé thăm làng thường được mời ăn trước khi bàn đến chuyện khác. Ở phần lớn vùng nông thôn, các tù trưởng vẫn tham gia quản lý đời sống cộng đồng song song với vai trò của nhà thờ. Những trận derby bóng đá và cuộc thi hợp xướng là các sự kiện cộng đồng lớn trong một tháng bình thường.',
     people:
-      'Người Malawian hiền hòa và thường nhanh chóng đón người ngoài vào sinh hoạt của làng cũng như cộng đồng nhà thờ. Cách nói chuyện gián tiếp được xem là biểu hiện của sự lịch thiệp — bất đồng thường được diễn đạt bằng những lời lẽ mềm mỏng, có chừng mực. Lời mời dùng bữa tại nhà rất phổ biến và thường xuất phát từ thiện ý thật lòng. Nếu muốn từ chối, bạn có thể khéo léo từ chối hai lần; đến lần thứ ba, chủ nhà có thể hiểu rằng bạn thực sự không muốn nhận lời.',
+      'Người Malawian hiền hòa và thường nhanh chóng đón người ngoài vào sinh hoạt của làng cũng như cộng đồng nhà thờ. Cách nói chuyện gián tiếp được xem là biểu hiện của sự lịch thiệp, bất đồng thường được diễn đạt bằng những lời lẽ mềm mỏng, có chừng mực. Lời mời dùng bữa tại nhà rất phổ biến và thường xuất phát từ thiện ý thật lòng. Nếu muốn từ chối, bạn có thể khéo léo từ chối hai lần; đến lần thứ ba, chủ nhà có thể hiểu rằng bạn thực sự không muốn nhận lời.',
     costOfLiving:
       'Nông sản ngoài chợ, vé xe buýt và cá hồ đều có giá rất rẻ; tiền thuê một căn nhà tiện nghi ở Lilongwe hoặc Blantyre nằm khoảng giữa mặt bằng chi phí khu vực. Hàng nhập khẩu đắt hơn do Malawi không giáp biển: nhiên liệu và đồ điện tử có giá cao hơn các nước láng giềng ven biển. Những món hàng vừa nhập khẩu vừa dễ vỡ thường tốn thêm chi phí vận chuyển và bảo quản.',
     workday:
-      'Lilongwe trải rộng với những khu dân cư thấp tầng được đánh số, mang nhịp sống khá thong thả. Việc làm chính thức tập trung chủ yếu ở các bộ ngành và tổ chức phi chính phủ. Bữa trưa thường là nsima ăn cùng đậu hoặc cá, dùng tay để ăn. Ngày làm việc thường kết thúc vào giữa hoặc cuối buổi chiều — nhịp sinh hoạt ở đây dường như được quyết định bởi mặt trời nhiều hơn là đồng hồ.',
+      'Lilongwe trải rộng với những khu dân cư thấp tầng được đánh số, mang nhịp sống khá thong thả. Việc làm chính thức tập trung chủ yếu ở các bộ ngành và tổ chức phi chính phủ. Bữa trưa thường là nsima ăn cùng đậu hoặc cá, dùng tay để ăn. Ngày làm việc thường kết thúc vào giữa hoặc cuối buổi chiều, nhịp sinh hoạt ở đây dường như được quyết định bởi mặt trời nhiều hơn là đồng hồ.',
     evening:
-      'Những quán bar trong khu dân cư, nơi có bia Chibuku và bóng đá trên TV, là điểm hẹn quen thuộc vào các tối trong tuần. Cá chambo — một loại cá rô phi đặc trưng của hồ Malawi — cũng thường được nướng ở bất cứ nơi nào có bếp than. Cuối tuần, mọi người đổ về hồ: Senga Bay và Cape Maclear đông khách đi chơi trong ngày, những thùng giữ lạnh và làn khói từ các bữa tiệc nướng.',
+      'Những quán bar trong khu dân cư, nơi có bia Chibuku và bóng đá trên TV, là điểm hẹn quen thuộc vào các tối trong tuần. Cá chambo (một loại cá rô phi đặc trưng của hồ Malawi) cũng thường được nướng ở bất cứ nơi nào có bếp than. Cuối tuần, mọi người đổ về hồ: Senga Bay và Cape Maclear đông khách đi chơi trong ngày, những thùng giữ lạnh và làn khói từ các bữa tiệc nướng.',
     upsides: [
       'Khối núi đá granite Mulanje cao tới 3.000 mét vươn lên ngay giữa đồng bằng. Đây là điểm trekking cuối tuần đầy thử thách nhưng không quá tốn kém, với các tuyến đường có nhà nghỉ dọc đường.',
       'Tiếng Anh được sử dụng trong chính quyền, tòa án và trường học, giúp người mới đến có thể xử lý các thủ tục hành chính ngay từ đầu.',
@@ -481,16 +481,16 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     culture:
       'Diwali, Eid, Giáng sinh, Tết Nguyên đán và Thaipoosam Cavadee đều là ngày nghỉ lễ chính thức. Lịch lễ đa tôn giáo là một trong những niềm tự hào lớn nhất của hòn đảo; hàng xóm trao nhau bánh kẹo nhân dịp lễ của các tín ngưỡng khác nhau như một điều hết sức tự nhiên. Cộng đồng Hindu chiếm đa số, tạo nên nhịp điệu tôn giáo đặc trưng hiếm thấy ở châu Phi. Tiếng Creole Mauritius là ngôn ngữ của đường phố và gian bếp, còn tiếng Pháp và tiếng Anh được sử dụng trong công việc và giấy tờ.',
     people:
-      'Người Mauritius lịch thiệp, đa sắc tộc và khá dễ gần. Người mới đến thường nhanh chóng được mời tham gia những bữa tối thân mật hay chuyến đi biển. Phép lịch sự có phần trang trọng — lời chào kiểu Pháp không chỉ là hình thức mà thực sự có ý nghĩa. Hầu hết mọi người đều nói được ít nhất hai trong ba thứ tiếng Creole, Pháp và Anh, nên giao tiếp hiếm khi gặp trở ngại.',
+      'Người Mauritius lịch thiệp, đa sắc tộc và khá dễ gần. Người mới đến thường nhanh chóng được mời tham gia những bữa tối thân mật hay chuyến đi biển. Phép lịch sự có phần trang trọng, lời chào kiểu Pháp không chỉ là hình thức mà thực sự có ý nghĩa. Hầu hết mọi người đều nói được ít nhất hai trong ba thứ tiếng Creole, Pháp và Anh, nên giao tiếp hiếm khi gặp trở ngại.',
     costOfLiving:
       'Các chợ nông sản và xe bán đồ ăn đường phố giúp giữ chi phí ăn uống ở mức thấp, trong khi thực phẩm nhập khẩu chịu phần chênh giá quen thuộc của một hòn đảo. Nhà ở tiện nghi tại những khu vực được ưa chuộng ở phía bắc nằm ở nhóm đắt nhất trong thang chi phí; điện nước và internet có giá vừa phải, đồng thời khá ổn định.',
     workday:
       'Lịch làm việc chủ yếu xoay quanh hai ngành: ngân hàng tại Port Louis và các khu nghỉ dưỡng ven biển. Ngày làm thường bắt đầu khoảng 8:00, có giờ nghỉ trưa thực sự, và trong văn phòng, tiếng Pháp, Creole cùng tiếng Anh thường xuyên đan xen ngay giữa câu. Công việc nhà nước có giờ giấc ổn định nhất, còn ngành du lịch bắt đầu ngày mới sớm nhất.',
     evening:
-      'Các xe bán dholl puri vẫn đều đặn phục vụ khách vào buổi tối, còn cuối tuần là dịp tiệc nướng trên bãi biển và những điệu sega — truyền thống ca múa Creole có nguồn gốc châu Phi, với nhịp điệu đong đưa đặc trưng. Các thị trấn nghỉ dưỡng vẫn nhộn nhịp sau bữa tối; khu dân cư thường yên ắng sớm hơn để mọi người chuẩn bị cho ngày đi làm tiếp theo.',
+      'Các xe bán dholl puri vẫn đều đặn phục vụ khách vào buổi tối, còn cuối tuần là dịp tiệc nướng trên bãi biển và những điệu sega, truyền thống ca múa Creole có nguồn gốc châu Phi, với nhịp điệu đong đưa đặc trưng. Các thị trấn nghỉ dưỡng vẫn nhộn nhịp sau bữa tối; khu dân cư thường yên ắng sớm hơn để mọi người chuẩn bị cho ngày đi làm tiếp theo.',
     upsides: [
       'Ngày lễ của bốn tôn giáo khiến cả năm được điểm xuyết bằng những dịp lễ hội của nhiều cộng đồng, và mọi người đều có thể cùng tận hưởng.',
-      'Đây là một trong những quốc gia an toàn nhất châu Phi trong sinh hoạt thường ngày — đi bộ buổi tối hay chạy bộ trên bãi biển là chuyện bình thường.',
+      'Đây là một trong những quốc gia an toàn nhất châu Phi trong sinh hoạt thường ngày, đi bộ buổi tối hay chạy bộ trên bãi biển là chuyện bình thường.',
       'Hòn đảo đủ nhỏ để việc đi lại giữa nhà, văn phòng và bờ biển tương đối thuận tiện, hiếm khi phải lựa chọn giữa các nơi ấy.',
     ],
     downsides: [
@@ -509,11 +509,11 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     people:
       'Người Mozambique cởi mở, giàu cảm xúc và dễ bật cười. Họ chào hỏi với sự quan tâm chân thành, đồng thời xem khách như người được cả khu phố đón tiếp. Trong những hoàn cảnh trang trọng, tiếng Bồ Đào Nha chiếm ưu thế; còn sự thân thiện ngoài đường phố có thể vượt qua mọi rào cản ngôn ngữ. Chỉ sau vài tuần quen biết, bạn có thể đã được mời đến lễ rửa tội của một người em họ hoặc dùng bữa trong căn bếp nhà hàng xóm.',
     costOfLiving:
-      'Thực phẩm ngoài chợ, hải sản và vé chapa — loại minibus chở khách phổ biến — đều có giá rất rẻ. Nhà ở tiện nghi tại Maputo nằm ở nhóm cao trong thang chi phí, còn hàng nhập khẩu phải chịu thêm phí vận chuyển đường bộ và đường biển. Dù vậy, những bữa tối với tôm nướng và khung cảnh biển vẫn có giá dễ chịu đến bất ngờ.',
+      'Thực phẩm ngoài chợ, hải sản và vé chapa (loại minibus chở khách phổ biến) đều có giá rất rẻ. Nhà ở tiện nghi tại Maputo nằm ở nhóm cao trong thang chi phí, còn hàng nhập khẩu phải chịu thêm phí vận chuyển đường bộ và đường biển. Dù vậy, những bữa tối với tôm nướng và khung cảnh biển vẫn có giá dễ chịu đến bất ngờ.',
     workday:
       'Các cơ quan nhà nước vẫn giữ giờ làm khoảng 7:30–15:30, và cảng biển, các tổ chức phi chính phủ lẫn hoạt động buôn bán phi chính thức đều xoay quanh khung giờ ấy. Tiếng Bồ Đào Nha là ngôn ngữ của giấy tờ và công việc hành chính. Buổi sáng dành cho công việc tập trung, còn nhịp độ chậm lại vào buổi chiều nóng là một phần thường nhật, không phải ngoại lệ.',
     evening:
-      'Các quán barraca dọc đại lộ Marginal nướng gà piri-piri trên than hồng. Những chiếc cốp xe mở ở khu trung tâm đôi khi được biến thành quầy bán đồ ăn, còn khu chợ ngoài trời FEIMA thu hút đông khách vào cuối tuần với hàng thủ công và món ăn địa phương. Chủ nhật là ngày braai — văn hóa tiệc nướng được tiếp nhận đầy tự hào từ nước láng giềng Nam Phi.',
+      'Các quán barraca dọc đại lộ Marginal nướng gà piri-piri trên than hồng. Những chiếc cốp xe mở ở khu trung tâm đôi khi được biến thành quầy bán đồ ăn, còn khu chợ ngoài trời FEIMA thu hút đông khách vào cuối tuần với hàng thủ công và món ăn địa phương. Chủ nhật là ngày braai, văn hóa tiệc nướng được tiếp nhận đầy tự hào từ nước láng giềng Nam Phi.',
     upsides: [
       'Hơn 2.000 km bờ biển Ấn Độ Dương đưa những bãi biển vắng người và các đảo ngoài khơi vào tầm những chuyến đi cuối tuần thông thường.',
       'Những buổi biểu diễn marrabenta trực tiếp và văn hóa khiêu vũ sôi động khiến các tối trong tuần ít tẻ nhạt hơn so với mặt bằng khu vực.',
@@ -531,15 +531,15 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Khoảng cách giữa các địa điểm rất lớn, nguồn nước khan hiếm, và dịch vụ chủ yếu tập trung tại Windhoek cùng các thị trấn ven biển.',
     culture:
-      'Đến giờ ăn trưa, người Windhoek thường xếp hàng tại các quầy kapana — thịt bò thái miếng, nướng trên than rồi chấm với nước sốt cay nồng, món ăn đường phố đặc trưng của thành phố. Di sản thuộc địa Đức không chỉ hiện diện trong kiến trúc: bánh mì, bánh ngọt và nhà thờ Lutheran vẫn còn đó, bên cạnh cộng đồng nói tiếng Oshiwambo chiếm đa số và tiếng Afrikaans dùng rộng rãi như ngôn ngữ chung. Những chiếc váy kiểu Victoria đặc trưng của phụ nữ Herero thể hiện niềm tự hào về một lịch sử mà đất nước vẫn thẳng thắn nhìn nhận và thảo luận.',
+      'Đến giờ ăn trưa, người Windhoek thường xếp hàng tại các quầy kapana, thịt bò thái miếng, nướng trên than rồi chấm với nước sốt cay nồng, món ăn đường phố đặc trưng của thành phố. Di sản thuộc địa Đức không chỉ hiện diện trong kiến trúc: bánh mì, bánh ngọt và nhà thờ Lutheran vẫn còn đó, bên cạnh cộng đồng nói tiếng Oshiwambo chiếm đa số và tiếng Afrikaans dùng rộng rãi như ngôn ngữ chung. Những chiếc váy kiểu Victoria đặc trưng của phụ nữ Herero thể hiện niềm tự hào về một lịch sử mà đất nước vẫn thẳng thắn nhìn nhận và thảo luận.',
     people:
       'Người Namibia thường kín đáo cho đến khi được giới thiệu, sau đó bộc lộ khiếu hài hước khô khan và sự trung thành đáng tin cậy. Họ coi trọng cách nói năng chừng mực. Lời chào thường ngắn gọn hơn ở nhiều nơi phía bắc châu Phi, nhưng bỏ qua lời chào vẫn bị xem là bất lịch sự. Người mới đến thường hòa nhập qua những hoạt động ngoài trời như đi bộ đường dài, câu cá hay lái xe cuối tuần, hơn là qua các buổi giao thiệp trang trọng.',
     costOfLiving:
-      'Thịt bò và thịt thú rừng có chất lượng tốt với giá khá phải chăng — đây vốn là vùng chăn nuôi và săn bắt nổi tiếng — trong khi phần lớn hàng hóa khác được vận chuyển bằng đường bộ hoặc đường biển từ Nam Phi, kéo theo chi phí vận tải. Tiền thuê nhà tại Windhoek nằm ở mức trung bình đến cao trong thang giá; thực phẩm trong siêu thị đắt hơn đáng kể so với bên kia biên giới.',
+      'Thịt bò và thịt thú rừng có chất lượng tốt với giá khá phải chăng (đây vốn là vùng chăn nuôi và săn bắt nổi tiếng) trong khi phần lớn hàng hóa khác được vận chuyển bằng đường bộ hoặc đường biển từ Nam Phi, kéo theo chi phí vận tải. Tiền thuê nhà tại Windhoek nằm ở mức trung bình đến cao trong thang giá; thực phẩm trong siêu thị đắt hơn đáng kể so với bên kia biên giới.',
     workday:
       'Windhoek duy trì phong cách đúng giờ chịu ảnh hưởng từ di sản Đức: các cuộc họp bắt đầu đúng hẹn, văn phòng thường làm việc từ 8:00 đến 17:00 với một giờ nghỉ trưa thực sự, và nhân viên văn phòng đổ ra Zoo Park vào giữa ngày. Nhà nước và ngành khai khoáng chiếm phần lớn việc làm chính thức. Thành phố thường trở nên yên ắng từ chiều thứ Bảy.',
     evening:
-      'Braai — tiệc nướng — là thú vui quốc dân. Các quầy nướng ven đường tỏa mùi thơm khắp trung tâm vào giờ ăn trưa, còn sân sau nhà thường đông vui vào cuối tuần. Nhiều người kết hợp bữa nướng với chuyến lái xe ngắm hoàng hôn hướng về những ngọn đồi, khi ánh sáng chuyển sang sắc vàng. Chủ nhật thường yên tĩnh có chủ ý; cửa hàng đóng cửa từ 13:00 và nhịp sinh hoạt chuẩn bị bước sang tuần mới.',
+      'Braai (tiệc nướng) là thú vui quốc dân. Các quầy nướng ven đường tỏa mùi thơm khắp trung tâm vào giờ ăn trưa, còn sân sau nhà thường đông vui vào cuối tuần. Nhiều người kết hợp bữa nướng với chuyến lái xe ngắm hoàng hôn hướng về những ngọn đồi, khi ánh sáng chuyển sang sắc vàng. Chủ nhật thường yên tĩnh có chủ ý; cửa hàng đóng cửa từ 13:00 và nhịp sinh hoạt chuẩn bị bước sang tuần mới.',
     upsides: [
       'Swakopmund mang đến những ngày cuối tuần thú vị với sự pha trộn kỳ lạ giữa gió lạnh Đại Tây Dương, tiệm bánh kiểu Đức và những cồn cát sa mạc chỉ cách khoảng một giờ lái xe vào đất liền.',
       'Thịt thú rừng và thịt bò chất lượng cao có giá tương đối dễ chịu tại các cửa hàng thịt trong thành phố.',
@@ -565,16 +565,16 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     workday:
       'Brazzaville và Pointe-Noire có tuần làm việc khá đơn giản, từ thứ Hai đến thứ Sáu, với khoảng tám giờ mỗi ngày. Công ty dầu khí nhà nước và các bộ ngành là những nơi tuyển dụng ổn định, còn tiếng Pháp là ngôn ngữ làm việc chính. Những người buôn bán ngoài chợ, như ở nhiều nơi khác, thường làm việc lâu hơn bất kỳ ai có văn phòng riêng.',
     evening:
-      'Khi trời tối, thành phố thuộc về những người bán xiên nướng — thịt bò, dê và gà nướng than dọc các dãy quán bar. Tối thứ Sáu, nhiều gia đình tụ tập tại Corniche bên sông Congo, ngồi câu cá và tận hưởng không khí ven sông. Các quầy gà và sắn ở Moungali thường phục vụ đến khuya.',
+      'Khi trời tối, thành phố thuộc về những người bán xiên nướng, thịt bò, dê và gà nướng than dọc các dãy quán bar. Tối thứ Sáu, nhiều gia đình tụ tập tại Corniche bên sông Congo, ngồi câu cá và tận hưởng không khí ven sông. Các quầy gà và sắn ở Moungali thường phục vụ đến khuya.',
     upsides: [
       'Các khu rừng thuộc Vườn quốc gia Odzala-Kokoua mang đến cơ hội theo dấu khỉ đột trong một chuyến lái xe dài từ Brazzaville.',
       'Chuyến phà sang Kinshasa biến hành trình qua lại giữa hai thủ đô thành một trải nghiệm cuối tuần đặc biệt.',
-      'Đời sống gắn với dòng sông — từ những trại câu cá, buổi tối bên bờ sông đến các chuyến đi thuyền phục vụ việc thường ngày — tạo nên nét sinh hoạt đô thị độc đáo cho thủ đô.',
+      'Đời sống gắn với dòng sông (từ những trại câu cá, buổi tối bên bờ sông đến các chuyến đi thuyền phục vụ việc thường ngày) tạo nên nét sinh hoạt đô thị độc đáo cho thủ đô.',
     ],
     downsides: [
       'Hạ tầng còn hạn chế bên ngoài Brazzaville và Pointe-Noire; tiếng Pháp gần như không thể thiếu khi sử dụng dịch vụ.',
       'Trong mùa mưa, những trận mưa xối xả vùng xích đạo thường xuất hiện vào buổi chiều, còn các tuyến phố thấp trũng thoát nước chậm.',
-      'Thanh toán bằng thẻ gần như chưa phổ biến — tiền mặt và tiền di động vẫn được dùng cho hầu hết giao dịch, nên cần tính toán trước việc rút tiền.',
+      'Thanh toán bằng thẻ gần như chưa phổ biến, tiền mặt và tiền di động vẫn được dùng cho hầu hết giao dịch, nên cần tính toán trước việc rút tiền.',
     ],
   },
   Rwanda: {
@@ -583,15 +583,15 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Dịch vụ tập trung chủ yếu tại Kigali; biết tiếng địa phương sẽ hữu ích khi sống bên ngoài thành phố.',
     culture:
-      'Văn hóa quán cà phê ở Kigali đã âm thầm vươn lên thành một trong những điểm nổi bật của Đông Phi, nhờ chính những hạt cà phê specialty chất lượng cao được trồng trong nước. Trong các đám cưới, khách dự lễ khoác umushanana — trang phục trang trọng bằng vải phủ mềm, điểm viền lụa — khiến buổi lễ trở thành một màn trình diễn màu sắc hài hòa. Ra ngoài thủ đô, đời sống trên những triền đồi xoay quanh canh tác hợp tác và lịch sinh hoạt của nhà thờ; không khí sáng Chủ nhật có thể nhận ra ngay từ bất kỳ con đường nào.',
+      'Văn hóa quán cà phê ở Kigali đã âm thầm vươn lên thành một trong những điểm nổi bật của Đông Phi, nhờ chính những hạt cà phê specialty chất lượng cao được trồng trong nước. Trong các đám cưới, khách dự lễ khoác umushanana (trang phục trang trọng bằng vải phủ mềm, điểm viền lụa) khiến buổi lễ trở thành một màn trình diễn màu sắc hài hòa. Ra ngoài thủ đô, đời sống trên những triền đồi xoay quanh canh tác hợp tác và lịch sinh hoạt của nhà thờ; không khí sáng Chủ nhật có thể nhận ra ngay từ bất kỳ con đường nào.',
     people:
       'Thoạt đầu, người Rwanda có vẻ điềm tĩnh và kín đáo. Nhưng sau khi được giới thiệu, họ thường thể hiện sự ấm áp chân thành, không phô trương. Lời chào rất quan trọng, và khả năng lắng nghe được coi trọng hơn việc nói lớn hay nói nhiều. Đời sống xã hội chủ yếu xoay quanh gia đình và hàng xóm, thay vì các quán bar. Chỉ cần biết vài câu Kinyarwanda cũng đủ khiến người dân vui vẻ và bất ngờ.',
     costOfLiving:
       'Chi phí sinh hoạt cao hơn phần lớn các nước láng giềng, đặc biệt do tiền thuê nhà tại Kigali. Những căn nhà tiện nghi ở các khu đồi trung tâm thuộc nhóm đắt đỏ nhất Đông Phi. Tuy nhiên, nông sản ngoài chợ, xe ôm moto và đồ ăn địa phương vẫn có giá phải chăng. Bí quyết là cân đối khoản thuê nhà lớn rồi tiết kiệm trong những chi tiêu hằng ngày.',
     workday:
-      'Kigali vận hành dựa trên trật tự: văn phòng thường làm việc khoảng 8:00–17:00, xe moto-taxi yêu cầu cả tài xế lẫn hành khách đội mũ bảo hiểm, và đường phố được giữ sạch nhờ lệnh cấm túi nhựa được thực thi nghiêm túc. Thứ Bảy cuối cùng mỗi tháng dành cho umuganda — hoạt động lao động cộng đồng bắt buộc từ 8:00 đến 11:00. Các cửa hàng đóng cửa, giao thông giảm hẳn, và cả khu phố cùng quét dọn, đào đất hoặc trồng cây.',
+      'Kigali vận hành dựa trên trật tự: văn phòng thường làm việc khoảng 8:00–17:00, xe moto-taxi yêu cầu cả tài xế lẫn hành khách đội mũ bảo hiểm, và đường phố được giữ sạch nhờ lệnh cấm túi nhựa được thực thi nghiêm túc. Thứ Bảy cuối cùng mỗi tháng dành cho umuganda, hoạt động lao động cộng đồng bắt buộc từ 8:00 đến 11:00. Các cửa hàng đóng cửa, giao thông giảm hẳn, và cả khu phố cùng quét dọn, đào đất hoặc trồng cây.',
     evening:
-      'Buổi tối ở Kigali nhẹ nhàng và kết thúc sớm hơn so với nhiều thủ đô khác: vài xiên nướng và một chai Mutzig lạnh tại quán trong khu phố, một chuyến đi bộ thong thả về nhà, rồi xem bóng đá trên TV quán bar. Trật tự nổi tiếng của thành phố cũng hiện diện trong đời sống ban đêm — đường phố vẫn thuận tiện cho người đi bộ, taxi tạo cảm giác an toàn và các quán thường đóng cửa sớm.',
+      'Buổi tối ở Kigali nhẹ nhàng và kết thúc sớm hơn so với nhiều thủ đô khác: vài xiên nướng và một chai Mutzig lạnh tại quán trong khu phố, một chuyến đi bộ thong thả về nhà, rồi xem bóng đá trên TV quán bar. Trật tự nổi tiếng của thành phố cũng hiện diện trong đời sống ban đêm, đường phố vẫn thuận tiện cho người đi bộ, taxi tạo cảm giác an toàn và các quán thường đóng cửa sớm.',
     upsides: [
       'Những chuyến trekking ngắm khỉ đột tại Vườn quốc gia Núi lửa và các bãi biển bên hồ Kivu đều là lựa chọn thực tế cho kỳ nghỉ cuối tuần từ thủ đô.',
       'Cà phê specialty có giá gần với giá tại nguồn, cùng những quán cà phê chất lượng và các chuyến tham quan trạm sơ chế, rửa hạt để tìm hiểu quy trình.',
@@ -609,13 +609,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Chuyến bay hạn chế, hàng nhập khẩu đắt đỏ và dịch vụ chậm; tiếng Bồ Đào Nha là ngôn ngữ làm việc chính.',
     culture:
-      'Những đồn điền roça — các trang trại ca cao thời thuộc địa — vẫn định hình đời sống nông thôn. Dinh thự của chủ đồn điền nay trở thành làng mạc, còn những hàng cây rợp bóng góp phần vào sự hồi sinh của ngành ca cao thượng hạng. Tchiloli, loại hình sân khấu nghi lễ của đảo, tái hiện một bi kịch thời Trung cổ của Bồ Đào Nha bằng trang phục cầu kỳ, kéo dài hàng giờ và thu hút cả khu phố đến xem. Ngày lễ nhà thờ cũng trở thành hội làng, với ban nhạc và những bếp nướng đỏ lửa đến tận đêm.',
+      'Những đồn điền roça (các trang trại ca cao thời thuộc địa) vẫn định hình đời sống nông thôn. Dinh thự của chủ đồn điền nay trở thành làng mạc, còn những hàng cây rợp bóng góp phần vào sự hồi sinh của ngành ca cao thượng hạng. Tchiloli, loại hình sân khấu nghi lễ của đảo, tái hiện một bi kịch thời Trung cổ của Bồ Đào Nha bằng trang phục cầu kỳ, kéo dài hàng giờ và thu hút cả khu phố đến xem. Ngày lễ nhà thờ cũng trở thành hội làng, với ban nhạc và những bếp nướng đỏ lửa đến tận đêm.',
     people:
-      'Người dân thong thả và thân thiện; khi đến nơi, người Santomean thường chào hỏi tất cả mọi người trong phòng và đón khách như người nhà. Tiếng Creole địa phương hòa quyện với tiếng Bồ Đào Nha trong các cuộc trò chuyện. Nhịp sống đảo chậm rãi nhưng dễ chịu — nếu có trễ hẹn, người ta sẽ xin lỗi, pha một câu đùa, rồi cuối cùng vẫn làm xong việc.',
+      'Người dân thong thả và thân thiện; khi đến nơi, người Santomean thường chào hỏi tất cả mọi người trong phòng và đón khách như người nhà. Tiếng Creole địa phương hòa quyện với tiếng Bồ Đào Nha trong các cuộc trò chuyện. Nhịp sống đảo chậm rãi nhưng dễ chịu, nếu có trễ hẹn, người ta sẽ xin lỗi, pha một câu đùa, rồi cuối cùng vẫn làm xong việc.',
     costOfLiving:
       'Cá, trái cây, bánh mì và ca cao địa phương có giá rất phải chăng; chợ hằng ngày cũng khá rẻ. Hàng nhập khẩu phải chịu cả phí vận chuyển lẫn thời gian chờ đợi, nên một lọ thực phẩm từ châu Âu có thể đắt gấp ba lần giá ở lục địa. Vì vậy, phần lớn gia đình ưu tiên hàng địa phương và chỉ nhập những thứ thật cần thiết.',
     workday:
-      "Mọi việc đều diễn ra theo nhịp 'leve-leve' — cứ từ từ, nhẹ nhàng — tại thủ đô, nơi các cuộc họp thường bắt đầu muộn, cửa hàng có thể đóng cửa bất chợt và giờ hành chính kết thúc trước khi cơn mưa chiều kéo đến. Tuần làm việc chính thức từ thứ Hai đến thứ Sáu; mùa ca cao, cà phê và mẻ cá buổi sáng mới thực sự quyết định nhịp sống còn lại.",
+      "Mọi việc đều diễn ra theo nhịp 'leve-leve' (cứ từ từ, nhẹ nhàng) tại thủ đô, nơi các cuộc họp thường bắt đầu muộn, cửa hàng có thể đóng cửa bất chợt và giờ hành chính kết thúc trước khi cơn mưa chiều kéo đến. Tuần làm việc chính thức từ thứ Hai đến thứ Sáu; mùa ca cao, cà phê và mẻ cá buổi sáng mới thực sự quyết định nhịp sống còn lại.",
     evening:
       'Khi chiều buông, người dân tụ tập dọc Marginal, đại lộ ven biển, ăn cá nướng và uống bia trong lúc những chiếc xuồng đánh cá cập bờ. Thứ Sáu và thứ Bảy là lúc tuần lễ sôi động nhất, với nhạc sống và những bữa tối kéo dài. Các tối trong tuần vẫn mang không khí Creole thân mật, thư thả và thường kết thúc sớm.',
     upsides: [
@@ -635,13 +635,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       "Xa xôi và đắt đỏ: gần như mọi thứ đều phải nhập khẩu, còn 'giờ đảo' cũng ảnh hưởng đến công việc hành chính.",
     culture:
-      "Moutya, điệu trống và múa thường diễn ra sau khi trời tối, bắt nguồn từ quá khứ nô lệ trên đảo, nay được gìn giữ và trình diễn đầy tự hào. Lễ hội Creole vào tháng Mười biến Victoria thành một không gian sôi động với quầy ẩm thực và sân khấu biểu diễn suốt một tuần. Tiếng Creole Seychelles — 'seselwa' — là một trong ba ngôn ngữ chính thức, hiện diện trên sóng phát thanh, trong những câu đùa và cả gian bếp gia đình.",
+      "Moutya, điệu trống và múa thường diễn ra sau khi trời tối, bắt nguồn từ quá khứ nô lệ trên đảo, nay được gìn giữ và trình diễn đầy tự hào. Lễ hội Creole vào tháng Mười biến Victoria thành một không gian sôi động với quầy ẩm thực và sân khấu biểu diễn suốt một tuần. Tiếng Creole Seychelles ('seselwa') là một trong ba ngôn ngữ chính thức, hiện diện trên sóng phát thanh, trong những câu đùa và cả gian bếp gia đình.",
     people:
-      'Người Seychelles thân thiện, lịch thiệp và có nhịp sống thư thả. Họ thường chào hỏi những người gặp trên đường, còn khách mới đến dễ dàng được rủ tham gia các chuyến đi biển. Chủ nhật thường là dịp tụ họp tại nhà họ hàng, với cá nướng và những câu chuyện gia đình — chỉ vài câu trò chuyện là có thể phát hiện mọi người quen biết nhau qua nhiều mối quan hệ. Ở đảo nhỏ, tin tức lan nhanh hơn bất kỳ ứng dụng nào.',
+      'Người Seychelles thân thiện, lịch thiệp và có nhịp sống thư thả. Họ thường chào hỏi những người gặp trên đường, còn khách mới đến dễ dàng được rủ tham gia các chuyến đi biển. Chủ nhật thường là dịp tụ họp tại nhà họ hàng, với cá nướng và những câu chuyện gia đình, chỉ vài câu trò chuyện là có thể phát hiện mọi người quen biết nhau qua nhiều mối quan hệ. Ở đảo nhỏ, tin tức lan nhanh hơn bất kỳ ứng dụng nào.',
     costOfLiving:
-      'Chi phí sinh hoạt thuộc nhóm cao nhất là có lý do: gần như mọi thứ — từ nhiên liệu, thực phẩm đến vật liệu xây dựng — đều được vận chuyển bằng đường biển và định giá tương ứng. Cá và trái cây mua ở chợ địa phương là lựa chọn tiết kiệm hơn; tự nấu các món Creole tại nhà chỉ tốn một phần nhỏ so với ăn ở nhà hàng.',
+      'Chi phí sinh hoạt thuộc nhóm cao nhất là có lý do: gần như mọi thứ (từ nhiên liệu, thực phẩm đến vật liệu xây dựng) đều được vận chuyển bằng đường biển và định giá tương ứng. Cá và trái cây mua ở chợ địa phương là lựa chọn tiết kiệm hơn; tự nấu các món Creole tại nhà chỉ tốn một phần nhỏ so với ăn ở nhà hàng.',
     workday:
-      'Du lịch định hình phần lớn lịch làm việc — từ khách sạn, các ngành nghề hàng hải đến dịch vụ công hỗ trợ chúng. Văn phòng thường mở cửa khoảng 8:00, tuần làm việc từ thứ Hai đến thứ Sáu. Nhịp độ chậm rãi là điều được chấp nhận; một hồ sơ hay cuộc họp trễ thường chỉ nhận lại cái nhún vai thay vì lời xin lỗi.',
+      'Du lịch định hình phần lớn lịch làm việc, từ khách sạn, các ngành nghề hàng hải đến dịch vụ công hỗ trợ chúng. Văn phòng thường mở cửa khoảng 8:00, tuần làm việc từ thứ Hai đến thứ Sáu. Nhịp độ chậm rãi là điều được chấp nhận; một hồ sơ hay cuộc họp trễ thường chỉ nhận lại cái nhún vai thay vì lời xin lỗi.',
     evening:
       'Bơi lúc hoàng hôn và tiệc nướng trên bãi biển là những hoạt động quen thuộc buổi tối. Bữa ăn thường có các món Creole như cà ri bạch tuộc (cari ourite), cá nướng và bánh mì từ quả sa kê, cùng rượu rum Takamaka được rót khá hào phóng. Sau khi trời tối, Victoria dần vắng người; các cuộc gặp gỡ chuyển về bếp nhà và quán bar ven biển.',
     upsides: [
@@ -652,7 +652,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     downsides: [
       "Xa xôi và đắt đỏ: gần như mọi thứ đều phải nhập khẩu, còn 'giờ đảo' cũng ảnh hưởng đến công việc hành chính.",
       'Mưa nhiệt đới và độ ẩm hiện diện quanh năm; nấm mốc, hơi muối biển và muỗi là những vấn đề thường trực trong việc chăm sóc nhà cửa.',
-      'Vòng quan hệ xã hội nhỏ — ai cũng biết chuyện của ai, và người mới đến có thể trở thành đề tài được chú ý trong thời gian dài.',
+      'Vòng quan hệ xã hội nhỏ, ai cũng biết chuyện của ai, và người mới đến có thể trở thành đề tài được chú ý trong thời gian dài.',
     ],
   },
   Somalia: {
@@ -661,13 +661,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tình hình an ninh và khả năng tiếp cận dịch vụ khác biệt rất lớn giữa các khu vực; hãy tham khảo hướng dẫn đi lại chính thức.',
     culture:
-      'Lời nói có sức nặng đặc biệt ở đất nước này: Somalia là xứ sở của những thi sĩ, nơi thơ truyền khẩu vẫn mở đầu các cuộc họp, chúc phúc cho đám cưới và giúp dàn xếp bất đồng bằng những câu từ tài tình. Đàn lạc đà — thuộc hàng đông nhất thế giới — vẫn là tài sản tích lũy của nhiều gia đình nông thôn, và niềm tự hào về gia súc thấm vào lời ăn tiếng nói hằng ngày. Mùa hè, cộng đồng người Somalia ở nước ngoài trở về quê, mang theo chi tiêu, đám cưới và những cuộc vui khiến thành phố nhộn nhịp hơn.',
+      'Lời nói có sức nặng đặc biệt ở đất nước này: Somalia là xứ sở của những thi sĩ, nơi thơ truyền khẩu vẫn mở đầu các cuộc họp, chúc phúc cho đám cưới và giúp dàn xếp bất đồng bằng những câu từ tài tình. Đàn lạc đà (thuộc hàng đông nhất thế giới) vẫn là tài sản tích lũy của nhiều gia đình nông thôn, và niềm tự hào về gia súc thấm vào lời ăn tiếng nói hằng ngày. Mùa hè, cộng đồng người Somalia ở nước ngoài trở về quê, mang theo chi tiêu, đám cưới và những cuộc vui khiến thành phố nhộn nhịp hơn.',
     people:
       'Người Somalia hiếu khách theo truyền thống du mục lâu đời: họ mời khách ngồi, dọn thức ăn và trò chuyện bằng những câu tục ngữ. Một lời nói được trau chuốt khéo léo có thể đem lại uy tín xã hội thực sự. Mạng lưới thị tộc và gia đình là nền tảng quan trọng của đời sống cộng đồng, vì thế lời giới thiệu từ người quen có giá trị ở khắp nơi. Người ngoài không thường xuyên xuất hiện, nên thường được đón tiếp với sự lịch thiệp và tò mò.',
     costOfLiving:
-      'Bữa ăn tại quán trà và các mặt hàng thiết yếu ở chợ có giá rất thấp. Ví tiền điện tử trên điện thoại được chấp nhận tại gần như mọi quầy hàng, giúp chi tiêu hằng ngày thuận tiện. Tuy nhiên, nhà ở khá tốt tại những khu an toàn hơn của các thành phố lớn phải chịu phụ phí an ninh — từ tường rào, bảo vệ đến máy phát điện — khiến chi phí vọt lên nhóm cao nhất.',
+      'Bữa ăn tại quán trà và các mặt hàng thiết yếu ở chợ có giá rất thấp. Ví tiền điện tử trên điện thoại được chấp nhận tại gần như mọi quầy hàng, giúp chi tiêu hằng ngày thuận tiện. Tuy nhiên, nhà ở khá tốt tại những khu an toàn hơn của các thành phố lớn phải chịu phụ phí an ninh (từ tường rào, bảo vệ đến máy phát điện) khiến chi phí vọt lên nhóm cao nhất.',
     workday:
-      'Các bộ ngành ở Mogadishu thường làm việc từ Chủ nhật đến thứ Năm, khoảng 8:00–16:00; thứ Sáu là ngày nghỉ cố định, còn trong tháng Ramadan, giờ làm thường rút xuống 9:00–15:00. An ninh vẫn ảnh hưởng đến việc đi lại và địa điểm họp, nhưng hoạt động kinh doanh quanh các quán trà vẫn nhộn nhịp: ngày làm việc thường bắt đầu bằng shaah — trà sữa ngọt pha gia vị — và chẳng ai thúc ép nó phải diễn ra vội vàng.',
+      'Các bộ ngành ở Mogadishu thường làm việc từ Chủ nhật đến thứ Năm, khoảng 8:00–16:00; thứ Sáu là ngày nghỉ cố định, còn trong tháng Ramadan, giờ làm thường rút xuống 9:00–15:00. An ninh vẫn ảnh hưởng đến việc đi lại và địa điểm họp, nhưng hoạt động kinh doanh quanh các quán trà vẫn nhộn nhịp: ngày làm việc thường bắt đầu bằng shaah (trà sữa ngọt pha gia vị) và chẳng ai thúc ép nó phải diễn ra vội vàng.',
     evening:
       'Khoảng 16:00, các quán trà bắt đầu đông người uống shaah, nhai khat và bàn chuyện chính trị. Cùng lúc, văn hóa quán cà phê đang phát triển nhanh, với ngày càng nhiều nữ nhân viên pha chế, và một số nơi mở cửa đến gần 23:00. Cuối tuần, các nhà hàng ở bãi biển Lido thường hoạt động muộn nhất; cá nướng và gió biển đã đủ tạo nên buổi tối đáng nhớ.',
     upsides: [
@@ -677,7 +677,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     ],
     downsides: [
       'Tình hình an ninh và khả năng tiếp cận dịch vụ khác biệt rất lớn giữa các khu vực; hãy tham khảo hướng dẫn đi lại chính thức.',
-      'Kiều hối từ cộng đồng người Somalia ở nước ngoài — ước tính tương đương khoảng một phần năm nền kinh tế và đến với khoảng một trong năm hộ gia đình — là nguồn sống thiết yếu. Bất kỳ gián đoạn nào cũng tác động trực tiếp đến các gia đình nhận tiền.',
+      'Kiều hối từ cộng đồng người Somalia ở nước ngoài (ước tính tương đương khoảng một phần năm nền kinh tế và đến với khoảng một trong năm hộ gia đình) là nguồn sống thiết yếu. Bất kỳ gián đoạn nào cũng tác động trực tiếp đến các gia đình nhận tiền.',
       'Chuỗi cung ứng mong manh khiến hàng nhập khẩu đắt đỏ và xuất hiện không đều; những hộ gia đình có sẵn hàng dự trữ thường xoay xở tốt hơn.',
     ],
   },
@@ -687,15 +687,15 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Cắt điện luân phiên theo lịch và yêu cầu cảnh giác về an ninh tại các đô thị đòi hỏi người dân phải thích nghi.',
     culture:
-      'Mười hai ngôn ngữ chính thức, trong đó có ngôn ngữ ký hiệu được công nhận từ năm 2023, khiến việc sử dụng nhiều ngôn ngữ hằng ngày trở thành chuyện bình thường — phần lớn người dân chuyển đổi ngôn ngữ trong lúc trò chuyện mà không cần suy nghĩ. Thứ Bảy có bóng bầu dục, cả nước gần như dừng lại; chiến thắng của Springboks đem lại tâm trạng vui vẻ suốt tuần. Đời sống khu phố kết nối qua các nhóm WhatsApp: đưa đón con đi học, số thợ sửa ống nước và cảnh báo an ninh — một dạng gắn kết cộng đồng rất thực tế.',
+      'Mười hai ngôn ngữ chính thức, trong đó có ngôn ngữ ký hiệu được công nhận từ năm 2023, khiến việc sử dụng nhiều ngôn ngữ hằng ngày trở thành chuyện bình thường (phần lớn người dân chuyển đổi ngôn ngữ trong lúc trò chuyện mà không cần suy nghĩ. Thứ Bảy có bóng bầu dục, cả nước gần như dừng lại; chiến thắng của Springboks đem lại tâm trạng vui vẻ suốt tuần. Đời sống khu phố kết nối qua các nhóm WhatsApp: đưa đón con đi học, số thợ sửa ống nước và cảnh báo an ninh) một dạng gắn kết cộng đồng rất thực tế.',
     people:
       'Người Nam Phi thường thẳng thắn, hài hước và nhanh chóng xóa nhòa khoảng cách xã hội trong trò chuyện; họ có thể tranh luận sôi nổi nhưng vẫn thân tình ở bất kỳ quầy hàng nào. Tiếng Anh được sử dụng trong hầu hết môi trường chuyên môn và thương mại. Lời mời đồng nghiệp đến chơi cuối tuần thường xuất hiện ngay trong tháng đầu tiên, và thường là lời mời chân thành.',
     costOfLiving:
-      'Trong nhóm chi phí này, danh tiếng về giá trị xứng đáng với số tiền bỏ ra là có cơ sở: ăn nhà hàng, thưởng thức rượu vang ngon, mua nông sản tươi và thuê người giúp việc đều rẻ hơn nhiều so với ở phương Tây. Những khoản bù trừ là bảo hiểm y tế tư nhân, dịch vụ phản ứng an ninh có vũ trang, cùng giá nhiên liệu và điện tăng — các chi phí mà hộ gia đình trung lưu thường phải tính vào ngân sách cố định hằng tháng.',
+      'Trong nhóm chi phí này, danh tiếng về giá trị xứng đáng với số tiền bỏ ra là có cơ sở: ăn nhà hàng, thưởng thức rượu vang ngon, mua nông sản tươi và thuê người giúp việc đều rẻ hơn nhiều so với ở phương Tây. Những khoản bù trừ là bảo hiểm y tế tư nhân, dịch vụ phản ứng an ninh có vũ trang, cùng giá nhiên liệu và điện tăng, các chi phí mà hộ gia đình trung lưu thường phải tính vào ngân sách cố định hằng tháng.',
     workday:
       'Giờ làm việc phổ biến là 8:30 hoặc 9:00 đến 17:00, có giờ nghỉ trưa thực sự; các cuộc họp thường bắt đầu đúng giờ, và tan làm đúng giờ được xem là bình thường chứ không phải điều đáng ngạc nhiên. Johannesburg với khối doanh nghiệp, Pretoria với bộ máy hành chính và Cape Town với sự pha trộn giữa tài chính và sáng tạo định hình nhịp tuần. Kỳ nghỉ dài và nhịp làm việc chậm lại trong tháng Mười Hai đã trở thành một nét đặc trưng của cả nước.',
     evening:
-      'Boerewors và sườn cừu nướng trên than — braai là nghi thức buổi tối quen thuộc, luôn đi kèm cuộc tranh luận dai dẳng về thời điểm thịt vừa chín tới. Nhiều năm cắt điện luân phiên đã khiến mọi người quen nấu ăn dưới ánh đèn gas và lên kế hoạch theo tình trạng lưới điện. Tình hình mất điện đã cải thiện đáng kể từ giữa năm 2025, nhưng thói quen tụ tập và tiếp khách vẫn còn nguyên.',
+      'Boerewors và sườn cừu nướng trên than, braai là nghi thức buổi tối quen thuộc, luôn đi kèm cuộc tranh luận dai dẳng về thời điểm thịt vừa chín tới. Nhiều năm cắt điện luân phiên đã khiến mọi người quen nấu ăn dưới ánh đèn gas và lên kế hoạch theo tình trạng lưới điện. Tình hình mất điện đã cải thiện đáng kể từ giữa năm 2025, nhưng thói quen tụ tập và tiếp khách vẫn còn nguyên.',
     upsides: [
       'Bệnh viện tư cung cấp dịch vụ chăm sóc y tế chất lượng hàng đầu thế giới với mức giá thấp hơn đáng kể so với Mỹ hoặc châu Âu.',
       'Cả hai đại dương đều mang đến nguồn hải sản phong phú, trong khi các chợ nông sản tươi vừa rẻ vừa có chất lượng thực sự tốt.',
@@ -713,7 +713,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'An ninh, dịch vụ y tế và cơ sở hạ tầng bị hạn chế nghiêm trọng tại nhiều khu vực.',
     culture:
-      'Gia súc là trung tâm của đời sống xã hội — của cải, địa vị, âm nhạc và các cuộc thương lượng hôn nhân đều gắn với đàn bò; những bài ca ca ngợi cả gia súc lẫn chủ nhân của chúng. Khi tình hình cho phép, các trận đấu vật của thanh niên vào cuối tuần có thể thu hút cả làng đến xem. Âm nhạc nhà thờ là trụ cột văn hóa khác, với những buổi lễ Chủ nhật kéo dài, sôi nổi và được cộng đồng yêu mến.',
+      'Gia súc là trung tâm của đời sống xã hội, của cải, địa vị, âm nhạc và các cuộc thương lượng hôn nhân đều gắn với đàn bò; những bài ca ca ngợi cả gia súc lẫn chủ nhân của chúng. Khi tình hình cho phép, các trận đấu vật của thanh niên vào cuối tuần có thể thu hút cả làng đến xem. Âm nhạc nhà thờ là trụ cột văn hóa khác, với những buổi lễ Chủ nhật kéo dài, sôi nổi và được cộng đồng yêu mến.',
     people:
       'Người Nam Sudan rộng rãi theo truyền thống của các cộng đồng chăn nuôi: chủ nhà thường mời khách ăn trước, rồi mới hỏi về công việc hay đàn gia súc. Những lời chào hỏi kéo dài và chân thành. Nhiều năm xung đột khiến người dân thận trọng hơn với người lạ, nhưng sự lịch thiệp và lòng hiếu khách vẫn là những giá trị cốt lõi.',
     costOfLiving:
@@ -721,10 +721,10 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     workday:
       'Nền kinh tế chính thức ở Juba chủ yếu dựa vào các tổ chức phi chính phủ, chính phủ và ngành dầu mỏ. Trên giấy tờ, ngày làm việc kéo dài tám giờ; trên thực tế, lịch trình còn bị chi phối bởi các buổi họp an ninh trong khu compound, kiểm tra liên lạc vô tuyến và giờ giới nghiêm, khiến mọi người thường phải về nhà trước 19:00 hoặc 20:00. Phần lớn sinh kế nằm ngoài khu vực chính thức, tại chợ, trang trại và hoạt động buôn bán ven đường.',
     evening:
-      'Theo thông lệ an ninh, buổi tối thường bắt đầu sớm và mọi người ở trong nhà — uống trà, ăn dê nướng trong khu compound, hoặc xem bóng đá trên truyền hình khi có điện. Các quầy trà ven đường đông khách nhất vào lúc ánh sáng ban ngày sắp tắt; sau đó, thành phố dần yên ắng cho đến sáng.',
+      'Theo thông lệ an ninh, buổi tối thường bắt đầu sớm và mọi người ở trong nhà, uống trà, ăn dê nướng trong khu compound, hoặc xem bóng đá trên truyền hình khi có điện. Các quầy trà ven đường đông khách nhất vào lúc ánh sáng ban ngày sắp tắt; sau đó, thành phố dần yên ắng cho đến sáng.',
     upsides: [
       'Sudd, một trong những vùng đất ngập nước lớn nhất thế giới, trải rộng khắp nội địa và sở hữu hệ chim nước phong phú hiếm nơi nào sánh được.',
-      'Những buổi chiều bên bờ Nile — với cá, bóng đá và làn gió từ sông — không tốn tiền mà trở thành tâm điểm giao lưu trong những tuần yên bình.',
+      'Những buổi chiều bên bờ Nile (với cá, bóng đá và làn gió từ sông) không tốn tiền mà trở thành tâm điểm giao lưu trong những tuần yên bình.',
       'Một quốc gia còn trẻ với nền kinh tế chính thức rất nhỏ khiến những người chủ động và có sáng kiến dễ được chú ý.',
     ],
     downsides: [
@@ -739,7 +739,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Xung đột và khủng hoảng nhân đạo tạo ra những rủi ro nghiêm trọng; cần tham khảo hướng dẫn chính thức mới nhất.',
     culture:
-      'Hiếu khách là một nghệ thuật ở Sudan: khách được thiết đãi thịnh soạn và tiễn lên đường chu đáo như một nghi thức trang trọng. Bữa sáng thường xoay quanh ful, món hầm đậu fava, ăn cùng kisra — loại bánh mỏng làm từ bột cao lương, dùng để xúc thức ăn. Nhạc hành lễ Sufi và các lễ hội tại nhà thờ Hồi giáo duy trì phần lớn sinh hoạt lễ hội còn lại; tục ngữ cũng góp phần quan trọng trong những cuộc trò chuyện thường ngày.',
+      'Hiếu khách là một nghệ thuật ở Sudan: khách được thiết đãi thịnh soạn và tiễn lên đường chu đáo như một nghi thức trang trọng. Bữa sáng thường xoay quanh ful, món hầm đậu fava, ăn cùng kisra, loại bánh mỏng làm từ bột cao lương, dùng để xúc thức ăn. Nhạc hành lễ Sufi và các lễ hội tại nhà thờ Hồi giáo duy trì phần lớn sinh hoạt lễ hội còn lại; tục ngữ cũng góp phần quan trọng trong những cuộc trò chuyện thường ngày.',
     people:
       'Khi đã có được lòng tin, người Sudan nổi tiếng hào phóng và hiếu khách; chủ nhà xem việc chăm lo cho khách được thoải mái là trách nhiệm của chính mình. Cách nói chuyện với người lớn tuổi thường trang trọng, nhã nhặn, còn giữa bạn bè thì thoải mái và đùa vui. Mạng lưới gia đình trải rộng qua nhiều thành phố và biên giới, vẫn gắn bó chặt chẽ dù các thành viên định cư ở đâu.',
     costOfLiving:
@@ -747,11 +747,11 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     workday:
       'Tuần làm việc chính thức kéo dài từ Chủ nhật đến thứ Năm, khoảng 8:00–16:00, có nghỉ giữa ngày; thứ Sáu và thứ Bảy là ngày nghỉ. Tuy nhiên, kể từ khi nội chiến bùng phát năm 2023, với hàng triệu người Sudan, nhịp sống hằng ngày đã chuyển thành cảnh di dời và tìm cách sinh tồn thay vì giờ giấc công sở. Ở những nơi hoạt động công việc vẫn tiếp diễn, buổi sáng là khoảng thời gian làm việc chính, và mọi thứ tạm dừng để nhường chỗ cho lễ cầu nguyện thứ Sáu.',
     evening:
-      'Ở những nơi vẫn còn yên bình, buổi tối thường xoay quanh các bà bán trà bên lò than: những chiếc cốc thủy tinh đựng jabana — cà phê pha gừng và gia vị — những chiếc ghế thấp, bàn cờ backgammon và những cuộc trò chuyện dài thong thả. Khay trà ở góc phố vẫn là điểm hẹn quen thuộc của khu phố, một truyền thống có từ trước chiến tranh và vẫn tiếp tục tồn tại qua những năm tháng xung đột.',
+      'Ở những nơi vẫn còn yên bình, buổi tối thường xoay quanh các bà bán trà bên lò than: những chiếc cốc thủy tinh đựng jabana (cà phê pha gừng và gia vị) những chiếc ghế thấp, bàn cờ backgammon và những cuộc trò chuyện dài thong thả. Khay trà ở góc phố vẫn là điểm hẹn quen thuộc của khu phố, một truyền thống có từ trước chiến tranh và vẫn tiếp tục tồn tại qua những năm tháng xung đột.',
     upsides: [
       'Một bữa sáng với ful và bánh mì tươi vẫn là một trong những lựa chọn ngon, no và rẻ nhất ở bất cứ nơi nào chợ buổi sáng còn hoạt động.',
       'Tại những khu vực còn có thể đi lại, các kim tự tháp Meroe nằm dọc sông Nile, tạo nên quần thể kiến trúc cổ đại có quy mô hiếm nơi nào sánh được.',
-      'Văn hóa hiếu khách ở đây sâu đậm và chân thành — được một gia đình Sudan đón làm khách là cơ hội để hiểu thế nào là sự hào phóng.',
+      'Văn hóa hiếu khách ở đây sâu đậm và chân thành, được một gia đình Sudan đón làm khách là cơ hội để hiểu thế nào là sự hào phóng.',
     ],
     downsides: [
       'Xung đột và khủng hoảng nhân đạo tạo ra những rủi ro nghiêm trọng; cần tham khảo hướng dẫn chính thức mới nhất.',
@@ -765,13 +765,13 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Khả năng tiếp cận dịch vụ y tế và giao thông khác biệt đáng kể giữa các khu vực, đặc biệt bên ngoài những đô thị lớn.',
     culture:
-      "Shikamoo — lời chào kính trọng dành cho người lớn tuổi, thường được đáp lại bằng 'marahaba' — là một trong những điều đầu tiên trẻ em được dạy. Vải kanga xuất hiện khắp các khu chợ và nhà thờ Hồi giáo, thường in những câu tục ngữ được lựa chọn để gửi gắm thông điệp. Lịch sinh hoạt ở vùng ven biển đan xen các ngày lễ Hồi giáo và Kitô giáo một cách tự nhiên, đôi khi khiến người mới đến ngạc nhiên; tiếng loa từ nhà thờ Hồi giáo và tiếng hợp xướng nhà thờ cùng tạo nên âm thanh đặc trưng của cộng đồng.",
+      "Shikamoo (lời chào kính trọng dành cho người lớn tuổi, thường được đáp lại bằng 'marahaba') là một trong những điều đầu tiên trẻ em được dạy. Vải kanga xuất hiện khắp các khu chợ và nhà thờ Hồi giáo, thường in những câu tục ngữ được lựa chọn để gửi gắm thông điệp. Lịch sinh hoạt ở vùng ven biển đan xen các ngày lễ Hồi giáo và Kitô giáo một cách tự nhiên, đôi khi khiến người mới đến ngạc nhiên; tiếng loa từ nhà thờ Hồi giáo và tiếng hợp xướng nhà thờ cùng tạo nên âm thanh đặc trưng của cộng đồng.",
     people:
       "Người Tanzania nhẹ nhàng và thường diễn đạt ý tứ một cách gián tiếp; họ sẵn lòng để những khoảng lặng kéo dài và có thể xem sự thẳng thừng là thiếu lịch sự. 'Pole pole' (từ từ thôi) vừa là lời khuyên, lời xin lỗi, vừa là triết lý sống. Những vị khách học được vài câu chào hỏi cơ bản bằng tiếng Swahili thường nhận lại sự vui mừng rõ rệt từ người dân địa phương.",
     costOfLiving:
-      'Những bữa trưa với cơm và đậu, nông sản ở chợ cùng xe buýt địa phương đều có giá rất phải chăng. Chi phí cao nhất thường thuộc về các hoạt động giải trí kiểu safari — phí vào vườn quốc gia và giá lưu trú tại các lodge thường được thiết kế cho ngân sách của du khách nước ngoài — cũng như nhà ở chất lượng tốt trên những con phố thoáng mát thuộc bán đảo Dar es Salaam, nơi giá thuê thường cao hơn đáng kể.',
+      'Những bữa trưa với cơm và đậu, nông sản ở chợ cùng xe buýt địa phương đều có giá rất phải chăng. Chi phí cao nhất thường thuộc về các hoạt động giải trí kiểu safari (phí vào vườn quốc gia và giá lưu trú tại các lodge thường được thiết kế cho ngân sách của du khách nước ngoài) cũng như nhà ở chất lượng tốt trên những con phố thoáng mát thuộc bán đảo Dar es Salaam, nơi giá thuê thường cao hơn đáng kể.',
     workday:
-      'Văn hóa uống chai — trà sữa ngọt — định hình nhịp sinh hoạt trong ngày: giờ nghỉ giữa buổi sáng để uống trà gần như là thông lệ không thể thiếu. Văn phòng thường làm việc khoảng 8:00–17:00, còn bữa trưa kéo dài và thong thả. Sự lịch thiệp theo phong cách Swahili chi phối cách các cuộc họp diễn ra, trong khi những chiếc dalla-dalla (xe buýt nhỏ) chở người lao động — cùng cả sự kiên nhẫn của họ — băng qua thành phố.',
+      'Văn hóa uống chai (trà sữa ngọt) định hình nhịp sinh hoạt trong ngày: giờ nghỉ giữa buổi sáng để uống trà gần như là thông lệ không thể thiếu. Văn phòng thường làm việc khoảng 8:00–17:00, còn bữa trưa kéo dài và thong thả. Sự lịch thiệp theo phong cách Swahili chi phối cách các cuộc họp diễn ra, trong khi những chiếc dalla-dalla (xe buýt nhỏ) chở người lao động (cùng cả sự kiên nhẫn của họ) băng qua thành phố.',
     evening:
       'Buổi tối ở Dar es Salaam thường hướng về những quầy nướng ven đường: xiên bò mishkaki chấm sốt pili-pili cay, hoặc một phần chipsi mayai (trứng chiên cùng khoai tây) mua ăn trên đường về. Nhiều người cũng tìm đến các quán nhỏ ven biển để tận hưởng gió mát. Những cuộc vui thường bắt đầu muộn và kết thúc khi chuyến dalla-dalla cuối cùng về nhà chuẩn bị rời bến.',
     upsides: [
@@ -791,18 +791,18 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Mùa mưa và khả năng tiếp cận dịch vụ y tế khác biệt đáng kể giữa các vùng.',
     culture:
-      'Các thiết chế của vương quốc Buganda vẫn hiện diện rõ nét trong đời sống hiện đại. Kabaka (nhà vua) vẫn được trung thành sâu sắc về văn hóa ở miền trung, còn mạng lưới thị tộc ảnh hưởng đến mọi thứ, từ hôn nhân đến quyền sử dụng đất. Trong các dịp lễ, người dân thường chuẩn bị luwombo — món thịt hoặc đậu phộng hầm, hấp trong lá chuối — vốn là món ăn của những dịp đặc biệt, thường đi kèm nghi thức trang trọng. Nhà thờ và thánh đường Hồi giáo cùng hiện diện trên đường chân trời, còn tiếng các dàn hợp xướng vang đủ lớn để ai cũng nhận ra.',
+      'Các thiết chế của vương quốc Buganda vẫn hiện diện rõ nét trong đời sống hiện đại. Kabaka (nhà vua) vẫn được trung thành sâu sắc về văn hóa ở miền trung, còn mạng lưới thị tộc ảnh hưởng đến mọi thứ, từ hôn nhân đến quyền sử dụng đất. Trong các dịp lễ, người dân thường chuẩn bị luwombo (món thịt hoặc đậu phộng hầm, hấp trong lá chuối) vốn là món ăn của những dịp đặc biệt, thường đi kèm nghi thức trang trọng. Nhà thờ và thánh đường Hồi giáo cùng hiện diện trên đường chân trời, còn tiếng các dàn hợp xướng vang đủ lớn để ai cũng nhận ra.',
     people:
-      'Người Uganda thân thiện nồng nhiệt và rất dễ bật cười; chỉ sau vài phút gặp mặt, họ đã hỏi thăm gia đình bạn — và thực sự muốn biết câu trả lời. Chào hỏi là phép lịch sự bắt buộc: đưa ra một lời đề nghị mà không chào trước có thể bị xem là xúc phạm. Khách thường được mời về nhà rất nhanh, và đó thường là lời mời dùng bữa cùng gia đình chứ không chỉ ghé thăm xã giao.',
+      'Người Uganda thân thiện nồng nhiệt và rất dễ bật cười; chỉ sau vài phút gặp mặt, họ đã hỏi thăm gia đình bạn, và thực sự muốn biết câu trả lời. Chào hỏi là phép lịch sự bắt buộc: đưa ra một lời đề nghị mà không chào trước có thể bị xem là xúc phạm. Khách thường được mời về nhà rất nhanh, và đó thường là lời mời dùng bữa cùng gia đình chứ không chỉ ghé thăm xã giao.',
     costOfLiving:
-      'Nhờ những vùng cao nguyên xanh tốt, nông sản có giá rẻ và các khu chợ rất phong phú — một gia đình có thể ăn uống đầy đủ với ngân sách khiêm tốn. Những khu ngoại ô tiện nghi ở Kampala nằm ở mức giữa của dải chi phí, trong khi hàng nhập khẩu phải chịu thêm cước vận chuyển do Uganda không giáp biển; đồ điện tử và ô tô cũng mang mức phụ phí quen thuộc của khu vực.',
+      'Nhờ những vùng cao nguyên xanh tốt, nông sản có giá rẻ và các khu chợ rất phong phú, một gia đình có thể ăn uống đầy đủ với ngân sách khiêm tốn. Những khu ngoại ô tiện nghi ở Kampala nằm ở mức giữa của dải chi phí, trong khi hàng nhập khẩu phải chịu thêm cước vận chuyển do Uganda không giáp biển; đồ điện tử và ô tô cũng mang mức phụ phí quen thuộc của khu vực.',
     workday:
-      'Kampala bắt đầu ngày mới khá sớm, với giờ làm việc thường khoảng 8:00–17:00. Boda boda (xe ôm) giúp mọi người di chuyển nhanh hơn — dù cũng thót tim hơn — so với việc phải ngồi chờ trong dòng xe cộ. Bữa trưa gần văn phòng thường là một đĩa matooke (chuối lá hấp) ăn cùng xốt đậu phộng, được phục vụ nhanh gọn.',
+      'Kampala bắt đầu ngày mới khá sớm, với giờ làm việc thường khoảng 8:00–17:00. Boda boda (xe ôm) giúp mọi người di chuyển nhanh hơn (dù cũng thót tim hơn) so với việc phải ngồi chờ trong dòng xe cộ. Bữa trưa gần văn phòng thường là một đĩa matooke (chuối lá hấp) ăn cùng xốt đậu phộng, được phục vụ nhanh gọn.',
     evening:
       'Trên đường về nhà, món rolex gần như chiếm trọn sự chú ý: bánh chapati cuộn nhân trứng và rau, được gấp lại và phục vụ nóng ngay tại các quầy hàng ven đường. Những quán bar và địa điểm nhạc sống ở Kabalagala khiến các tối cuối tuần trở nên náo nhiệt, nhưng trong tuần, nhiều người chỉ cần ghé quầy rolex quen thuộc rồi bắt boda boda về nhà sớm.',
     upsides: [
       'Jinja đưa những ghềnh thác trên sông Nile, các câu lạc bộ chèo kayak và những chuyến nghỉ cuối tuần bên sông vào tầm một chuyến lái xe ngắn từ thủ đô.',
-      'Trải nghiệm đi bộ xuyên rừng để quan sát khỉ đột núi ở phía tây nam Uganda thuộc hàng đáng kinh ngạc nhất thế giới — và bạn có thể thực hiện ngay trong nước, không cần ra nước ngoài.',
+      'Trải nghiệm đi bộ xuyên rừng để quan sát khỉ đột núi ở phía tây nam Uganda thuộc hàng đáng kinh ngạc nhất thế giới, và bạn có thể thực hiện ngay trong nước, không cần ra nước ngoài.',
       'Tiếng Anh được sử dụng trong giáo dục, tòa án và kinh doanh, giúp người mới đến hòa nhập mà không phải vượt qua rào cản ngôn ngữ lớn.',
     ],
     downsides: [
@@ -823,9 +823,9 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     costOfLiving:
       'Thực phẩm ở chợ, vé xe buýt nhỏ và dịch vụ gia đình đều có giá rất phải chăng. Những biến động lớn nhất trong chi phí thường đến từ hàng nhập khẩu: tỷ giá đồng kwacha lên xuống ảnh hưởng trực tiếp đến giá đồ điện tử, nhiên liệu và mọi mặt hàng phải vận chuyển từ nước ngoài. Nhà ở chất lượng khá tại Lusaka thường nằm ở khoảng giữa của dải chi phí.',
     workday:
-      'Các văn phòng ở Lusaka và nơi làm việc trong ngành khai khoáng thường hoạt động khoảng 8:00–17:00, nhưng nhịp sinh hoạt trong ngày xoay quanh bữa trưa. Món chính là nshima — cháo bột ngô đặc — được dùng bằng tay phải cùng ndiwo (món ăn kèm từ thịt, cá hoặc rau xanh), thường chia sẻ từ một mâm chung sau nghi thức rửa tay. Hầu như không ai lên lịch họp vào lúc 13:00.',
+      'Các văn phòng ở Lusaka và nơi làm việc trong ngành khai khoáng thường hoạt động khoảng 8:00–17:00, nhưng nhịp sinh hoạt trong ngày xoay quanh bữa trưa. Món chính là nshima (cháo bột ngô đặc) được dùng bằng tay phải cùng ndiwo (món ăn kèm từ thịt, cá hoặc rau xanh), thường chia sẻ từ một mâm chung sau nghi thức rửa tay. Hầu như không ai lên lịch họp vào lúc 13:00.',
     evening:
-      'Bữa tối thường lại có nshima, ăn tại nhà và dùng tay — một bữa ăn thiếu món này gần như không được xem là trọn vẹn. Buổi tối thường dành cho bóng đá tại các quán thể thao, những cuộc tụ họp trong khuôn viên gia đình và các buổi tiệc nướng braai cuối tuần, khiến du khách Nam Phi cảm thấy thân thuộc như đang ở quê nhà.',
+      'Bữa tối thường lại có nshima, ăn tại nhà và dùng tay, một bữa ăn thiếu món này gần như không được xem là trọn vẹn. Buổi tối thường dành cho bóng đá tại các quán thể thao, những cuộc tụ họp trong khuôn viên gia đình và các buổi tiệc nướng braai cuối tuần, khiến du khách Nam Phi cảm thấy thân thuộc như đang ở quê nhà.',
     upsides: [
       'Các khu cắm trại ven sông ở vùng hạ lưu Zambezi cho phép bạn tận hưởng những ngày cuối tuần chèo xuồng ngang qua đàn voi, chỉ với một chuyến lái xe thuận tiện từ thủ đô.',
       'Tiếng Anh được sử dụng trong chính phủ, giáo dục và kinh doanh, giúp các thủ tục hằng ngày diễn ra tương đối thuận tiện so với mặt bằng khu vực.',
@@ -834,7 +834,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     downsides: [
       'Khoảng cách giữa các địa điểm rất xa, tình trạng cắt điện theo mùa và đường sá xuống cấp trong mùa mưa bên ngoài các tuyến giao thông chính.',
       'Giá hàng nhập khẩu biến động theo tỷ giá đồng kwacha, vì vậy ngân sách dành cho những mặt hàng vận chuyển từ nước ngoài cần có độ linh hoạt nhất định.',
-      'Dịch vụ y tế chuyên khoa còn hạn chế — những ca bệnh nghiêm trọng thường phải tìm đến các cơ sở tốt nhất ở Lusaka hoặc sang Nam Phi điều trị.',
+      'Dịch vụ y tế chuyên khoa còn hạn chế, những ca bệnh nghiêm trọng thường phải tìm đến các cơ sở tốt nhất ở Lusaka hoặc sang Nam Phi điều trị.',
     ],
   },
   Zimbabwe: {
@@ -843,7 +843,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     realityCheck:
       'Điều kiện kinh tế và chất lượng dịch vụ công có thể khác biệt đáng kể giữa các khu vực.',
     culture:
-      "Kỹ năng đặc trưng của người Zimbabwe là 'kukiya-kiya' — từ tiếng Shona chỉ cách xoay xở, ứng biến kiếm sống từ bất cứ gì ngày hôm đó mang lại. Họ đón nhận kỹ năng ấy bằng cả hài hước lẫn tự hào. Nghệ thuật điêu khắc Shona, với những tác phẩm chạm khắc từ đá serpentine, được trưng bày tại các phòng tranh danh tiếng quốc tế; còn tiếng ngân rung của những phím kim loại trên đàn mbira vang lên trong các nghi lễ truyền thống. Những bức tường đá của di tích Great Zimbabwe là điểm tựa cho bản sắc lịch sử mà người dân luôn tự hào nhắc đến.",
+      "Kỹ năng đặc trưng của người Zimbabwe là 'kukiya-kiya', từ tiếng Shona chỉ cách xoay xở, ứng biến kiếm sống từ bất cứ gì ngày hôm đó mang lại. Họ đón nhận kỹ năng ấy bằng cả hài hước lẫn tự hào. Nghệ thuật điêu khắc Shona, với những tác phẩm chạm khắc từ đá serpentine, được trưng bày tại các phòng tranh danh tiếng quốc tế; còn tiếng ngân rung của những phím kim loại trên đàn mbira vang lên trong các nghi lễ truyền thống. Những bức tường đá của di tích Great Zimbabwe là điểm tựa cho bản sắc lịch sử mà người dân luôn tự hào nhắc đến.",
     people:
       'Người Zimbabwe có tài ăn nói, hóm hỉnh và thích tranh luận. Họ thuộc nhóm những cộng đồng có trình độ học vấn cao ở châu Phi; ngay cả ý kiến của một người mới gặp về sách hay bóng đá cũng có thể được hỏi đến rồi đem ra tranh luận sôi nổi. Lòng hiếu khách thường được thể hiện ngay lập tức và rất chân thành. Niềm tự hào dân tộc sâu sắc, nhưng thường bộc lộ qua sự dí dỏm thay vì thái độ phô trương.',
     costOfLiving:
@@ -853,7 +853,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
     evening:
       'Hoạt động kinh tế buổi tối ở Harare mới thực sự phản ánh nhịp sống thành phố: những người bán hàng rong xuất hiện lúc chạng vạng, khói braai bay lên từ các sân nhà vào cuối tuần, còn các quán thể thao phục vụ bia Zambezi và chiếu bóng đá trên truyền hình. Không khí nơi đây thiên về sự giao lưu và khả năng xoay xở hơn là vẻ hào nhoáng: nhạc mở lớn, những câu đùa sắc sảo, và bữa tối thường được quyết định bởi những gì khu chợ vẫn còn bán.',
     upsides: [
-      'Khí hậu cao nguyên ở Harare — những buổi tối se lạnh đủ để khoác áo dài tay và mùa xuân rực sắc hoa jacaranda — tạo nên một trong những môi trường sống dễ chịu nhất trong số các thủ đô châu Phi.',
+      'Khí hậu cao nguyên ở Harare (những buổi tối se lạnh đủ để khoác áo dài tay và mùa xuân rực sắc hoa jacaranda) tạo nên một trong những môi trường sống dễ chịu nhất trong số các thủ đô châu Phi.',
       'Vùng Eastern Highlands với những đồi chè, đồn điền cà phê và sương mù bao phủ là điểm đến xanh mát, dễ chịu cho những chuyến đi cuối tuần chỉ cách thủ đô vài giờ lái xe.',
       'Tỷ lệ biết chữ cao và khả năng sử dụng tiếng Anh phổ biến giúp việc giao tiếp, trao đổi và làm ăn bằng lời nói trở nên dễ dàng hơn so với nhiều quốc gia trong khu vực.',
     ],

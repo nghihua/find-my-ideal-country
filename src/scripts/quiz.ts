@@ -1473,14 +1473,14 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
         <div class="text-xs text-[#3c4043] flex flex-wrap items-center gap-x-2 gap-y-0.5">
           <i class="${f.country.icon} text-[#5f6368]"></i>
           <span class="font-medium">${getLocalizedName(f.country.name, getLocale())}</span>
-          <span class="text-[#5f6368]">— ${f.rightsFlags!.map(({ key, tier }) =>
+          <span class="text-[#5f6368]">· ${f.rightsFlags!.map(({ key, tier }) =>
             `${t(`dossier.rights.${key}`)}: ${t((`badge.rights.tier${tier}`) as Parameters<typeof t>[0])}`).join(' · ')}</span>
         </div>`).join('')}
         ${safetyNearMisses.map(f => `
         <div class="text-xs text-[#3c4043] flex flex-wrap items-center gap-x-2 gap-y-0.5">
           <i class="${f.country.icon} text-[#5f6368]"></i>
           <span class="font-medium">${getLocalizedName(f.country.name, getLocale())}</span>
-          <span class="text-[#5f6368]">— ${t('quiz.safetyFlaggedLine', { value: f.country.safety })}</span>
+          <span class="text-[#5f6368]">· ${t('quiz.safetyFlaggedLine', { value: f.country.safety })}</span>
         </div>`).join('')}
       </div>
       `.trim() : ''}

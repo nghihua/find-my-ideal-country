@@ -48,7 +48,7 @@ Each country also carries a newcomer note on what friendliness looks like on the
 Nothing goes into the dataset without passing the scripts in `scripts/`, plain Node scripts run by hand instead of wired into the build, each exiting with an error count.
 
 - `qc-profile-sections.mjs` validates all 200 dossiers in both languages, checking length ranges per locale and bullet shape, plus a verbatim rule that a country's first downside equals its reality check. It doesn't tolerate stock phrases; hidden gem and its cousins get rejected outright.
-- `qc-i18n.mjs` enforces key-by-key parity between the English and Vietnamese UI dictionaries (203 keys), so no button goes missing in one language.
+- `qc-i18n.mjs` enforces key-by-key parity between the English and Vietnamese UI dictionaries (319 keys), so no button goes missing in one language.
 - `qc-climate-profiles.mjs` checks for duplicate keys, full coverage, valid enums, and sane ranges, plus the categorical-versus-range agreement described above.
 - `qc-social-warmth.mjs` enforces the 200/200 warmth coverage, the 1–5 levels, note lengths, period endings, and banned tokens.
 - `qc-visa-facts.mjs` makes sure structured visa facts exist only on sourced routes and never contradict a stored status, and that working-holiday partner lists match the official pages.

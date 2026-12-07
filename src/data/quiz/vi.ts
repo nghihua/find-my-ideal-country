@@ -402,7 +402,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     stageName: 'Điều kiện tiên quyết',
     question: 'Những quyền xã hội nào là điều kiện bắt buộc với bạn?',
     subtitle:
-      'Chọn những quyền quan trọng — các nước hạn chế nghiêm trọng một quyền được chọn sẽ bị loại. Điểm số tính trung bình mọi quyền bạn chọn, nên mạnh về quyền này không bù được yếu ở quyền khác.',
+      'Chọn những quyền quan trọng; các nước hạn chế nghiêm trọng một quyền được chọn sẽ bị loại. Điểm số tính trung bình mọi quyền bạn chọn, nên mạnh về quyền này không bù được yếu ở quyền khác.',
     category: 'rights',
     options: [
       {
@@ -419,7 +419,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
       },
       {
         label: 'Tự do tôn giáo',
-        desc: 'Theo bất kỳ tôn giáo nào — hoặc không theo — một cách công khai và an toàn.',
+        desc: 'Theo bất kỳ tôn giáo nào (hoặc không theo) một cách công khai và an toàn.',
         value: 'religious',
         icon: 'fa-solid fa-hands-praying',
       },

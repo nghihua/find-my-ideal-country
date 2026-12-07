@@ -1,6 +1,6 @@
 import type { CountryDossierProse } from '../../countries';
 
-// Vietnamese mirror of content/en/caribbean.ts — Phase 2: translated per
+// Vietnamese mirror of content/en/caribbean.ts, Phase 2: translated per
 // docs/i18n-plan.md; downsides[0] === realityCheck is enforced by
 // scripts/qc-profile-sections.mjs --locale vi.
 
@@ -11,9 +11,9 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Thường xuyên đối mặt với nguy cơ bão, giá hàng nhập khẩu cao và tình trạng hạn chế sử dụng nước vào mùa khô trên các đảo nhỏ.',
     culture:
-      "Ở đây, lời chào luôn đi trước mọi giao dịch — một câu 'chào buổi sáng' tử tế là điều mở đầu khi đến quầy dịch vụ, xếp hàng ở ngân hàng hay lên xe buýt; bỏ qua lời chào dễ bị xem là lạnh nhạt. Nhà thờ định hình nhịp sống trong tuần, với các dàn hợp xướng Anh giáo và Giám Lý giữ vai trò quan trọng trong những buổi lễ Chủ nhật. Mùa Carnival vào mùa hè kỷ niệm ngày giải phóng nô lệ bằng các buổi biểu diễn calypso và những đoàn diễu hành hóa trang trên phố. Ngoài những dịp đó, mọi việc diễn ra theo nhịp chậm rãi đặc trưng của các đảo nhỏ — điều người dân xem là nét riêng chứ không phải khuyết điểm.",
+      "Ở đây, lời chào luôn đi trước mọi giao dịch (một câu 'chào buổi sáng' tử tế là điều mở đầu khi đến quầy dịch vụ, xếp hàng ở ngân hàng hay lên xe buýt; bỏ qua lời chào dễ bị xem là lạnh nhạt. Nhà thờ định hình nhịp sống trong tuần, với các dàn hợp xướng Anh giáo và Giám Lý giữ vai trò quan trọng trong những buổi lễ Chủ nhật. Mùa Carnival vào mùa hè kỷ niệm ngày giải phóng nô lệ bằng các buổi biểu diễn calypso và những đoàn diễu hành hóa trang trên phố. Ngoài những dịp đó, mọi việc diễn ra theo nhịp chậm rãi đặc trưng của các đảo nhỏ) điều người dân xem là nét riêng chứ không phải khuyết điểm.",
     people:
-      'Cộng đồng nhỏ đến mức người mới đến chỉ mất vài tuần để trở thành gương mặt quen — tiếng lành tiếng dữ lan nhanh hơn cả bước chân bạn. Người dân lịch sự và thích trêu đùa khi đã qua lời chào xã giao ban đầu. Những lời mời thường đến từ nhà thờ, nơi làm việc hoặc một người hàng xóm có thuyền. Người ngoài được đón tiếp nồng hậu, nhất là khi họ chịu hòa vào nhịp sống chậm rãi của đảo.',
+      'Cộng đồng nhỏ đến mức người mới đến chỉ mất vài tuần để trở thành gương mặt quen, tiếng lành tiếng dữ lan nhanh hơn cả bước chân bạn. Người dân lịch sự và thích trêu đùa khi đã qua lời chào xã giao ban đầu. Những lời mời thường đến từ nhà thờ, nơi làm việc hoặc một người hàng xóm có thuyền. Người ngoài được đón tiếp nồng hậu, nhất là khi họ chịu hòa vào nhịp sống chậm rãi của đảo.',
     costOfLiving:
       'Rau quả địa phương và cá vừa đánh bắt giúp chi phí ăn uống khá dễ chịu. Ngược lại, hàng đóng gói, đồ uống đóng chai và máy móc đều phải vận chuyển bằng tàu container nên giá thường cao. Tiền thuê nhà là khoản chênh lệch lớn nhất: căn hộ bình dân ở xa bờ biển có giá tương đối thấp, trong khi nhà quanh bến du thuyền và các khu nghỉ dưỡng ven biển thuộc phân khúc đắt đỏ. Điện, nước và xăng dầu cũng có giá cao do nền kinh tế phụ thuộc nhiều vào hàng nhập khẩu.',
     workday:
@@ -23,7 +23,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     upsides: [
       'Các chuyến bay thẳng từ London, New York và Toronto giúp việc đi lại giữa đảo với Bắc Mỹ và châu Âu chỉ cần một chặng bay.',
       'Chương trình đầu tư lấy quốc tịch của nước này thuộc nhóm có chi phí dễ tiếp cận hơn trong khu vực, mở ra lựa chọn sở hữu quốc tịch thứ hai.',
-      'Cricket có truyền thống lâu đời — hòn đảo là quê hương của Sir Vivian Richards, và sân vận động mang tên ông vẫn tổ chức các trận đấu quốc tế.',
+      'Cricket có truyền thống lâu đời, hòn đảo là quê hương của Sir Vivian Richards, và sân vận động mang tên ông vẫn tổ chức các trận đấu quốc tế.',
     ],
     downsides: [
       'Thường xuyên đối mặt với nguy cơ bão, giá hàng nhập khẩu cao và tình trạng hạn chế sử dụng nước vào mùa khô trên các đảo nhỏ.',
@@ -37,23 +37,23 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Mùa bão, giá hàng nhập khẩu cao và việc vận chuyển giữa các đảo thuộc nhóm Family Islands là những thách thức thường trực.',
     culture:
-      'Nhà thờ giữ vai trò trung tâm trong ngày Chủ nhật ở khắp nơi — từ Baptist, Anh giáo đến truyền thống nhạc phúc âm (gospel) lâu đời — và phần lớn hoạt động kinh doanh cũng tạm dừng để tôn trọng ngày lễ. Junkanoo là sự kiện lớn còn lại trong năm: sau nhiều tháng chuẩn bị trang phục và đạo cụ trong các xưởng, những đoàn diễu hành đổ ra đường vào sáng Boxing Day và ngày đầu năm mới, làm rung chuyển trung tâm Nassau từ lúc bình minh. Ở các đảo thuộc nhóm Family Islands, nhịp sống chậm lại theo kiểu làng quê, nơi hội chợ gây quỹ của nhà thờ có thể trở thành sự kiện xã hội đáng chú ý nhất mùa.',
+      'Nhà thờ giữ vai trò trung tâm trong ngày Chủ nhật ở khắp nơi (từ Baptist, Anh giáo đến truyền thống nhạc phúc âm (gospel) lâu đời) và phần lớn hoạt động kinh doanh cũng tạm dừng để tôn trọng ngày lễ. Junkanoo là sự kiện lớn còn lại trong năm: sau nhiều tháng chuẩn bị trang phục và đạo cụ trong các xưởng, những đoàn diễu hành đổ ra đường vào sáng Boxing Day và ngày đầu năm mới, làm rung chuyển trung tâm Nassau từ lúc bình minh. Ở các đảo thuộc nhóm Family Islands, nhịp sống chậm lại theo kiểu làng quê, nơi hội chợ gây quỹ của nhà thờ có thể trở thành sự kiện xã hội đáng chú ý nhất mùa.',
     people:
-      'Du khách đã quá quen thuộc với nơi này — một nửa nền kinh tế phục vụ ngành du lịch — nên chuyện trò xã giao diễn ra tự nhiên và người ngoài dễ hòa nhập mà không cần nghi thức đặc biệt. Các mối quan hệ trong nhà thờ thường là cầu nối để làm quen, và lời mời dự một buổi sinh hoạt Chủ nhật mới thực sự là dấu hiệu cho thấy bạn được đón nhận. Ở các đảo thuộc Family Islands, sự hiếu khách kín đáo hơn nhưng cũng gần gũi và chân thành hơn.',
+      'Du khách đã quá quen thuộc với nơi này (một nửa nền kinh tế phục vụ ngành du lịch) nên chuyện trò xã giao diễn ra tự nhiên và người ngoài dễ hòa nhập mà không cần nghi thức đặc biệt. Các mối quan hệ trong nhà thờ thường là cầu nối để làm quen, và lời mời dự một buổi sinh hoạt Chủ nhật mới thực sự là dấu hiệu cho thấy bạn được đón nhận. Ở các đảo thuộc Family Islands, sự hiếu khách kín đáo hơn nhưng cũng gần gũi và chân thành hơn.',
     costOfLiving:
       'Phần lớn hàng tạp hóa trong siêu thị được nhập từ Florida, chủ yếu qua Miami, nên giá cả tương đương Mỹ cộng thêm chi phí vận chuyển. Cá tươi mua ở bến cảng và nông sản bán ven đường giúp giảm bớt hóa đơn thực phẩm. Giá thuê nhà có sự phân hóa: căn hộ bình dân ở Nassau thường nằm trong phân khúc trung bình, nhà trên các đảo thuộc Family Islands có thể rẻ hơn, còn bất động sản sát mặt nước nhanh chóng trở nên đắt đỏ.',
     workday:
       'Văn phòng chính quyền ở Nassau thường làm việc theo giờ hành chính trong tuần. Ngành du lịch lại bắt đầu sớm hơn nhiều: nhân viên khách sạn và resort thường vào ca từ 6:00 hoặc 7:00 sáng để chuẩn bị đón khách ăn sáng. Trên các đảo thuộc Family Islands, lịch sinh hoạt trong tuần vẫn phụ thuộc nhiều vào ngày tàu thư và phà cập bến.',
     evening:
-      'Khu Fish Fry ở Arawak Cay — dãy quán ăn bằng gỗ nằm phía tây trung tâm Nassau — thu hút đông người sau giờ làm. Thực khách đến đây để thưởng thức ốc xà cừ chiên giòn, gỏi ốc xà cừ và sky juice (thức uống pha từ gin, nước dừa và sữa đặc). Từ cuối tháng 12, các buổi tập Junkanoo biến những tối trong tuần thành những buổi diễn tập trống và kèn náo nhiệt trên đường phố, chuẩn bị cho các cuộc diễu hành Boxing Day.',
+      'Khu Fish Fry ở Arawak Cay (dãy quán ăn bằng gỗ nằm phía tây trung tâm Nassau) thu hút đông người sau giờ làm. Thực khách đến đây để thưởng thức ốc xà cừ chiên giòn, gỏi ốc xà cừ và sky juice (thức uống pha từ gin, nước dừa và sữa đặc). Từ cuối tháng 12, các buổi tập Junkanoo biến những tối trong tuần thành những buổi diễn tập trống và kèn náo nhiệt trên đường phố, chuẩn bị cho các cuộc diễu hành Boxing Day.',
     upsides: [
-      'Không có thuế thu nhập cá nhân — thay vào đó, chính phủ thu thuế gián tiếp thông qua VAT và thuế nhập khẩu.',
+      'Không có thuế thu nhập cá nhân, thay vào đó, chính phủ thu thuế gián tiếp thông qua VAT và thuế nhập khẩu.',
       'Miami cách chưa đầy một giờ bay, khiến những chuyến đi nghỉ cuối tuần sang Mỹ trở thành lựa chọn thực tế và thường xuyên.',
       'Bất động sản trên các đảo thuộc Family Islands mang đến cơ hội sống ven biển trong cộng đồng quy mô làng quê, với mức giá mà Nassau và các đảo tập trung resort hiếm khi có được.',
     ],
     downsides: [
       'Mùa bão, giá hàng nhập khẩu cao và việc vận chuyển giữa các đảo thuộc nhóm Family Islands là những thách thức thường trực.',
-      'Giá điện thuộc hàng cao nhất khu vực — việc làm mát nhà cửa trong suốt mùa hè có thể chiếm một khoản đáng kể trong ngân sách, khiến nhiều gia đình phải hạn chế sử dụng điều hòa.',
+      'Giá điện thuộc hàng cao nhất khu vực, việc làm mát nhà cửa trong suốt mùa hè có thể chiếm một khoản đáng kể trong ngân sách, khiến nhiều gia đình phải hạn chế sử dụng điều hòa.',
       'Hoạt động kinh doanh gần như ngừng hẳn vào Chủ nhật: ngoài nhà thờ, rất ít nơi mở cửa. Nếu bỏ lỡ buổi đi chợ thứ Bảy, bạn có thể phải chờ đến thứ Hai.',
     ],
   },
@@ -63,7 +63,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Chi phí nhập khẩu, nguy cơ bão và nhịp du lịch theo mùa định hình cả giá cả lẫn dòng người.',
     culture:
-      'Bản sắc Bajan có nét riêng: sự trang trọng theo phong cách Anh từ thời thuộc địa hòa quyện với cốt cách Caribbean không thể nhầm lẫn, thể hiện từ thói quen lái xe bên trái đến những cách xưng hô kính trọng vẫn được dùng hằng ngày. Lễ hội Crop Over diễn ra vào mỗi mùa hè: nhiều tuần biểu diễn calypso và hội chợ thủ công nối tiếp nhau, trước khi khép lại bằng cuộc diễu hành Grand Kadooment vào thứ Hai đầu tiên của tháng 8. Giữa các mùa lễ hội, Landship — một hội nhóm biểu diễn vũ điệu mô phỏng hải quân Hoàng gia Anh xưa — vẫn duy trì các buổi tập theo nhịp trống của ban nhạc tuk.',
+      'Bản sắc Bajan có nét riêng: sự trang trọng theo phong cách Anh từ thời thuộc địa hòa quyện với cốt cách Caribbean không thể nhầm lẫn, thể hiện từ thói quen lái xe bên trái đến những cách xưng hô kính trọng vẫn được dùng hằng ngày. Lễ hội Crop Over diễn ra vào mỗi mùa hè: nhiều tuần biểu diễn calypso và hội chợ thủ công nối tiếp nhau, trước khi khép lại bằng cuộc diễu hành Grand Kadooment vào thứ Hai đầu tiên của tháng 8. Giữa các mùa lễ hội, Landship (một hội nhóm biểu diễn vũ điệu mô phỏng hải quân Hoàng gia Anh xưa) vẫn duy trì các buổi tập theo nhịp trống của ban nhạc tuk.',
     people:
       'Sự trang trọng đến trước, rồi mới đến khiếu hài hước: người Bajan luôn giữ phép lịch sự, nhưng khi đã thân thiết, họ thường tung ra những câu đùa sắc sảo, khô khan và rất nhanh trí. Hòn đảo đã đón tiếp người ngoài đủ lâu để không còn dễ bị gây ấn tượng, điều này thể hiện qua phong thái thoải mái hơn là lạnh lùng. Tình bạn thường hình thành qua công việc, nhà thờ và các hoạt động thể thao cuối tuần. Một lời mời đến ăn trưa cùng gia đình vào Chủ nhật mới là dấu hiệu chào đón chân thành.',
     costOfLiving:
@@ -71,9 +71,9 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     workday:
       'Văn phòng ở Bridgetown mang phong cách làm việc trang trọng kiểu Anh, thường hoạt động khoảng 8:30–16:30, sử dụng cách xưng hô lịch sự và dành giờ nghỉ trưa cho một chiếc bánh mì kẹp cá chuồn chiên (flying-fish cutter) làm từ bánh mì muối. Chính quyền, du lịch và tài chính quốc tế là những ngành chủ lực, với lịch làm việc thông thường từ thứ Hai đến thứ Sáu.',
     evening:
-      'Tối thứ Sáu là dịp đến Oistins Fish Fry — cả vùng duyên hải phía nam đổ về các quầy nướng ven vịnh của thị trấn chài để thưởng thức cá mahi, bánh mì nui đút lò, rum punch và nhảy múa giữa các gian hàng. Những tối còn lại trong tuần thường giản dị hơn: ngồi ở quán rum, chơi domino và nhâm nhi một chai Banks ướp lạnh.',
+      'Tối thứ Sáu là dịp đến Oistins Fish Fry, cả vùng duyên hải phía nam đổ về các quầy nướng ven vịnh của thị trấn chài để thưởng thức cá mahi, bánh mì nui đút lò, rum punch và nhảy múa giữa các gian hàng. Những tối còn lại trong tuần thường giản dị hơn: ngồi ở quán rum, chơi domino và nhâm nhi một chai Banks ướp lạnh.',
     upsides: [
-      'Xe buýt công cộng có mức vé đồng nhất và chạy khắp đảo — một điều khá hiếm ở vùng Caribbean.',
+      'Xe buýt công cộng có mức vé đồng nhất và chạy khắp đảo, một điều khá hiếm ở vùng Caribbean.',
       'Các chuyến bay thẳng đến London, Toronto và bờ Đông nước Mỹ giúp hòn đảo có mạng lưới kết nối quốc tế tốt hơn nhiều nơi khác cùng quy mô.',
       'Dịch vụ chăm sóc sức khỏe thông thường có chất lượng đáng tin cậy so với mặt bằng khu vực, với một bệnh viện công lớn ở Bridgetown cùng mạng lưới phòng khám tư nhân rộng khắp.',
     ],
@@ -91,7 +91,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     culture:
       'Tình trạng khan hiếm là thực tế thường ngày: người dân phải xếp hàng, kệ hàng có thể trống trơn và bữa ăn thường được xoay xở từ những gì sẵn có. Dù vậy, các khu dân cư vẫn có đời sống cộng đồng vô cùng gắn bó: cửa nhà thường mở, người lớn tuổi luôn được chào hỏi trước, còn một ly cà phê sữa tại quầy nhỏ bên cửa sổ vẫn là nghi thức bình dị. Âm nhạc hiện diện như một phần thiết yếu của đời sống cộng đồng, từ các chương trình đào tạo miễn phí tại nhạc viện đến nhóm tứ tấu tập luyện cách đó vài căn nhà. Những ván domino thường là cách người dân phân định thắng thua trong các cuộc tranh luận ngoài hiên.',
     people:
-      "Người Cuba đối mặt với khó khăn bằng sự dí dỏm gần như một nghệ thuật biểu diễn: câu chuyện thường nhanh, ấm áp và hào phóng, ngay cả khi mọi người chẳng có nhiều thứ để chia sẻ. 'Resolver' — xoay xở, tìm cách giải quyết vấn đề bằng những gì đang có — vừa là một động từ vừa được xem như triết lý sống của cả đất nước. Khách đến nhà thường được mời ăn trước khi bị hỏi han. Người nước ngoài chịu khó thử nói tiếng Tây Ban Nha thường được đón nhận bằng sự tò mò và kiên nhẫn.",
+      "Người Cuba đối mặt với khó khăn bằng sự dí dỏm gần như một nghệ thuật biểu diễn: câu chuyện thường nhanh, ấm áp và hào phóng, ngay cả khi mọi người chẳng có nhiều thứ để chia sẻ. 'Resolver' (xoay xở, tìm cách giải quyết vấn đề bằng những gì đang có) vừa là một động từ vừa được xem như triết lý sống của cả đất nước. Khách đến nhà thường được mời ăn trước khi bị hỏi han. Người nước ngoài chịu khó thử nói tiếng Tây Ban Nha thường được đón nhận bằng sự tò mò và kiên nhẫn.",
     costOfLiving:
       'Hai mặt bằng giá cùng tồn tại: hàng hóa ở chợ peso và dịch vụ nhà nước vẫn khá rẻ, trong khi các cửa hàng tư nhân niêm yết bằng USD và dịch vụ hướng đến khách du lịch có mức giá tương đương những hòn đảo đắt đỏ hơn trong khu vực. Người mới đến thường phải chi tiêu chủ yếu theo mặt bằng giá USD, nên ngân sách của cư dân nước ngoài thường nằm ở nửa trên của dải chi phí. Ngành du lịch vận hành theo giá ngoại tệ, còn nền kinh tế dựa trên đồng peso đòi hỏi người dân phải kiên nhẫn xoay xở.',
     workday:
@@ -115,7 +115,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Công cuộc tái thiết sau bão vẫn tiếp diễn, dịch vụ y tế còn hạn chế và lịch phà phụ thuộc vào thời tiết.',
     culture:
-      'Đời sống làng quê là trung tâm của mọi sinh hoạt: nhiều thế hệ sống chung trong một sân nhà, vườn tược cung cấp rau quả cho cả hàng xóm, và một lời chào tử tế đôi khi có giá trị hơn tiền bạc. Lãnh thổ Kalinago ở bờ đông vẫn là vùng đất duy nhất tại Caribbean do cộng đồng bản địa tự quản, với tù trưởng và hội đồng riêng tiếp tục hoạt động. Y học dân gian bằng cây cỏ — sử dụng lá, vỏ cây và rễ để chữa bệnh — vẫn là một tri thức sống được truyền dạy trong gia đình thay vì trường lớp.',
+      'Đời sống làng quê là trung tâm của mọi sinh hoạt: nhiều thế hệ sống chung trong một sân nhà, vườn tược cung cấp rau quả cho cả hàng xóm, và một lời chào tử tế đôi khi có giá trị hơn tiền bạc. Lãnh thổ Kalinago ở bờ đông vẫn là vùng đất duy nhất tại Caribbean do cộng đồng bản địa tự quản, với tù trưởng và hội đồng riêng tiếp tục hoạt động. Y học dân gian bằng cây cỏ (sử dụng lá, vỏ cây và rễ để chữa bệnh) vẫn là một tri thức sống được truyền dạy trong gia đình thay vì trường lớp.',
     people:
       'Cách trò chuyện ở đây mang sự thẳng thắn của người làm nông: thời tiết, tình trạng đường sá và chuyện ai trồng được loại cây gì mới là những tin tức đáng bàn. Người dân lịch sự nhưng không vội vàng, còn người mới đến đủ hiếm để trở thành đề tài thú vị. Lời mời thường đến qua nhà thờ, các hội nhóm trong làng, hoặc đơn giản là khi bạn tình cờ có mặt gần đó đúng lúc một món ăn ngon đang được nấu.',
     costOfLiving:
@@ -123,7 +123,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     workday:
       'Nông nghiệp và du lịch sinh thái quyết định nhịp làm việc: nông dân ở vùng đồi bắt đầu ngày mới trước bình minh, hướng dẫn viên và nhân viên khách sạn tại Roseau hay Portsmouth làm việc theo lịch của du khách, còn văn phòng chính quyền thường hoạt động ổn định từ 8:00 đến 16:00. Những người bán hàng ở chợ Roseau đã có mặt từ tờ mờ sáng để bày dasheen, lá nguyệt quế và các thanh cacao.',
     evening:
-      'Cuối tuần thường dành cho những chuyến đi đến sông suối: các gia đình mang nồi và bếp than lên thượng nguồn để cùng nấu một bữa ăn ngoài trời — món cơm nấu chung với đậu và thịt muối — rồi ngâm mình trong những hồ nước tự nhiên ven sông. Các buổi tối trong tuần yên tĩnh hơn, thường xoay quanh những ván domino ở quán rum, những cuộc trò chuyện ngoài hiên và các buổi lễ nhà thờ Chủ nhật.',
+      'Cuối tuần thường dành cho những chuyến đi đến sông suối: các gia đình mang nồi và bếp than lên thượng nguồn để cùng nấu một bữa ăn ngoài trời (món cơm nấu chung với đậu và thịt muối) rồi ngâm mình trong những hồ nước tự nhiên ven sông. Các buổi tối trong tuần yên tĩnh hơn, thường xoay quanh những ván domino ở quán rum, những cuộc trò chuyện ngoài hiên và các buổi lễ nhà thờ Chủ nhật.',
     upsides: [
       'Đường mòn quốc gia Waitukubuli nối bờ biển với các đỉnh núi, chạy dọc chiều dài hòn đảo. Người đi bộ có thể bắt đầu hành trình nhiều ngày ngay từ những con đường làng.',
       'Cá nhà táng sinh sống ở vùng biển sâu ngoài khơi quanh năm, và Dominica đã đưa việc bảo vệ loài cá voi này thành một cam kết cấp quốc gia.',
@@ -141,13 +141,13 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Nắng nóng, mùa bão và khả năng tiếp cận dịch vụ khác nhau tùy từng khu vực.',
     culture:
-      "Gia đình là trung tâm của nhịp sống trong tuần: những bữa trưa Chủ nhật kéo dài, mạng lưới cha mẹ đỡ đầu gắn bó và lịch lễ hội của cả Công giáo lẫn Tin Lành khiến hầu như tháng nào cũng có dịp kỷ niệm. Santiago duy trì bản sắc vùng cao nguyên riêng, tự chủ và tự hào về điều đó, trong khi Santo Domingo vận hành với nhịp độ hối hả của một thủ đô. Mangú — chuối xanh luộc nghiền nhuyễn — ăn cùng trứng và xúc xích salami là món ăn sáng tiêu biểu của đất nước. Đến tháng Hai, lễ hội Carnival biến đường phố thành những cuộc diễu hành của các nhân vật diablos cojuelos đeo mặt nạ, còn gọi là 'quỷ què'.",
+      "Gia đình là trung tâm của nhịp sống trong tuần: những bữa trưa Chủ nhật kéo dài, mạng lưới cha mẹ đỡ đầu gắn bó và lịch lễ hội của cả Công giáo lẫn Tin Lành khiến hầu như tháng nào cũng có dịp kỷ niệm. Santiago duy trì bản sắc vùng cao nguyên riêng, tự chủ và tự hào về điều đó, trong khi Santo Domingo vận hành với nhịp độ hối hả của một thủ đô. Mangú (chuối xanh luộc nghiền nhuyễn) ăn cùng trứng và xúc xích salami là món ăn sáng tiêu biểu của đất nước. Đến tháng Hai, lễ hội Carnival biến đường phố thành những cuộc diễu hành của các nhân vật diablos cojuelos đeo mặt nạ, còn gọi là 'quỷ què'.",
     people:
-      "Lời chào thường đi kèm cử chỉ thân mật: một cái bắt tay hoặc hôn má diễn ra trước mọi chuyện khác, và người lạ có thể được gọi là 'mi hermano' (anh em) chỉ sau năm phút trò chuyện. Người Dominican thể hiện sự ấm áp rất rõ ràng: bạn có thể được mời ăn đến hai lần và người ta thực sự mong bạn nhận lời ít nhất một lần. Giọng địa phương vùng Cibao cùng niềm tự hào của người dân nơi đây thường trở thành đề tài trêu đùa trên toàn quốc — và chính người Cibao cũng rất thích những câu đùa đó.",
+      "Lời chào thường đi kèm cử chỉ thân mật: một cái bắt tay hoặc hôn má diễn ra trước mọi chuyện khác, và người lạ có thể được gọi là 'mi hermano' (anh em) chỉ sau năm phút trò chuyện. Người Dominican thể hiện sự ấm áp rất rõ ràng: bạn có thể được mời ăn đến hai lần và người ta thực sự mong bạn nhận lời ít nhất một lần. Giọng địa phương vùng Cibao cùng niềm tự hào của người dân nơi đây thường trở thành đề tài trêu đùa trên toàn quốc, và chính người Cibao cũng rất thích những câu đùa đó.",
     costOfLiving:
       'Đây là một trong những nơi có chi phí sinh hoạt dễ chịu hơn trong khu vực. Ngoài các khu nghỉ dưỡng trọn gói ven biển, tiền thuê nhà tính bằng peso thường khá phải chăng và một bữa trưa tại quán ăn bình dân trong khu phố chỉ tốn một phần nhỏ so với giá ở khu khách sạn. Ngược lại, ô tô nhập khẩu, đồ điện tử và thực phẩm từ các thương hiệu quốc tế chịu phụ phí nhập khẩu đáng kể. Giá thuê nhà ở Santo Domingo cũng chênh lệch mạnh giữa các khu vực: những khu dân cư dễ sống và có tiện ích tốt trong thủ đô thường đắt hơn nhiều so với các thành phố cấp tỉnh như Santiago.',
     workday:
-      'Văn phòng thường làm việc từ thứ Hai đến thứ Sáu, khoảng 8:00–17:00, với giờ nghỉ trưa thực sự. Nhiều người ăn la bandera — cơm, đậu và thịt hầm — tại quán ăn bình dân trong khu phố hoặc gọi giao tận văn phòng. Colmado là trung tâm sinh hoạt của mỗi barrio: cửa hàng tạp hóa ở góc phố có thể bán cà phê buổi sáng cho khách quen ghi nợ, luôn có bia Presidente ướp lạnh và đồng thời là nơi cập nhật tin tức trong khu.',
+      'Văn phòng thường làm việc từ thứ Hai đến thứ Sáu, khoảng 8:00–17:00, với giờ nghỉ trưa thực sự. Nhiều người ăn la bandera (cơm, đậu và thịt hầm) tại quán ăn bình dân trong khu phố hoặc gọi giao tận văn phòng. Colmado là trung tâm sinh hoạt của mỗi barrio: cửa hàng tạp hóa ở góc phố có thể bán cà phê buổi sáng cho khách quen ghi nợ, luôn có bia Presidente ướp lạnh và đồng thời là nơi cập nhật tin tức trong khu.',
     evening:
       'Từ khoảng 19:00, những chiếc ghế nhựa trước các colmado bắt đầu kín người. Bia Presidente đọng hơi lạnh trong xô đá, quân domino đập xuống mặt bàn bê tông và tiếng bachata vang lên từ loa. Cuối tuần thường kéo dài với bóng chày, merengue và những món ăn đường phố bán khuya như bánh yaniqueque hay bánh mì kẹp chimi.',
     upsides: [
@@ -167,7 +167,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       "Vị trí tương đối biệt lập, chi phí nhập khẩu cao và việc vận chuyển dễ bị ảnh hưởng trong mùa bão; lịch học của trường đại học cũng tác động đến nhịp sống St George's.",
     culture:
-      'Nhục đậu khấu có mặt trong đủ loại món ăn và thức uống — từ kem, punch đến trà buổi tối — như một phần di sản gia vị được mang từ những ngọn đồi vào căn bếp thường ngày. Cacao trồng trên đảo cũng nuôi dưỡng một ngành sô-cô-la thủ công từ hạt đến thành phẩm. Những cơ sở chế biến nhỏ tự lên men và sản xuất các thanh sô-cô-la được bày bán tại các quầy chợ thứ Bảy. Nhà thờ ở từng giáo xứ tổ chức phần lớn hoạt động cộng đồng, các mục sư thường nhớ tên từng giáo dân và đời sống thị trấn vẫn giữ quy mô gần gũi.',
+      'Nhục đậu khấu có mặt trong đủ loại món ăn và thức uống (từ kem, punch đến trà buổi tối) như một phần di sản gia vị được mang từ những ngọn đồi vào căn bếp thường ngày. Cacao trồng trên đảo cũng nuôi dưỡng một ngành sô-cô-la thủ công từ hạt đến thành phẩm. Những cơ sở chế biến nhỏ tự lên men và sản xuất các thanh sô-cô-la được bày bán tại các quầy chợ thứ Bảy. Nhà thờ ở từng giáo xứ tổ chức phần lớn hoạt động cộng đồng, các mục sư thường nhớ tên từng giáo dân và đời sống thị trấn vẫn giữ quy mô gần gũi.',
     people:
       'Người dân có cách nói chuyện nhẹ nhàng so với mặt bằng Caribbean, nhưng không vì thế mà kém thân thiện. Sự lịch thiệp được coi là điều đương nhiên, cũng như sự kiên nhẫn trong giao tiếp. Hầu như ai cũng có quan hệ quen biết với một người mà bạn biết, khiến danh tiếng trở thành tài sản chung của cộng đồng và sự tử tế là cách xây dựng quan hệ hiệu quả. Người mới đến thường được chào đón qua nhà thờ, những lần đưa đón con đi học hoặc người hàng xóm nhất quyết dúi thêm vài quả xoài vào tay bạn.',
     costOfLiving:
@@ -179,7 +179,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     upsides: [
       'Bãi biển Grand Anse trải dài với dải cát trắng, tạo nên một khu vực ven biển gần thủ đô yên bình, thích hợp để bơi lội và có nhiều quán ăn bình dân.',
       'Hồ miệng núi lửa Grand Etang cùng những chú khỉ mona nằm cách thị trấn khoảng nửa giờ lái xe, giữa khung cảnh rừng mưa nhiệt đới.',
-      'Lễ hội Carnival Spicemas vào tháng 8 duy trì truyền thống jab-jab — những màn hóa trang thành quỷ — trong một trong những lễ hội đường phố đặc sắc nhất khu vực.',
+      'Lễ hội Carnival Spicemas vào tháng 8 duy trì truyền thống jab-jab (những màn hóa trang thành quỷ) trong một trong những lễ hội đường phố đặc sắc nhất khu vực.',
     ],
     downsides: [
       "Vị trí tương đối biệt lập, chi phí nhập khẩu cao và việc vận chuyển dễ bị ảnh hưởng trong mùa bão; lịch học của trường đại học cũng tác động đến nhịp sống St George's.",
@@ -193,19 +193,19 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tình hình an ninh, cơ sở hạ tầng và khả năng tiếp cận dịch vụ y tế khác biệt rất lớn giữa các khu vực; cần tham khảo khuyến cáo chính thức mới nhất.',
     culture:
-      'Giữa vô vàn khó khăn, một nền văn hóa đặc sắc vẫn được gìn giữ. Tiếng Kreyòl hiện diện trong đời sống đường phố, trong khi tiếng Pháp chủ yếu được dùng trong giấy tờ và thủ tục hành chính. Sinh hoạt gia đình thường xoay quanh lakou — khoảng sân chung nơi đại gia đình cùng quây quần. Vodou vẫn là một tôn giáo sống động với trống, lời ca và những nghi lễ mang tính bổn phận, được thực hành công khai song song với việc tôn kính các vị thánh Công giáo. Những nghề thủ công truyền thống như điêu khắc từ thùng dầu kim loại được gò đập và làm cờ trang trí bằng kim sa vẫn được thực hiện thủ công, tiếp nối một truyền thống lâu đời hơn mọi cuộc khủng hoảng.',
+      'Giữa vô vàn khó khăn, một nền văn hóa đặc sắc vẫn được gìn giữ. Tiếng Kreyòl hiện diện trong đời sống đường phố, trong khi tiếng Pháp chủ yếu được dùng trong giấy tờ và thủ tục hành chính. Sinh hoạt gia đình thường xoay quanh lakou, khoảng sân chung nơi đại gia đình cùng quây quần. Vodou vẫn là một tôn giáo sống động với trống, lời ca và những nghi lễ mang tính bổn phận, được thực hành công khai song song với việc tôn kính các vị thánh Công giáo. Những nghề thủ công truyền thống như điêu khắc từ thùng dầu kim loại được gò đập và làm cờ trang trí bằng kim sa vẫn được thực hiện thủ công, tiếp nối một truyền thống lâu đời hơn mọi cuộc khủng hoảng.',
     people:
       'Người Haiti thẳng thắn, dí dỏm và đặc biệt coi trọng phẩm giá. Lòng hiếu khách vẫn được duy trì ngay cả trong thời kỳ khó khăn, bởi việc mời khách một bữa ăn được xem là điều không thể thiếu. Sự thân thiện thường đi cùng tính bộc trực: người ta sẵn sàng nói thẳng suy nghĩ của mình. Chỉ cần cố gắng giao tiếp bằng tiếng Kreyòl, bạn đã có thể mở ra những cánh cửa mà phép lịch sự hình thức khó lòng làm được.',
     costOfLiving:
       'Ở các thị trấn ngoài thủ đô, chi phí sinh hoạt đôi khi thấp đến bất ngờ: nông sản ở chợ, thức ăn đường phố và tiền thuê nhà đều thuộc nhóm rẻ trong khu vực. Tuy nhiên, giá cả hiện biến động mạnh tùy vào tình hình nguồn cung. Hàng nhập khẩu như nhiên liệu, gas nấu ăn, thuốc men và thực phẩm đóng gói có thể khan hiếm hoặc đột ngột tăng giá, khiến việc quản lý ngân sách trở thành công việc phải tính toán hằng tuần.',
     workday:
-      'Tình hình an ninh ở Port-au-Prince hiện ảnh hưởng đến lịch sinh hoạt không kém gì giờ giấc làm việc: các chuyến đi thường được sắp xếp vào ban ngày, xe tap-tap — taxi ghép sơn màu sặc sỡ — chạy trên những tuyến đường chính, còn các khu chợ như Croix-des-Bossales tập trung hoạt động mua bán từ sáng sớm. Giờ hành chính từ thứ Hai đến thứ Sáu vẫn tồn tại, nhưng phần lớn người dân kiếm sống qua các sạp hàng ở chợ, xe ôm và cửa hàng nhỏ.',
+      'Tình hình an ninh ở Port-au-Prince hiện ảnh hưởng đến lịch sinh hoạt không kém gì giờ giấc làm việc: các chuyến đi thường được sắp xếp vào ban ngày, xe tap-tap (taxi ghép sơn màu sặc sỡ) chạy trên những tuyến đường chính, còn các khu chợ như Croix-des-Bossales tập trung hoạt động mua bán từ sáng sớm. Giờ hành chính từ thứ Hai đến thứ Sáu vẫn tồn tại, nhưng phần lớn người dân kiếm sống qua các sạp hàng ở chợ, xe ôm và cửa hàng nhỏ.',
     evening:
       'Tại thủ đô, người dân thường hoàn tất việc riêng và các chuyến thăm hỏi trước khi trời tối, còn những buổi gặp gỡ xã hội chủ yếu diễn ra trong nhà hoặc tại các khu phố quen thuộc. Ở những nơi khác, các quán rum với những ván domino vẫn là một phần bình thường của buổi tối. Trong mùa Chay, các đoàn nhạc rara với kèn, trống và kèn tre tràn ra đường phố vào ban đêm.',
     upsides: [
       'Pháo đài Citadelle Laferrière đồ sộ, được xây dựng bởi nhà nước cộng hòa da đen tự do đầu tiên trên thế giới, vẫn sừng sững trên những đỉnh núi phía bắc và là một di tích mang ý nghĩa quốc gia.',
       'Không nơi nào khác ở châu Mỹ duy trì được ngôn ngữ, tôn giáo và nghệ thuật thị giác có nguồn gốc châu Phi một cách liên tục và giữ vai trò trung tâm trong đời sống thường ngày như tại Haiti.',
-      'Nhịp sống thường nhật ở các tỉnh vẫn được duy trì với ngày họp chợ, những buổi lễ nhà thờ Chủ nhật và các trận bóng đá trên bất kỳ khoảng đất bằng nào — đó là những nếp sinh hoạt mà phần lớn người dân vẫn bám víu.',
+      'Nhịp sống thường nhật ở các tỉnh vẫn được duy trì với ngày họp chợ, những buổi lễ nhà thờ Chủ nhật và các trận bóng đá trên bất kỳ khoảng đất bằng nào, đó là những nếp sinh hoạt mà phần lớn người dân vẫn bám víu.',
     ],
     downsides: [
       'Tình hình an ninh, cơ sở hạ tầng và khả năng tiếp cận dịch vụ y tế khác biệt rất lớn giữa các khu vực; cần tham khảo khuyến cáo chính thức mới nhất.',
@@ -219,15 +219,15 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tình hình tội phạm khác biệt rõ rệt giữa các khu phố; cần chú ý đến an ninh nơi ở và tham khảo hướng dẫn địa phương mới nhất.',
     culture:
-      'Âm nhạc là một phần thiết yếu của đời sống thường ngày: ska và rocksteady đã tạo nên nhịp điệu mà cả thế giới học theo, và hòn đảo chưa bao giờ ngừng chơi thứ âm nhạc ấy. Rastafari ảnh hưởng đến đời sống thực tế vượt xa những biểu tượng bên ngoài, từ cách nấu ital — sử dụng thực phẩm tự nhiên, ít qua chế biến — đến nhịp sinh hoạt có chủ ý và việc giữ ngày Sabát của một số gia đình. Văn hóa nhà thờ cũng sâu đậm không kém: người dân thực sự diện trang phục đẹp nhất vào Chủ nhật, còn các buổi tập hát gospel thường diễn ra giữa tuần.',
+      'Âm nhạc là một phần thiết yếu của đời sống thường ngày: ska và rocksteady đã tạo nên nhịp điệu mà cả thế giới học theo, và hòn đảo chưa bao giờ ngừng chơi thứ âm nhạc ấy. Rastafari ảnh hưởng đến đời sống thực tế vượt xa những biểu tượng bên ngoài, từ cách nấu ital (sử dụng thực phẩm tự nhiên, ít qua chế biến) đến nhịp sinh hoạt có chủ ý và việc giữ ngày Sabát của một số gia đình. Văn hóa nhà thờ cũng sâu đậm không kém: người dân thực sự diện trang phục đẹp nhất vào Chủ nhật, còn các buổi tập hát gospel thường diễn ra giữa tuần.',
     people:
-      "Trò chuyện dí dỏm là một phần bản sắc quốc gia: những câu đùa đến rất nhanh, trêu chọc là cách thể hiện tình cảm, còn sự im lặng trong một nhóm thường khiến mọi người nghĩ rằng có chuyện không ổn. Sự thân thiện thường đến ngay từ đầu, nhưng niềm tin phải được xây dựng bằng sự nhất quán trong hành động. 'Irie' — mọi thứ đều ổn, bình yên — là lời chúc quen thuộc, và sống đúng với tinh thần đó cũng là một kỳ vọng thực sự trong cộng đồng.",
+      "Trò chuyện dí dỏm là một phần bản sắc quốc gia: những câu đùa đến rất nhanh, trêu chọc là cách thể hiện tình cảm, còn sự im lặng trong một nhóm thường khiến mọi người nghĩ rằng có chuyện không ổn. Sự thân thiện thường đến ngay từ đầu, nhưng niềm tin phải được xây dựng bằng sự nhất quán trong hành động. 'Irie' (mọi thứ đều ổn, bình yên) là lời chúc quen thuộc, và sống đúng với tinh thần đó cũng là một kỳ vọng thực sự trong cộng đồng.",
     costOfLiving:
       'Ngoài những khu nghỉ dưỡng khép kín, chi phí sinh hoạt khá phải chăng: nông sản ở chợ rẻ, một bữa ăn đường phố đầy đủ chỉ tốn khoảng 100 nghìn ₫ và phương tiện đi lại địa phương có giá thấp. Ngược lại, thực phẩm nhập khẩu, hàng hiệu và xăng dầu chịu phụ phí vận chuyển cao. Một căn hộ tử tế tại Kingston, có hệ thống an ninh đáng tin cậy, thường nằm ở nửa trên của dải giá thuê nhà.',
     workday:
       "Các văn phòng ở Kingston thường làm việc khoảng 8:30–16:30. Bữa trưa có thể là gà hầm sốt nâu cùng cơm nấu đậu tại quán ăn bình dân, và thường có một quầy bán bánh patty trong khoảng cách đi bộ. Phần lớn hoạt động kiếm sống diễn ra trong khu vực kinh tế phi chính thức và theo lịch riêng: từ sạp chợ, taxi chạy tuyến cố định, quầy nướng jerk đến cửa hàng nhỏ. Ở những nơi này, câu 'soon come' (sẽ sớm thôi) không hẳn là lời thoái thác, mà gần như là một cách xác định thời gian.",
     evening:
-      'Các quán rượu ven đường thường đông người chơi domino — tiếng quân thắng đập xuống bàn gần như trở thành một nhịp trống — bên cạnh những chai Red Stripe, Dragon Stout hoặc một ly rum trắng nhỏ. Cuối tuần dành cho các buổi tiệc dancehall trên đường phố và những dàn âm thanh công suất lớn đặt ở bãi đất trống, trong khi các quầy nướng jerk vẫn đỏ lửa đến khi đám đông thưa dần.',
+      'Các quán rượu ven đường thường đông người chơi domino (tiếng quân thắng đập xuống bàn gần như trở thành một nhịp trống) bên cạnh những chai Red Stripe, Dragon Stout hoặc một ly rum trắng nhỏ. Cuối tuần dành cho các buổi tiệc dancehall trên đường phố và những dàn âm thanh công suất lớn đặt ở bãi đất trống, trong khi các quầy nướng jerk vẫn đỏ lửa đến khi đám đông thưa dần.',
     upsides: [
       'Reggae được UNESCO công nhận là di sản văn hóa phi vật thể, còn Kingston vẫn là trung tâm của những phòng thu, bảo tàng và cửa hàng đĩa đã góp phần tạo nên dòng nhạc này.',
       'Ẩm thực Jamaica có bản sắc rất riêng: từ bữa sáng ackee ăn cùng cá muối đến nước ép mãng cầu xiêm bán ở các quầy trái cây, tất cả đều thể hiện niềm tự hào về ẩm thực địa phương.',
@@ -253,7 +253,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     workday:
       'Ngành mía đường chấm dứt hoạt động vào năm 2005, khiến nhịp sống gắn với các đồn điền trước đây dần nhường chỗ cho công việc trong chính quyền và lĩnh vực bán lẻ ở Basseterre. Văn phòng và cửa hàng thường hoạt động khoảng 8:00–16:00, trong khi các khu resort trên bán đảo phía đông nam tạo thêm việc làm trong ngành du lịch. Tuyến đường sắt từng phục vụ vận chuyển mía nay được sử dụng cho các chuyến tàu tham quan, chạy trên chính đường ray cũ.',
     evening:
-      "Tối thứ Sáu, nhiều người đi từ Basseterre đến khu Strip ở Frigate Bay — dãy quán bar ven biển với tôm hùm nướng, nhạc soca và món 'Ting with a Sting' (rum địa phương pha soda bưởi). Chủ nhật yên tĩnh hơn, thường có món hầm goat-water sau buổi lễ nhà thờ, các trận cricket trên TV và những buổi sum họp trong sân nhà.",
+      "Tối thứ Sáu, nhiều người đi từ Basseterre đến khu Strip ở Frigate Bay, dãy quán bar ven biển với tôm hùm nướng, nhạc soca và món 'Ting with a Sting' (rum địa phương pha soda bưởi). Chủ nhật yên tĩnh hơn, thường có món hầm goat-water sau buổi lễ nhà thờ, các trận cricket trên TV và những buổi sum họp trong sân nhà.",
     upsides: [
       "Pháo đài Brimstone Hill, được mệnh danh là 'Gibraltar của Tây Ấn' và xây dựng từ thế kỷ 18, là công trình quân sự được UNESCO công nhận, có tầm nhìn rộng ra cảng và rất đáng ghé thăm trong một buổi chiều thong thả.",
       'Liên bang này vận hành chương trình đầu tư lấy quốc tịch đầu tiên trong khu vực, bắt đầu từ năm 1984.',
@@ -282,7 +282,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
       'Tối thứ Sáu là dịp xuống phố vui chơi: Gros Islet cấm xe trên các tuyến phố, biến nơi đây thành không gian tiệc ngoài trời với cá nướng, quán rum, DJ và nhạc trống thép kéo dài đến khuya. Cùng tối đó, Anse La Raye tổ chức tiệc cá nướng có không khí yên ả hơn. Những buổi tối bình thường thường xoay quanh một quán rum địa phương: uống bia Piton, chơi domino và trò chuyện mãi không dứt.',
     upsides: [
       'Marigot Bay vẫn là một trong những vịnh trú bão nổi tiếng ở vùng Caribbean. Vịnh nước được rừng ngập mặn bao quanh này cũng là điểm tụ họp cuối tuần của cộng đồng đi thuyền.',
-      'Các bể tắm bùn ở Soufrière vẫn mở cửa đón người dân vào những buổi chiều bình thường — một khu spa tự nhiên được hình thành nhờ hoạt động của núi lửa.',
+      'Các bể tắm bùn ở Soufrière vẫn mở cửa đón người dân vào những buổi chiều bình thường, một khu spa tự nhiên được hình thành nhờ hoạt động của núi lửa.',
       'Vẹt St Lucia, loài chim đặc hữu từng đứng bên bờ tuyệt chủng, đã phục hồi và hiện là quốc điểu. Bạn có thể bắt gặp chúng trên những tán cây trong rừng mưa.',
     ],
     downsides: [
@@ -299,7 +299,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     culture:
       'Di sản Garifuna là một phần cốt lõi trong bản sắc quốc gia. Đây là quê hương của người Black Carib, và con cháu họ vẫn gìn giữ ngôn ngữ, nghệ thuật đánh trống cùng truyền thống ẩm thực tại các ngôi làng phía bắc. Cây bánh mì che bóng cho nhiều khoảng sân; món bánh mì nướng ăn kèm cá jack chiên là món quen thuộc trong bữa ăn Chủ nhật. Kingstown vẫn mang dáng dấp của một thành phố cảng lao động, nhộn nhịp và không kiểu cách, trong khi các đảo Grenadines ở phía nam là trung tâm của đời sống thuyền buồm trong vùng.',
     people:
-      'Tinh thần cộng đồng được đặt lên hàng đầu trong cách người dân đối đãi với nhau: sẵn lòng giúp xách đồ, nhường một chỗ ngồi dưới bóng râm hay kể vanh vách lịch sử địa phương trong chuyến đi thuyền. Nhà thờ và các mạng lưới ngư dân là hai đầu mối quan trọng của đời sống xã hội; người mới đến thường được kết nối với cả hai chỉ sau một mùa. Niềm tự hào về sức sống bền bỉ của hòn đảo — bất chấp bão tố, núi lửa phun trào và nhiều biến cố khác — thường nhanh chóng trở thành chủ đề trò chuyện.',
+      'Tinh thần cộng đồng được đặt lên hàng đầu trong cách người dân đối đãi với nhau: sẵn lòng giúp xách đồ, nhường một chỗ ngồi dưới bóng râm hay kể vanh vách lịch sử địa phương trong chuyến đi thuyền. Nhà thờ và các mạng lưới ngư dân là hai đầu mối quan trọng của đời sống xã hội; người mới đến thường được kết nối với cả hai chỉ sau một mùa. Niềm tự hào về sức sống bền bỉ của hòn đảo (bất chấp bão tố, núi lửa phun trào và nhiều biến cố khác) thường nhanh chóng trở thành chủ đề trò chuyện.',
     costOfLiving:
       'Những mảnh vườn và cây ăn trái trong sân giúp giảm đáng kể chi phí thực phẩm. Bánh mì từ vườn nhà hàng xóm đôi khi chỉ cần đổi lại một chút ân tình, trong khi hàng nhập khẩu và xăng dầu phải gánh thêm chi phí vận chuyển. Giá thuê nhà ở Kingstown tương đối vừa phải, còn các đảo Grenadines phía nam đắt đỏ hơn và phần lớn hàng hóa phải được chở đến bằng thuyền.',
     workday:
@@ -307,7 +307,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     evening:
       'Những buổi tối ở quán rum địa phương thường có khói đồ nướng, bia Hairoun và những ván domino, đưa nhịp sống trong tuần dần đến thứ Sáu. Đến giữa tháng 12, người dân bước vào mùa lễ hội Nine Mornings: bắt đầu từ ngày 16, họ thức dậy khoảng 4 giờ sáng để tắm biển, xem hòa nhạc đường phố và thưởng thức nước sorrel cùng bia gừng, rồi vẫn đi làm như thường lệ.',
     upsides: [
-      'Công viên biển Tobago Cays bảo vệ năm đảo nhỏ không có người ở cùng những vùng nước nông phủ cỏ biển — nơi người dân địa phương xem như một quần đảo nghỉ cuối tuần của riêng mình.',
+      'Công viên biển Tobago Cays bảo vệ năm đảo nhỏ không có người ở cùng những vùng nước nông phủ cỏ biển, nơi người dân địa phương xem như một quần đảo nghỉ cuối tuần của riêng mình.',
       'Đường mòn lên núi lửa La Soufrière bắt đầu từ vùng đất nông nghiệp, xuyên qua rừng mây rồi dẫn đến vành miệng núi lửa vẫn còn bốc hơi nóng. Đây là một trong những chuyến đi bộ nửa ngày ấn tượng nhất khu vực.',
       'Các đảo Grenadines vẫn duy trì đời sống cảng biển thực thụ, với thợ đóng thuyền, dịch vụ cho thuê thuyền và phà, thay vì chỉ phát triển thành những bờ biển nghỉ dưỡng.',
     ],
@@ -323,15 +323,15 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     realityCheck:
       'Chi phí sinh hoạt và mức độ an toàn khác nhau đáng kể giữa hai đảo cũng như giữa các khu phố; nên tham khảo thông tin và khuyến cáo tại địa phương.',
     culture:
-      'Carnival là sự kiện định hình lịch sinh hoạt cả năm, nhưng chiều sâu văn hóa của đất nước còn nằm ở di sản song hành của nhiều cộng đồng. Truyền thống Indo-Trinidadian hiện diện rõ trong lịch lễ hội quốc gia: Divali là ngày nghỉ chính thức, còn các đoàn rước Hosay với tiếng trống dẫn đầu đi qua khu St. James vào tháng Muharram, bên cạnh những hoạt động kỷ niệm ngày bãi bỏ chế độ nô lệ. Pelau — món cơm nấu cùng thịt gà và đậu pigeon peas trong một nồi, tạo màu caramel đặc trưng — là món ăn quen thuộc trong những ngày đi biển. Tobago, hòn đảo có nhịp sống chậm rãi hơn, vẫn duy trì tiệc đường phố Sunday School ở Buccoo, kéo dài đến tận sáng thứ Hai.',
+      'Carnival là sự kiện định hình lịch sinh hoạt cả năm, nhưng chiều sâu văn hóa của đất nước còn nằm ở di sản song hành của nhiều cộng đồng. Truyền thống Indo-Trinidadian hiện diện rõ trong lịch lễ hội quốc gia: Divali là ngày nghỉ chính thức, còn các đoàn rước Hosay với tiếng trống dẫn đầu đi qua khu St. James vào tháng Muharram, bên cạnh những hoạt động kỷ niệm ngày bãi bỏ chế độ nô lệ. Pelau (món cơm nấu cùng thịt gà và đậu pigeon peas trong một nồi, tạo màu caramel đặc trưng) là món ăn quen thuộc trong những ngày đi biển. Tobago, hòn đảo có nhịp sống chậm rãi hơn, vẫn duy trì tiệc đường phố Sunday School ở Buccoo, kéo dài đến tận sáng thứ Hai.',
     people:
       'Với người Trini, trò chuyện cũng là một nghệ thuật. Những buổi tụ họp hiếm khi có giờ kết thúc cố định, và việc ngồi tán gẫu đến quá nửa đêm là điều đáng tự hào. Hài hước ở đây nhanh nhạy, nhiều tầng nghĩa và thường xuyên chuyển qua lại giữa tiếng Anh với tiếng Creole Trinbagonian. Người mới đến thường được chào đón trước hết bằng đồ ăn. Tình bạn giữa người Indo-Trinidadian và Afro-Trinidadian hình thành tự nhiên ở nơi làm việc, trường học và những buổi tụ tập tại nhà nghỉ ven biển.',
     costOfLiving:
       'Trong nhóm các đảo được đề cập, đây là một trong những nơi có mức giá thuộc hàng cao nhất khu vực, dù thực phẩm địa phương và các chợ nông sản giúp giảm bớt chi phí. Hàng tạp hóa nhập khẩu và sản phẩm có thương hiệu thường đắt đỏ. Các vùng ngoại ô phía tây Port of Spain có giá nhà ở chạm mức cao nhất, trong khi khu vực phía đông có tiền thuê thấp hơn nhưng đổi lại là quãng đường đi làm dài hơn.',
     workday:
-      'Port of Spain có nhịp đi làm từ thứ Hai đến thứ Sáu rất rõ nét: công sở thường hoạt động khoảng 8:00–16:30, trong khi xe cộ ùn ứ dọc Hành lang Đông–Tây vào giờ cao điểm. Trên đường đến chỗ làm, nhiều người ghé mua doubles — món đậu gà nấu cà ri kẹp giữa hai miếng bánh bara chiên — để ăn sáng. Việc làm trong ngành năng lượng và khu vực nhà nước chiếm phần lớn thị trường lao động có thu nhập tốt. Đến mùa Carnival, đặc biệt là hai ngày thứ Hai và thứ Ba ngay trước Thứ Tư Lễ Tro, năng suất làm việc thường nhường chỗ cho các buổi tiệc fete và việc chuẩn bị trang phục diễu hành.',
+      'Port of Spain có nhịp đi làm từ thứ Hai đến thứ Sáu rất rõ nét: công sở thường hoạt động khoảng 8:00–16:30, trong khi xe cộ ùn ứ dọc Hành lang Đông–Tây vào giờ cao điểm. Trên đường đến chỗ làm, nhiều người ghé mua doubles (món đậu gà nấu cà ri kẹp giữa hai miếng bánh bara chiên) để ăn sáng. Việc làm trong ngành năng lượng và khu vực nhà nước chiếm phần lớn thị trường lao động có thu nhập tốt. Đến mùa Carnival, đặc biệt là hai ngày thứ Hai và thứ Ba ngay trước Thứ Tư Lễ Tro, năng suất làm việc thường nhường chỗ cho các buổi tiệc fete và việc chuẩn bị trang phục diễu hành.',
     evening:
-      'Liming — nghệ thuật tụ tập thong thả, không cần hẹn giờ kết thúc — là một phần đặc trưng trong đời sống địa phương. Người ta thường gặp nhau ở quán rum, dọc khu phố Ariapita Avenue hoặc trên hiên nhà ai đó với một lon bia Carib. Các xe bán doubles vẫn đông khách sau giờ làm, còn vào mùa Carnival, những buổi tụ tập thường chỉ thực sự bắt đầu sau nửa đêm.',
+      'Liming (nghệ thuật tụ tập thong thả, không cần hẹn giờ kết thúc) là một phần đặc trưng trong đời sống địa phương. Người ta thường gặp nhau ở quán rum, dọc khu phố Ariapita Avenue hoặc trên hiên nhà ai đó với một lon bia Carib. Các xe bán doubles vẫn đông khách sau giờ làm, còn vào mùa Carnival, những buổi tụ tập thường chỉ thực sự bắt đầu sau nửa đêm.',
     upsides: [
       'Nền kinh tế dầu khí tạo nền tảng cho thị trường việc làm có mức độ công nghiệp hóa cao nhất vùng Caribbean, với cơ hội trong các ngành năng lượng, tài chính, sản xuất và một khu vực tư nhân phát triển thực chất.',
       'Ẩm thực địa phương kết hợp ảnh hưởng từ Ấn Độ, châu Phi, Trung Quốc và cộng đồng Syria-Lebanon trong một nền văn hóa đồ ăn đường phố đặc sắc, khó tìm thấy nơi nào khác trong khu vực.',
@@ -351,13 +351,13 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
     culture:
       'Old San Juan là một trong những thành phố thuộc địa dễ khám phá nhất vùng Caribbean bằng cách đi bộ: những bức tường pháo đài màu pastel, con đường lát đá cuội xanh và các pháo đài có thể tự do tham quan lúc hoàng hôn. Nhưng sức sống văn hóa sâu xa hơn của hòn đảo nằm ở âm nhạc: salsa hình thành tại đây trước khi được New York phát triển thêm, còn reggaetón ra đời ngay tại Puerto Rico. Mỗi thị trấn đều có lễ hội tôn vinh vị thánh bảo trợ riêng; trong dịp này, đường phố được dành trọn cả cuối tuần cho các quầy hàng, âm nhạc và món thịt heo quay. Mùa Giáng sinh kéo dài từ tháng 11 đến Ngày Ba Vua vào tháng 1.',
     people:
-      'Sự nồng hậu kiểu Boricua thường thể hiện ngay từ lần gặp đầu: bạn có thể được mời ăn trước cả khi người ta hỏi han, nhanh chóng được kéo vào bàn domino và được mọi người nhiệt tình chỉnh sửa tiếng Tây Ban Nha trong lúc trò chuyện. Gia đình là nền tảng của đời sống xã hội: Chủ nhật có thể là bữa lechón — thịt heo quay — trên núi hoặc một ngày đi biển với đủ ba thế hệ. Ai cũng sẵn lòng giới thiệu quán ăn ven đường yêu thích của mình. Bản sắc Puerto Rico được thể hiện đầy tự hào và cũng mang ý nghĩa chính trị: người dân vừa là công dân Mỹ, vừa tự nhận mình là người Puerto Rico.',
+      'Sự nồng hậu kiểu Boricua thường thể hiện ngay từ lần gặp đầu: bạn có thể được mời ăn trước cả khi người ta hỏi han, nhanh chóng được kéo vào bàn domino và được mọi người nhiệt tình chỉnh sửa tiếng Tây Ban Nha trong lúc trò chuyện. Gia đình là nền tảng của đời sống xã hội: Chủ nhật có thể là bữa lechón (thịt heo quay) trên núi hoặc một ngày đi biển với đủ ba thế hệ. Ai cũng sẵn lòng giới thiệu quán ăn ven đường yêu thích của mình. Bản sắc Puerto Rico được thể hiện đầy tự hào và cũng mang ý nghĩa chính trị: người dân vừa là công dân Mỹ, vừa tự nhận mình là người Puerto Rico.',
     costOfLiving:
       'Mặt bằng giá nhìn chung gần với đất liền Mỹ. Đồng đô la Mỹ là đơn vị tiền tệ chính thức; các cửa hàng bán sỉ và ứng dụng giao hàng đều hoạt động bình thường. Tuy nhiên, tiền điện và thực phẩm nhập khẩu khá đắt. Giá thuê nhà chênh lệch lớn tùy khu vực: Condado và Ocean Park có mức giá tương đương các thành phố lớn của Mỹ, trong khi Caguas và Bayamón vẫn tương đối phải chăng. Làn sóng người từ đất liền Mỹ chuyển đến trong những năm gần đây cũng đẩy giá nhà ở các khu được ưa chuộng lên cao hơn nữa.',
     workday:
-      'Tuần làm việc vận hành theo lịch kiểu Mỹ: công sở và cơ quan nhà nước thường làm việc từ 8:00 đến 17:00, trong khi giao thông giờ cao điểm ùn tắc trên các tuyến cao tốc dẫn vào San Juan. Thị trường việc làm chủ yếu dựa vào khu vực nhà nước, các nhà máy dược phẩm và ngành du lịch. Bữa trưa có thể là một ly café con leche — cà phê sữa — cùng bánh mì pan sobao tại quán quen. Trong các cuộc họp, mọi người chuyển đổi linh hoạt giữa tiếng Tây Ban Nha và tiếng Anh mà không cần báo trước.',
+      'Tuần làm việc vận hành theo lịch kiểu Mỹ: công sở và cơ quan nhà nước thường làm việc từ 8:00 đến 17:00, trong khi giao thông giờ cao điểm ùn tắc trên các tuyến cao tốc dẫn vào San Juan. Thị trường việc làm chủ yếu dựa vào khu vực nhà nước, các nhà máy dược phẩm và ngành du lịch. Bữa trưa có thể là một ly café con leche (cà phê sữa) cùng bánh mì pan sobao tại quán quen. Trong các cuộc họp, mọi người chuyển đổi linh hoạt giữa tiếng Tây Ban Nha và tiếng Anh mà không cần báo trước.',
     evening:
-      'Từ thứ Năm đến Chủ nhật, khu La Placita ở Santurce chuyển mình từ chợ nông sản thành sàn nhảy salsa ngoài trời. Các quán bar ở Old San Juan cũng thường mở cửa và nhộn nhịp đến muộn hơn thói quen phổ biến ở đất liền Mỹ. Những buổi tối bình thường giản dị hơn: chơi domino ở một chinchorro (quán ăn, quán nhậu địa phương), mua piragua — món đá bào chan si-rô — cho bọn trẻ hoặc ra biển ngắm hoàng hôn. Trong các khu vườn, tiếng ếch coquí bắt đầu vang lên thành dàn đồng ca mỗi đêm, gần như đúng giờ.',
+      'Từ thứ Năm đến Chủ nhật, khu La Placita ở Santurce chuyển mình từ chợ nông sản thành sàn nhảy salsa ngoài trời. Các quán bar ở Old San Juan cũng thường mở cửa và nhộn nhịp đến muộn hơn thói quen phổ biến ở đất liền Mỹ. Những buổi tối bình thường giản dị hơn: chơi domino ở một chinchorro (quán ăn, quán nhậu địa phương), mua piragua (món đá bào chan si-rô) cho bọn trẻ hoặc ra biển ngắm hoàng hôn. Trong các khu vườn, tiếng ếch coquí bắt đầu vang lên thành dàn đồng ca mỗi đêm, gần như đúng giờ.',
     upsides: [
       'Với công dân Mỹ, chuyển đến Puerto Rico được xem là chuyển nơi cư trú trong nội địa Mỹ: không cần visa hay làm thủ tục hải quan, đồng thời vẫn sử dụng đồng đô la, hệ thống ngân hàng và các gói điện thoại như trước.',
       'El Yunque là khu rừng mưa nhiệt đới duy nhất thuộc hệ thống rừng quốc gia Mỹ, cách các thị trấn ven biển chưa đến một giờ lái xe.',

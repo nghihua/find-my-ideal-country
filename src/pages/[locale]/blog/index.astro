@@ -51,7 +51,7 @@ const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', 
 });
 ---
 
-<Layout locale={locale} appShell={false} title={`${title} — Tui đi đâu`} description={description} canonicalPath={`${locale}/blog/`} jsonLd={[jsonLd]}>
+<Layout locale={locale} appShell={false} title={`${title}${locale === 'vi' ? ' | ' : ' — '}Tui đi đâu`} description={description} canonicalPath={`${locale}/blog/`} jsonLd={[jsonLd]}>
     <GuideNav locale={locale} switchPath="blog/" leadHref={`/${locale}/`} leadLabel={t('guide.backToMap')} />
 
     <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">

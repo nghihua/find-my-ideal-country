@@ -1,12 +1,12 @@
 import type { UIStrings } from './en';
 
-// Vietnamese UI dictionary — Phase 1 complete: every key translated.
+// Vietnamese UI dictionary, Phase 1 complete: every key translated.
 // Key set and order must stay identical to en.ts (enforced by
 // scripts/qc-i18n.mjs, since Vite strips types without checking them at
 // build time).
 
 export const vi: UIStrings = {
-  'layout.title': 'Tui đi đâu — Bản đồ tương tác về lối sống và cơ hội định cư',
+  'layout.title': 'Tui đi đâu: Bản đồ tương tác về lối sống và cơ hội định cư',
   'layout.description':
     'So sánh 200 quốc gia để tìm nơi sống phù hợp với bạn. Khám phá bản đồ thế giới tương tác, làm trắc nghiệm lối sống và tìm hiểu thông tin thực tế về cuộc sống và định cư tại từng điểm đến.',
   'header.brand.title': 'Tui đi đâu',
@@ -77,7 +77,7 @@ export const vi: UIStrings = {
   'quiz.runnerUp': 'Lựa chọn thứ hai: {name} ({percent}%)',
   'quiz.wildcard': 'Ứng viên bất ngờ: {name} ({percent}%)',
   'quiz.flaggedTitle':
-    'Cũng rất phù hợp — nhưng không đạt một tiêu chí bắt buộc',
+    'Cũng rất phù hợp, nhưng không đạt một tiêu chí bắt buộc',
   'quiz.safetyFlaggedLine':
     'Không đạt tiêu chuẩn an toàn (Điểm an toàn: {value})',
   'quiz.compareTopTwo': 'So sánh hai lựa chọn hàng đầu',
@@ -350,12 +350,12 @@ export const vi: UIStrings = {
 
   // Country guide pages (docs/seo-plan.md Phase 1)
   'guide.docTitle':
-    'Sống ở {name}: chi phí, cân bằng công việc & ưu nhược điểm thẳng thắn — Tui đi đâu',
+    'Sống ở {name}: chi phí, cân bằng công việc & ưu nhược điểm thẳng thắn | Tui đi đâu',
   'guide.backToMap': 'Bản đồ tương tác',
   'guide.allCountries': 'Toàn bộ cẩm nang quốc gia',
   'guide.indexTitle': 'Cẩm nang quốc gia',
   'guide.indexSubtitle':
-    'Chi phí sinh hoạt, cân bằng công việc – cuộc sống và ưu/nhược điểm thẳng thắn cho {count} điểm đến — chính những hồ sơ mà ứng dụng đang dùng.',
+    'Chi phí sinh hoạt, cân bằng công việc – cuộc sống và ưu/nhược điểm thẳng thắn cho {count} điểm đến, chính những hồ sơ mà ứng dụng đang dùng.',
   'guide.climateTitle': 'Khí hậu',
   'guide.neighbors': 'Các quốc gia khác tại {region}',
   'guide.exploreOnMap': 'Khám phá {name} trên bản đồ tương tác',
@@ -375,12 +375,12 @@ export const vi: UIStrings = {
   // Blog (docs/seo-plan.md Phase 2)
   'blog.indexTitle': 'Blog',
   'blog.indexSubtitle':
-    'Những bài viết thực tế về việc chọn quốc gia — dữ liệu nói gì, điều gì dữ liệu không nói được, và cách đọc chúng.',
+    'Những bài viết thực tế về việc chọn quốc gia: dữ liệu nói gì, điều gì dữ liệu không nói được, và cách đọc chúng.',
   'blog.backToBlog': 'Tất cả bài viết',
   'blog.published': 'Đăng ngày {date}',
 
   // About page (docs/seo-plan.md Phase 2)
-  'about.docTitle': 'Giới thiệu — Tui đi đâu',
+  'about.docTitle': 'Giới thiệu | Tui đi đâu',
   'about.title': 'Giới thiệu Tui đi đâu',
   'about.subtitle':
     'Bản đồ định cư tương tác cho 200 quốc gia: ai xây dựng, dữ liệu được tổng hợp thế nào, và cách liên hệ tác giả.',
@@ -389,9 +389,9 @@ export const vi: UIStrings = {
     'Tui đi đâu là một bản đồ thế giới tương tác, một bài trắc nghiệm lối sống và một hồ sơ định cư thẳng thắn cho từng quốc gia trong danh mục 200 điểm đến. Mỗi hồ sơ được tạo ra từ chính bộ dữ liệu mà ứng dụng đang dùng, nên các trang cẩm nang và bản đồ không bao giờ mâu thuẫn nhau.',
   'about.methodTitle': 'Dữ liệu được xây dựng thế nào',
   'about.methodBody':
-    'Chi phí là ngân sách hằng tháng tối giản cho một người. Cân bằng công việc – cuộc sống và an toàn là thang 10 điểm do trang tự lập, không phải chỉ số chính thức. Trình độ tiếng Anh, chất lượng không khí, thiên tai, nước máy và lộ trình visa đều neo vào các nguồn có tên (EF EPI, IQAir, ThinkHazard, CDC, các trang nhập cư chính thức) — và khi nguồn không bao phủ một quốc gia, hồ sơ ghi rõ chưa được xác nhận thay vì đoán. Các script kiểm tra nội dung tự động chặn mọi thay đổi sai lệch.',
+    'Chi phí là ngân sách hằng tháng tối giản cho một người. Cân bằng công việc – cuộc sống và an toàn là thang 10 điểm do trang tự lập, không phải chỉ số chính thức. Trình độ tiếng Anh, chất lượng không khí, thiên tai, nước máy và lộ trình visa đều neo vào các nguồn có tên (EF EPI, IQAir, ThinkHazard, CDC, các trang nhập cư chính thức), và khi nguồn không bao phủ một quốc gia, hồ sơ ghi rõ chưa được xác nhận thay vì đoán. Các script kiểm tra nội dung tự động chặn mọi thay đổi sai lệch.',
   'about.authorTitle': 'Tác giả',
   'about.authorBio':
-    'Nghi Hua xây dựng và duy trì Tui đi đâu — bản đồ, bài trắc nghiệm và mọi hồ sơ quốc gia.',
+    'Nghi Hua xây dựng và duy trì Tui đi đâu: bản đồ, bài trắc nghiệm và mọi hồ sơ quốc gia.',
   'about.contactTitle': 'Liên hệ',
 };

@@ -46,7 +46,7 @@ const regions: { region: string; label: string; countries: CountryData[] }[] = [
 }
 ---
 
-<Layout locale={locale} appShell={false} title={`${title} — Tui đi đâu`} description={description} canonicalPath={`${locale}/countries/`}>
+<Layout locale={locale} appShell={false} title={`${title}${locale === 'vi' ? ' | ' : ' — '}Tui đi đâu`} description={description} canonicalPath={`${locale}/countries/`}>
     <!-- Guide chrome: brand → app, back to map, Blog/About, language switch. -->
     <GuideNav locale={locale} switchPath="countries/" leadHref={`/${locale}/`} leadLabel={t('guide.backToMap')} />
 

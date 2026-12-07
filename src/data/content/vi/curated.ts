@@ -1,6 +1,6 @@
 import type { CountryDossierProse } from '../../countries';
 
-// Vietnamese mirror of content/en/curated.ts — Phase 1F: all 22 Tier-1 flagship
+// Vietnamese mirror of content/en/curated.ts, Phase 1F: all 22 Tier-1 flagship
 // dossiers translated (docs/i18n-plan.md). Keys, order, and schema mirror the
 // English file; downsides[0] === realityCheck is enforced by
 // scripts/qc-profile-sections.mjs --locale vi.
@@ -12,7 +12,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Các thủ tục hành chính (nhập cư AIMA, điện nước, ngân hàng) có thể kéo dài đến mức nản lòng. Nhiều căn hộ cũ không có hệ thống sưởi trung tâm, khiến mùa đông ẩm thấp càng khó chịu.',
     culture:
-      "Văn hóa Bồ Đào Nha gắn liền với 'saudade' — nỗi hoài niệm man mác khó diễn tả — cùng truyền thống đánh cá ven biển và những quán cà phê có bàn ngoài trời, nơi người ta nhâm nhi espresso (bica) và bánh trứng pastéis de nata. Cuộc sống diễn ra chậm rãi, coi trọng những điều bình dị: giờ nghỉ trưa thực sự được tôn trọng. Những con đường lát đá calçada, gạch men azulejo và thói quen cuối tuần về quê thăm gia đình vẫn gìn giữ nhịp sống truyền thống giữa nền kinh tế công nghệ và du lịch đang phát triển.",
+      "Văn hóa Bồ Đào Nha gắn liền với 'saudade' (nỗi hoài niệm man mác khó diễn tả) cùng truyền thống đánh cá ven biển và những quán cà phê có bàn ngoài trời, nơi người ta nhâm nhi espresso (bica) và bánh trứng pastéis de nata. Cuộc sống diễn ra chậm rãi, coi trọng những điều bình dị: giờ nghỉ trưa thực sự được tôn trọng. Những con đường lát đá calçada, gạch men azulejo và thói quen cuối tuần về quê thăm gia đình vẫn gìn giữ nhịp sống truyền thống giữa nền kinh tế công nghệ và du lịch đang phát triển.",
     people:
       'Người Bồ Đào Nha thường cởi mở, nói năng nhẹ nhàng và khiêm tốn hơn nhiều người tưởng. Trình độ tiếng Anh thuộc hàng cao nhất Nam Âu, và người dân thường kiên nhẫn, chân thành, thân thiện với những vị khách biết tôn trọng văn hóa địa phương. Câu chuyện thường bắt đầu bằng gia đình và bóng đá. Một khi được mời đến ăn trưa Chủ nhật, bạn có thể ngồi bên bàn ăn đông vui suốt nhiều giờ.',
     costOfLiving:
@@ -20,7 +20,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     workday:
       'Buổi sáng thường bắt đầu thong thả trong khoảng 9:00–9:30. Buổi chiều có giờ nghỉ trưa kéo dài 1–2 tiếng, thường được dành để ăn uống cùng đồng nghiệp bên ngoài văn phòng. Văn hóa làm việc quá hối hả không được đánh giá cao; sự đều đặn và bền bỉ được coi trọng hơn việc lúc nào cũng tỏ ra bận rộn.',
     evening:
-      "Người dân thường tụ tập tại các 'miradouro' — quảng trường hoặc điểm ngắm cảnh — nhâm nhi bia lạnh và ngắm mặt trời lặn trên biển. Sau đó là cá mòi nướng, súp caldo verde và những câu chuyện kéo dài đến tận nửa đêm.",
+      "Người dân thường tụ tập tại các 'miradouro' (quảng trường hoặc điểm ngắm cảnh) nhâm nhi bia lạnh và ngắm mặt trời lặn trên biển. Sau đó là cá mòi nướng, súp caldo verde và những câu chuyện kéo dài đến tận nửa đêm.",
     upsides: [
       'Hơn 300 ngày nắng mỗi năm và những bờ biển có điều kiện lướt sóng tuyệt vời.',
       'Luôn nằm trong nhóm 5 quốc gia an toàn nhất thế giới.',
@@ -38,7 +38,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tình trạng thiếu nhà ở nghiêm trọng trên toàn quốc khiến việc tìm thuê nhà trở nên vô cùng cạnh tranh, trong khi mùa đông thường âm u và nhiều gió.',
     culture:
-      "Văn hóa Hà Lan đề cao 'gezelligheid' — cảm giác ấm cúng, thân tình khi ở bên nhau — cùng môi trường làm việc ít thứ bậc và cách ra quyết định dựa trên đồng thuận, thường được gọi là 'mô hình polder'. Trong quy hoạch đô thị, xe đạp và người đi bộ được ưu tiên hơn ô tô. Tinh thần dân chủ trực tiếp thể hiện qua những buổi tham vấn quy hoạch ở cấp khu phố, phong trào tình nguyện rộng khắp và thói quen đạp xe bất kể mưa gió.",
+      "Văn hóa Hà Lan đề cao 'gezelligheid' (cảm giác ấm cúng, thân tình khi ở bên nhau) cùng môi trường làm việc ít thứ bậc và cách ra quyết định dựa trên đồng thuận, thường được gọi là 'mô hình polder'. Trong quy hoạch đô thị, xe đạp và người đi bộ được ưu tiên hơn ô tô. Tinh thần dân chủ trực tiếp thể hiện qua những buổi tham vấn quy hoạch ở cấp khu phố, phong trào tình nguyện rộng khắp và thói quen đạp xe bất kể mưa gió.",
     people:
       'Người Hà Lan thẳng thắn, diễn đạt rõ ràng và đặc biệt coi trọng sự bình đẳng. Với họ, nói thật không đồng nghĩa với thô lỗ; không làm mất thời gian của người khác mới là biểu hiện của sự tôn trọng. Hầu như ai cũng nói tiếng Anh lưu loát, giúp người mới đến dễ hòa nhập ban đầu. Tuy nhiên, điều này cũng có thể khiến bạn chậm học tiếng Hà Lan, vì đồng nghiệp thường chuyển ngay sang tiếng Anh khi thấy bạn ngập ngừng.',
     costOfLiving:
@@ -46,7 +46,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     workday:
       'Hà Lan được xem là hình mẫu về cân bằng công việc và cuộc sống. Hơn 50% người lao động làm việc bán thời gian, thường khoảng 32–36 giờ mỗi tuần. Rời văn phòng đúng 17:00 là chuyện hoàn toàn bình thường.',
     evening:
-      "Đến giờ tan làm, đường phố đông kín xe đạp và tiếng chuông leng keng của những người đang trên đường về nhà. Buổi tối thường dành cho những buổi 'borrel' — gặp gỡ bạn bè bên bia, phô mai và bánh thịt chiên bitterballen — tại các quán cà phê nâu truyền thống, những buổi picnic ven kênh vào mùa hè hoặc bữa tối ấm cúng ở nhà.",
+      "Đến giờ tan làm, đường phố đông kín xe đạp và tiếng chuông leng keng của những người đang trên đường về nhà. Buổi tối thường dành cho những buổi 'borrel' (gặp gỡ bạn bè bên bia, phô mai và bánh thịt chiên bitterballen) tại các quán cà phê nâu truyền thống, những buổi picnic ven kênh vào mùa hè hoặc bữa tối ấm cúng ở nhà.",
     upsides: [
       'Hệ thống đường dành cho xe đạp và quy hoạch đô thị thuộc hàng tốt nhất thế giới.',
       'Cân bằng công việc – cuộc sống vượt trội, cùng quyền làm việc linh hoạt được pháp luật bảo vệ.',
@@ -64,7 +64,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Ăn uống bên ngoài và đồ uống có cồn cực kỳ đắt đỏ. Văn hóa tự làm mọi thứ khiến dịch vụ thuê ngoài có chi phí cao, trong khi mùa đông vừa tối kéo dài vừa lạnh dưới 0°C.',
     culture:
-      "Lối sống Na Uy xoay quanh 'friluftsliv' — tận hưởng cuộc sống ngoài trời — và 'kos', cảm giác ấm cúng đặc trưng vùng Bắc Âu. Thiên nhiên không chỉ là nơi để đi chơi cuối tuần mà gần như được xem là một phần thiết yếu của cuộc sống, với 'allemannsretten' bảo đảm quyền tự do đi lại và cắm trại ở nhiều khu vực hoang dã. Những kỳ nghỉ cuối tuần tại cabin, đôi ván trượt tuyết băng đồng luôn sẵn bên cửa và xã hội ít phân cấp khiến văn hóa Na Uy trên thực tế bớt trang trọng hơn nhiều so với hình dung của người ngoài.",
+      "Lối sống Na Uy xoay quanh 'friluftsliv' (tận hưởng cuộc sống ngoài trời) và 'kos', cảm giác ấm cúng đặc trưng vùng Bắc Âu. Thiên nhiên không chỉ là nơi để đi chơi cuối tuần mà gần như được xem là một phần thiết yếu của cuộc sống, với 'allemannsretten' bảo đảm quyền tự do đi lại và cắm trại ở nhiều khu vực hoang dã. Những kỳ nghỉ cuối tuần tại cabin, đôi ván trượt tuyết băng đồng luôn sẵn bên cửa và xã hội ít phân cấp khiến văn hóa Na Uy trên thực tế bớt trang trọng hơn nhiều so với hình dung của người ngoài.",
     people:
       'Người Na Uy đề cao bình đẳng, sống khiêm tốn theo tinh thần luật Jante, tôn trọng không gian riêng tư và rất yêu thích các hoạt động ngoài trời. Để xây dựng tình bạn thân thiết ban đầu, bạn thường cần tham gia câu lạc bộ thể thao hoặc nhóm sở thích. Nhưng một khi đã trở thành bạn bè, các mối quan hệ thường rất bền chặt.',
     costOfLiving:
@@ -98,7 +98,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     workday:
       'Theo truyền thống, ngày làm việc được chia thành hai ca, với giờ nghỉ trưa muộn khoảng 14:00–16:00. Tuy nhiên, nhiều văn phòng doanh nghiệp hiện đại đã chuyển sang lịch làm việc 9:00–18:00, đồng thời áp dụng quyền ngắt kết nối ngoài giờ được pháp luật bảo vệ.',
     evening:
-      "Buổi tối bắt đầu khá muộn: người Tây Ban Nha hiếm khi ăn tối trước 21:30 hoặc 22:00. Mọi người thường đi 'tapear' — ghé nhiều quán để thưởng thức tapas — dọc những con phố cổ nhộn nhịp, rồi ăn kem và đi dạo, một hoạt động được gọi là 'paseo'.",
+      "Buổi tối bắt đầu khá muộn: người Tây Ban Nha hiếm khi ăn tối trước 21:30 hoặc 22:00. Mọi người thường đi 'tapear' (ghé nhiều quán để thưởng thức tapas) dọc những con phố cổ nhộn nhịp, rồi ăn kem và đi dạo, một hoạt động được gọi là 'paseo'.",
     upsides: [
       'Khí hậu Địa Trung Hải dễ chịu với số ngày nắng dồi dào mỗi năm.',
       'Hệ thống y tế công chất lượng cao cùng những thành phố cổ an toàn, thuận tiện cho việc đi bộ.',
@@ -116,7 +116,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Cửa hàng đóng cửa nghiêm ngặt vào Chủ nhật, kể cả siêu thị. Thủ tục hành chính vẫn phụ thuộc nhiều vào giấy tờ và quy trình trực tiếp (như đăng ký cư trú Anmeldung), trong khi dịch vụ thuê người làm việc nhà thường khá đắt.',
     culture:
-      "Người Đức coi trọng sự đáng tin cậy, đúng giờ và ý thức bảo vệ môi trường. Đời sống cộng đồng diễn ra sôi nổi tại các vườn bia, công viên và trung tâm văn hóa. 'Vereinsleben' — mạng lưới câu lạc bộ đa dạng từ hợp xướng đến bóng đá — là nơi nhiều người xây dựng quan hệ xã hội. Những khoảng thời gian yên tĩnh vào Chủ nhật cũng là một phần quen thuộc trong nhịp sống hằng tuần.",
+      "Người Đức coi trọng sự đáng tin cậy, đúng giờ và ý thức bảo vệ môi trường. Đời sống cộng đồng diễn ra sôi nổi tại các vườn bia, công viên và trung tâm văn hóa. 'Vereinsleben' (mạng lưới câu lạc bộ đa dạng từ hợp xướng đến bóng đá) là nơi nhiều người xây dựng quan hệ xã hội. Những khoảng thời gian yên tĩnh vào Chủ nhật cũng là một phần quen thuộc trong nhịp sống hằng tuần.",
     people:
       'Người Đức thường giao tiếp thẳng thắn, có nguyên tắc và tôn trọng quy định chung. Ban đầu họ có thể khá dè dặt, nhưng khi đã có sự tin tưởng, tình bạn thường chân thành và đáng tin cậy. Những câu chuyện phiếm thường ngắn gọn, không quá xã giao; việc chỉ ra lỗi sai của người khác nhiều khi xuất phát từ ý muốn giúp đỡ chứ không phải để chỉ trích.',
     costOfLiving:
@@ -144,7 +144,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     culture:
       'Văn hóa Italy gắn bó sâu sắc với lịch sử, cảm xúc và gia đình. Cuộc sống thường nhật xoay quanh chất lượng món ăn, những khu chợ địa phương, vẻ đẹp kiến trúc và nghệ thuật tận hưởng từng khoảnh khắc. Ly espresso buổi sáng, bữa trưa Chủ nhật kéo dài và buổi đi dạo chiều (passeggiata) đều là những nét sinh hoạt quan trọng. Mỗi thị trấn đều gìn giữ công thức món ăn riêng và tôn kính vị thánh bảo trợ của mình.',
     people:
-      "Người Italy thường ấm áp, giàu cảm xúc, biểu cảm và rất tự hào về quê hương mình — một nét văn hóa gọi là 'campanilismo'. Những cuộc trò chuyện và mối quan hệ thân tình thường bắt đầu bên ly cà phê hoặc rượu vang. Trong lần gặp đầu, phép lịch sự và hình thức rất quan trọng: từ cách xưng hô, chào hỏi đến trang phục. Khi đã thân thiết, sự nồng nhiệt và những lời trêu đùa sẽ đến rất tự nhiên.",
+      "Người Italy thường ấm áp, giàu cảm xúc, biểu cảm và rất tự hào về quê hương mình, một nét văn hóa gọi là 'campanilismo'. Những cuộc trò chuyện và mối quan hệ thân tình thường bắt đầu bên ly cà phê hoặc rượu vang. Trong lần gặp đầu, phép lịch sự và hình thức rất quan trọng: từ cách xưng hô, chào hỏi đến trang phục. Khi đã thân thiết, sự nồng nhiệt và những lời trêu đùa sẽ đến rất tự nhiên.",
     costOfLiving:
       'Chi phí sinh hoạt ở mức trung bình. Nguyên liệu tươi tại chợ, một ly espresso (khoảng 30 nghìn ₫) và các bữa ăn tại quán địa phương có giá khá phải chăng nếu tránh những khu phố tập trung đông khách du lịch. Milan và khu vực trung tâm Rome đắt đỏ nhất, trong khi miền Nam và các thị trấn nhỏ trên đồi có giá thuê nhà thấp hơn nhưng cũng ít việc làm lương cao hơn.',
     workday:
@@ -168,7 +168,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Tiếng Pháp gần như là điều kiện bắt buộc để sinh hoạt và xử lý thủ tục hành chính. Các đợt đình công trong ngành giao thông và lao động diễn ra định kỳ, đôi khi làm đảo lộn lịch trình thường ngày.',
     culture:
-      'Văn hóa Pháp tôn vinh l’art de vivre — nghệ thuật tận hưởng cuộc sống thông qua văn chương, rượu vang, tranh luận trí tuệ và ẩm thực. Người dân có niềm tự hào mạnh mẽ về hệ thống an sinh xã hội và chính sách hỗ trợ văn hóa. Những khu chợ, phiên chợ đồ cũ và đồ cổ (brocante), cùng các bữa trưa Chủ nhật kéo dài tạo nên nhịp sinh hoạt quen thuộc. Lịch học, đặc biệt là kỳ nghỉ tháng Tám khi nhiều người rời thành phố đi nghỉ, cũng ảnh hưởng lớn đến nhịp sống cả nước.',
+      'Văn hóa Pháp tôn vinh l’art de vivre, nghệ thuật tận hưởng cuộc sống thông qua văn chương, rượu vang, tranh luận trí tuệ và ẩm thực. Người dân có niềm tự hào mạnh mẽ về hệ thống an sinh xã hội và chính sách hỗ trợ văn hóa. Những khu chợ, phiên chợ đồ cũ và đồ cổ (brocante), cùng các bữa trưa Chủ nhật kéo dài tạo nên nhịp sinh hoạt quen thuộc. Lịch học, đặc biệt là kỳ nghỉ tháng Tám khi nhiều người rời thành phố đi nghỉ, cũng ảnh hưởng lớn đến nhịp sống cả nước.',
     people:
       "Người Pháp thường có hiểu biết văn hóa, diễn đạt tốt và coi trọng phép lịch sự. Những lời chào đúng mực, chẳng hạn luôn nói 'Bonjour madame/monsieur', là điều rất quan trọng khi giao tiếp. Tình bạn thường hình thành chậm và có chọn lọc, nhưng một khi đã thân thiết, bạn sẽ nhận được sự hiếu khách rộng lượng cùng những cuộc tranh luận đầy nhiệt huyết.",
     costOfLiving:
@@ -246,7 +246,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Thủ tục hành chính nhà nước chậm chạp và phức tạp, mùa hè nắng nóng gay gắt cùng tình trạng quá tải khách du lịch vào mùa cao điểm, trong khi mức lương trong nước khá khiêm tốn.',
     culture:
-      'Người Hy Lạp sống giàu cảm xúc, thích suy ngẫm và đặc biệt coi trọng các mối quan hệ xã hội. Cuộc sống diễn ra ngoài trời — quanh bàn ăn tại các quán taverna, dọc lối đi ven biển và trên quảng trường các hòn đảo. Lễ Phục sinh Chính thống giáo, ngày lễ mừng thánh bổn mạng và những đêm hè dài định hình nhịp sinh hoạt trong năm. Lòng hiếu khách được xem là danh dự của mỗi gia đình, chứ không đơn thuần là một dịch vụ dành cho khách.',
+      'Người Hy Lạp sống giàu cảm xúc, thích suy ngẫm và đặc biệt coi trọng các mối quan hệ xã hội. Cuộc sống diễn ra ngoài trời, quanh bàn ăn tại các quán taverna, dọc lối đi ven biển và trên quảng trường các hòn đảo. Lễ Phục sinh Chính thống giáo, ngày lễ mừng thánh bổn mạng và những đêm hè dài định hình nhịp sinh hoạt trong năm. Lòng hiếu khách được xem là danh dự của mỗi gia đình, chứ không đơn thuần là một dịch vụ dành cho khách.',
     people:
       "Lòng hiếu khách chân thành, được gọi là 'Philoxenia', là một nét đặc trưng của người Hy Lạp. Những cuộc trò chuyện thường sôi nổi và giàu cảm xúc; khách đến nhà được tiếp đón như người thân. Người dân có thể hỏi chuyện cá nhân ngay từ lần đầu gặp mà không ngại ngần. Từ chối đồ ăn hoặc cà phê đôi khi bị xem như một cách khước từ sự hiếu khách của họ.",
     costOfLiving:
@@ -272,13 +272,13 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Bộ máy hành chính cứng nhắc (vẫn cần con dấu hanko và nhiều thủ tục giấy tờ trực tiếp), rào cản ngôn ngữ lớn bên ngoài các trung tâm đô thị và những quy tắc ứng xử ngầm khá khắt khe.',
     culture:
-      "Đời sống xã hội xoay quanh 'wa' — sự hòa hợp cộng đồng — cùng sự trân trọng dành cho nghề thủ công, tính thời vụ và ý thức giữ gìn không gian chung. Những truyền thống như trà đạo và lễ hội matsuri ở khu dân cư vẫn được duy trì, song cuộc sống hiện đại cũng rất tiện nghi, đúng giờ và đề cao việc không làm phiền người khác.",
+      "Đời sống xã hội xoay quanh 'wa' (sự hòa hợp cộng đồng) cùng sự trân trọng dành cho nghề thủ công, tính thời vụ và ý thức giữ gìn không gian chung. Những truyền thống như trà đạo và lễ hội matsuri ở khu dân cư vẫn được duy trì, song cuộc sống hiện đại cũng rất tiện nghi, đúng giờ và đề cao việc không làm phiền người khác.",
     people:
-      "Lịch sự, kín đáo và sẵn lòng giúp đỡ khi được hỏi, nhưng để xây dựng tình bạn thân thiết với người bản địa, người nước ngoài thường cần nhiều thời gian và nỗ lực học tiếng. Người Nhật coi trọng sự khiêm tốn, đúng giờ và khả năng 'kuuki wo yomu' — đọc được bầu không khí để ứng xử phù hợp.",
+      "Lịch sự, kín đáo và sẵn lòng giúp đỡ khi được hỏi, nhưng để xây dựng tình bạn thân thiết với người bản địa, người nước ngoài thường cần nhiều thời gian và nỗ lực học tiếng. Người Nhật coi trọng sự khiêm tốn, đúng giờ và khả năng 'kuuki wo yomu', đọc được bầu không khí để ứng xử phù hợp.",
     costOfLiving:
       'Chi phí sinh hoạt dễ chịu hơn nhiều người tưởng nếu bạn tránh những khu vực đắt đỏ ở trung tâm Tokyo. Một tô ramen ngon có giá khoảng 150–200 nghìn ₫; căn hộ 1K khiêm tốn ở Tokyo hoặc Osaka có giá thuê khoảng 9–14 triệu ₫/tháng. Bảo hiểm y tế quốc dân có chi phí thấp và phạm vi chi trả rộng. Ngược lại, trái cây nhập khẩu và phí đường cao tốc khá đắt.',
     workday:
-      "Ngày làm việc bắt đầu với những chuyến tàu gần như không bao giờ trễ giờ. Trên tàu, nhân viên văn phòng thường tranh thủ chợp mắt hoặc đọc sách trong im lặng. Văn hóa doanh nghiệp truyền thống vẫn có tình trạng làm việc kéo dài và những buổi 'nomikai' — đi uống cùng đồng nghiệp sau giờ làm — dù các công ty công nghệ và hình thức làm việc từ xa đang dần thay đổi điều đó. Giờ nghỉ trưa được coi trọng; nhiều người chọn hộp cơm bento ở cửa hàng tiện lợi (konbini) hoặc các suất cơm teishoku đầy đủ món.",
+      "Ngày làm việc bắt đầu với những chuyến tàu gần như không bao giờ trễ giờ. Trên tàu, nhân viên văn phòng thường tranh thủ chợp mắt hoặc đọc sách trong im lặng. Văn hóa doanh nghiệp truyền thống vẫn có tình trạng làm việc kéo dài và những buổi 'nomikai' (đi uống cùng đồng nghiệp sau giờ làm) dù các công ty công nghệ và hình thức làm việc từ xa đang dần thay đổi điều đó. Giờ nghỉ trưa được coi trọng; nhiều người chọn hộp cơm bento ở cửa hàng tiện lợi (konbini) hoặc các suất cơm teishoku đầy đủ món.",
     evening:
       'Đường phố nhìn chung vẫn an toàn ngay cả lúc 3 giờ sáng. Buổi tối, bạn có thể ăn yakitori và uống highball dưới ánh đèn lồng ở những con hẻm nhỏ (yokocho), ghé nhà tắm công cộng sento trong khu phố hoặc về nhà nghỉ ngơi sau khi mua ít đồ ăn ở 7-Eleven.',
     upsides: [
@@ -324,7 +324,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Áp lực phải tuân theo các chuẩn mực xã hội rất lớn, quan điểm pháp lý còn bảo thủ đối với quyền LGBTQ+, cùng mùa hè nóng ẩm nối tiếp những tháng mùa đông có nhiệt độ xuống dưới 0°C.',
     culture:
-      "Nhịp sống được định hình bởi tinh thần 'Ppalli-ppalli' — nhanh lên, nhanh hơn nữa — cùng làn sóng văn hóa đại chúng Hàn Quốc và truyền thống Nho giáo đề cao tuổi tác, học vấn. Từ Tết Nguyên đán đến Chuseok, các gia đình vẫn trở về quê tổ tiên để sum họp. Trong cùng một khu phố, những phòng học đêm, quán PC bang và cung điện cổ có thể cùng tồn tại như một phần tự nhiên của đời sống đô thị.",
+      "Nhịp sống được định hình bởi tinh thần 'Ppalli-ppalli' (nhanh lên, nhanh hơn nữa) cùng làn sóng văn hóa đại chúng Hàn Quốc và truyền thống Nho giáo đề cao tuổi tác, học vấn. Từ Tết Nguyên đán đến Chuseok, các gia đình vẫn trở về quê tổ tiên để sum họp. Trong cùng một khu phố, những phòng học đêm, quán PC bang và cung điện cổ có thể cùng tồn tại như một phần tự nhiên của đời sống đô thị.",
     people:
       'Chăm chỉ, nhạy bén với xu hướng và hào phóng khi đã xây dựng được mối quan hệ thân thiết. Người dân có ý thức cộng đồng cao, đặc biệt coi trọng trật tự và an toàn nơi công cộng. Tuổi tác và thứ bậc xã hội ảnh hưởng đến cách xưng hô lẫn chỗ ngồi, vì vậy học những cách nói kính ngữ cơ bản và hỏi năm sinh của người mới quen ngay từ đầu là chuyện bình thường, không bị xem là tò mò quá mức.',
     costOfLiving:
@@ -350,7 +350,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn visa dài hạn phức tạp.',
     culture:
-      "Nhịp sống chịu ảnh hưởng của 'Sabai-Sabai' — sự thư thái, dễ chịu — và 'Sanuk' — tìm thấy niềm vui trong những điều thường ngày. Phật giáo Nam tông định hình sâu sắc các phép tắc ứng xử và lễ hội tại chùa. Những hình ảnh như nhà sư đi khất thực vào buổi sáng, miếu thờ thần linh trước cửa hàng hay các quy tắc nghiêm ngặt liên quan đến hoàng gia, đầu và chân đều là những nét văn hóa hiện diện phía sau vẻ ngoài du lịch sôi động.",
+      "Nhịp sống chịu ảnh hưởng của 'Sabai-Sabai' (sự thư thái, dễ chịu) và 'Sanuk' (tìm thấy niềm vui trong những điều thường ngày. Phật giáo Nam tông định hình sâu sắc các phép tắc ứng xử và lễ hội tại chùa. Những hình ảnh như nhà sư đi khất thực vào buổi sáng, miếu thờ thần linh trước cửa hàng hay các quy tắc nghiêm ngặt liên quan đến hoàng gia, đầu và chân đều là những nét văn hóa hiện diện phía sau vẻ ngoài du lịch sôi động.",
     people:
       'Vô cùng nhã nhặn, luôn tươi cười và tôn trọng người khác. Người Thái thường cố gắng hết sức để khách cảm thấy được chào đón. Khi xảy ra bất đồng, họ thường tìm cách xoa dịu tình hình bằng nụ cười thay vì đối đầu trực diện. Vì vậy, lớn tiếng hay thể hiện sự bực bội nơi công cộng thường phản tác dụng, trong khi thái độ bình tĩnh và kiên nhẫn dễ đạt được kết quả hơn.',
     costOfLiving:
@@ -402,7 +402,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Ùn tắc xe máy tại các khu du lịch, những thay đổi pháp lý mang xu hướng bảo thủ ở cấp quốc gia và các đợt mưa gió mùa nhiệt đới kéo dài, dữ dội.',
     culture:
-      "Indonesia là một quần đảo với hơn 17.000 hòn đảo và sự đa dạng văn hóa sâu sắc, từ các nghi lễ Hindu tại đền chùa Bali, nghệ thuật Java đến truyền thống đi biển của những cộng đồng ven bờ. Tinh thần 'gotong royong' — tương trợ lẫn nhau — cùng các buổi cầu nguyện tập thể và nghi lễ làng xã khiến đời sống cộng đồng luôn hiện diện rõ nét. Lịch sinh hoạt tôn giáo và phong tục vùng miền cũng khác nhau đáng kể giữa các đảo.",
+      "Indonesia là một quần đảo với hơn 17.000 hòn đảo và sự đa dạng văn hóa sâu sắc, từ các nghi lễ Hindu tại đền chùa Bali, nghệ thuật Java đến truyền thống đi biển của những cộng đồng ven bờ. Tinh thần 'gotong royong' (tương trợ lẫn nhau) cùng các buổi cầu nguyện tập thể và nghi lễ làng xã khiến đời sống cộng đồng luôn hiện diện rõ nét. Lịch sinh hoạt tôn giáo và phong tục vùng miền cũng khác nhau đáng kể giữa các đảo.",
     people:
       "Nhã nhặn, tươi cười và coi trọng cộng đồng theo tinh thần 'gotong royong'. Sự tôn trọng dành cho người lớn tuổi, khách phương xa và truyền thống ăn sâu trong đời sống. Người dân thường ưu tiên giữ hòa khí hơn là nói thẳng, vì vậy bất đồng thường được diễn đạt một cách nhẹ nhàng. Kiên nhẫn và khéo léo thường mang lại kết quả tốt hơn đối đầu trực diện.",
     costOfLiving:
@@ -480,13 +480,13 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Việc bảo trì cơ sở hạ tầng diễn ra chậm chạp (nhiều tuyến đường nông thôn đầy ổ gà), mưa lớn kéo dài trong mùa mưa và thuế nhập khẩu cao khiến đồ điện tử đắt đỏ.',
     culture:
-      "'Pura Vida' — cuộc sống tươi đẹp — là triết lý đề cao lòng biết ơn, tinh thần cộng đồng và lối sống ít căng thẳng. Costa Rica nổi tiếng vì đã giải thể quân đội vào năm 1948 để dành nguồn lực cho y tế và giáo dục. Những trận bóng đá Chủ nhật, bữa trưa sum họp gia đình và cuộc hành hương thường niên đến Cartago góp phần duy trì bản sắc cộng đồng của một quốc gia nhỏ, dù ngành du lịch đang làm thay đổi nhiều thị trấn ven biển.",
+      "'Pura Vida' (cuộc sống tươi đẹp) là triết lý đề cao lòng biết ơn, tinh thần cộng đồng và lối sống ít căng thẳng. Costa Rica nổi tiếng vì đã giải thể quân đội vào năm 1948 để dành nguồn lực cho y tế và giáo dục. Những trận bóng đá Chủ nhật, bữa trưa sum họp gia đình và cuộc hành hương thường niên đến Cartago góp phần duy trì bản sắc cộng đồng của một quốc gia nhỏ, dù ngành du lịch đang làm thay đổi nhiều thị trấn ven biển.",
     people:
       "Ấm áp, yêu chuộng hòa bình và có ý thức bảo vệ môi trường. Người Costa Rica, thường được gọi là Ticos, nhìn chung nhẹ nhàng và tránh đối đầu, luôn coi trọng sự hòa thuận trong các mối quan hệ. Họ hiếm khi từ chối thẳng thừng; một câu trả lời mơ hồ như 'để lúc khác nhé' đôi khi thực chất là lời từ chối. Vì vậy, kiên nhẫn và biết cách tiếp nhận những câu trả lời vòng vo sẽ giúp bạn tránh được nhiều hiểu lầm.",
     costOfLiving:
       'Chi phí ở mức trung bình. Đắt hơn các nước Trung Mỹ láng giềng do thuế môi trường và mức độ ổn định cao, nhưng vẫn phải chăng hơn nhiều so với Bắc Mỹ. Thực phẩm và đồ điện tử chịu thêm chi phí do nhập khẩu, còn giá thuê nhà tại các thị trấn biển nổi tiếng và khu tập trung đông người nước ngoài đã tăng cao hơn đáng kể so với mặt bằng chung cả nước.',
     workday:
-      'Ngày làm việc thường bắt đầu sớm, khoảng 7 giờ sáng, với trái cây nhiệt đới tươi và món Gallo Pinto — cơm rang cùng đậu. Công việc thường kết thúc khi trời vẫn còn sáng, để mọi người có thời gian tham gia các hoạt động ngoài trời.',
+      'Ngày làm việc thường bắt đầu sớm, khoảng 7 giờ sáng, với trái cây nhiệt đới tươi và món Gallo Pinto, cơm rang cùng đậu. Công việc thường kết thúc khi trời vẫn còn sáng, để mọi người có thời gian tham gia các hoạt động ngoài trời.',
     evening:
       'Ngắm hoàng hôn trên Thái Bình Dương, lắng nghe âm thanh của động vật trong rừng nhiệt đới và ghé những quán ăn gia đình bình dân gọi là soda.',
     upsides: [
@@ -558,7 +558,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     realityCheck:
       'Vị trí địa lý biệt lập khiến các chuyến bay về châu Âu và châu Á rất đắt đỏ, đời sống phụ thuộc nhiều vào ô tô và mức độ phơi nhiễm tia UV cao.',
     culture:
-      "Văn hóa New Zealand gắn liền với khái niệm 'Kaitiakitanga' của người Māori — trách nhiệm gìn giữ và bảo vệ thiên nhiên — cùng tinh thần bình đẳng và óc sáng tạo thực tiễn, thường được ví với khả năng ứng biến bằng 'sợi dây số 8'. Đi bộ đường dài, các câu lạc bộ lướt sóng và vườn rau sau nhà là những hoạt động phổ biến, không phải sở thích của riêng một nhóm nhỏ. Hiệp ước Waitangi ngày càng có ảnh hưởng đến ngôn ngữ, chính sách công và cách đặt tên địa danh.",
+      "Văn hóa New Zealand gắn liền với khái niệm 'Kaitiakitanga' của người Māori (trách nhiệm gìn giữ và bảo vệ thiên nhiên) cùng tinh thần bình đẳng và óc sáng tạo thực tiễn, thường được ví với khả năng ứng biến bằng 'sợi dây số 8'. Đi bộ đường dài, các câu lạc bộ lướt sóng và vườn rau sau nhà là những hoạt động phổ biến, không phải sở thích của riêng một nhóm nhỏ. Hiệp ước Waitangi ngày càng có ảnh hưởng đến ngôn ngữ, chính sách công và cách đặt tên địa danh.",
     people:
       "Chân thành, thân thiện và không phô trương. Người New Zealand, thường được gọi là Kiwi, coi trọng sự khiêm tốn, những chuyến phiêu lưu ngoài trời và tinh thần chăm lo cho cộng đồng. Hiện tượng 'tall-poppy syndrome' cũng khá rõ nét: tham vọng thể hiện quá lộ liễu hay liên tục khoe thành tích thường bị đem ra trêu đùa, trong khi năng lực thực tế được tôn trọng một cách kín đáo.",
     costOfLiving:

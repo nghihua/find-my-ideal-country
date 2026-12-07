@@ -1,4 +1,4 @@
-// Vietnamese social-warmth newcomer notes — Phase 3 (docs/i18n-plan.md §6),
+// Vietnamese social-warmth newcomer notes, Phase 3 (docs/i18n-plan.md §6),
 // mirroring COUNTRY_SOCIAL_WARMTH newcomerNote (200 countries). Loaded lazily
 // by loadContentLocale('vi'); validated by scripts/qc-notes-vi.mjs.
 
@@ -125,7 +125,7 @@ export const SOCIAL_NOTES_VI = {
   },
   India: {
     newcomerNote:
-      'Sự hiếu khách, đường phố nhộn nhịp và những lời mời trò chuyện, ăn uống đầy ngẫu hứng khiến cuộc sống luôn rộn ràng và hiếm khi thiếu người bầu bạn. Tuy nhiên, người mới đến có thể cần thời gian để quen với việc thường xuyên được hỏi han chuyện riêng tư, sự gắn bó và can dự sâu của gia đình vào đời sống cá nhân, cũng như cách mọi người ít giữ khoảng cách với nhau.',
+      'Sự hiếu khách, đường phố nhộn nhịp và những lời mời trò chuyện, ăn uống ngẫu hứng khiến cuộc sống luôn rộn ràng, hiếm khi thiếu người bầu bạn. Bù lại, người mới cần thời gian quen với việc hay được hỏi chuyện riêng tư, sự can dự sâu của gia đình và khoảng cách giữa người với người ở đây khá hẹp.',
   },
   Greece: {
     newcomerNote:

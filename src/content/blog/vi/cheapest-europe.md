@@ -1,78 +1,82 @@
 ---
-title: 'Những nước châu Âu rẻ nhất để sống, và dữ liệu cho thấy điều gì'
-description: 'Toàn bộ các nước châu Âu trong dữ liệu, xếp theo chi phí hằng tháng: mười nước rẻ nhất, điểm số, mùa đông và thực tế thị thực. Rẻ chưa chắc hợp với bạn.'
+title: 'Những nước châu Âu rẻ nhất để sống'
+description: 'Kosovo dẫn đầu với $400 – $575 mỗi tháng. Mười nước rẻ nhất đều nằm ở Đông hoặc Nam Âu, kèm phần an ninh, khí hậu, tiếng Anh và visa mà bảng giá không nói.'
 pubDate: '2026-12-04'
 ---
 
-Rẻ là bộ lọc đầu tiên hầu hết chúng ta áp dụng khi nhìn về châu Âu, và cũng là bộ lọc dễ đánh lừa nhất. Bảng dưới đây xếp toàn bộ các nước châu Âu trong dữ liệu theo chi phí hằng tháng, đặt cạnh điểm công việc–cuộc sống và an toàn; chính các cột còn lại quyết định hàng rẻ nào sống được.
+Rẻ là bộ lọc đầu tiên người ta áp cho châu Âu, và cũng là bộ lọc dễ đánh lừa nhất. Bảng dưới đây xếp toàn bộ nước châu Âu trong dữ liệu theo chi phí hằng tháng, đặt điểm công việc–cuộc sống và an toàn bên cạnh giá. Chính các cột còn lại mới quyết định một dòng rẻ có sống được hay không.
 
-## Chúng tôi xếp hạng thế nào
+## Cách xếp hạng
 
-Mỗi nước chỉ có một dải chi phí hằng tháng, dạng như $650 – $825/mo; đó là con số dự trù cho cả nước, không phải giá thuê một căn hộ cụ thể. Chúng tôi xếp theo điểm giữa của từng dải, nước nào bằng điểm nhau thì ngang hạng, và điểm số lấy từ chính những hồ sơ bạn thấy trên từng trang dossier; [trang giới thiệu](/vi/about/) giải thích cách tính.
+Mỗi nước chỉ có một khoảng chi phí hằng tháng, dạng như $650 – $825/tháng; đó là con số dự trù cho cả nước, không phải giá thuê một căn hộ cụ thể. Trang xếp theo trung điểm của mỗi khoảng, các nước cùng mức thì đồng hạng, và điểm số lấy đúng như hiển thị trên từng trang hồ sơ; [trang giới thiệu](/vi/about/) giải thích cách dựng.
 
-| Nước | Chi phí hằng tháng | Công việc–cuộc sống | An toàn | Dossier |
+| Nước | Chi phí hằng tháng | Công việc–cuộc sống | An toàn | Hồ sơ |
 | --- | --- | --- | --- | --- |
-| [Kosovo](/vi/countries/kosovo/) | $400 – $575/mo | 5.0 / 10 | 5.5 / 10 | [Xem](/vi/countries/kosovo/) |
-| [Ukraine](/vi/countries/ukraine/) | $525 – $625/mo | 6.0 / 10 | 5.0 / 10 | [Xem](/vi/countries/ukraine/) |
-| [Belarus](/vi/countries/belarus/) | $625 – $725/mo | 5.0 / 10 | 6.5 / 10 | [Xem](/vi/countries/belarus/) |
-| [Bắc Macedonia](/vi/countries/north-macedonia/) | $625 – $775/mo | 5.5 / 10 | 4.0 / 10 | [Xem](/vi/countries/north-macedonia/) |
-| [Bosnia và Herzegovina](/vi/countries/bosnia-and-herzegovina/) | $650 – $825/mo | 5.5 / 10 | 5.0 / 10 | [Xem](/vi/countries/bosnia-and-herzegovina/) |
-| [Moldova](/vi/countries/moldova/) | $675 – $875/mo | 5.5 / 10 | 6.0 / 10 | [Xem](/vi/countries/moldova/) |
-| [Romania](/vi/countries/romania/) | $800 – $975/mo | 7.0 / 10 | 7.0 / 10 | [Xem](/vi/countries/romania/) |
-| [Nga](/vi/countries/russia/) | $850 – $1,050/mo | 5.5 / 10 | 4.5 / 10 | [Xem](/vi/countries/russia/) |
-| [Albania](/vi/countries/albania/) | $900 – $1,050/mo | 6.0 / 10 | 5.5 / 10 | [Xem](/vi/countries/albania/) |
-| [Bulgaria](/vi/countries/bulgaria/) | $900 – $1,050/mo | 6.5 / 10 | 6.5 / 10 | [Xem](/vi/countries/bulgaria/) |
+| [Kosovo](/vi/countries/kosovo/) | $400 – $575/tháng | 5.0 / 10 | 5.5 / 10 | [Xem](/vi/countries/kosovo/) |
+| [Ukraine](/vi/countries/ukraine/) | $525 – $625/tháng | 6.0 / 10 | 5.0 / 10 | [Xem](/vi/countries/ukraine/) |
+| [Belarus](/vi/countries/belarus/) | $625 – $725/tháng | 5.0 / 10 | 6.5 / 10 | [Xem](/vi/countries/belarus/) |
+| [Bắc Macedonia](/vi/countries/north-macedonia/) | $625 – $775/tháng | 5.5 / 10 | 4.0 / 10 | [Xem](/vi/countries/north-macedonia/) |
+| [Bosnia và Herzegovina](/vi/countries/bosnia-and-herzegovina/) | $650 – $825/tháng | 5.5 / 10 | 5.0 / 10 | [Xem](/vi/countries/bosnia-and-herzegovina/) |
+| [Moldova](/vi/countries/moldova/) | $675 – $875/tháng | 5.5 / 10 | 6.0 / 10 | [Xem](/vi/countries/moldova/) |
+| [Romania](/vi/countries/romania/) | $800 – $975/tháng | 7.0 / 10 | 7.0 / 10 | [Xem](/vi/countries/romania/) |
+| [Nga](/vi/countries/russia/) | $850 – $1,050/tháng | 5.5 / 10 | 4.5 / 10 | [Xem](/vi/countries/russia/) |
+| [Albania](/vi/countries/albania/) | $900 – $1,050/tháng | 6.0 / 10 | 5.5 / 10 | [Xem](/vi/countries/albania/) |
+| [Bulgaria](/vi/countries/bulgaria/) | $900 – $1,050/tháng | 6.5 / 10 | 6.5 / 10 | [Xem](/vi/countries/bulgaria/) |
 
-## Nước rẻ nhất đều có lý do để rẻ
+## Rẻ vì một lý do
 
-Hãy đọc nửa trên của bảng cùng các cột bên cạnh. Dossier Ukraine ghi rõ chiến tranh đang ảnh hưởng tới điều kiện an ninh. Bản kiểm chứng Belarus nêu đàn áp chính trị, cùng các lệnh trừng phạt khiến đời sống bị cô lập và hàng phương Tây khan hiếm hoặc biến mất. Ở Nga, thẻ nước ngoài không dùng được ở đâu cả, nên sinh hoạt dựa vào tiền mặt hoặc thẻ Mir phát hành trong nước. Kosovo chưa được công nhận đầy đủ, gây rắc rối cho một số hộ chiếu, visa và đường bay.
+Đọc nửa trên bảng mà vẫn để mắt tới các cột khác. Hồ sơ Ukraine ghi rõ chiến tranh đang ảnh hưởng đến điều kiện an ninh. Phần hạn chế của Belarus nêu đàn áp chính trị cùng các lệnh trừng phạt khiến đời sống bị cô lập, hàng phương Tây khan hiếm hoặc biến mất. Ở Nga, thẻ do nước ngoài phát hành không dùng được ở đâu cả; sinh hoạt dựa vào tiền mặt hoặc thẻ Mir phát hành trong nước. Kosovo được công nhận một phần, và điều đó làm khó một số hộ chiếu, visa cùng đường bay.
 
-Muốn mức giá sàn mà không kèm dấu sao, ranh giới thực tế nằm ở [Romania](/vi/countries/romania/) $800 – $975/mo (công việc–cuộc sống 7.0 / 10, an toàn 7.0 / 10) và [Bulgaria](/vi/countries/bulgaria/) $900 – $1,050/mo với 6.5 / 10 cho cả hai. Ngay dưới bảng là Serbia ($900 – $1,150/mo), Montenegro ($900 – $1,100/mo) và [Latvia](/vi/countries/latvia/) ($900 – $1,200/mo). [Croatia](/vi/countries/croatia/) giá $1,200 – $1,450/mo nhưng an toàn 9.3 / 10. Khoảng chênh $300/mo mua tư cách EU và một nền du lịch đã trưởng thành; đó là mức giá hợp lý.
+Bỏ qua những nước có vấn đề riêng, mức chi phí thấp nhất là [Romania](/vi/countries/romania/) $800 – $975/tháng (công việc–cuộc sống 7.0 / 10, an toàn 7.0 / 10) và [Bulgaria](/vi/countries/bulgaria/) $900 – $1,050/tháng với 6.5 / 10 cho cả hai. Ngay dưới bảng là Serbia ($900 – $1,150/tháng), Montenegro ($900 – $1,100/tháng) và [Latvia](/vi/countries/latvia/) ($900 – $1,200/tháng). [Croatia](/vi/countries/croatia/) giá $1,200 – $1,450/tháng nhưng an toàn 9.3 / 10, và đồng euro đã về từ năm 2023; khoảng $300/tháng chênh lệch đó đổi lấy tư cách thành viên EU cùng một nền du lịch đã chín, xem ra là món giá phải chăng.
 
-## Những nước rẻ nhất cũng lạnh nhất vào mùa đông
+## Rẻ nhất cũng lạnh nhất mùa đông
 
-Sự rẻ của châu Âu nằm sâu trong lục địa, xa những bờ biển du khách trả tiền để tới. Moldova trải từ 1–28°C; Bosnia và Herzegovina, Kosovo và Bulgaria quanh 4–28°C; Romania 3–31°C; Serbia 5–30°C; Bắc Macedonia 5–32°C. Sang đầu ấm của bảng, Montenegro (11–35°C) hay Albania (13–33°C) đắt gần gấp đôi đầu bảng.
+Cái rẻ ở châu Âu nằm sâu trong lục địa, xa những bờ biển mà khách du lịch phải trả tiền để ngắm. Moldova trải 1–28°C; Bosnia và Herzegovina, Kosovo và Bulgaria quanh 4–28°C; Romania 3–31°C; Serbia 5–30°C; Bắc Macedonia 5–32°C. Về phía ấm, Montenegro (11–35°C) và Albania (13–33°C) đắt gần gấp đôi nhóm đầu bảng.
 
-Belarus và Nga không có hồ sơ khí hậu tường minh trong dữ liệu, nên trang dossier của hai nước phải dùng ước lượng: cả hai gắn nhãn cold-winter, tạm tương đương khoảng −5 đến 23°C.
+Belarus và Nga thì có hồ sơ, nhưng đều là nhãn mát: Belarus −2 đến 24°C, Nga −4 đến 25°C.
 
-Lạnh là phần nhẹ; không khí mùa đông còn tệ hơn. IQAir ghi năm 2025 Bosnia và Herzegovina ở mức 23.4 µg/m³ PM2.5, Bắc Macedonia 21.2 µg/m³, Serbia 19.8 µg/m³, đều trên ngưỡng khuyến nghị của WHO, đỉnh điểm rơi vào mùa sưởi. Bản kiểm chứng Bulgaria nhắc tới smog nghẹt thung lũng Sofia, còn ghi chú mặt trái của Kosovo nói Pristina đặc quánh khói khi mùa sưởi bắt đầu. Cần mùa đông trời trong xanh thì hãy chọn đầu ấm của bảng và trả phần chênh giá.
+Lạnh chỉ là nửa nhỏ của vấn đề; không khí mùa đông mới nặng hơn. Số liệu IQAir 2025 ghi Bosnia và Herzegovina ở mức 23.4 µg/m³ PM2.5, Bắc Macedonia 21.2 µg/m³, Serbia 19.8 µg/m³, cả ba đều trên ngưỡng khuyến nghị của WHO, với đỉnh điểm vào mùa sưởi. Phần hạn chế trong hồ sơ Bulgaria nhắc sương khói đọng lại trong lòng chảo quanh Sofia, còn ghi chú mặt trái của Kosovo nói Pristina đặc sương khói khi các nhà bắt đầu đốt lò sưởi. Ai không sống nổi nếu thiếu những mùa đông trời xanh thì nên chọn phần ấm của bảng và trả khoản chênh.
 
-## Tiếng Anh khá hơn mức giá gợi ý
+Mùa đông ở Skopje, sương khói buông xuống thung lũng từ chiều muộn, phủ lên những tấm biển hiệu và hàng cây trơ lá; người đi bộ rảo nhanh qua quảng trường, khăn quàng kéo kín tới mũi.
 
-Điểm tiếng Anh phản lại định kiến rẻ nghĩa là bơ vơ. Romania, Bulgaria và Serbia đều đạt 4/5, thuộc nhóm cao của EF EPI 2026, Latvia ngay dưới bảng cũng đạt 4. Chính những hàng rẻ nhất lại yếu nhất. Albania, Bắc Macedonia và Bosnia và Herzegovina chỉ đạt 2, EF không xếp hạng cả ba, và tiếng Anh ở đây tập trung vào người trẻ, vào các ngành quốc tế của Skopje, hoặc vào du lịch và dịch vụ ven biển. Moldova, Kosovo, Ukraine đạt 3, và EF EPI không xếp tên Kosovo chút nào.
+## Tiếng Anh tốt hơn giá cho thấy
 
-Bản kiểm chứng Bắc Macedonia thêm lưu ý thực tế về tiếng địa phương, vốn giúp nhiều khi làm thủ tục hay làm việc ngoài các khu trung tâm. Sống bằng tiếng Anh ở các thủ đô là được. Ra ngoài vùng đó, dữ liệu dè dặt hơn nhiều.
+Tiếng Anh ở nhóm này đi ngược định kiến "rẻ thì cô lập". Romania, Bulgaria, Serbia và Latvia đều thuộc nhóm cao của EF EPI 2026, nên sống bằng tiếng Anh ở các thành phố lớn là chuyện làm được. Những dòng rẻ nhất thì yếu hơn. Albania nằm ở nhóm thấp, còn Bosnia và Herzegovina với Bắc Macedonia thì EF EPI không xếp hạng; tiếng Anh ở đây dồn vào lớp người trẻ, các ngành có liên hệ quốc tế ở Skopje, và dịch vụ du lịch ven biển. Moldova và Ukraine ở mức trung bình; Kosovo cũng vậy, nhưng EF EPI không xếp hạng nước này như một quốc gia độc lập.
 
-## Ấm áp hay kín đáo
+Phần hạn chế trong hồ sơ Bắc Macedonia thêm một lời nhắc thực dụng về tiếng bản địa, thứ giúp ích khi làm thủ tục và khi làm việc ngoài các khu trung tâm. Sống bằng tiếng Anh ở những thủ đô này là được; ở xa hơn, dữ liệu dè dặt hơn nhiều.
 
-Dữ liệu chấm độ ấm xã hội theo thang 1–5, và Balkan chiếm trọn phần trên. Albania 4, với truyền thống hiếu khách besa và buổi dạo xhiro buổi tối. Montenegro 4 nhờ những buổi cà phê kéo dài cả chiều và lòng hiếu khách cởi mở; Bosnia và Herzegovina, Kosovo, Moldova, Bắc Macedonia, Serbia cũng đều 4. Bulgaria và Romania 3, với nghi ngờ ban đầu nơi công cộng ở Sofia và sự dè dặt với người lạ ở Romania; sự ấm áp chỉ mở ra khi bạn đã bước qua cánh cửa.
+## Ấm áp xã hội và cái giá của nó
 
-Ở đầu dè dặt của thang, Belarus 2 với thái độ trật tự nơi công cộng, và người lạ giữ khoảng cách chính trị rất cẩn trọng. Nga 2, nơi khuôn mặt trung tính là chuẩn mực ngoài đường. Ukraine 3, với sự đoàn kết cộng đồng sâu sắc và khoảng cách nơi công cộng dễ hiểu trong thời chiến.
+Dữ liệu chấm độ ấm xã hội theo thang 1–5, và vùng Balkan chiếm phần trên. Albania đạt 4, với truyền thống hiếu khách besa và buổi dạo xhiro lúc chiều tối. Montenegro đạt 4 nhờ những buổi cà phê kéo dài cả buổi chiều và lòng hiếu khách cởi mở; Bosnia và Herzegovina, Kosovo, Moldova, Bắc Macedonia và Serbia cũng đều 4. Bulgaria và Romania đạt 3, với nét dè dặt ban đầu ở Sofia và sự cảnh giác với người lạ ở Romania; cái thân tình đến sau khi đã bước qua cửa.
 
-Điểm 4 nghĩa là lòng hiếu khách rộng mở và ánh mắt của cả cộng đồng đến trong cùng một gói. Ghi chú của Montenegro đặt cuộc sống ven biển cạnh sự thân thuộc kiểu thôn nhỏ; của Bosnia, văn hoá cà phê cạnh chuyện bàn tán xóm giềng.
+Về phía kín đáo, Belarus đạt 2, với thái độ trật tự, ít lời nơi công cộng và khoảng cách chính trị cẩn trọng với người lạ. Nga đạt 2, nơi gương mặt trung tính ở chỗ đông người là chuẩn mực. Ukraine đạt 3, với sự đoàn kết cộng đồng sâu sắc và một khoảng cách nơi công cộng dễ hiểu trong thời chiến.
 
-## Cách vận hành y tế quan trọng hơn nhãn
+Điểm 4 nghĩa là được đón tiếp nồng hậu và bị cả cộng đồng để mắt, cả hai đến cùng một gói. Ghi chú của Montenegro đặt cuộc sống ven biển cạnh sự thân thuộc kiểu thị trấn nhỏ; của Bosnia đặt văn hóa cà phê cạnh chuyện bàn tán xóm giềng.
 
-Gần như mọi nước trong danh sách đều gắn nhãn y tế công, nhưng ghi chú cho thấy mỗi hệ thống vận hành rất khác nhau. Y tế công Kosovo thiếu nguồn lực, nhiều người phải dùng phòng khám tư hoặc sang nước ngoài chữa bệnh nặng. Moldova thiếu kinh phí, tự trả tiền khám là chuyện thường. Quỹ bảo hiểm Bulgaria thiếu kinh phí kinh niên nên chi tiêu tư nhân thành lệ. Mức bao phủ công của Romania có tồn tại, nhưng thiếu hụt ngân sách đẩy phần tự trả lên đáng kể. Ukraine dùng một cơ quan quốc gia duy nhất chi trả cho gói dịch vụ nhà nước bảo đảm, với chiến tranh làm giảm khả năng phục vụ. Bosnia chia bảo hiểm theo thực thể và theo canton, các quyền lợi khác nhau và chưa phổ quát.
+Ở Tirana, quán cà phê mở từ sáng và bàn kê sát vỉa hè; tới chiều, cả phố kéo ra dạo bộ theo nhịp xhiro, và các quán vẫn đông khách quá 10 giờ tối.
 
-Để so sánh, [Séc](/vi/countries/czech-republic/), cao hơn một bậc trên bảng giá ở $1,250 – $1,500/mo, có bảo hiểm y tế công phổ quát với khám chữa bệnh nói chung dễ tiếp cận và phải chăng. Dưới khoảng $1,000/mo, hãy coi hệ thống công là có sẵn và tính khám tư vào ngân sách như một khoản chi cố định.
+## Y tế: hình dạng quan trọng hơn cái nhãn
 
-Dữ liệu không đưa giá bảo hiểm tư ở những nước này, nên chúng tôi không trích con số nào.
+Phần lớn nước trong danh sách mang nhãn y tế công, Bosnia và Herzegovina là ngoại lệ với nhãn hỗn hợp, nhưng ghi chú cho thấy mỗi hệ thống chạy một kiểu. Y tế công của Kosovo thiếu nguồn lực; nhiều người dùng phòng khám tư hoặc ra nước ngoài khi bệnh nặng. Moldova thiếu kinh phí, trả tiền túi là chuyện thường. Quỹ bảo hiểm Bulgaria thiếu kinh phí kinh niên nên chi tiêu tư nhân thành lệ. Romania có bao phủ công, nhưng thiếu hụt ngân sách đẩy phần tự trả lên đáng kể. Ukraine dùng một cơ quan quốc gia duy nhất chi trả cho gói dịch vụ do nhà nước bảo đảm, với chiến tranh làm giảm khả năng phục vụ. Bosnia chia quỹ theo từng thực thể và từng bang, quyền lợi mỗi nơi một kiểu, và không phổ quát.
 
-## Thực tế thị thực cho hộ chiếu ngoài EU
+Để so sánh, [Séc](/vi/countries/czech-republic/), cao hơn một bậc trên bảng giá ở $1,250 – $1,500/tháng, có bảo hiểm y tế công phổ quát với khám chữa bệnh nói chung dễ tiếp cận và phải chăng. Dưới khoảng $1,000/tháng, hãy coi hệ thống công là có sẵn và tính khám tư vào ngân sách như một khoản chi cố định.
 
-Luật visa xoá tên khỏi bảng nhanh hơn cả giá. Trong mười nước rẻ nhất, chỉ ba nước có lộ trình làm từ xa riêng trong dữ liệu: Albania tiếp người làm việc độc lập với vị trí qua Unique Permit, giấy phép gộp cư trú và làm việc với điều kiện thu nhập và cách gia hạn do quy định ấn định; Bulgaria mở lộ trình qua Visa D dài hạn kèm giấy phép cư trú; Romania định nghĩa lộ trình digital nomad cho nhân viên hoặc chủ sở hữu công ty nước ngoài làm việc từ xa, kèm điều kiện chứng minh khả năng chi trả.
+Dữ liệu không đưa giá bảo hiểm tư ở những nước này, nên trang không trích con số nào.
 
-Bảy nước còn lại thì không: Kosovo, Moldova, Bosnia và Herzegovina, Bắc Macedonia đưa các kỳ lưu dài chạy qua thủ tục cư trú thông thường, còn Belarus và Nga bị chấm khó về visa, không có lộ trình làm từ xa nào được ghi cho cả hai. Ukraine cũng khó. Ghi chú di chuyển cho biết người trẻ thường lưu trú bằng visa ngắn hạn thông thường.
+## Visa: luật đổi nhanh hơn giá
 
-Lộ trình bảo trợ của Romania cần một chủ lao động Romania nộp đơn xin giấy phép duy nhất, hoặc EU Blue Card cho các vị trí trình độ cao; Bulgaria cũng cần hợp đồng lao động với một chủ sử dụng lao động đã đăng ký. [Croatia](/vi/countries/croatia/), gia nhập cả đồng tiền chung châu Âu lẫn Schengen từ tháng 1-2023, là ngoại lệ của vùng.
+Luật visa thay đổi nhanh hơn giá. Trong mười nước rẻ nhất, chỉ ba nước có lộ trình làm từ xa riêng. Albania nhận người làm việc không phụ thuộc chỗ ở qua Unique Permit, một giấy phép gộp cư trú và làm việc, với điều kiện thu nhập và gia hạn do quy định ấn định. Bulgaria có Visa D dài hạn kèm giấy phép cư trú. Romania có lộ trình digital nomad cho nhân viên hoặc chủ công ty đăng ký ở nước ngoài làm việc từ xa, kèm điều kiện chứng minh khả năng chi trả.
 
-Séc, Hungary, Ba Lan, Slovakia, Slovenia và Latvia đều có chương trình working holiday trong vùng, nhưng danh sách đối tác đóng kín; của Séc, chẳng hạn, đúng là Úc, Canada, Chile, Israel, Nhật Bản, New Zealand, Peru, Hàn Quốc, Đài Loan. Việt Nam chỉ xuất hiện với tư cách đối tác trong đúng một chương trình trên toàn dữ liệu, của New Zealand, và không chương trình châu Âu nào liệt kê.
+Bảy nước còn lại không có. Kosovo, Moldova, Bosnia và Herzegovina, Bắc Macedonia đưa các kỳ lưu dài qua thủ tục cư trú thông thường. Belarus và Nga đều bị chấm khó về visa: dữ liệu không ghi lộ trình làm từ xa nào cho Belarus, còn của Nga thì chưa xác định. Ukraine cũng khó, ghi chú di chuyển cho biết người trẻ thường lưu trú bằng visa ngắn hạn thông thường.
 
-Không có trong dữ liệu nghĩa là chưa được xác nhận, nên hãy đối chiếu với các trang chính thức mà mỗi dossier dẫn tới.
+Lộ trình bảo trợ của Romania cần một chủ lao động Romania nộp đơn xin giấy phép duy nhất, hoặc EU Blue Card cho các vị trí trình độ cao; Bulgaria cần hợp đồng lao động với một chủ sử dụng lao động đã đăng ký. [Croatia](/vi/countries/croatia/), gia nhập cả khu vực đồng euro lẫn Schengen từ tháng 1-2023, là ngoại lệ của vùng.
+
+Séc, Hungary, Ba Lan, Slovakia, Slovenia và Latvia đều có chương trình working holiday trong vùng, nhưng danh sách đối tác đóng kín; của Séc, đúng là Úc, Canada, Chile, Israel, Nhật Bản, New Zealand, Peru, Hàn Quốc, Đài Loan. Việt Nam chỉ là đối tác trong đúng một chương trình trên toàn dữ liệu, của New Zealand, và không chương trình châu Âu nào liệt kê.
+
+Điều gì không có trong dữ liệu thì coi là chưa xác nhận. Mỗi hồ sơ đều dẫn về trang chính thức để bạn tự đối chiếu.
 
 ## Rẻ chưa hẳn là hợp
 
-Bảng chỉ trả lời châu Âu đâu rẻ nhất, và khước từ câu hỏi bạn có nên chuyển đến hay không. Một nơi có thể vừa ngân sách mà trượt phần còn lại, từ mùa đông và ngôn ngữ đến nhịp sống, bệnh viện và cửa sổ thị thực. Vì thế mỗi trang dossier kết thúc bằng kiểm chứng thực tế, và bài trắc nghiệm đặt công việc–cuộc sống cùng an toàn cạnh chi phí.
+Bảng trả lời châu Âu đâu rẻ nhất, và từ chối trả lời câu hỏi bạn có nên chuyển đến hay không. Một nơi có thể vừa với ngân sách mà trượt mọi thứ còn lại, từ mùa đông, ngôn ngữ đến nhịp sống, bệnh viện và thời điểm xin visa. Vì thế mỗi trang hồ sơ kết thúc bằng phần hạn chế, và bài trắc nghiệm cân công việc–cuộc sống cùng an toàn bên cạnh chi phí.
 
-Nếu bảng trên làm thay đổi danh sách rút gọn của bạn, [hãy đọc xem kết quả trắc nghiệm nghĩa là gì](/vi/blog/what-quiz-results-mean/), rồi làm [bài trắc nghiệm](/vi/) để cân những đánh đổi mà bảng giá không cân nổi. Nếu công việc–cuộc sống quan trọng hơn tiền thuê, [bảng xếp hạng cân bằng công việc–cuộc sống](/vi/blog/best-work-life-balance-countries/) là bài đọc kèm. Đang đọc từ Việt Nam? [Xuất cảnh định cư từ Việt Nam](/vi/blog/moving-abroad-from-vietnam/) bàn cùng một câu hỏi ở góc độ hộ chiếu.
+Nếu bảng trên làm thay đổi danh sách rút gọn của bạn, [bài giải nghĩa kết quả trắc nghiệm](/vi/blog/what-quiz-results-mean/) chỉ cách đọc chúng, rồi [làm bài trắc nghiệm](/vi/) để thấy bài trắc nghiệm cân những đánh đổi mà bảng giá không cân nổi. Nếu công việc–cuộc sống quan trọng hơn tiền thuê, [bảng xếp hạng cân bằng công việc–cuộc sống](/vi/blog/best-work-life-balance-countries/) là bài đọc kèm. Và nếu bạn đọc từ Việt Nam, [bài về xuất cảnh định cư từ Việt Nam](/vi/blog/moving-abroad-from-vietnam/) bàn cùng một câu hỏi ở góc độ hộ chiếu.

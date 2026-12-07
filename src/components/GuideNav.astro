@@ -21,6 +21,9 @@ const section = switchPath.split('/')[0];
 ---
 
 <header class="border-b border-[#dadce0] bg-white">
+    <!-- Google 4-Color Accent Strip: same signature element as the quiz/author
+         modals and the country panel in the app shell. -->
+    <div class="google-accent-bar shrink-0"></div>
     <nav class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3" aria-label={t('guide.backToMap')}>
         <div class="flex items-center gap-4 min-w-0">
             <a href={`/${locale}/`} class="flex items-center gap-2 shrink-0">
@@ -30,15 +33,15 @@ const section = switchPath.split('/')[0];
                 <span class="font-display font-medium text-sm text-[#202124] truncate">Tui đi đâu</span>
             </a>
             {leadHref && leadLabel && (
-                <a href={leadHref} class="text-sm text-[#5f6368] hover:text-[#1a73e8] transition-colors truncate">{leadLabel}</a>
+                <a href={leadHref} class="text-sm text-[#5f6368] hover:text-[#1a73e8] rounded-full px-2.5 py-1 hover:bg-[#f1f3f4] transition-colors truncate">{leadLabel}</a>
             )}
         </div>
         <div class="flex items-center gap-2.5 shrink-0 text-sm">
-            <a href={`/${locale}/blog/`} aria-current={section === 'blog' ? 'true' : undefined} class:list={['truncate', section === 'blog' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors']}>{t('header.blog')}</a>
-            <a href={`/${locale}/about/`} aria-current={section === 'about' ? 'true' : undefined} class:list={['hidden sm:inline truncate', section === 'about' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors']}>{t('header.about')}</a>
-            <a href={`/en/${switchPath}`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class={locale === 'en' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>EN</a>
+            <a href={`/${locale}/blog/`} aria-current={section === 'blog' ? 'true' : undefined} class:list={['truncate rounded-full px-2.5 py-1', section === 'blog' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>{t('header.blog')}</a>
+            <a href={`/${locale}/about/`} aria-current={section === 'about' ? 'true' : undefined} class:list={['hidden sm:inline truncate rounded-full px-2.5 py-1', section === 'about' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>{t('header.about')}</a>
+            <a href={`/en/${switchPath}`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class:list={['rounded-full px-2 py-1', locale === 'en' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>EN</a>
             <span class="text-[#dadce0]" aria-hidden="true">/</span>
-            <a href={`/vi/${switchPath}`} lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class={locale === 'vi' ? 'text-[#1a73e8] font-medium' : 'text-[#5f6368] hover:text-[#1a73e8] transition-colors'}>VI</a>
+            <a href={`/vi/${switchPath}`} lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class:list={['rounded-full px-2 py-1', locale === 'vi' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>VI</a>
         </div>
     </nav>
 </header>
