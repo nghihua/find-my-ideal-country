@@ -10,13 +10,13 @@ pubDate: '2026-12-05'
 
 Khu vực này trải từ một vương quốc Hồi giáo trầm lặng trên đảo Borneo tới những đô thị kẹt cứng người và xe.
 
-Chi phí thấp, sự thân thiện của người dân và đồ ăn ngon thường đến cùng một gói. Cả mười một hồ sơ đều nằm trong nhóm nóng ẩm, không nơi nào mát hơn khoảng 20–34 °C; cả mười một đều có ghi chú về chất lượng không khí; nước máy chỉ uống được ở hai nước; chỉ ba nước có lộ trình làm từ xa riêng. Mọi điểm số dưới đây lấy từ cùng bộ dữ liệu mà các hồ sơ dùng; xem [cách trang xây dựng chúng](/vi/about/).
+Chi phí thấp, sự thân thiện của người dân và đồ ăn ngon thường đến cùng một gói. Cả mười một hồ sơ đều thuộc nhóm nóng ẩm: mát nhất là Việt Nam, 20–34 °C; nóng nhất là Myanmar, 30–38 °C. Cả mười một đều có ghi chú về chất lượng không khí; nước máy chỉ uống được ở hai nước; chỉ ba nước có lộ trình làm từ xa riêng. Mọi điểm số dưới đây lấy từ cùng bộ dữ liệu mà các hồ sơ dùng; xem [cách trang xây dựng chúng](/vi/about/).
 
 ## Sáu nước nên xem trước
 
 ### Thái Lan
 
-Thái Lan có sự kết hợp tốt nhất khu vực giữa điểm cân bằng và cửa visa: 8.2 / 10 cân bằng công việc–cuộc sống, $750 – $900/tháng, an toàn 8.3 / 10. Destination Thailand Visa dành cho người làm từ xa là thị thực 5 năm nhiều lần nhập cảnh, đòi chứng minh ít nhất 500.000 THB trong tài khoản. Khí hậu 28–35 °C, ẩm, không có mùa mát theo chuẩn bán cầu bắc. Miền Bắc, gồm cả Chiang Mai, thường có PM2.5 cao trong tháng 2–4. Y tế được chấm là tư nhân phải chăng: bệnh viện tư chất lượng tốt với giá thấp hơn mặt bằng chung, tập trung ở các thành phố lớn. Tiếng Anh ở nhóm rất thấp; sống ngoài vòng du lịch cần nhiều tiếng Thái hơn người mới đến tưởng. [Hồ sơ Thái Lan](/vi/countries/thailand/) có đủ chi tiết.
+Thái Lan có sự kết hợp tốt nhất khu vực giữa điểm cân bằng và điều kiện visa: 8.2 / 10 cân bằng công việc–cuộc sống, $750 – $900/tháng, an toàn 8.3 / 10. Destination Thailand Visa dành cho người làm từ xa là thị thực 5 năm nhiều lần nhập cảnh, đòi chứng minh ít nhất 500.000 THB trong tài khoản. Khí hậu 28–35 °C, ẩm, không có mùa mát theo chuẩn bán cầu bắc. Miền Bắc, gồm cả Chiang Mai, thường có PM2.5 cao trong tháng 2–4. Y tế được chấm là tư nhân phải chăng: bệnh viện tư chất lượng tốt với giá thấp hơn mặt bằng chung, tập trung ở các thành phố lớn. Tiếng Anh ở nhóm rất thấp; sống ngoài vòng du lịch cần nhiều tiếng Thái hơn người mới đến tưởng. [Hồ sơ Thái Lan](/vi/countries/thailand/) có đủ chi tiết.
 
 ### Việt Nam
 
@@ -28,7 +28,7 @@ Indonesia giữ điểm cân bằng cao nhất khu vực, 8.4 / 10, ở $450 –
 
 ### Malaysia
 
-Malaysia là lựa chọn toàn diện mà ít người để ý: 8.0 / 10 cân bằng, $700 – $825/tháng, an toàn 8.2 / 10, tiếng Anh nhóm cao, hợp ngôn ngữ nhất sau Singapore. DE Rantau Nomad Pass nhận người làm từ xa kiếm ít nhất 36.000 USD/năm, hiệu lực 3–12 tháng, gia hạn lên tới 48 tháng. [Hồ sơ Malaysia](/vi/countries/malaysia/) nêu các vướng mắc: nước máy đã qua xử lý nhưng không nên uống trực tiếp, ô tô đắt vì thuế nhập khẩu, và gió mùa bờ đông làm ngập đường hầu hết các năm trong khoảng tháng 11 đến tháng 3.
+Malaysia là lựa chọn toàn diện mà ít người để ý: 8.0 / 10 cân bằng, $700 – $825/tháng, an toàn 8.2 / 10, tiếng Anh nhóm cao, ngang Philippines và chỉ sau Singapore với Brunei. DE Rantau Nomad Pass nhận người làm từ xa kiếm ít nhất 36.000 USD/năm, hiệu lực 3–12 tháng, gia hạn lên tới 48 tháng. [Hồ sơ Malaysia](/vi/countries/malaysia/) nêu các vướng mắc: nước máy đã qua xử lý nhưng không nên uống trực tiếp, ô tô đắt vì thuế nhập khẩu, và gió mùa bờ đông làm ngập đường hầu hết các năm trong khoảng tháng 11 đến tháng 3.
 
 ### Philippines
 
@@ -36,7 +36,7 @@ Philippines ngang Thái Lan về điểm cân bằng, 8.2 / 10 với $500 – $6
 
 ### Singapore
 
-Singapore là ngoại lệ của khu vực, và được định giá đúng như vậy: $2,800 – $3,100/tháng, cao nhất danh mục, đổi lấy an toàn 9.9 / 10, nước máy uống thẳng từ vòi theo PUB, và tiếng Anh là ngôn ngữ làm việc. Cân bằng công việc ở 7.0 / 10; [hồ sơ Singapore](/vi/countries/singapore/) ghi giờ làm chính thức 9:00–6:00 và việc rời bàn đúng 6 giờ có thể bị đọc là thiếu cam kết. Visa là việc của chủ lao động: Employment Pass cần mức lương đủ điều kiện 5.600 SGD/tháng, tăng theo tuổi, cộng 40 điểm COMPASS. Không khí thường tốt, nhưng có một ngoại lệ theo mùa: khói mù xuyên biên giới, thường vào tháng 8–10.
+Singapore là ngoại lệ của khu vực, và được định giá đúng như vậy: $2,800 – $3,100/tháng, cao nhất trong mười một nước, đổi lấy an toàn 9.9 / 10, nước máy uống thẳng từ vòi theo PUB, và tiếng Anh là ngôn ngữ làm việc. Cân bằng công việc ở 7.0 / 10; [hồ sơ Singapore](/vi/countries/singapore/) ghi giờ làm chính thức 9:00–6:00 và việc rời bàn đúng 6 giờ có thể bị đọc là thiếu cam kết. Visa là việc của chủ lao động: Employment Pass cần mức lương đủ điều kiện 5.600 SGD/tháng, tăng theo tuổi, cộng 40 điểm COMPASS. Không khí thường tốt, nhưng có một ngoại lệ theo mùa: khói mù xuyên biên giới, thường vào tháng 8–10.
 
 ## Năm nước còn lại trong danh mục
 
@@ -46,7 +46,7 @@ Campuchia ở $700 – $850/tháng, 5.5 / 10 cân bằng, an toàn 5.0 / 10. D�
 
 ### Lào
 
-Lào ở $875 – $1,000/tháng, 5.5 / 10 cân bằng, an toàn 5.0 / 10. Theo [hồ sơ Lào](/vi/countries/laos/), nhịp làm việc chính thức thuộc hàng chậm nhất châu Á: văn phòng vãn từ 17:00, và hầu hết địa điểm ở Viêng Chăn đóng trước 23:00 dưới lệnh giới nghiêm nửa đêm. Chưa có visa digital nomad riêng, và visa du lịch hay công vụ thông thường không cho việc làm tại chỗ một lộ trình chính thức. Ca y tế nặng thường xử lý bên kia biên giới, ở Thái Lan.
+Lào ở $875 – $1,000/tháng, 5.5 / 10 cân bằng, an toàn 5.0 / 10. Theo [hồ sơ Lào](/vi/countries/laos/), nhịp làm việc chính thức thuộc hàng chậm nhất châu Á: văn phòng vãn từ 17:00, và hầu hết địa điểm ở Viêng Chăn đóng trước 23:00 dưới lệnh giới nghiêm nửa đêm. Chưa có visa digital nomad riêng; muốn làm việc tại chỗ thì không có lộ trình chính thức nào, visa du lịch hay công vụ không tính. Ca y tế nặng thường xử lý bên kia biên giới, ở Thái Lan.
 
 Buổi tối ở Viêng Chăn, văn phòng đã đóng từ lâu, các quán dọc phố kê ghế ra vỉa hè, rồi trước nửa đêm cả thành phố tắt đèn theo lệnh giới nghiêm.
 
@@ -58,7 +58,7 @@ Mọi yếu tố còn lại đều khuyên chờ đợi.
 
 ### Brunei
 
-Brunei ở $950 – $1,200/tháng, 6.5 / 10 cân bằng, an toàn 7.5 / 10, nước máy nhìn chung an toàn ở đô thị, và PM2.5 trung bình 7.6 µg/m³ là con số thấp nhất trong dữ liệu khu vực. Điểm trừ nằm ở cấu trúc: [hồ sơ Brunei](/vi/countries/brunei/) mô tả đời sống xã hội trầm tĩnh, không rượu, tuần làm việc không liền mạch duy nhất trên thế giới, và một thị trường việc làm tư nhân hẹp chạy qua các doanh nghiệp nhà nước và dầu mỏ. Các lộ trình visa được công bố đều do chủ lao động bảo trợ, và hướng dẫn chính thức không có lộ trình làm từ xa nào.
+Brunei ở $950 – $1,200/tháng, 6.5 / 10 cân bằng, an toàn 7.5 / 10, nước máy nhìn chung an toàn ở đô thị, và ước tính 7.6 µg/m³ PM2.5 của Ngân hàng Thế giới là con số thấp nhất trong dữ liệu khu vực. Điểm trừ nằm ở cấu trúc: [hồ sơ Brunei](/vi/countries/brunei/) mô tả đời sống xã hội trầm tĩnh, không rượu, tuần làm việc không liền mạch duy nhất trên thế giới, và một thị trường việc làm tư nhân hẹp chạy qua các doanh nghiệp nhà nước và dầu mỏ. Các lộ trình visa được công bố đều do chủ lao động bảo trợ; lộ trình làm từ xa chỉ được ghi ở mức hạn chế, không có diện riêng.
 
 ### Timor-Leste
 
@@ -70,7 +70,7 @@ Phần thưởng, theo [hồ sơ Timor-Leste](/vi/countries/timor-leste/), là l
 
 **Visa trước tiên.** Chỉ Thái Lan, Indonesia và Malaysia công bố lộ trình làm từ xa riêng, và sàn yêu cầu chênh nhau cả bậc, từ 500.000 THB tiền tiết kiệm đến 60.000 USD thu nhập mỗi năm. Việt Nam, Philippines, Campuchia và Lào không có visa nomad, chỉ có giấy phép gắn chủ lao động hoặc visa không chính thức bao phủ việc làm.
 
-**Ngôn ngữ và y tế.** Tiếng Anh chỉ ở nhóm cao tại Malaysia, Philippines và Singapore; Thái Lan, Việt Nam, Campuchia, Lào và Myanmar thuộc nhóm rất thấp. Y tế trải từ bệnh viện tư phải chăng của Thái Lan đến các hệ bắt buộc tư nhân ở Campuchia và Lào.
+**Ngôn ngữ và y tế.** Singapore và Brunei dùng được tiếng Anh gần như mọi nơi; Malaysia và Philippines ở nhóm cao. Việt Nam, Indonesia và Timor-Leste ở nhóm thấp, còn Thái Lan, Campuchia, Lào và Myanmar ở nhóm thấp nhất. Y tế trải từ bệnh viện tư phải chăng của Thái Lan đến các hệ bắt buộc tư nhân ở Campuchia và Lào.
 
 **Nắng, khói, nước.** Khoảng 20–34 °C của Việt Nam đã là mát nhất trong khu vực; chất lượng không khí chạy từ khói mù theo mùa của Singapore đến trung bình 30.0 µg/m³ của Indonesia; nước máy chỉ uống được ở Singapore và Brunei.
 

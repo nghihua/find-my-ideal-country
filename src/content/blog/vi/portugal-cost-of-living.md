@@ -4,7 +4,7 @@ description: 'Bồ Đào Nha tốn $1,250 – $1,500 một tháng, khoảng 32�
 pubDate: '2026-12-07'
 ---
 
-Bồ Đào Nha có mặt trong hầu hết các danh sách điểm đến; ba chữ đi kèm thường là dễ chịu, an toàn, nhiều nắng. Nhưng người tính chuyển sang ở cần biết một điều cụ thể hơn: với đồng tiền của mình, người ta sống được ở đâu trong nước đó. Hồ sơ của trang này có hai điểm số và một khoảng tiền để trả lời. Điểm cân bằng công việc và cuộc sống là 8.8/10; điểm an toàn là 9.3/10, thuộc nhóm năm nước an toàn nhất thế giới; chi phí sinh hoạt là $1,250 – $1,500 một tháng. Con số cuối chỉ có nghĩa khi ta biết nó tính cho ai, ở đâu, bằng nguồn thu nhập nào. Bài này xét lần lượt cả ba, rồi mới nói tới những khó khăn mà con số không phản ánh.
+Bồ Đào Nha có mặt trong hầu hết các danh sách điểm đến; ba chữ đi kèm thường là dễ chịu, an toàn, nhiều nắng. Nhưng người tính chuyển sang ở cần biết một điều cụ thể hơn: với đồng tiền của mình, người ta sống được ở đâu trong nước đó. Hồ sơ của trang này có hai điểm số và một khoảng tiền để trả lời. Điểm cân bằng công việc và cuộc sống là 8.8/10; điểm an toàn là 9.3/10, thuộc nhóm cao nhất trong bộ dữ liệu, và phần mô tả trong hồ sơ xếp Bồ Đào Nha vào nhóm năm nước an toàn nhất thế giới; chi phí sinh hoạt là $1,250 – $1,500 một tháng. Con số cuối chỉ có nghĩa khi ta biết nó tính cho ai, ở đâu, bằng nguồn thu nhập nào. Bài này xét lần lượt cả ba, rồi mới nói tới những khó khăn mà con số không phản ánh.
 
 ## Con số chung tính cho ai
 
@@ -20,7 +20,7 @@ Theo hồ sơ, ở những thị trấn biển nhỏ như Nazaré, Ericeira hay 
 
 Ngồi vào quán, gọi một đĩa cá nướng với ly vinho verde, tính tiền cũng ngang một suất ăn trưa mua mang đi ở London hay Amsterdam. Cái rẻ của Bồ Đào Nha thấy rõ ở chỗ đó, chứ không phải ở Lisbon.
 
-Người đang phải căn chặt chi tiêu nên xem nhóm thị trấn này trước. Bài [những nước châu Âu rẻ nhất](/vi/blog/cheapest-europe/) xếp Bồ Đào Nha cạnh các nước láng giềng, và quy luật ở đó cũng vậy: vùng ven mới là nơi sống được với mức $1,250. Qua eo biển, [Morocco](/vi/countries/morocco/) rẻ hơn về giá tuyệt đối, nhưng visa, y tế và tốc độ thay đổi khác hẳn, nên đọc cả hai hồ sơ trước khi so giá.
+Người đang phải căn chặt chi tiêu nên xem nhóm thị trấn này trước. Bài [những nước châu Âu rẻ nhất](/vi/blog/cheapest-europe/) xếp Bồ Đào Nha cạnh các nước láng giềng, và quy luật ở đó cũng vậy: vùng ven mới là nơi sống được với mức $1,250. Qua eo biển, [Morocco](/vi/countries/morocco/) rẻ hơn hẳn về giá tuyệt đối, $625 – $750/tháng, nhưng visa, y tế và tốc độ thay đổi khác hẳn, nên đọc cả hai hồ sơ trước khi so giá.
 
 ## Đồng lương quyết định hơn giá cả
 
@@ -62,7 +62,7 @@ Hồ sơ còn tả buổi tối: người thành phố rủ nhau ra miradouro. M
 
 Người làm việc từ xa xin được thị thực cư trú dài hạn, miễn chứng minh được thu nhập khoảng 1.000 USD một tháng; thị thực cấp lần đầu có giá trị 24 tháng. Mức tối thiểu ấy lấy theo lương tối thiểu quốc gia, năm 2026 là €920/tháng, nên sẽ đổi theo từng năm: trước khi tính chi phí dựa vào nó, nên xem lại trên trang AIMA. Nhìn chung, đây là diện visa dễ xin.
 
-Đường thứ hai là working holiday, nhưng chỉ mở cho công dân một số nước: Argentina, Úc, Canada, Chile, Nhật Bản, New Zealand, Peru, Hàn Quốc, Mỹ, Uruguay. Ai cầm một trong số hộ chiếu đó và còn trong tuổi quy định thì đây là cách nhẹ nhất để sang thử vài tháng trước khi cam kết dài hạn.
+Đường thứ hai là working holiday, nhưng chỉ mở cho công dân mười nước: Argentina, Úc, Canada, Chile, Nhật Bản, New Zealand, Peru, Hàn Quốc, Mỹ, Uruguay. Ai cầm một trong số hộ chiếu đó và còn trong tuổi quy định thì đây là cách nhẹ nhất để sang thử vài tháng trước khi cam kết dài hạn.
 
 Thuế thu nhập cá nhân của người cư trú đánh theo bậc, cao thấp tùy thu nhập và hoàn cảnh gia đình; hồ sơ xếp khoản này cùng dịch vụ công vào nhóm cao. Nhưng quy chế cư trú và các chế độ ưu đãi có thể làm kết quả khác đi, nên định ở lâu dài thì nên hỏi người làm thuế.
 

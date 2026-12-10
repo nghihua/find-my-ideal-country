@@ -81,7 +81,7 @@ export const vi: UIStrings = {
   'quiz.safetyFlaggedLine':
     'Không đạt tiêu chuẩn an toàn (Điểm an toàn: {value})',
   'quiz.compareTopTwo': 'So sánh hai lựa chọn hàng đầu',
-  'quiz.downloadCard': 'Tải thẻ hồ sơ cá nhân',
+  'quiz.downloadCard': 'Tải thẻ kết quả trắc nghiệm',
   'quiz.exploreAllMatches': 'Xem tất cả điểm đến phù hợp trên bản đồ',
   'quiz.comparisonTitle': '{a} và {b}',
   'quiz.comparisonFactor': 'Tiêu chí',
@@ -328,7 +328,7 @@ export const vi: UIStrings = {
   'app.toast.showingProfile': 'Đang hiển thị hồ sơ {name}',
   'author.activeProjectTitle': 'Dự án hiện tại',
   'author.byPrefix': 'Tác giả:',
-  'author.viewProfileTitle': 'Xem hồ sơ tác giả',
+  'author.viewProfileTitle': 'Xem trang tác giả',
   'author.website': 'Trang web',
   'author.websiteTitle': 'Truy cập website cá nhân (nghihua.io.vn)',
   'author.contact': 'Liên hệ',

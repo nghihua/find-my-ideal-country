@@ -128,6 +128,9 @@ const jsonLd = JSON.stringify(jsonLdObjects.length === 1 ? jsonLdObjects[0] : js
     <slot />
 
     <Analytics />
+    <!-- Service worker registration on every page (guide pages included) so
+         offline caching covers the whole site; see astro.config.mjs PWA. -->
+    <script src="../scripts/sw.ts"></script>
     {appShell && <script src="../scripts/app.ts"></script>}
 </body>
 </html>

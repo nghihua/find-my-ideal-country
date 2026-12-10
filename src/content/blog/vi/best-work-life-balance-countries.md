@@ -45,7 +45,7 @@ Phần hạn chế trong hồ sơ các nước Bắc Âu đều nhắc bóng t�
 
 ## Costa Rica, ngoại lệ duy nhất
 
-Costa Rica là nước ngoài châu Âu duy nhất trong bảng, cũng rẻ nhất trong mười: $1,200 – $1,450/tháng. Ngày ở đó đi ngược mô hình châu Âu: việc bắt đầu khoảng 7 giờ với trái cây tươi và Gallo Pinto, kết thúc khi trời còn sáng, buổi tối là hoàng hôn Thái Bình Dương, tiếng rừng và những quán soda trong khu phố. Điểm số đến từ nhịp sống trong ngày và đời sống ngoài trời; những định chế dành cho người mới đến chưa theo kịp. Tiếng Anh của người lớn chỉ đạt 2/5 trên thang của trang, trong khi tám nước châu Âu trong bảng đều đạt 5/5, và phần hạn chế của hồ sơ liệt kê đường nông thôn ổ gà, mưa lớn mùa mưa cùng thuế nhập khẩu đồ điện tử cao. Ai muốn mức điểm này mà không phải trả giá châu Âu thì [mở hồ sơ Costa Rica](/vi/?country=costa-rica) và đọc phần chi tiết trước phần điểm số.
+Costa Rica là nước ngoài châu Âu duy nhất trong bảng, cũng rẻ nhất trong mười: $1,200 – $1,450/tháng. Ngày ở đó đảo ngược nếp châu Âu: việc bắt đầu khoảng 7 giờ với trái cây tươi và Gallo Pinto, kết thúc khi trời còn sáng, buổi tối là hoàng hôn Thái Bình Dương, tiếng rừng và những quán soda trong khu phố. Điểm số đến từ nhịp sống trong ngày và đời sống ngoài trời; những định chế dành cho người mới đến chưa theo kịp. Tiếng Anh của người lớn chỉ đạt 2/5 trên thang của trang, trong khi chín nước trong bảng đều đạt 5/5, và phần hạn chế của hồ sơ liệt kê đường nông thôn ổ gà, mưa lớn mùa mưa cùng thuế nhập khẩu đồ điện tử cao. Ai muốn mức điểm này mà không phải trả giá châu Âu thì [mở hồ sơ Costa Rica](/vi/?country=costa-rica) và đọc phần chi tiết trước phần điểm số.
 
 ## Thang điểm đo được gì
 

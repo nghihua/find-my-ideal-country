@@ -47,7 +47,7 @@ Japan, Portugal, Mexico, and Vietnam carry hand-written dossiers with tagline, c
 
 ### The other 178
 
-Tier-2 countries still carry country-specific numbers (the cost range, the two 10-point scales, and the full lifestyle dimensions), but their prose falls back to one of five regional templates covering Europe, Asia, the Americas, Africa, and Oceania. When a result lands on one of them, read the paragraphs as regional context and the numbers as the country-specific part. The [about page](/en/about/) explains the tier structure in detail, and [how we build the dossiers](/en/blog/how-we-build-the-dossiers/) shows what it takes to promote a country to flagship.
+Tier-2 countries still carry country-specific numbers (the cost range, the two 10-point scales, and the full lifestyle dimensions) and their own prose, but that prose is drafted in batches against one shared template, so paragraphs can read more alike than the flagship set. When a result lands on one of them, trust the numbers first and read the prose alongside the full dossier. The [about page](/en/about/) explains the tier structure in detail, and [how we build the dossiers](/en/blog/how-we-build-the-dossiers/) shows what it takes to promote a country to flagship.
 
 ### Climate and practical factors
 

@@ -3,7 +3,7 @@ Single-page Astro app — "Tui đi đâu" (tuididau.com): an interactive D3 worl
 ## Commands
 
 - `npx astro dev --background` — start the dev server as a background process (port 4321). Manage it with `astro dev stop`, `astro dev status`, and `astro dev logs`. Prefer this over a foreground dev server.
-- `npm run build` — production build to `dist/`. This is the main "does it compile" gate: no linter or typechecker is configured (Vite strips types without checking; `astro check` would require installing `@astrojs/check`).
+- `npm run build` — production build to `dist/`. This is the main "does it compile" gate: no linter or typechecker is configured (Vite strips types without checking; `astro check` would require installing `@astrojs/check`). Blog posts in `src/content/blog/{en,vi}/` are Astro content collections validated only by this build (the schema caps `description` at 160 characters), so run it after any blog or frontmatter edit — proofreading alone misses schema errors.
 - `node scripts/qc-profile-sections.mjs` — content QC for `src/data/content/{locale}/*.ts`, exits 1 on errors (`--json` for machine output). Run it after any profile-copy change and keep it passing. It checks all 200 countries, including the 22 Tier-1 entries in `curated.ts`. `--locale en` (the default) validates the English tree; `--locale vi` validates the Vietnamese mirror tree with scaled length ranges and Vietnamese token bans.
 - `node scripts/qc-i18n.mjs` — UI-dictionary key-parity checker for `src/i18n/{en,vi}.ts`, exits 1 on any missing/extra key, key-order drift, or `{var}` mismatch. Run it after any UI-dictionary change and keep it passing (Vite strips types, so the `vi: UIStrings` annotation alone does not enforce parity).
 - `node scripts/qc-climate-profiles.mjs` — content QC for `src/data/climateProfiles.ts`, exits 1 on errors (`--json` for machine output). Run it after any climate-entry change and keep it passing.
@@ -41,6 +41,26 @@ The script is the source of truth. The checks most likely to bite:
 - Tailwind is compiled at build time: `tailwind.config.js` (theme colors/fonts/shadows, migrated from the old inline `tailwind.config` in `Layout.astro`) plus `postcss.config.cjs` run through Astro's PostCSS pipeline; the `@tailwind` directives sit at the top of `src/styles/global.css`. The content globs must keep scanning `src/**/*.{astro,ts,js,html}` — the quiz, dossier, search, and toast modules render markup from template literals in `src/scripts/*.ts`, so classes appearing only in TS still need compiling. The former Play CDN setup was removed for two verified failures: it emitted utilities alphabetically (so a `max-h-[90vh]` fallback beat `max-h-[90svh]`), and it never generated classes for JS-injected markup on WebKit, which silently dropped quiz-option `gap-3.5`, `border-dashed`, hover states, and friends on iOS.
 - Tailwind's JIT sorts utilities alphabetically, so a fallback class paired with a "smarter" sibling can never win (`h-dvh` sorts before `h-screen`). Viewport-unit overrides therefore live in the `@supports` blocks at the bottom of `src/styles/global.css`, winning by ID/element specificity instead; the markup keeps plain `h-screen` / `max-h-[90vh]` as the pre-2022 fallbacks.
 - D3 and topojson are `is:inline` CDN globals (declared `any` in TS), not npm dependencies.
+
+## PWA (`@vite-pwa/astro`)
+
+The site is an installable PWA (`registerType: 'autoUpdate'`, `manifest: false` — the
+hand-maintained `public/site.webmanifest` stays linked from `Layout.astro`). The build
+generates `dist/sw.js` + a workbox runtime; registration lives in `src/scripts/sw.ts`
+(production-only, included on every page from `Layout.astro`). Rules that bite:
+
+- The offline fallback is `navigateFallback: '/en'` — **no trailing slash**. The precache
+  key for `en/index.html` normalizes to `/en`, and workbox's `createHandlerBoundToURL`
+  does not strip trailing slashes, so `/en/` throws "URL is not precached" at SW
+  evaluation time (SW silently fails to register — check the browser console).
+- Precache = app shell only (`**/*.{js,css,svg,woff2}`, `en/index.html`, named icon
+  files). The 425 pre-rendered guide pages are NOT precached (~20 MB); visited pages
+  work offline via the `navigations` NetworkFirst runtime route, unvisited ones fall
+  back to the `/en` shell. Google-Fonts/Font Awesome CDN responses are
+  `StaleWhileRevalidate`-cached. The D3/topojson CDN scripts are deliberately not
+  cached, so the interactive map needs network; the shell renders offline.
+- `public/maskable-icon-512x512.png` is generated from `logo.svg` (10% safe-zone
+  padding, white background); regenerate it the same way if the logo changes.
 
 ## Social preview (`og:image`)
 

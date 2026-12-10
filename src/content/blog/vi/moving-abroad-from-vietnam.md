@@ -1,48 +1,48 @@
 ---
 title: 'Điểm đến đầu tiên cho người cầm hộ chiếu Việt Nam'
-description: 'Chỉ New Zealand nhận hộ chiếu Việt Nam trong chương trình working holiday. Còn lại là visa làm từ xa ở Thái Lan, Malaysia và visa Singapore.'
+description: 'Dữ liệu chỉ xác nhận được New Zealand nhận hộ chiếu Việt Nam vào working holiday. Còn lại: visa làm từ xa Thái Lan, Malaysia, visa doanh nghiệp Singapore.'
 pubDate: '2026-12-06'
 ---
 
-Điều đầu tiên người cầm hộ chiếu Việt Nam cần hỏi không phải là nước nào bạn thích, mà là nước nào cho bạn sang làm việc. Bộ dữ liệu đã đối chiếu trang nhập cư chính thức của khoảng 200 quốc gia: danh sách đối tác working holiday, các lộ trình visa, chi phí sinh hoạt hằng tháng. Cùng đó là những chuyện thường ngày như tiếng Anh, bệnh viện, nước máy và không khí. Nhờ vậy, câu trả lời của trang này dứt khoát hơn phần lớn bài viết cùng đề tài.
+Nếu bạn cầm hộ chiếu Việt Nam, câu hỏi đầu tiên không phải nước nào bạn thích, mà nước nào cho bạn sang làm việc. Trang này đã đối chiếu trang nhập cư chính thức của khoảng 200 quốc gia: danh sách đối tác working holiday, các lộ trình visa, chi phí sinh hoạt hằng tháng, cùng những chuyện thường ngày như tiếng Anh, bệnh viện, nước máy và không khí. Nhờ vậy, câu trả lời ở đây dứt khoát hơn phần lớn bài viết cùng đề tài.
 
 ## Hộ chiếu trước, ước mơ sau
 
-Phần lớn sách hướng dẫn cho người lần đầu ra nước ngoài mở đầu bằng lối sống và văn hóa của từng nước. Nhưng người cầm hộ chiếu Việt Nam nên xét visa trước, vì tùy câu trả lời mà thứ tự những nước đáng cân nhắc đổi hẳn.
+Phần lớn sách hướng dẫn cho người lần đầu ra nước ngoài mở đầu bằng lối sống và văn hóa của từng nước. Nhưng người cầm hộ chiếu Việt Nam nên xét visa trước, vì câu trả lời sẽ sắp xếp lại danh sách những nước đáng cân nhắc.
 
-### New Zealand, working holiday duy nhất xác nhận được
+### New Zealand, diện working holiday duy nhất được xác nhận
 
-Trong toàn bộ dữ liệu working holiday, chỉ New Zealand có danh sách đối tác đầy đủ ghi tên Việt Nam, theo trang nhập cư chính thức mà hồ sơ kiểm tra ngày 3/12/2026. Lộ trình này thường dành cho người 18–30 tuổi, một số quốc tịch lên tới 35 tuổi, ở lại tối đa 12 tháng. Khoảng tuổi thay đổi theo từng quốc tịch, và hồ sơ chưa ghi được khoảng tuổi hay hạn ngạch chính xác cho hộ chiếu Việt Nam. Hãy xác nhận cả hai trên trang chính thức của Immigration New Zealand trước khi tính chuyện tiếp theo.
+Trong toàn bộ dữ liệu working holiday, chỉ New Zealand có danh sách đối tác đầy đủ ghi tên Việt Nam, theo trang nhập cư chính thức mà dữ liệu kiểm tra ngày 3/12/2026. Lộ trình này thường dành cho người 18–30 tuổi, một số quốc tịch lên tới 35 tuổi, ở lại tối đa 12 tháng. Khoảng tuổi thay đổi theo từng quốc tịch, và dữ liệu chưa xác định được khoảng tuổi hay hạn ngạch chính xác cho hộ chiếu Việt Nam. Hãy xác nhận cả hai trên trang chính thức của Immigration New Zealand trước khi dựng kế hoạch quanh nó.
 
 [Hồ sơ New Zealand](/vi/countries/new-zealand/) ghi chi phí $1,650 – $1,850/tháng, khoảng 42–48 triệu ₫/tháng, với 9.5 / 10 cân bằng công việc–cuộc sống, 9.6 / 10 an toàn, khí hậu ôn đới 10–25 °C và tiếng Anh là ngôn ngữ chính thức. Phần hạn chế cũng cụ thể không kém. Vị trí địa lý quá xa khiến vé về châu Á đắt, thị trường việc làm nhỏ và hẹp, còn sự phụ thuộc vào ô tô là một khoản chi mà nhiều người mới đi hay bỏ sót trong dự toán.
 
-### Các nước quen thuộc đều đóng cửa working holiday
+### Các nước quen thuộc đều không nhận hộ chiếu này
 
-Chỉ kết luận chắc được một nước có nhận hộ chiếu Việt Nam trong chương trình working holiday hay không khi trang chính thức của nước đó liệt kê đủ mọi quốc tịch đối tác. Tính đến lần kiểm tra ngày 3/12/2026, danh sách đối tác chính thức của Nhật, Hàn Quốc, Đài Loan, Úc, Canada, Anh, Hà Lan, Pháp và Đức đều không có tên Việt Nam. Cửa working holiday vào Seoul, Tokyo, Sydney, Taipei hay Toronto hiện đóng với hộ chiếu này.
+Chỉ khi trang chính thức của một nước liệt kê đủ mọi quốc tịch đối tác thì mới kết luận chắc được nước đó có nhận hộ chiếu Việt Nam trong chương trình working holiday hay không. Tính đến lần kiểm tra ngày 3/12/2026, danh sách đối tác chính thức của Nhật, Hàn Quốc, Đài Loan, Úc, Canada, Anh, Hà Lan, Pháp và Đức đều không có tên Việt Nam. Người cầm hộ chiếu này hiện chưa vào được diện working holiday ở Seoul, Tokyo, Sydney, Taipei hay Toronto.
 
-[Hồ sơ Nhật](/vi/countries/japan/), [Hàn Quốc](/vi/countries/south-korea/) và [Đài Loan](/vi/countries/taiwan/) vẫn đáng mở, dù chỉ để xem mỗi nước đứng ở đâu trên các thang điểm. Nhật ghi 9.8 / 10 an toàn; Đài Loan $900 – $1,050/tháng với 7.8 / 10 cân bằng công việc–cuộc sống; Hàn Quốc $900 – $1,100/tháng với 9.5 / 10 an toàn. Nhưng hiện giờ, người Việt sang những nước này bằng visa do doanh nghiệp bảo lãnh.
+[Hồ sơ Nhật](/vi/countries/japan/), [Hàn Quốc](/vi/countries/south-korea/) và [Đài Loan](/vi/countries/taiwan/) vẫn đáng mở, dù chỉ để xem mỗi nước đứng ở đâu trên các thang điểm. Nhật ghi 9.8 / 10 an toàn; Đài Loan $900 – $1,050/tháng với 7.8 / 10 cân bằng công việc–cuộc sống; Hàn Quốc $900 – $1,100/tháng với 9.5 / 10 an toàn. Cả ba nước này, dữ liệu của trang chỉ ghi lộ trình working holiday, không ghi lộ trình doanh nghiệp bảo lãnh, nên muốn sang làm việc thì phải tự tra trang nhập cư chính thức.
 
-Ý, Croatia, Mexico, Philippines, Thổ Nhĩ Kỳ và vài nước khác thì hồ sơ chưa được xác minh. Nếu muốn tính tới nhóm này, hãy tra trang nhập cư chính thức của từng nước trước khi đặt kế hoạch. Không tra được thì tạm gác lại, vì hồ sơ của trang chưa có thông tin về nhóm này.
+Ý, Croatia, Mexico, Philippines, Thổ Nhĩ Kỳ và vài nước khác chưa xác minh được từ trang chính thức nào. Muốn tính tới nhóm này thì hãy tra trang nhập cư chính thức của từng nước trước khi đặt kế hoạch. Không tra được thì tạm gác lại, vì hồ sơ của trang chưa có thông tin về nhóm này.
 
-Danh sách đối tác working holiday thay đổi theo thời gian: mỗi quốc tịch một khác, và thỉnh thoảng vẫn có thỏa thuận thanh niên mới được ký. Số liệu của trang chỉ đúng đến ngày 3/12/2026. Hồ sơ của bạn do cơ quan nhập cư nước đến xét duyệt. Trước khi nộp và trả phí, hãy mở lại trang của họ, vì số liệu ở đây có thể đã cũ.
+Quy định theo quốc tịch thay đổi theo thời gian, và vẫn có thỏa thuận working holiday mới được ký. Số liệu của trang chỉ đúng đến đầu tháng 12/2026. Việc cho hay không là do cơ quan nhập cư nước đến quyết định. Trước khi nộp và trả phí, hãy mở lại trang của họ, vì số liệu ở đây có thể đã cũ.
 
-## Hai cửa còn lại: làm từ xa và doanh nghiệp bảo lãnh
+## Làm từ xa và visa doanh nghiệp bảo lãnh
 
 ### Visa làm từ xa trong khu vực
 
-Hai nước gần Việt Nam có lộ trình riêng cho người làm từ xa, và cả hai đều ghi rõ điều kiện tài chính. Thái Lan có Destination Thailand Visa, thị thực 5 năm nhiều lần nhập cảnh cho người làm việc từ xa, với điều kiện có ít nhất 500.000 THB trong tài khoản. Malaysia có DE Rantau Nomad Pass, yêu cầu thu nhập chứng minh được từ 36.000 USD/năm trở lên, ngành ngoài công nghệ thì mức cao hơn, thời hạn 3–12 tháng và gia hạn được đến 48 tháng.
+Thái Lan và Malaysia là hai nước gần Việt Nam có lộ trình riêng cho người làm từ xa, và phần định cư của cả hai đều ghi rõ mức tài chính phải đạt. Thái Lan có Destination Thailand Visa: thị thực 5 năm, nhiều lần nhập cảnh, dành cho người làm việc từ xa, điều kiện có ít nhất 500.000 THB trong tài khoản. Malaysia có DE Rantau Nomad Pass: thu nhập chứng minh được từ 36.000 USD/năm trở lên, ngành ngoài công nghệ thì mức cao hơn, thời hạn 3–12 tháng, gia hạn tối đa 48 tháng.
 
-Mức sàn 36.000 USD/năm tương đương khoảng 77 triệu ₫ mỗi tháng, theo tỷ giá 25.682 ₫/USD mà trang dùng cho các con số tiếng Việt. Mức đó cao hơn hẳn lương khởi điểm thông thường ở Việt Nam. Các lộ trình này dành cho người đã có thu nhập từ nước ngoài hoặc từ việc làm tự do; phần chi phí được nói kỹ hơn trong [bài về Đông Nam Á và cân bằng công việc–cuộc sống](/vi/blog/southeast-asia-work-life/).
+Mức sàn 36.000 USD/năm tương đương khoảng 77 triệu ₫ mỗi tháng, theo tỷ giá 25.682 ₫/USD mà trang dùng cho các con số tiếng Việt. Mức đó cao hơn hẳn lương khởi điểm thông thường ở Việt Nam. Các lộ trình này dành cho người đã có thu nhập từ nước ngoài hoặc từ việc làm tự do; phần chi phí, bài [về Đông Nam Á và cân bằng công việc–cuộc sống](/vi/blog/southeast-asia-work-life/) bàn kỹ hơn.
 
-Cái giá của mức chi phí thấp nằm ở chỗ khác. Thái Lan có mức $750 – $900/tháng, khoảng 19–23 triệu ₫, cùng 8.2 / 10 cân bằng công việc–cuộc sống. Đổi lại, tiếng Anh thuộc nhóm rất thấp, nước máy không uống được, gia hạn visa dài hạn rắc rối, và miền Bắc mù mịt khói bụi vào tháng 2–4. Malaysia rẻ hơn một chút, $700 – $825/tháng, khoảng 18–21 triệu ₫, và tiếng Anh ở nhóm cao, dễ dùng nhất khu vực. Điểm ấm áp xã hội là 4/5, mức thân thiện cởi mở trong thang của trang. Chỉ có một điều cần nhớ: nước máy đã qua xử lý nhưng vẫn không nên uống trực tiếp.
+Tiền thuê rẻ thì đổi bằng chuyện khác. Thái Lan có mức $750 – $900/tháng, khoảng 19–23 triệu ₫, cùng 8.2 / 10 cân bằng công việc–cuộc sống. Đổi lại, tiếng Anh thuộc nhóm rất thấp, nước máy không uống được, gia hạn visa dài hạn rắc rối, và miền Bắc mù mịt khói bụi vào tháng 2–4. Malaysia rẻ hơn một chút, $700 – $825/tháng, khoảng 18–21 triệu ₫, tiếng Anh ở nhóm cao, dễ dùng nhất khu vực, còn hàng xóm và người mới quen dễ mời nhau vào những buổi sum họp ngày lễ. Nhưng nước máy vẫn chưa uống trực tiếp được.
 
 ### Visa do doanh nghiệp bảo lãnh
 
-Trong ba nước kể trên, Singapore là nơi duy nhất dữ liệu của trang chỉ ghi một lộ trình visa: doanh nghiệp bảo lãnh, và xếp lộ trình ấy ở mức hạn chế. Employment Pass do chính chủ lao động Singapore đứng ra nộp, bạn không tự nộp được. Mức lương đủ điều kiện là SGD 5,600 một tháng, riêng ngành tài chính SGD 6,200; ngưỡng này tăng dần theo độ tuổi, và hồ sơ còn phải đạt 40 điểm COMPASS. Chi phí sinh hoạt trong hồ sơ là $2,800 – $3,100/tháng, khoảng 72–80 triệu ₫. Bù lại, an toàn 9.9 / 10 và tiếng Anh dùng được ngay trong công việc. Nhưng đây là bước đi nghề nghiệp: chỉ khả thi khi đã có thư mời việc làm trong tay. Malaysia có Employment Pass tương tự, gắn với một chủ lao động Malaysia, và chủ lao động ấy phải đăng ký với Cục Dịch vụ Chuyên gia trước khi hồ sơ được xử lý.
+Trong nhóm nước ở trên, Singapore là nơi dữ liệu của trang chỉ ghi một lộ trình visa: doanh nghiệp bảo lãnh, xếp ở mức hạn chế. Employment Pass do công ty Singapore đứng ra nộp, bạn không tự nộp được. Mức lương đủ điều kiện là SGD 5,600 một tháng, riêng ngành tài chính SGD 6,200; ngưỡng này tăng dần theo độ tuổi, và đơn còn phải đạt 40 điểm COMPASS. Chi phí sinh hoạt trong hồ sơ là $2,800 – $3,100/tháng, khoảng 72–80 triệu ₫. Bù lại, điểm an toàn 9.9 / 10 và tiếng Anh dùng được ngay trong công việc. Nhưng hướng này chỉ mở khi đã có thư mời việc làm trong tay. Malaysia có Employment Pass tương tự, gắn với một chủ lao động Malaysia, và chủ lao động ấy phải đăng ký với Expatriate Services Division (ESD) trước khi đơn được xử lý.
 
 ## Chi phí cụ thể từng điểm đến
 
-Bảng dưới đây ghi chi phí ước tính mỗi người mỗi tháng và các chỉ số chính của bộ dữ liệu cho những điểm đến trên, cộng thêm mốc so sánh ở chính nơi bạn đang sống. Mức triệu ₫ tính theo tỷ giá 25.682 ₫/USD mà hồ sơ tiếng Việt dùng, cập nhật 30/11/2026:
+Bảng dưới đây ghi chi phí ước tính mỗi người mỗi tháng và các chỉ số chính của bộ dữ liệu cho những điểm đến vừa nêu, kèm mốc so sánh là Việt Nam. Mức triệu ₫ tính theo tỷ giá 25.682 ₫/USD mà trang dùng, cập nhật 30/11/2026:
 
 | Điểm đến | Chi phí/tháng | Cân bằng công việc | An toàn |
 | --- | --- | --- | --- |
@@ -55,33 +55,33 @@ Bảng dưới đây ghi chi phí ước tính mỗi người mỗi tháng và c
 | New Zealand | $1,650 – $1,850/tháng ≈ 42–48 triệu ₫ | 9.5 / 10 | 9.6 / 10 |
 | Singapore | $2,800 – $3,100/tháng ≈ 72–80 triệu ₫ | 7.0 / 10 | 9.9 / 10 |
 
-Một năm working holiday hay một công việc Employment Pass đều trả lương theo mặt bằng nước sở tại. Bộ dữ liệu không công bố mức lương địa phương, nên con số trong bảng chỉ là chi phí sống, chưa nói được bạn có sống nổi bằng lương ở đó hay không. Khoản ấy bạn phải tự tra lấy.
+Một năm working holiday hay một việc qua Employment Pass đều được trả lương theo mặt bằng lương của nước làm việc. Trang không công bố lương ở từng nước, nên con số trong bảng chỉ là chi phí sống, chưa trả lời được câu bạn có sống nổi bằng đồng lương ở đó hay không. Riêng lương thì phải tra riêng.
 
-Ngôn ngữ là rào cản thứ hai, và cái tốn ở đây là thời gian chứ không phải tiền. Nhật và Thái Lan nằm ở nhóm thấp nhất về tiếng Anh, nên việc giấy tờ, ngân hàng hay bệnh viện thường phải nhờ người biết tiếng đi cùng. Hàn Quốc và Đài Loan ở mức giữa; riêng Đài Loan, giấy tờ và dịch vụ vẫn bằng tiếng Quan Thoại. Malaysia dùng tiếng Anh rộng hơn, còn Singapore thì tiếng Anh là ngôn ngữ làm việc.
+Ngôn ngữ là rào cản thứ hai, và cái tốn ở đây là thời gian chứ không phải tiền. Nhật và Thái Lan nằm ở nhóm thấp nhất về tiếng Anh, nên việc giấy tờ, ngân hàng hay bệnh viện thường phải nhờ người biết tiếng đi cùng. Hàn Quốc và Đài Loan ở mức giữa, và ở Đài Bắc thì giấy tờ, dịch vụ vẫn chủ yếu bằng tiếng Quan Thoại. Malaysia dùng tiếng Anh rộng hơn, còn Singapore thì tiếng Anh là ngôn ngữ làm việc.
 
-## Ba mô hình khởi đầu thực tế
+## Ba hướng đi thực tế
 
-### Mô hình 1: working holiday đã được xác nhận
+### Working holiday ở New Zealand
 
-New Zealand là điểm đến duy nhất mà dữ liệu xác nhận được một lộ trình cho hộ chiếu này. Mô hình này hợp với người trong khoảng 18–30 tuổi muốn một năm ở nước ngoài và gánh nổi mức chi phí trong bảng bằng thu nhập địa phương. Nên đọc trọn [hồ sơ New Zealand](/vi/countries/new-zealand/) trước khi nộp đơn; cô lập địa lý, phụ thuộc ô tô và thị trường việc làm hẹp là những khoản thường bị ước lượng thấp.
+Trong toàn bộ dữ liệu, chỉ New Zealand là nước có lộ trình cho hộ chiếu Việt Nam mà hồ sơ xác nhận được. Hướng này hợp với người trong khoảng 18–30 tuổi và định sống bằng lương làm tại chỗ. Trước khi nộp đơn, hãy đọc trọn [hồ sơ New Zealand](/vi/countries/new-zealand/), đọc phần hạn chế trước: đó là chỗ liệt kê những khoản mà người mới thường tính thiếu.
 
-### Mô hình 2: ở lại khu vực
+### Ở lại khu vực
 
-Chọn Thái Lan hoặc Malaysia nếu thu nhập từ xa đã có sẵn. Thái Lan có mức chi phí thấp nhất trong nhóm, $750 – $900/tháng, kèm điểm cân bằng công việc–cuộc sống cao. Malaysia có lợi thế hơn về ngôn ngữ, $700 – $825/tháng. Cả hai đều nóng ẩm, 28–35 °C ở Thái Lan và 27–33 °C ở Malaysia, kèm lưu ý về chất lượng nước máy. Nên đọc phần yếu tố khi định cư trước khi so giá.
+Chọn Thái Lan hoặc Malaysia nếu đã có thu nhập từ xa. Thái Lan rẻ nhất trong danh sách, $750 – $900/tháng, điểm cân bằng công việc–cuộc sống lại cao. Malaysia dễ thở hơn về ngôn ngữ, $700 – $825/tháng. Thái Lan và Malaysia đều nóng ẩm: nhiệt độ thường trong khoảng 28–35 °C ở nước này, 27–33 °C ở nước kia. Chuyện nước máy thì hai nước đều có ghi chú riêng, đừng coi nhẹ. Trước khi so sánh chi phí, hãy đọc phần định cư cùng một lượt: tiếng Anh, bệnh viện, nước máy, không khí.
 
-Từ tháng Hai đến tháng Tư, miền Bắc Thái Lan bước vào đợt bụi mịn PM2.5 thường niên. Buổi trưa, cái nóng ẩm của khoảng 28–35 °C dính lại trên áo.
+Từ tháng Hai đến tháng Tư, miền Bắc Thái Lan bước vào đợt bụi mịn PM2.5 thường niên. Trưa xuống, cái nóng ẩm của khoảng 28–35 °C bám lấy áo.
 
-### Mô hình 3: bước đi nghề nghiệp
+### Đi theo thư mời việc làm
 
-Mô hình này dành cho người đã có nghề trong tay và tìm được doanh nghiệp đứng ra bảo lãnh, không dành cho người mới ra trường. Nếu đích đến là Nhật hay Hàn Quốc thì cửa working holiday đang đóng với hộ chiếu này, theo dữ liệu của trang. Muốn đi hai nước đó cũng phải theo đường bảo lãnh, và nên xem lại các ngưỡng hiện hành trên trang của Bộ Nhân lực Singapore (MOM).
+Hướng này dành cho người đã có nghề trong tay và tìm được doanh nghiệp đứng ra bảo lãnh; riêng ngưỡng lương SGD 5,600/tháng thường khó với người mới ra trường. Nếu đích đến là Nhật hay Hàn Quốc thì hộ chiếu này không có diện working holiday, còn dữ liệu của trang không ghi lộ trình doanh nghiệp bảo lãnh cho hai nước đó. Muốn đi thì phải tra trang nhập cư chính thức, xem quy định về việc làm và hạn ngạch dành cho người nước ngoài.
 
 ## Quy trình bốn bước
 
-1. **Tính tiền trước.** Ghi ra dư địa tài chính: số tiết kiệm, chi tiêu mỗi tháng theo dòng chi phí của điểm đến trong bảng, và bộ đệm tối thiểu hai tháng theo đúng dòng đó. Nếu bài toán chỉ khớp khi có mức lương chưa ký, thì nó chưa khớp.
-2. **Chọn hai, ba hồ sơ ứng viên.** Mở [New Zealand](/vi/countries/new-zealand/) cùng hai ứng viên trong khu vực hợp với thu nhập của bạn, đọc phần hạn chế trước phần điểm cộng. Hồ sơ nào cũng có phần hạn chế, và đọc trước những điểm đó thì đỡ tốn tiền. [Trang chủ](/vi/?country=new-zealand) cũng có liên kết mở sẵn một nước ứng viên.
-3. **Làm quiz rồi đọc trang giải nghĩa.** Quiz xếp hạng dựa trên chính bộ dữ liệu này, và [bài giải nghĩa kết quả trắc nghiệm](/vi/blog/what-quiz-results-mean/) chỉ cách đọc bảng xếp hạng như một công cụ rút ngắn danh sách.
-4. **Xác minh tại nguồn rồi mới cam kết.** Visa là phần thay đổi nhanh nhất của bộ dữ liệu, và trang không thể thay bạn xác nhận. Cách trang lấy nguồn và chấm điểm các mục khác nằm ở [trang phương pháp](/vi/about/). Kiểm tra trang nhập cư chính thức theo quốc tịch và khoảng tuổi của bạn rồi mới đặt vé.
+1. **Tính tiền trước.** Ghi ra xem mình sống được bao lâu bằng tiền hiện có: số tiết kiệm, chi phí sinh hoạt mỗi tháng lấy theo bảng, cộng thêm ít nhất hai tháng dự phòng. Nếu bài toán chỉ khớp khi tính thêm một mức lương mà hợp đồng chưa ký, thì nó chưa khớp.
+2. **Chọn hai đến ba nước để cân nhắc.** Mở [hồ sơ New Zealand](/vi/countries/new-zealand/) trước, rồi chọn thêm hai nước trong khu vực có chi phí hợp với thu nhập của bạn. Với từng hồ sơ, hãy đọc phần hạn chế trước phần ưu điểm: phần ấy hồ sơ nào cũng có, đọc trước thì đỡ bỏ tiền oan. Muốn xem thẳng một nước, [trang chủ](/vi/?country=new-zealand) còn có bộ lọc mở sẵn theo nước.
+3. **Làm trắc nghiệm rồi đọc trang giải nghĩa.** Trắc nghiệm xếp hạng dựa trên chính bộ dữ liệu này, và [bài giải nghĩa kết quả trắc nghiệm](/vi/blog/what-quiz-results-mean/) chỉ cách đọc bảng xếp hạng để rút ra danh sách ngắn.
+4. **Xác minh tại nguồn rồi mới chốt.** Visa là phần của bộ dữ liệu thay đổi nhanh nhất, và cũng là phần trang này không thể xác nhận thay bạn. Hãy vào trang nhập cư chính thức của nước đến, dò đúng quốc tịch và khoảng tuổi của bạn; đặt vé là chuyện sau cùng. Cách trang lấy nguồn và chấm điểm các mục còn lại nằm ở [trang phương pháp](/vi/about/).
 
-Nhìn cho thực tế, giấc mơ này thu lại còn ba câu hỏi: nước nào cho bạn vào làm việc, sống ở đó tốn bao nhiêu so với thu nhập địa phương, và hộ chiếu của bạn đã có lời đáp chưa.
+Thực tế thì giấc mơ ấy gói gọn thế này: một danh sách vài nước bạn vào được, một khoản tiền đủ sống theo mặt bằng chi phí của nước ấy, và một câu trả lời rõ cho chuyện hộ chiếu.
 
 Phần còn lại là giấy tờ.
