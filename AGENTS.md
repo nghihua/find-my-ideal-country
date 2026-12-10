@@ -45,20 +45,34 @@ The script is the source of truth. The checks most likely to bite:
 ## PWA (`@vite-pwa/astro`)
 
 The site is an installable PWA (`registerType: 'autoUpdate'`, `manifest: false` — the
-hand-maintained `public/site.webmanifest` stays linked from `Layout.astro`). The build
-generates `dist/sw.js` + a workbox runtime; registration lives in `src/scripts/sw.ts`
-(production-only, included on every page from `Layout.astro`). Rules that bite:
+hand-maintained `public/site.webmanifest` stays linked from `Layout.astro`). The service
+worker source is `src/sw.ts`, built with `strategies: 'buildSW'` (vite-pwa v1 API: a
+TypeScript SW must NOT use `injectManifest` — that is only for injecting a manifest into
+an already-built SW) into a self-contained `dist/sw.js`; registration lives in
+`src/scripts/sw-register.ts` (production-only, included on every page from
+`Layout.astro`). Rules that bite:
 
-- The offline fallback is `navigateFallback: '/en'` — **no trailing slash**. The precache
-  key for `en/index.html` normalizes to `/en`, and workbox's `createHandlerBoundToURL`
-  does not strip trailing slashes, so `/en/` throws "URL is not precached" at SW
+- **Route order is the whole game.** Do NOT switch back to `generateSW` with
+  `navigateFallback`: generateSW registers its fallback `NavigationRoute` FIRST, which
+  then shadows every other navigation route — online included — so every
+  guide/blog/language link loaded the app shell instead of its page (this shipped once;
+  see the fix notes in astro.config.mjs). `src/sw.ts` handles navigations itself:
+  network first, then the `navigations` runtime cache, then the precached shell.
+- The shell fallback is `createHandlerBoundToURL('/en')` — **no trailing slash**. The
+  precache key for `en/index.html` normalizes to `/en`, and workbox does not strip
+  trailing slashes when matching, so `/en/` throws "URL is not precached" at SW
   evaluation time (SW silently fails to register — check the browser console).
 - Precache = app shell only (`**/*.{js,css,svg,woff2}`, `en/index.html`, named icon
   files). The 425 pre-rendered guide pages are NOT precached (~20 MB); visited pages
   work offline via the `navigations` NetworkFirst runtime route, unvisited ones fall
   back to the `/en` shell. Google-Fonts/Font Awesome CDN responses are
-  `StaleWhileRevalidate`-cached. The D3/topojson CDN scripts are deliberately not
-  cached, so the interactive map needs network; the shell renders offline.
+  `StaleWhileRevalidate`-cached (`cdn-fonts`). The D3/topojson CDN scripts are
+  deliberately not cached, so the interactive map needs network; the shell renders
+  offline.
+- Testing offline behavior in automation: Puppeteer's `setOfflineMode`/network emulation
+  does NOT block a service worker's own `fetch()` — the SW will still reach a live
+  server and "offline" tests pass bogus results. Kill the origin server instead and
+  drive the browser against the dead origin.
 - `public/maskable-icon-512x512.png` is generated from `logo.svg` (10% safe-zone
   padding, white background); regenerate it the same way if the logo changes.
 

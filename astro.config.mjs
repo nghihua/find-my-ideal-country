@@ -10,16 +10,27 @@ export default defineConfig({
     sitemap({ i18n: { defaultLocale: 'en', locales: { en: 'en', vi: 'vi' } } }),
     // Service worker only — the web app manifest stays hand-maintained in
     // public/site.webmanifest (linked from Layout.astro), so manifest: false.
+    //
+    // buildSW: the SW source is src/sw.ts (TypeScript, bundled by the
+    // plugin), NOT workbox generateSW. Route order matters and generateSW
+    // hardcodes its navigateFallback NavigationRoute FIRST, which then
+    // shadows every other navigation route — on the live site every
+    // guide/blog/language link loaded the app shell instead of its page.
+    // src/sw.ts registers network → cache → precached-shell in the right
+    // order. (vite-pwa v1 renamed the API: a TS SW source must use
+    // strategies: 'buildSW'; 'injectManifest' is only for injecting a
+    // manifest into an already-built service worker.)
     AstroPWA({
       registerType: 'autoUpdate',
       manifest: false,
-      workbox: {
-        // App shell only: hashed build assets + /en/ as the offline fallback;
-        // visited HTML pages are runtime-cached below, so guide pages the user
-        // has seen keep working offline. The 425 pre-rendered guide pages are
-        // deliberately NOT precached (that would be ~20 MB). PNG icons are
-        // listed by name so the heavy images (og-image, logo.png,
-        // thumbnail.png) stay out of the precache.
+      strategies: 'buildSW',
+      buildSW: {
+        swSrc: 'src/sw.ts',
+        // App shell only: hashed build assets + named icons + the /en shell;
+        // visited HTML pages are runtime-cached by src/sw.ts, the 425
+        // pre-rendered guide pages are deliberately NOT precached (~20 MB).
+        // PNG icons are listed by name so the heavy images (og-image,
+        // logo.png, thumbnail.png) stay out of the precache.
         globPatterns: [
           '**/*.{js,css,svg,woff2}',
           'en/index.html',
@@ -31,37 +42,11 @@ export default defineConfig({
           'android-chrome-512x512.png',
           'maskable-icon-512x512.png',
         ],
-        // Matches the precache key `en` (from en/index.html); workbox's
-        // createHandlerBoundToURL does NOT strip the trailing slash, so '/en/'
-        // here would throw "URL is not precached" when the SW evaluates.
-        navigateFallback: '/en',
-        runtimeCaching: [
-          {
-            // Visited pages work offline: serve from cache when the network
-            // is slow or unreachable.
-            urlPattern: ({ request }) => request.mode === 'navigate',
-            handler: 'NetworkFirst',
-            options: {
-              cacheName: 'navigations',
-              networkTimeoutSeconds: 3,
-              expiration: { maxEntries: 120, maxAgeSeconds: 60 * 60 * 24 * 30 },
-              cacheableResponse: { statuses: [200] },
-            },
-          },
-          {
-            // Google Fonts CSS, font binaries and Font Awesome live on CDNs;
-            // cache them so the offline shell keeps its typography and icons.
-            // Status 0 = opaque cross-origin responses (no-cors font fetches).
-            urlPattern: /^https:\/\/(fonts\.googleapis\.com|fonts\.gstatic\.com|cdnjs\.cloudflare\.com)\//,
-            handler: 'StaleWhileRevalidate',
-            options: {
-              cacheName: 'cdn-fonts',
-              expiration: { maxEntries: 40, maxAgeSeconds: 60 * 60 * 24 * 30 },
-              cacheableResponse: { statuses: [0, 200] },
-            },
-          },
-        ],
       },
+      // Registration is done by src/scripts/sw-register.ts via a plain
+      // navigator.serviceWorker.register('/sw.js'); do not let the plugin
+      // inject its own registerSW helper.
+      injectRegister: false,
       devOptions: { enabled: false },
     }),
   ],
