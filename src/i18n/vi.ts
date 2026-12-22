@@ -378,6 +378,11 @@ export const vi: UIStrings = {
     'Những bài viết thực tế về việc chọn quốc gia: dữ liệu nói gì, điều gì dữ liệu không nói được, và cách đọc chúng.',
   'blog.backToBlog': 'Tất cả bài viết',
   'blog.published': 'Đăng ngày {date}',
+  'blog.pageTitle': 'Blog | Trang {page}',
+  'blog.paginationLabel': 'Phân trang blog',
+  'blog.prevPage': 'Trước',
+  'blog.nextPage': 'Sau',
+  'blog.pageOf': 'Trang {current} / {total}',
 
   // About page (docs/seo-plan.md Phase 2)
   'about.docTitle': 'Giới thiệu | Tui đi đâu',

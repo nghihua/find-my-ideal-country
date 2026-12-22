@@ -404,6 +404,11 @@ export const en = {
     'Practical essays on choosing a country — what the data says, what it cannot tell you, and how to read it.',
   'blog.backToBlog': 'All posts',
   'blog.published': 'Published {date}',
+  'blog.pageTitle': 'Blog — Page {page}',
+  'blog.paginationLabel': 'Blog pagination',
+  'blog.prevPage': 'Previous',
+  'blog.nextPage': 'Next',
+  'blog.pageOf': 'Page {current} of {total}',
 
   // About page (docs/seo-plan.md Phase 2)
   'about.docTitle': 'About — Tui đi đâu',

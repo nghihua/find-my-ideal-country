@@ -1,5 +1,5 @@
 ---
-title: "Visa Na Uy cho người trẻ muốn định cư: sự thật mất lòng"
+title: "Visa Na Uy cho người trẻ muốn định cư"
 description: "Các đường visa định cư Na Uy còn mở và đã đóng cho người trẻ theo quy định UDI, kèm những con số thực tế cần biết trước khi đi."
 pubDate: 2026-12-22
 ---

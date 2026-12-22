@@ -1,5 +1,5 @@
 ---
-title: "Visa Trung Quốc cho người trẻ muốn định cư: đi làm dễ hơn thẻ xanh nhiều"
+title: "Visa Trung Quốc cho người trẻ muốn định cư"
 description: "Các đường visa sang Trung Quốc cho người trẻ theo quy định NIA, có cả visa K mới, học phí du học và thực tế xin thẻ 5 sao kèm quy đổi tiền Việt."
 pubDate: 2026-12-22
 ---

@@ -1,0 +1,45 @@
+---
+// Blog pagination pages 2+: prerenders /{locale}/blog/page/{n}/ for each locale.
+// Page 1 lives at /{locale}/blog/ (../index.astro) to keep the canonical index
+// URL unchanged.
+import BlogListPage from '../../../../components/BlogListPage.astro';
+import { BLOG_PAGE_SIZE } from '../index.astro';
+import { initLocale } from '../../../../i18n';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+type Post = CollectionEntry<'blog'>;
+
+export async function getStaticPaths() {
+  const paths: {
+    params: { locale: string; page: string };
+    props: { posts: Post[]; currentPage: number; totalPages: number };
+  }[] = [];
+
+  for (const locale of ['en', 'vi']) {
+    const allPosts = (await getCollection('blog', ({ id }) => id.startsWith(`${locale}/`))).sort(
+      (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id),
+    );
+    const totalPages = Math.max(1, Math.ceil(allPosts.length / BLOG_PAGE_SIZE));
+    for (let page = 2; page <= totalPages; page += 1) {
+      const start = (page - 1) * BLOG_PAGE_SIZE;
+      paths.push({
+        params: { locale, page: String(page) },
+        props: {
+          posts: allPosts.slice(start, start + BLOG_PAGE_SIZE),
+          currentPage: page,
+          totalPages,
+        },
+      });
+    }
+  }
+
+  return paths;
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+
+const { posts, currentPage, totalPages } = Astro.props;
+---
+
+<BlogListPage locale={locale} posts={posts} currentPage={currentPage} totalPages={totalPages} />

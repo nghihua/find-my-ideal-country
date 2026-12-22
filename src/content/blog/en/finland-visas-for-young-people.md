@@ -1,5 +1,5 @@
 ---
-title: "Visa Phần Lan cho người trẻ muốn định cư: luật mới không còn dễ"
+title: "Visa Phần Lan cho người trẻ muốn định cư"
 description: "Các đường visa định cư Phần Lan còn mở cho người trẻ theo Migri, cập nhật luật thường trú và quốc tịch mới nhất kèm quy đổi tiền Việt."
 pubDate: 2026-12-22
 ---
