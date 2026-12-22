@@ -1,7 +1,7 @@
 ---
 // Shared guide-page navigation (docs/seo-plan.md Phases 1–2): brand → app, an
-// optional lead link (e.g. back to the map or to all posts), Blog / About
-// links, and the same-page EN/VI language switch. Every /{locale}/… guide,
+// optional lead link (e.g. back to the map or to all posts), Country guides /
+// Blog / About links, and the same-page EN/VI language switch. Every /{locale}/… guide,
 // blog, and about page renders this; `switchPath` is the path after the locale
 // prefix that the language switcher targets on the current page.
 import { tFor } from '../i18n';
@@ -37,6 +37,10 @@ const section = switchPath.split('/')[0];
             )}
         </div>
         <div class="flex items-center gap-2.5 shrink-0 text-sm">
+            <a href={`/${locale}/countries/`} title={t('header.countryGuides')} aria-label={t('header.countryGuides')} aria-current={section === 'countries' ? 'true' : undefined} class:list={['inline-flex items-center gap-1.5 truncate rounded-full px-2.5 py-1', section === 'countries' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>
+                <i class="fa-solid fa-book-open text-[11px] md:hidden" aria-hidden="true"></i>
+                <span class="hidden md:inline">{t('header.countryGuides')}</span>
+            </a>
             <a href={`/${locale}/blog/`} aria-current={section === 'blog' ? 'true' : undefined} class:list={['truncate rounded-full px-2.5 py-1', section === 'blog' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>{t('header.blog')}</a>
             <a href={`/${locale}/about/`} aria-current={section === 'about' ? 'true' : undefined} class:list={['hidden sm:inline truncate rounded-full px-2.5 py-1', section === 'about' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>{t('header.about')}</a>
             <a href={`/en/${switchPath}`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class:list={['rounded-full px-2 py-1', locale === 'en' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>EN</a>

@@ -375,7 +375,7 @@ export const vi: UIStrings = {
   // Blog (docs/seo-plan.md Phase 2)
   'blog.indexTitle': 'Blog',
   'blog.indexSubtitle':
-    'Những bài viết thực tế về việc chọn quốc gia: dữ liệu nói gì, điều gì dữ liệu không nói được, và cách đọc chúng.',
+    'Tổng hợp ngắn gọn về visa định cư và mấy khái niệm hay gặp cho người trẻ tính chuyện ra nước ngoài.',
   'blog.backToBlog': 'Tất cả bài viết',
   'blog.published': 'Đăng ngày {date}',
   'blog.pageTitle': 'Blog | Trang {page}',
@@ -386,17 +386,17 @@ export const vi: UIStrings = {
 
   // About page (docs/seo-plan.md Phase 2)
   'about.docTitle': 'Giới thiệu | Tui đi đâu',
-  'about.title': 'Giới thiệu Tui đi đâu',
+  'about.title': 'Giới thiệu',
   'about.subtitle':
-    'Bản đồ định cư tương tác cho 200 quốc gia: ai xây dựng, dữ liệu được tổng hợp thế nào, và cách liên hệ tác giả.',
-  'about.projectTitle': 'Về dự án',
+    'Trang bản đồ và ghi chép thực tế về 200 quốc gia cho những ai đang tính chuyện đi học, đi làm hoặc sống ở nước ngoài.',
+  'about.projectTitle': 'Tui đi đâu là gì',
   'about.projectBody':
-    'Tui đi đâu là một bản đồ thế giới tương tác, một bài trắc nghiệm lối sống và một hồ sơ định cư thẳng thắn cho từng quốc gia trong danh mục 200 điểm đến. Mỗi hồ sơ được tạo ra từ chính bộ dữ liệu mà ứng dụng đang dùng, nên các trang cẩm nang và bản đồ không bao giờ mâu thuẫn nhau.',
-  'about.methodTitle': 'Dữ liệu được xây dựng thế nào',
+    'Tui đi đâu gom bản đồ thế giới, bài trắc nghiệm lối sống, hồ sơ 200 quốc gia và loạt bài viết về visa vào cùng một chỗ. Mục tiêu đơn giản thôi: giúp bạn có cái nhìn rõ ràng và thực tế trước khi bỏ thời gian, tiền bạc để chọn một đất nước mới.',
+  'about.methodTitle': 'Thông tin được tổng hợp từ đâu',
   'about.methodBody':
-    'Chi phí là ngân sách hằng tháng tối giản cho một người. Cân bằng công việc – cuộc sống và an toàn là thang 10 điểm do trang tự lập, không phải chỉ số chính thức. Trình độ tiếng Anh, chất lượng không khí, thiên tai, nước máy và lộ trình visa đều neo vào các nguồn có tên (EF EPI, IQAir, ThinkHazard, CDC, các trang nhập cư chính thức), và khi nguồn không bao phủ một quốc gia, hồ sơ ghi rõ chưa được xác nhận thay vì đoán. Các script kiểm tra nội dung tự động chặn mọi thay đổi sai lệch.',
-  'about.authorTitle': 'Tác giả',
+    'Chi phí sinh hoạt là mức sống tiết kiệm cho một người mỗi tháng. Điểm an toàn và cân bằng công việc là thang tham khảo do trang tự đặt ra, không phải bảng xếp hạng chính thức. Các mục như tiếng Anh, không khí, thiên tai, nước máy và điều kiện visa đều tra từ nguồn công khai như EF EPI, IQAir, ThinkHazard, CDC và trang của cơ quan di trú từng nước. Chỗ nào chưa kiểm chứng được thì trang ghi thẳng là chưa rõ chứ không đoán.',
+  'about.authorTitle': 'Người làm trang',
   'about.authorBio':
-    'Nghi Hua xây dựng và duy trì Tui đi đâu: bản đồ, bài trắc nghiệm và mọi hồ sơ quốc gia.',
+    'Nghi Hua làm và cập nhật Tui đi đâu, từ bản đồ, bài trắc nghiệm cho tới các bài tổng hợp visa.',
   'about.contactTitle': 'Liên hệ',
 };

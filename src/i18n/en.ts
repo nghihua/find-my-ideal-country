@@ -401,7 +401,7 @@ export const en = {
   // Blog (docs/seo-plan.md Phase 2)
   'blog.indexTitle': 'Blog',
   'blog.indexSubtitle':
-    'Practical essays on choosing a country — what the data says, what it cannot tell you, and how to read it.',
+    'Short, practical notes on visas and common terms for young people thinking about moving abroad.',
   'blog.backToBlog': 'All posts',
   'blog.published': 'Published {date}',
   'blog.pageTitle': 'Blog — Page {page}',
@@ -411,19 +411,19 @@ export const en = {
   'blog.pageOf': 'Page {current} of {total}',
 
   // About page (docs/seo-plan.md Phase 2)
-  'about.docTitle': 'About — Tui đi đâu',
-  'about.title': 'About Tui đi đâu',
+  'about.docTitle': 'About | Tui đi đâu',
+  'about.title': 'About',
   'about.subtitle':
-    'An interactive relocation atlas for 200 countries: who builds it, how the data is gathered, and how to reach the author.',
-  'about.projectTitle': 'The project',
+    'An interactive map and practical notes on 200 countries for anyone thinking about studying, working, or living abroad.',
+  'about.projectTitle': 'What Tui đi đâu is',
   'about.projectBody':
-    'Tui đi đâu (Where should I go?) is an interactive world map, a lifestyle quiz, and an honest dossier for each of 200 countries. Every dossier is rendered from the same dataset the app uses, so the guide pages and the map can never disagree.',
-  'about.methodTitle': 'How the data is built',
+    'Tui đi đâu brings together a world map, a lifestyle quiz, dossiers for 200 countries, and visa guides in one place. The goal is simple: give you a clear, realistic picture before you invest time and money into choosing a new country.',
+  'about.methodTitle': 'Where the information comes from',
   'about.methodBody':
-    'Costs are modest single-person monthly budgets. Work-life and safety are this site’s own 10-point ordinal estimates, not official indices. English proficiency, air quality, natural hazards, tap water, and visa routes are anchored to named sources (EF EPI, IQAir, ThinkHazard, CDC, official immigration pages) — and when a source does not cover a country, the dossier says not confirmed instead of guessing. Automated QC scripts gate every content change.',
-  'about.authorTitle': 'The author',
+    'Living costs reflect a modest monthly budget for one person. Safety and work-life scores are simple reference scales created by this site, not official rankings. Practical notes on English, air quality, hazards, tap water, and visa routes draw from public sources including EF EPI, IQAir, ThinkHazard, CDC, and official immigration websites. When something cannot be verified, the page says so directly instead of guessing.',
+  'about.authorTitle': 'Who builds this',
   'about.authorBio':
-    'Nghi Hua builds and maintains Tui đi đâu — the map, the quiz, and every country dossier.',
+    'Nghi Hua builds and updates Tui đi đâu, from the map and quiz to the country dossiers and visa posts.',
   'about.contactTitle': 'Contact',
 } as const;
 
