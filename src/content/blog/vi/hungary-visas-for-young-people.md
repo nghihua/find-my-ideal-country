@@ -30,6 +30,7 @@ Muốn tính đường dài bằng lao động ở Hungary, bạn cần hướng
   - Ngành y tế hoặc thiếu hụt đặc thù: **800.838 HUF/tháng (~60,9 triệu VND)**.
 - *(Để dễ so sánh: lương tối thiểu quốc gia năm 2026 của Hungary là 322.800 HUF/tháng, khoảng 24,5 triệu VND.)*
 - **Điều kiện:** Hợp đồng từ 6 tháng trở lên, bằng đại học tối thiểu 3 năm hoặc trên 5 năm kinh nghiệm chuyên môn cao.
+- **Quyền đi làm của vợ/chồng:** Vợ hoặc chồng đi theo diện đoàn tụ gia đình của người giữ EU Blue Card được phép **đi làm tại Hungary** (đăng ký trong thủ tục gộp trên cổng Enter Hungary) và được **miễn bước kiểm tra thị trường lao động**.
 
 ## 4. Thường trú nhân 3 năm và quốc tịch 8 năm
 
@@ -37,7 +38,7 @@ Hungary có một điểm khá đặc biệt so với nhiều nước EU khác v
 
 - **Thường trú nhân quốc gia (*National Residence Card*):** Theo luật chung thường yêu cầu **3 năm** cư trú hợp pháp liên tục trên thẻ đủ điều kiện (như EU Blue Card; không tính White Card và Guest Worker).
 - **Quốc tịch Hungary:**
-  - Lộ trình thường: **8 năm** cư trú hợp pháp liên tục trên nền thường trú nhân, lý lịch sạch, thu nhập ổn định và **thi đỗ bài thi tiếng Hungary + Hiến pháp**. Tiếng Hungary nổi tiếng thuộc nhóm khó nhất châu Âu nên đây là thử thách thật sự.
+  - Lộ trình thường: **8 năm** cư trú hợp pháp liên tục trên nền thường trú nhân, lý lịch sạch, thu nhập ổn định và **thi đỗ bài thi Kiến thức Hiến pháp (*Alkotmányos alapismeretek vizsga*)** gồm cả phần viết lẫn vấn đáp bằng tiếng Hungary. Luật không ấn định một mã chứng chỉ CEFR cứng, nhưng thực tế để giao tiếp phỏng vấn và làm bài thi lịch sử, hiến pháp hoàn toàn bằng tiếng Hungary thì cần trình độ tương đương **khoảng B1 đến B2** (tiếng Hungary lại thuộc nhóm khó nhất châu Âu nên đây là thử thách thật sự).
   - **Điểm cộng song tịch:** Hungary **cho phép song tịch**.
 
 Hungary thuộc khối [EU và Schengen](/vi/blog/eu-eea-schengen-difference/) và công nhận tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) cho giấy tờ từ Việt Nam sau ngày 11/9/2026.

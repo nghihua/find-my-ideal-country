@@ -11,6 +11,7 @@ Nói thẳng cho dễ hình dung: Trung Quốc không phải nước dễ xin th
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Trung Quốc không có chương trình du lịch kết hợp làm việc cho công dân Việt Nam.
+- **Visa Digital Nomad / làm việc từ xa:** Trung Quốc **không có visa Digital Nomad**. Dùng visa du lịch (L), công tác (M) hoặc diện miễn thị thực ngắn ngày để ở làm remote dài hạn đều không hợp pháp theo quy định của NIA.
 - **[Au Pair](/vi/blog/what-is-au-pair/):** Không có visa Au Pair chính thức. Ai đi theo diện trao đổi văn hóa không rõ ràng rồi giữ trẻ/dạy tiếng Anh chui rất dễ dính phạt tiền, tạm giữ hoặc trục xuất.
 - **Quốc tịch:** Trung Quốc không công nhận song tịch, và việc nhập tịch với người nước ngoài bình thường cực kỳ hiếm. Nên đa số ai muốn ở lâu dài đều nhắm tới thẻ thường trú (thẻ 5 sao), chứ ít ai tính chuyện đổi hộ chiếu.
 
@@ -45,7 +46,7 @@ Học phí ở Trung Quốc mềm hơn Bắc Âu nhiều, nhất là nếu bạn
 
 Nếu kết hôn với công dân Trung Quốc hoặc người nước ngoài đã có thẻ thường trú Trung Quốc, bạn có thể xin **visa Q1** rồi đổi sang giấy phép cư trú dài hạn để ở lại.
 
-Điểm nhiều người hay hiểu nhầm là **thẻ cư trú diện Q1 không cho phép bạn đi làm thuê tại Trung Quốc**. Muốn làm việc hợp pháp cho công ty bản địa, bạn vẫn phải tự đáp ứng điều kiện và xin giấy phép lao động như bình thường. Ngoài ra, nếu muốn học đại học chính quy thì cũng phải đổi sang thẻ cư trú du học.
+Điểm nhiều người hay hiểu nhầm là **thẻ cư trú diện Q1 không cho phép bạn đi làm thuê tại Trung Quốc**. Muốn làm việc hợp pháp cho công ty bản địa, bạn vẫn phải tự đáp ứng điều kiện và xin giấy phép lao động như bình thường. Tương tự, vợ/chồng đi theo diện phụ thuộc của người cầm visa lao động Z hoặc du học X1 (diện **visa S1**) cũng không có quyền tự động đi làm mà vẫn phải tự xin giấy phép lao động riêng nếu nhận việc. Ngoài ra, nếu muốn học đại học chính quy thì cũng phải đổi sang thẻ cư trú du học.
 
 ## 6. Thẻ thường trú Trung Quốc (Thẻ 5 sao): khó tới đâu?
 

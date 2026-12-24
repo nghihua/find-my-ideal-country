@@ -13,6 +13,7 @@ Mình gom lại các quy định năm 2026 từ cổng di trú chính thức c�
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Việt Nam không có hiệp định Working Holiday với Áo.
 - **Có thể dùng [Apostille](/vi/blog/apostille-vs-consular-legalization/) làm giấy tờ đi Áo:** Chưa được. Khi Việt Nam gia nhập Công ước Apostille (hiệu lực 11/9/2026), Áo nằm trong nhóm 3 nước (cùng Đức và Séc) đưa ra phản đối chính thức. Giấy tờ nộp đi Áo vẫn phải kiểm tra quy trình hợp pháp hóa lãnh sự riêng.
 - **Visa tìm việc 6 tháng của Áo cho phép đi làm thêm như Chancenkarte của Đức:** Không được. Visa tìm việc (*Job Seeker Visa*) dành cho nhóm trình độ rất cao (70/100 điểm) chỉ cho ở 6 tháng để tìm việc, không kèm quyền đi làm thêm.
+- **Không có visa Digital Nomad:** Áo không có diện visa riêng cho người làm việc từ xa cho công ty nước ngoài. Muốn ở lâu dài tại Áo, bạn phải đi qua diện lao động có chủ bảo lãnh tại chỗ, tự doanh tạo giá trị kinh tế (*Self-employed Key Workers*) hoặc du học.
 
 ## 2. Đi làm: Thẻ Đỏ-Trắng-Đỏ (RWR) và EU Blue Card (2026)
 
@@ -31,6 +32,9 @@ Mình gom lại các quy định năm 2026 từ cổng di trú chính thức c�
 ### [EU Blue Card](/vi/blog/what-is-eu-blue-card/)
 - **Mức lương sàn năm 2026:** tối thiểu **55.678 EUR/năm** (~1,56 tỷ đồng) trước thuế (đã tính cả lương tháng 13 và 14 theo thông lệ Áo).
 - Yêu cầu bằng đại học tối thiểu 3 năm và hợp đồng lao động ít nhất 6 tháng; phí nộp đơn **218 EUR** (~6,1 triệu đồng).
+
+### Quyền đi làm của vợ/chồng
+- Vợ hoặc chồng đi theo người giữ thẻ Đỏ-Trắng-Đỏ hoặc EU Blue Card được cấp thẻ **Red-White-Red Card Plus**, cho phép tiếp cận tự do thị trường lao động Áo (làm thuê cho bất kỳ chủ nào hoặc tự kinh doanh mà không cần xin giấy phép lao động riêng).
 
 ## 3. Du học và ở lại sau tốt nghiệp
 

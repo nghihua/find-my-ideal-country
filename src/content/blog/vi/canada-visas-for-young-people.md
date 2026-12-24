@@ -13,6 +13,7 @@ Nếu bạn đang đọc lại mấy bài hướng dẫn cũ thì rất dễ b�
 - **Vẫn nộp du học nhanh qua diện SDS (không chứng minh tài chính phức tạp):** Không còn nữa. Canada đã **chấm dứt chương trình SDS** (Student Direct Stream). Sinh viên Việt Nam nay nộp qua luồng du học thông thường (vẫn có thể dùng chứng chỉ đầu tư GIC để chứng minh tài chính, nhưng không còn cam kết xử lý nhanh 20 ngày như trước).
 - **Cứ học cao đẳng (college) ngành nào ở Canada xong cũng xin được PGWP ở lại đi làm:** Đã đổi rồi. Với hệ cao đẳng/phi bằng đại học, ngành học phải nằm trong danh sách thiếu hụt nhân lực dài hạn thì mới đủ điều kiện xin giấy phép làm việc sau tốt nghiệp (PGWP).
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/) (IEC):** Việt Nam chưa nằm trong danh sách các nước có hiệp định Working Holiday với Canada.
+- **Không có visa Digital Nomad riêng:** Canada cho phép người có visa du lịch làm việc từ xa cho công ty ngoài Canada tối đa 6 tháng, nhưng đây chỉ là diện thăm viếng tạm thời chứ không phải visa Digital Nomad để cư trú dài hạn hay tính vào PR.
 
 ## 2. Du học (Study Permit) và làm việc sau tốt nghiệp (PGWP)
 
@@ -27,7 +28,17 @@ Quy định mới gắn chặt điều kiện PGWP với bậc học, ngoại ng
 - **Hệ đại học (cử nhân, thạc sĩ, tiến sĩ):** vẫn đủ điều kiện cho **mọi ngành học**, nhưng bắt buộc chứng minh tiếng Anh hoặc tiếng Pháp đạt **CLB 7 / NCLC 7** ở cả 4 kỹ năng (tương đương khoảng IELTS General 6.0 mỗi kỹ năng).
 - **Hệ cao đẳng (college) và chương trình phi bằng đại học:** cần ngoại ngữ mức **CLB 5 / NCLC 5**, đồng thời ngành học phải thuộc nhóm ưu tiên thiếu nhân lực (như y tế, STEM, nghề kỹ thuật, vận tải, nông nghiệp, giáo dục).
 
-## 3. Lên thẻ thường trú (PR): Express Entry và PNP
+## 3. Đi làm bảo lãnh trực tiếp từ ngoài Canada (Closed Work Permit)
+
+Nếu đã có chuyên môn và tìm được công ty Canada nhận bảo lãnh từ nước ngoài, bạn không cần qua đường du học mà có thể xin giấy phép lao động gắn với chủ lao động (*closed work permit*):
+
+- **Work Permit diện có LMIA (TFWP):** chủ lao động tại Canada phải xin giấy thẩm định thị trường lao động (LMIA) chứng minh không tuyển được người bản địa trước khi bảo lãnh bạn sang làm.
+- **Global Talent Stream (GTS):** nhánh xử lý nhanh (mục tiêu khoảng 2 tuần) trong khung TFWP dành cho các vị trí công nghệ và chuyên môn cao thuộc danh sách thiếu hụt hoặc được công ty tăng trưởng cao bảo lãnh.
+- **Francophone Mobility (không cần LMIA):** dành cho ứng viên nói tiếng Pháp đạt tối thiểu **NCLC 5** có job offer làm việc ngoài tỉnh bang Quebec (áp dụng cho mọi nhóm nghề TEER 0 đến 5), giúp chủ lao động tuyển thẳng mà không phải qua bước LMIA.
+
+**Quyền làm việc cho vợ/chồng đi kèm:** Vợ/chồng của người giữ **Closed Work Permit** hoặc **PGWP** chỉ được xin giấy phép làm việc mở (*Spousal Open Work Permit*) nếu người nộp chính làm nghề nhóm **TEER 0, TEER 1** hoặc nhóm **TEER 2, TEER 3** thuộc danh sách ưu tiên thiếu nhân lực và giấy phép còn hạn ít nhất 16 tháng (còn diện du học sinh chỉ mở cho bậc thạc sĩ từ 16 tháng trở lên hoặc tiến sĩ). Khi hồ sơ đã vào diện nộp PR kinh tế hoặc nhận PR, vợ/chồng đi kèm được cấp quyền làm việc tự do tại Canada.
+
+## 4. Lên thẻ thường trú (PR): Express Entry và PNP
 
 ### Express Entry (hệ thống tính điểm CRS)
 Express Entry là kênh xét [thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) liên bang (gồm tay nghề nước ngoài FSW, kinh nghiệm làm việc tại Canada CEC và thợ lành nghề FST).
@@ -43,7 +54,7 @@ Mỗi tỉnh bang có danh sách ngành nghề và điều kiện riêng. Nếu 
 - **Nhóm kỹ năng chuyển đổi (tối đa 100 điểm):** cộng thêm khi kết hợp bằng cấp/kinh nghiệm nước ngoài với điểm ngoại ngữ tốt hoặc kinh nghiệm làm việc tại Canada.
 - **Điểm cộng thêm (tối đa 600 điểm):** **đề cử tỉnh bang PNP (+600 điểm)**, cộng thêm khi giỏi tiếng Pháp, học tập tại Canada (+15 đến +30 điểm), hoặc có anh/chị/em ruột là công dân/PR Canada (+15 điểm).
 
-## 4. Quốc tịch
+## 5. Quốc tịch
 
 Thông thường bạn đủ điều kiện nộp đơn xin quốc tịch Canada khi đã là **thường trú nhân (PR)** và ở thực tế tại Canada ít nhất **1.095 ngày (3 năm)** trong vòng 5 năm gần nhất, khai thuế đầy đủ, đạt ngôn ngữ cơ bản và qua bài thi quốc tịch. Canada **cho phép giữ song tịch**.
 

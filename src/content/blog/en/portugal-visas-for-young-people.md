@@ -38,12 +38,23 @@ Nếu chưa có thu nhập remote hay nguồn thu thụ động, du học là l�
 - **Lệ phí:** phí visa lãnh sự tầm **110 EUR** (~3,1 triệu đồng); khi sang tới nơi làm thẻ cư trú với AIMA mất thêm khoảng **178 đến 186 EUR** (~5 đến 5,2 triệu đồng).
 - **Quyền đi làm:** khi có thẻ cư trú du học, bạn được phép đi làm thêm (hoặc tự kinh doanh) miễn việc học vẫn là mục tiêu chính.
 
-## 5. Thường trú và quốc tịch: hai mốc giờ đã tách hẳn nhau
+## 5. Đường đi làm tại chỗ: D1, D3 và EU Blue Card (2026)
+
+Nếu có công ty tại Bồ Đào Nha tuyển dụng trực tiếp (bắt buộc xin visa tại lãnh sự quán trước khi nhập cảnh vì cơ chế *Manifestação de Interesse* đã bị bãi bỏ), bạn có ba lựa chọn chính:
+
+- **Visa D1 (lao động hợp đồng thông thường):** Áp dụng cho hợp đồng lao động với doanh nghiệp Bồ Đào Nha (thường phải qua bước kiểm tra thị trường lao động IEFP), mức lương tối thiểu ít nhất bằng lương tối thiểu quốc gia năm 2026 là **920 EUR/tháng** (~25,7 triệu đồng, tính theo chuẩn 14 kỳ/năm).
+- **Visa D3 (lao động trình độ chuyên môn cao):** Dành cho người có bằng đại học từ 3 năm trở lên (hoặc kinh nghiệm chuyên môn cao tương đương) và hợp đồng tối thiểu **6 tháng**, được miễn kiểm tra thị trường lao động. Theo Luật Người nước ngoài (Điều 61-A) và chỉ số **IAS năm 2026 là 537,13 EUR/tháng** (~15 triệu đồng), ngưỡng lương thường xét theo mốc **3 lần IAS** là **1.611,39 EUR/tháng** (~45 triệu đồng), hoặc **2 lần IAS** là **1.074,26 EUR/tháng** (~30 triệu đồng) cho nhóm ngành thiếu nhân lực (hoặc mức **1,5 lần lương trung bình gộp quốc gia**).
+- **[EU Blue Card](/vi/blog/what-is-eu-blue-card/) (*Cartão Azul UE*):** Cũng yêu cầu hợp đồng tối thiểu **6 tháng** và bằng cấp chuyên môn cao, nhưng cho thêm quyền dịch chuyển linh hoạt trong khối EU. Luật đặt sàn ở mức **1,5 lần lương trung bình gộp quốc gia** (hoặc **1,2 lần** cho ngành thiếu nhân lực); theo số liệu lương trung bình mới của INE, ngưỡng thực tế thường rơi vào khoảng trên **2.100 đến 2.200+ EUR/tháng** (~58,7 đến 61,5+ triệu đồng, tương đương hơn ~35.000 EUR/năm tùy thời điểm AIMA áp dụng), nên cần xác nhận trực tiếp với lãnh sự quán hoặc AIMA khi nộp hồ sơ.
+
+**Quyền đi làm của vợ/chồng đi kèm:** Vợ/chồng hoặc bạn đời hợp pháp đoàn tụ theo người giữ các diện **D8, D7, D1, D3 hoặc EU Blue Card** sau khi có thẻ cư trú của AIMA đều được **tự do đi làm thuê hoặc tự kinh doanh** tại Bồ Đào Nha mà không phải xin giấy phép lao động riêng. (Thực tế lịch hẹn đoàn tụ tại AIMA có thể chờ khá lâu nên cần chuẩn bị giấy tờ và thời gian dự phòng.)
+
+## 6. Thường trú và quốc tịch: hai mốc giờ đã tách hẳn nhau
 
 Đây là chỗ nhiều người hay bị nhầm nhất khi đọc thông tin cũ:
 
 - **[Thường trú](/vi/blog/permanent-residence-vs-citizenship/) (PR):** sau **5 năm** cư trú hợp pháp, bạn vẫn có thể hướng tới thẻ thường trú kèm yêu cầu tiếng Bồ Đào Nha cơ bản (**[A2](/vi/blog/cefr-a1-a2-b1-b2-explained/)**) và thu nhập ổn định.
 - **Quốc tịch (hộ chiếu EU):** từ ngày **19/5/2026**, công dân ngoài EU cần **10 năm** cư trú hợp pháp (EU và cộng đồng nói tiếng Bồ Đào Nha CPLP là 7 năm). Đồng hồ tính từ ngày **thẻ cư trú chính thức được cấp**, không còn tính từ ngày nộp đơn chờ xét như trước. Ngoài ra từ 1/1/2027, quy trình áp dụng thêm quy định chặt hơn về chứng minh thu nhập ổn định 12 tháng, bài thi ngôn ngữ/văn hóa và kiến thức Hiến pháp.
+- **Song tịch:** Bồ Đào Nha **cho phép giữ song tịch**, nên khi đủ điều kiện nhập tịch bạn không bị phía Bồ Đào Nha yêu cầu phải thôi quốc tịch Việt Nam.
 
 *(Điểm cộng nhỏ về thủ tục giấy tờ: Bồ Đào Nha tham gia Công ước [Apostille](/vi/blog/apostille-vs-consular-legalization/) và không phản đối Việt Nam như Đức, Áo hay Séc, nên việc xác nhận giấy tờ công giữa hai nước thuận tiện hơn.)*
 

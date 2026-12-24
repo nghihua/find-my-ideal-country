@@ -6,11 +6,12 @@ pubDate: 2026-12-23
 
 Đài Loan là một trong những điểm đến gần Việt Nam, chi phí sinh hoạt dễ chịu và có chính sách giữ chân sinh viên quốc tế khá thoáng. Nếu bạn học đại học hoặc thạc sĩ ở Đài Loan rồi ở lại đi làm thì đường lên thẻ cư trú vĩnh viễn (APRC) ngắn hơn hẳn nhiều nước khác.
 
-Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng quốc gia ([goldcard.nat.gov.tw](https://goldcard.nat.gov.tw/)) và chính sách cư trú mới của Đài Loan. Tiền Việt bên dưới mình quy đổi tạm theo tỷ giá khoảng 791 đồng/TWD (đài tệ).
+Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng quốc gia ([goldcard.nat.gov.tw](https://goldcard.nat.gov.tw/)) và chính sách cư trú mới của Đài Loan. Tiền Việt bên dưới mình quy đổi tạm theo tỷ giá khoảng 791 đồng/TWD (đài tệ) và 26.130 đồng/USD.
 
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Đài Loan không có hiệp định Working Holiday với Việt Nam.
+- **Visa Digital Nomad (6 tháng) dùng được cho hộ chiếu Việt Nam:** Chưa được. Đài Loan có thị thực Digital Nomad cấp lần đầu **6 tháng** (gia hạn tối đa tới **2 năm**, ngưỡng thu nhập **20.000 USD/năm**, ~523 triệu đồng với người 20–29 tuổi hoặc **40.000 USD/năm**, ~1,05 tỷ đồng với người từ 30 tuổi trở lên, kèm số dư tối thiểu **10.000 USD**, ~261 triệu đồng). Tuy nhiên diện này **chỉ áp dụng cho công dân các nước được miễn visa vào Đài Loan**, nên hộ chiếu Việt Nam chưa đủ điều kiện nộp (trừ khi bạn có thêm hộ chiếu miễn thị thực) và thời gian ở diện này cũng không tính vào đường định cư.
 - **Ở đủ 5 năm lấy được APRC nghĩa là tự động lấy được quốc tịch mà vẫn giữ hộ chiếu Việt:** Không hẳn. APRC là thẻ cư trú vĩnh viễn (bạn vẫn giữ quốc tịch Việt Nam). Còn nếu muốn **nhập tịch Đài Loan**, thông thường bạn phải từ bỏ quốc tịch gốc (chỉ miễn trừ cho một số chuyên gia cấp cao đặc biệt theo luật).
 
 ## 2. Du học và ở lại sau tốt nghiệp
@@ -25,8 +26,11 @@ Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng q
 
 ## 3. Đi làm: Visa lao động thường và Thẻ Vàng (Employment Gold Card)
 
-- **Diện lao động văn phòng / tính điểm:** ngoài diện công ty bảo lãnh theo lương sàn, sinh viên quốc tế tốt nghiệp tại Đài Loan có thể đi theo **hệ thống tính điểm** (xét bằng cấp, lương, ngoại ngữ, kỹ năng chuyên môn) để dễ chuyển sang visa lao động hơn so với người nộp từ bên ngoài.
+- **Lao động văn phòng chuẩn (công ty bảo lãnh):** ngoài diện công ty bảo lãnh thông thường với mức lương sàn tối thiểu **47.971 TWD/tháng** (~37,9 triệu đồng), ứng viên nộp từ ngoài Đài Loan thường cần **bằng cử nhân kèm tối thiểu 2 năm kinh nghiệm làm việc liên quan** (nếu có **bằng thạc sĩ trở lên** hoặc tốt nghiệp đại học thuộc danh sách top thế giới thì được miễn yêu cầu 2 năm kinh nghiệm). Riêng sinh viên quốc tế tốt nghiệp tại Đài Loan có thể đi theo **hệ thống tính điểm** (xét bằng cấp, lương, ngoại ngữ, kỹ năng chuyên môn) để dễ chuyển sang visa lao động hơn mà không bị bó cứng theo mức lương sàn.
 - **Thẻ Vàng (Employment Gold Card):** là thẻ 4-trong-1 gồm giấy phép lao động mở, visa cư trú, thẻ ARC và giấy tái nhập cảnh, **không cần công ty bảo lãnh**. Nhánh xét nhanh phổ biến nhất là chứng minh thu nhập bình quân tháng gần nhất đạt tối thiểu **160.000 TWD/tháng** (~127 triệu đồng) [trước thuế](/vi/blog/gross-vs-net-salary/) (qua tờ khai thuế trong vòng 3 năm gần nhất). Chủ thẻ Vàng có thể làm tự do hoặc làm cho nhiều công ty khác nhau và được ưu đãi thuế thu nhập giai đoạn đầu.
+- **Quyền làm việc của vợ/chồng (ARC phụ thuộc):**
+  - Nếu người chính giữ **Thẻ Vàng** (hoặc diện chuyên gia đặc biệt/cao cấp theo Luật Nhân tài Nước ngoài, tiếp tục được mở rộng từ năm 2026), vợ/chồng có thẻ ARC phụ thuộc được nộp đơn lên Bộ Lao động xin **giấy phép lao động cá nhân dạng mở** để tự do đi làm toàn thời gian, bán thời gian, làm tự do hoặc đổi công ty mà không cần công ty đứng ra bảo lãnh riêng.
+  - Nếu chỉ đi theo vợ/chồng giữ **ARC lao động văn phòng thông thường**, thẻ phụ thuộc không tự động cấp quyền đi làm; muốn làm việc hợp pháp vẫn phải có công ty bảo lãnh xin giấy phép lao động riêng (còn nếu kết hôn với công dân Đài Loan có hộ khẩu thì được miễn giấy phép lao động).
 
 ## 4. Thường trú (APRC) và quốc tịch
 

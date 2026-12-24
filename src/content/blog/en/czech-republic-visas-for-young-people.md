@@ -12,6 +12,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ Bộ N
 
 - **Tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) Việt Nam không dùng được ở Séc.** Dù Việt Nam đã tham gia Công ước Apostille từ 11/9/2026, Séc (giống Đức và Áo) đã gửi phản đối, nên giấy tờ cấp tại Việt Nam nộp vào Séc vẫn phải **hợp pháp hóa lãnh sự** theo cách cũ.
 - **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt.**
+- **Chương trình Digital Nomad của Séc không mở cho hộ chiếu Việt Nam.** Diện xét nhanh dành cho chuyên gia IT và marketing làm việc từ xa này hiện chỉ áp dụng cho một nhóm quốc tịch được chỉ định (như Mỹ, Anh, Canada, Úc, Nhật, Hàn Quốc, Đài Loan hay Singapore), không bao gồm Việt Nam.
 - **Thời gian du học không tính đủ 100% vào thường trú nhân.** Khi cộng dồn để đạt mốc 5 năm xin thường trú (*trvalý pobyt*), thời gian ở bằng thẻ du học chỉ được tính **một nửa (50%)**, tức 2 năm học mới tính thành 1 năm.
 
 ## 2. Đường đi làm: Employee Card và EU Blue Card
@@ -26,6 +27,9 @@ Với người có offer từ công ty tại Séc, hai loại thẻ phổ biến
   - Hợp đồng tối thiểu 6 tháng đến 1 năm, thẻ cấp tối đa **3 năm**.
 
 Cả hai thẻ này đều tính đủ **100% thời gian** vào lộ trình thường trú nhân 5 năm.
+
+- **Freelance / Tự doanh (*Živnostenský list*):** Nếu không đi theo diện có công ty bảo lãnh (và không nằm trong danh sách Digital Nomad nói trên), người Việt vẫn có thể xin visa dài hạn diện kinh doanh (*long-term visa for the purpose of business*) dựa trên giấy phép hành nghề tự do (**Živnostenský list**). Hồ sơ cần chứng minh tài chính tối thiểu bằng 50 lần mức tối thiểu sinh hoạt (**156.500 CZK**, ~178,4 triệu VND), có chỗ ở và lý lịch tư pháp hợp lệ.
+- **Quyền đi làm của vợ/chồng:** Vợ hoặc chồng sang theo diện đoàn tụ gia đình dài hạn (*dlouhodobý pobyt za účelem společného soužití rodiny*) của người giữ Employee Card hoặc EU Blue Card được **tiếp cận tự do thị trường lao động Séc**, có thể đi làm hoặc tự kinh doanh mà không cần xin giấy phép lao động riêng.
 
 ## 3. Đường du học và quyền làm thêm
 

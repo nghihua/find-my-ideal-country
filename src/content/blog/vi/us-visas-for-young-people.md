@@ -14,6 +14,7 @@ Mình gom lại thông tin hiện hành từ Sở Di trú Mỹ ([USCIS](https://
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Mỹ không có visa Working Holiday cho Việt Nam.
 - **Tốt nghiệp đại học Mỹ là tự động ở lại đi làm lâu dài:** Không có chuyện tự động. Bạn chỉ có tối đa 1 đến 3 năm đi làm tạm (OPT), sau đó vẫn phải có công ty bảo lãnh sang visa lao động như H-1B hoặc diện khác.
 - **H-1B vẫn là bốc thăm ngẫu nhiên thuần túy:** Đã thay đổi rồi. Từ kỳ hạn ngạch tháng 3/2026, Mỹ chuyển sang **xếp trọng số theo bậc lương**, người mới ra trường lương thấp khó trúng hơn trước nhiều.
+- **Không có visa Digital Nomad:** Mỹ không cấp visa làm việc từ xa (Digital Nomad). Việc dùng visa du lịch/công tác ngắn hạn (B-1/B-2) để ở lại làm việc từ xa dài hạn dễ vi phạm điều kiện lưu trú khi nhập cảnh hoặc gia hạn.
 
 ## 2. Đường du học (F-1) và OPT / STEM OPT
 
@@ -37,6 +38,8 @@ Với đa số người trẻ Việt không có người thân bảo lãnh, du h
 
 ### L-1 (chuyển công tác nội bộ)
 Nếu đang làm cho tập đoàn đa quốc gia có chi nhánh ở cả Việt Nam và Mỹ, sau ít nhất **1 năm** làm việc tại chi nhánh ngoài Mỹ bạn có thể được công ty chuyển sang Mỹ diện **L-1A** (quản lý) hoặc **L-1B** (chuyên môn sâu). Ưu điểm lớn nhất là **không phải quay xổ số H-1B**.
+
+**Quyền làm việc cho vợ/chồng đi kèm:** Điểm chênh lệch rất lớn giữa hai diện này nằm ở người đi kèm: vợ/chồng của người giữ **H-1B** (diện **H-4**) mặc định **không được đi làm**, chỉ được nộp đơn xin thẻ lao động (**H-4 EAD**) sau khi người giữ H-1B đã được duyệt đơn nhập cư **I-140** (hoặc gia hạn quá mốc 6 năm theo luật AC21). Ngược lại, vợ/chồng của người giữ **L-1** nhập cảnh theo diện **L-2S** được phép làm việc hợp pháp ngay theo quy chế lưu trú mà không cần đợi duyệt EAD riêng.
 
 ## 4. Giao lưu văn hóa: Au Pair (visa J-1)
 

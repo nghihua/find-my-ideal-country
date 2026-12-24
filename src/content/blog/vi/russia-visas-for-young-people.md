@@ -10,6 +10,7 @@ Bài này mình tổng hợp theo luật di trú liên bang mới nhất của N
 
 ## 1. Hiểu nhầm phổ biến
 
+- **Không có visa Digital Nomad:** Nga hiện không có diện visa riêng cho người làm việc từ xa cho công ty nước ngoài. Việc dùng miễn visa 30 ngày hay visa du lịch để ở làm remote dài hạn không phải diện cư trú hợp pháp.
 - **Sắc lệnh 702 (Shared Values Visa) không dành cho người Việt.** Chương trình cấp thẳng RVP 3 năm miễn thi tiếng này chỉ áp dụng cho 47 nước/vùng lãnh thổ bị Nga xếp vào danh sách áp dụng chính sách phương Tây đối lập (như Mỹ, Canada, EU, Anh, Úc, Nhật, Hàn). Việt Nam có quan hệ hữu nghị với Nga nên không nằm trong danh sách này.
 - **Miễn visa ngắn hạn 30 ngày không dùng để đi làm hay định cư.** Nhập cảnh ngắn ngày chỉ phục vụ du lịch, công tác hoặc thăm thân, không đổi thẳng sang thẻ cư trú dài hạn tại chỗ theo kiểu đại trà được.
 - **Chưa cần vội tin lời đồn dễ xin lương VKS.** Ngưỡng lương chuyên gia chất lượng cao (VKS) hiện là 750.000 RUB/quý, nhưng từ **1/3/2027** luật sửa đổi sẽ đổi cách tính theo tháng và đẩy mức sàn lên rất cao.
@@ -22,6 +23,8 @@ Nếu bạn có công ty ở Nga bảo lãnh, VKS là đường nhanh và sạch
 - **Mốc thay đổi từ 1/3/2027:** Luật mới chuyển sang tính theo tháng ở mức **717.000 RUB/tháng (~223,7 triệu VND/tháng)** cho nhóm phổ thông, và **358.500 RUB/tháng (~111,9 triệu VND/tháng)** cho nhóm ưu tiên (như một số ngành khoa học, y tế, giáo dục hoặc khu công nghệ).
 
 Người giữ diện VKS và gia đình có thể xin thẳng thẻ thường trú **VNZh** (*Vid na Zhitelstvo*) theo thời hạn hợp đồng mà không cần đi qua bước tạm trú RVP trước.
+
+**Quyền làm việc của vợ/chồng:** thành viên gia đình đi theo chuyên gia **VKS** được cấp visa đồng hành và được xin giấy phép lao động theo **thủ tục đơn giản hóa** (không bị áp hạn ngạch và không cần đạt ngưỡng lương VKS). Trong khi đó, nếu đi theo lộ trình **RVP**, người cầm thẻ RVP được đi làm mà không cần giấy phép lao động riêng, nhưng **chỉ được làm việc trong phạm vi tỉnh/chủ thể liên bang nơi cấp thẻ RVP**.
 
 ## 3. Đường du học và lợi thế bằng đỏ
 

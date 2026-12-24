@@ -21,6 +21,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 của Thái
 - **Thời hạn:** Visa nhiều lần nhập cảnh hạn **5 năm**, mỗi lần vào được ở tối đa **180 ngày** (gia hạn thêm 1 lần 180 ngày tại Thái).
 - **[Chứng minh tài chính](/vi/blog/what-is-proof-of-funds/):** Tối thiểu **500.000 THB (~383 triệu VND)** tiền mặt trong tài khoản tiết kiệm/thanh toán cá nhân (sao kê 3 tháng gần nhất). **Không nhận** tiền mã hóa (crypto), cổ phiếu hay tài khoản đầu tư.
 - **Hồ sơ công việc (diện Workcation):** Hợp đồng lao động nước ngoài, giấy xác nhận làm remote hoặc portfolio; một số lãnh sự quán có thể đòi thêm sao kê lương 6 tháng.
+- **Vợ/chồng đi kèm DTV:** Có thể bảo lãnh vợ/chồng và con chưa kết hôn dưới 20 tuổi đi theo diện DTV phụ thuộc (nhiều lãnh sự quán vẫn yêu cầu chứng minh tài chính tương đương khoảng 500.000 THB cho người phụ thuộc), nhưng **vợ/chồng đi kèm tuyệt đối không được làm việc tại Thái Lan** cho công ty hay khách hàng nội địa.
 - **Lưu ý:** Nộp online qua cổng chính thức `thaievisa.go.th` theo đúng lãnh sự quán phụ trách nơi bạn cư trú.
 
 ## 3. LTR (Long-Term Resident) cho nhóm thu nhập cao
@@ -30,7 +31,15 @@ Chương trình 10 năm (5 + 5 năm) do BOI quản lý, dành cho 4 nhóm: công
 - **Ngưỡng tài chính:** Thường đòi thu nhập cao (ví dụ **$80.000 USD/năm**, khoảng **2,09 tỷ VND/năm**, tùy nhóm và điều kiện công ty).
 - **Quyền lợi:** Được cấp giấy phép lao động kỹ thuật số (*Digital Work Permit*), miễn tỷ lệ thuê 4 người Thái / 1 người nước ngoài, kèm ưu đãi thuế (ví dụ thuế TNCN phẳng 17% cho chuyên gia đủ điều kiện hoặc miễn thuế thu nhập nước ngoài tùy diện).
 
-## 4. Thường trú nhân (PR) và quốc tịch Thái Lan
+## 4. Đi làm chính thức tại Thái Lan: Non-Immigrant B và BOI
+
+Nếu muốn chuyển sang làm cho doanh nghiệp tại Thái để mở đường tích lũy năm cư trú dài hạn, bạn phải đi qua **visa Non-Immigrant B (Non-B)** kèm giấy phép lao động (*Work Permit*):
+
+- **Công ty Thái thông thường:** doanh nghiệp bảo lãnh thường phải đáp ứng vốn điều lệ tối thiểu **2.000.000 THB** (~1,53 tỷ VND) và tỷ lệ **4 nhân viên Thái / 1 lao động nước ngoài** cho mỗi suất bảo lãnh. Lương tối thiểu của lao động nước ngoài được áp theo quốc tịch khi gia hạn visa (thường từ **50.000 THB/tháng**, ~38,3 triệu VND với nhóm nước phương Tây/Nhật/Hàn, và khoảng **25.000–35.000 THB/tháng**, ~19,2–26,8 triệu VND trở lên tùy nhóm nước châu Á và phòng di trú).
+- **Công ty được BOI ưu đãi:** được miễn tỷ lệ 4 nhân viên Thái / 1 người nước ngoài và xử lý nhanh qua hệ thống một cửa (*Single Window* / OSOS), nhưng vẫn phải đạt chuẩn bằng cấp, kinh nghiệm và mức lương tối thiểu theo vị trí do BOI phê duyệt (chuyên viên, kỹ sư hoặc quản lý thường từ khoảng **35.000–75.000 THB/tháng**, ~26,8–57,5 triệu VND trở lên tùy cấp bậc).
+- **Quyền làm việc của vợ/chồng (Non-O phụ thuộc):** vợ/chồng đi theo diện **Non-O phụ thuộc** của người giữ Non-B được ở hợp pháp theo người chính nhưng **không tự động có quyền đi làm**; muốn làm việc cho công ty Thái vẫn phải tự xin Non-B và giấy phép lao động riêng.
+
+## 5. Thường trú nhân (PR) và quốc tịch Thái Lan
 
 Muốn thực sự "định cư" tại Thái Lan (xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/)), bạn phải quay về các diện truyền thống là **Non-Immigrant B** (đi làm đóng thuế tại công ty Thái) hoặc **Non-Immigrant O** (kết hôn với công dân Thái):
 
@@ -41,6 +50,7 @@ Muốn thực sự "định cư" tại Thái Lan (xem thêm phân biệt [thư�
 - **Quốc tịch Thái Lan:**
   - Thường phải giữ thẻ PR liên tục ít nhất **5 năm**.
   - Nói, đọc, viết tiếng Thái lưu loát (có thi viết và phỏng vấn), thu nhập ổn định, đóng thuế đầy đủ và qua xét duyệt an ninh.
+  - **Chính sách song tịch:** Luật Quốc tịch Thái Lan không cấm hai quốc tịch trong mọi trường hợp (như song tịch từ lúc sinh), nhưng **khi người nước ngoài nộp đơn xin nhập tịch Thái Lan**, cơ quan xét duyệt thường yêu cầu ký tuyên bố ý định **từ bỏ quốc tịch gốc** (thực tế nhập tịch hạn chế song tịch; việc có giữ được hộ chiếu cũ hay không còn tùy quy định của nước gốc).
 
 Ngoài ra lưu ý: Thái Lan **không phải thành viên Công ước Apostille**, nên giấy tờ từ Việt Nam nộp vào Thái vẫn phải làm **hợp pháp hóa lãnh sự** theo cách truyền thống (xem bài [Apostille và hợp pháp hóa lãnh sự](/vi/blog/apostille-vs-consular-legalization/)).
 

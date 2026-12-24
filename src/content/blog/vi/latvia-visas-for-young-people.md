@@ -24,6 +24,8 @@ Bài này mình tổng hợp theo thông số mới nhất năm 2026 từ Cơ qu
 
 Điểm cộng lớn là EU Blue Card được miễn bước kiểm tra thị trường lao động của Cơ quan Việc làm Quốc gia, rút thời gian xét duyệt xuống khoảng **10 ngày làm việc**.
 
+- **Quyền đi làm của vợ/chồng:** Vợ hoặc chồng sang theo thẻ cư trú tạm thời (*TRP*) diện đoàn tụ của người giữ EU Blue Card (hoặc TRP đi làm) được **quyền đi làm hợp pháp tại Latvia** mà không cần qua bước xét thị trường lao động riêng.
+
 ## 3. Digital Nomad Visa (chỉ hợp ở thử)
 
 Mức thu nhập yêu cầu cho diện này cao hơn hẳn EU Blue Card vì tính theo 2,5 lần mức lương trung bình gộp tại Latvia:
@@ -31,6 +33,7 @@ Mức thu nhập yêu cầu cho diện này cao hơn hẳn EU Blue Card vì tín
 - **Thu nhập tối thiểu (2026):** **€4.538/tháng (~126,8 triệu VND)**.
 - **Điều kiện công việc:** Phải đang làm việc hoặc ký hợp đồng tối thiểu 6 tháng trước đó với doanh nghiệp đăng ký tại một nước thành viên **OECD**.
 - **Thời hạn:** Tối đa 1 năm, gia hạn thêm 1 năm (tổng cộng 2 năm), không dẫn tới thường trú nhân.
+- **Vợ/chồng đi kèm:** Vì đây là visa loại D cá nhân chứ không phải thẻ cư trú định cư, vợ hoặc chồng không tự động được cấp thẻ phụ thuộc để đi làm tại chỗ ở Latvia (muốn sang cùng phải tự đáp ứng điều kiện visa hoặc cư trú độc lập).
 
 ## 4. Thường trú nhân và quốc tịch Latvia
 

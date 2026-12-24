@@ -27,6 +27,8 @@ Ngưỡng thu nhập của diện này neo thẳng vào **200% mức lương t�
 
 Điểm hay của diện này là bạn có thể nộp từ nước ngoài xin visa 1 năm, hoặc nộp trực tiếp tại Tây Ban Nha khi đang ở hợp pháp để lấy thẻ cư trú lên tới 3 năm. Nếu đi theo diện công ty bảo lãnh tại chỗ thay vì làm remote, bạn có thể tham khảo **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)** (ngưỡng lương thường vượt mốc **€41.000/năm (~1,15 tỷ VND)** tùy ngành).
 
+- **Quyền đi làm của vợ/chồng đi kèm:** Người phụ thuộc (vợ/chồng hoặc bạn đời đăng ký hợp pháp) của người giữ **Digital Nomad Visa** lẫn **EU Blue Card** tại Tây Ban Nha đều được cấp thẻ cư trú cho phép **làm việc tự do hoàn toàn** (*autoriza a trabajar*). Họ có thể đi làm thuê cho công ty Tây Ban Nha (*cuenta ajena*), đăng ký tự doanh (*autónomo* / *cuenta propia*) hoặc làm remote cho công ty nước ngoài mà không cần xin giấy phép lao động riêng.
+
 ## 3. Du học dưới luật mới (Reglamento de Extranjería)
 
 Kể từ khi Nghị định Hoàng gia 1155/2024 có hiệu lực từ 20/5/2025, quyền lợi của sinh viên đại học và sau đại học tại Tây Ban Nha thoáng hơn trước khá nhiều:

@@ -21,6 +21,7 @@ Hợp với người muốn trải nghiệm sống ở Tallinn (mùa hè đẹp,
 
 - **Thu nhập [lương gộp](/vi/blog/gross-vs-net-salary/) tối thiểu (2026):** **€3.960/tháng (~110,7 triệu VND)** (tính theo ngưỡng ngày khoảng €132/ngày) trong 6 tháng gần nhất.
 - **Thời hạn:** Visa D tối đa 1 năm, có thể gia hạn thêm 6 tháng.
+- **Vợ/chồng đi kèm:** Có thể xin visa đi cùng nhưng **không có quyền tự động đi làm tại chỗ cho doanh nghiệp Estonia** theo diện phụ thuộc này.
 - **Lưu ý thuế:** Nếu ở dưới 183 ngày trong 12 tháng và không lập cư trú thuế chính tại Estonia, thu nhập nước ngoài thường không bị đánh thuế thu nhập cá nhân tại đây.
 
 ## 3. EU Blue Card (đi làm chuyên môn)
@@ -31,6 +32,7 @@ Nếu bạn nhắm thẳng định cư, hãy tìm offer từ công ty tại Esto
   - Mức chuẩn: **€37.152/năm (~1,04 tỷ VND)** (bằng 1,5 lần mức lương trung bình quốc gia).
   - Ngành thiếu hụt / MINT (kỹ thuật, công nghệ, khoa học): **€35.664/năm (~996,8 triệu VND)**.
 - **Điều kiện:** Hợp đồng tối thiểu 6 tháng và bằng đại học hoặc kinh nghiệm chuyên môn tương đương.
+- **Quyền đi làm của vợ/chồng:** Vợ hoặc chồng sang theo thẻ cư trú tạm thời (*TRP*) diện đoàn tụ gia đình của người giữ TRP đi làm hoặc EU Blue Card được **quyền đi làm tự do tại Estonia** mà không cần xin giấy phép lao động riêng.
 
 ## 4. Startup Visa cho người làm công nghệ
 
@@ -39,7 +41,7 @@ Nếu bạn nhắm thẳng định cư, hãy tìm offer từ công ty tại Esto
 - **Điều kiện cốt lõi:** Dự án phải dựa trên công nghệ, có khả năng mở rộng quy mô toàn cầu (mô hình truyền thống như quán cà phê, tư vấn nội địa không được duyệt).
 - **Xét duyệt:** Phải được **Startup Committee** của Estonia chấp thuận trước khi xin visa/thẻ cư trú (thường xét trong khoảng 10 ngày làm việc).
 - **[Chứng minh tài chính](/vi/blog/what-is-proof-of-funds/):** Tối thiểu **€880/tháng (~24,6 triệu VND)** chi phí sinh hoạt.
-- **Quyền lợi:** Có thể chuyển lên thẻ cư trú tạm thời (*TRP*) cho nhà sáng lập startup thời hạn tối đa **5 năm**.
+- **Quyền lợi:** Có thể chuyển lên thẻ cư trú tạm thời (*TRP*) cho nhà sáng lập startup thời hạn tối đa **5 năm**. Vợ hoặc chồng đi kèm diện Startup cũng được phép đi làm tại Estonia (nếu đi theo visa D thì chủ lao động cần đăng ký với PPA trước khi làm, còn khi giữ TRP đoàn tụ thì được làm tự do).
 
 ## 5. Thường trú và quốc tịch
 

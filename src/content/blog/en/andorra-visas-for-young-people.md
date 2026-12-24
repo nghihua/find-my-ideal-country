@@ -13,6 +13,7 @@ Bài này mình tổng hợp theo khung pháp lý mới nhất năm 2026 (gồm 
 - **Andorra không phải thành viên EU hay khối Schengen.** Cầm thẻ cư trú Andorra không tự động cho bạn quyền làm việc hay tự do định cư khắp EU (xem thêm [sự khác nhau giữa EU, EEA và Schengen](/vi/blog/eu-eea-schengen-difference/)). Việc ra vào đất nước này thực tế phải đi ngang qua Pháp hoặc Tây Ban Nha nên bạn vẫn cần chú ý điều kiện visa Schengen khi di chuyển.
 - **Khoản €50.000 đóng cho nhà nước (AFA) không còn được hoàn lại nữa.** Trước đây nhiều bài viết cũ bảo đây là tiền "đặt cọc", nghỉ sống thì rút về. Nhưng theo **Luật 2/2026**, khoản này đã đổi thành **phí đóng góp nhà nước không hoàn lại**.
 - **Không có chuyện mua nhà rồi tự động có quốc tịch.** Andorra không có chương trình bán quốc tịch theo đầu tư. Đầu tư chỉ mua được thẻ cư trú thôi.
+- **Cư trú thụ động không phải visa Digital Nomad thông thường (còn diện D.3 riêng lại rất kén chỗ).** Nhiều bạn nhầm diện thụ động của Andorra là đường cho dân làm remote, nhưng thực tế diện thụ động đòi đầu tư tới **€1.000.000** và phí AFA **€50.000**. Andorra có diện cư trú riêng cho **Digital Nomad (mã D.3)** miễn khoản phí AFA €50.000 và chỉ yêu cầu ở **90 ngày/năm**, nhưng phải được Bộ Kinh tế chấp thuận trước, chứng minh thu nhập ngoài Andorra tối thiểu **300% lương tối thiểu** (khoảng **€4.706/tháng**, tức ~131,5 triệu VND) và nằm trong **hạn ngạch (quota)** rất hẹp mỗi năm.
 - **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt** và cũng không cho phép **song tịch** với người nhập tịch.
 
 ## 2. Cư trú chủ động (Active Residency: đi làm hoặc mở công ty)
@@ -37,9 +38,13 @@ Theo Luật 2/2026, con số tài chính mới cao hơn hẳn giai đoạn trư�
 
 Cả diện chủ động lẫn thụ động đều bị giới hạn số lượng chỗ theo từng đợt mở hạn ngạch trong năm của chính phủ.
 
-## 4. Quốc tịch: 20 năm và bỏ hộ chiếu cũ
+- **Quyền đi làm của vợ/chồng (đoàn tụ gia đình):** Nếu người bảo lãnh giữ thẻ **cư trú chủ động** (thường sau tối thiểu 3 tháng cư trú mới nộp hồ sơ đoàn tụ), vợ/chồng đi kèm được cấp thẻ cư trú và có thể xin việc làm tại Andorra (vẫn cần đăng ký hợp đồng lao động theo quy định và hạn ngạch hiện hành). Ngược lại, vợ/chồng đi theo diện **cư trú thụ động** bị cấm làm việc hưởng lương tại thị trường lao động địa phương.
+
+## 4. Thẻ dài hạn (1+2+2+10) và quốc tịch 20 năm
 
 Đây là phần khiến nhiều người trẻ giật mình nếu mục tiêu cuối cùng là đổi hộ chiếu (đọc thêm [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/)):
+
+- **Lộ trình gia hạn thẻ dài hạn (tách riêng với quốc tịch):** Andorra không có mốc "thường trú nhân 5 năm" kiểu EU mà đi theo thang gia hạn nhiều bậc. Với diện **chủ động**, thẻ thường cấp theo nấc **1 năm + 2 năm + 2 năm** rồi tiến tới thẻ **10 năm** (công dân Tây Ban Nha, Pháp, Bồ Đào Nha được rút nhanh hơn nhờ hiệp định song phương, còn các quốc tịch ngoài EU thường thêm bước gia hạn 3 năm trước khi lên thẻ 10 năm). Với diện **thụ động** và **D.3 Digital Nomad**, thang gia hạn là **2 + 2 + 3 + 10 năm**. Có thẻ 10 năm chỉ giúp bạn ở dài hạn ổn định, hoàn toàn tách biệt với mốc **20 năm** xin quốc tịch.
 
 - **Thời gian cư trú tiêu chuẩn:** **20 năm** cư trú hợp pháp liên tục tại Andorra (phải chứng minh giai đoạn cuối sống liên tục không gián đoạn).
 - **Diện rút gọn 10 năm:** Chỉ áp dụng cho người hoàn thành chương trình học bắt buộc tại Andorra hoặc trẻ em sinh ra tại Andorra có cha/mẹ đã cư trú hợp pháp đủ 10 năm.

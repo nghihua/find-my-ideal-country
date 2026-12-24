@@ -13,6 +13,7 @@ Mình gom lại các quy định hiện hành từ Cơ quan Di trú New Zealand 
 - **Cứ nộp đơn Working Holiday New Zealand là đi được:** Chỉ có **200 suất/năm** cho Việt Nam, mở cổng một ngày cố định theo nguyên tắc ai nhanh tay trước được trước nên thường hết rất nhanh.
 - **Visa AEWV vẫn bắt buộc lương trên mức trung vị cứng:** Đã đổi từ ngày **10/3/2025**. Chủ lao động xin AEWV không còn bị ép mức lương trung vị cứng nữa, chỉ cần trả ít nhất lương tối thiểu và đúng giá thị trường. Nhưng mức lương trung vị di trú (**35,00 NZD/giờ**, ~491.000 đồng/giờ, áp dụng từ 9/3/2026) vẫn được dùng để xét **thường trú (SMC / Green List)** và bảo lãnh gia đình.
 - **Có Resident Visa là ra vào New Zealand thoải mái mãi mãi:** Resident Visa cho bạn ở vô thời hạn, nhưng điều kiện đi lại ra vào chỉ có hạn trong 2 năm đầu. Phải giữ đủ 2 năm và đáp ứng cam kết thì mới nâng lên **Permanent Resident Visa (PRV)** để tự do ra vào vĩnh viễn.
+- **Không có visa Digital Nomad riêng để ở dài hạn:** New Zealand cho phép người giữ visa du lịch hoặc NZeTA làm việc từ xa cho công ty ngoài New Zealand, nhưng không được làm cho chủ lao động địa phương và thời gian này không tính vào đường định cư PR.
 
 ## 2. Working Holiday (200 suất/năm)
 
@@ -33,6 +34,8 @@ Chi tiết hơn bạn xem ở bài [Working Holiday visa là gì](/vi/blog/what-
 Nếu xin được việc tại công ty nằm trong danh sách chủ lao động được công nhận (*Accredited Employer*), bạn có thể xin **AEWV**:
 - Từ **10/3/2025**, yêu cầu kinh nghiệm cho các nhóm nghề thấp hơn giảm từ 3 xuống **2 năm** (hoặc dùng bằng cấp đạt chuẩn NZQCF tương ứng).
 - Thời hạn ở liên tục tối đa với nhóm nghề kỹ năng thấp hơn (cấp 4 và 5) cũng được kéo lên tới **3 năm**.
+
+**Quyền làm việc cho vợ/chồng đi kèm:** Người giữ **AEWV** làm nghề bậc **ANZSCO 1–3** đạt tối thiểu 80% lương trung vị (**28,00 NZD/giờ**, ~392.000 đồng/giờ theo mốc trung vị 35 NZD/giờ) có thể bảo lãnh vợ/chồng hoặc bạn đời sang theo diện visa làm việc mở (*Partner of a Worker Work Visa*), còn nhóm nghề bậc 4–5 bị hạn chế hơn nhiều (trừ khi đạt từ 1,5 lần lương trung vị, thuộc Green List hoặc các thỏa thuận ngành đặc thù). Khi lên diện **SMC** hoặc **Green List**, vợ/chồng hợp pháp được nộp chung hồ sơ thường trú và có quyền làm việc toàn thời gian.
 
 ## 5. Lên thẻ cư trú (Resident Visa): SMC 6 điểm và Green List
 

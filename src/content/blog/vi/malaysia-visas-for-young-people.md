@@ -22,13 +22,14 @@ Dành cho lao động nước ngoài có công ty tại Malaysia bảo lãnh (qu
 - **Category I:** lương cơ bản từ **20.000 MYR/tháng trở lên** (~125 triệu đồng, tăng từ 10.000 MYR cũ). Thời hạn cộng dồn tối đa **10 năm**.
 - **Category II:** từ **10.000 đến 19.999 MYR/tháng** (~62,5 đến 125 triệu đồng, tăng từ 5.000–9.999 MYR cũ). Thời hạn cộng dồn tối đa **10 năm**.
 - **Category III:** từ **5.000 đến 9.999 MYR/tháng** (~31,3 đến 62,5 triệu đồng, tăng từ 3.000–4.999 MYR cũ). Riêng ngành sản xuất và dịch vụ liên quan sản xuất sàn là **7.000 MYR/tháng** (~43,8 triệu đồng). Thời hạn tối đa **5 năm**. Điểm mới là nhóm Cat III nay đã được bảo lãnh người phụ thuộc (*Dependant Pass*).
+- **Quyền làm việc của vợ/chồng (*Dependant Pass*):** người phụ thuộc đi theo EP (Category I, II hoặc III) **không có quyền tự động đi làm** trên thẻ Dependant Pass. Nếu nhận được việc làm tại Malaysia, công ty tuyển dụng phải nộp hồ sơ xin **Employment Pass (EP) riêng** qua hệ thống ESD, và bạn phải hủy hoặc rút ngắn thẻ Dependant Pass cũ vì không được giữ hai thẻ cư trú cùng lúc.
 
 ## 3. Visa làm từ xa: DE Rantau Nomad Pass
 
 Đây là diện rất hợp với người trẻ làm remote hoặc freelance cho công ty nước ngoài (thuộc chương trình của MDEC):
 - **Ngành công nghệ / digital:** thu nhập tối thiểu khoảng **24.000 USD/năm** (~627 triệu đồng).
 - **Ngành phi công nghệ:** thu nhập tối thiểu khoảng **60.000 USD/năm** (~1,57 tỷ đồng).
-- Không dẫn thẳng tới PR nhưng rất tiện để sống hợp pháp dài hạn ở Kuala Lumpur hoặc Penang.
+- Không dẫn thẳng tới PR nhưng rất tiện để sống hợp pháp dài hạn ở Kuala Lumpur hoặc Penang. Vợ/chồng đi theo diện người phụ thuộc của **DE Rantau** cũng **không được phép đi làm** (kể cả làm việc tại chỗ ở Malaysia), muốn làm hợp pháp phải tự đáp ứng điều kiện xin DE Rantau hoặc EP riêng.
 
 ## 4. Du học (Student Pass)
 

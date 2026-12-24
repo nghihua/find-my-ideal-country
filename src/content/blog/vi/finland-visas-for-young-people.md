@@ -11,6 +11,7 @@ Thiệt ra vài năm gần đây Phần Lan đã siết luật nhập cư khá m
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Phần Lan chỉ ký hiệp định song phương với 4 nước là Úc, Canada, New Zealand và Nhật Bản. Việt Nam không có tên trong danh sách.
+- **Không có visa Digital Nomad:** Phần Lan không có thị thực riêng cho người làm việc từ xa hưởng lương từ nước ngoài. Nếu muốn tự làm việc tự do tại đây, bạn phải xin giấy phép cư trú diện tự doanh (*self-employment*) hoặc diện khởi nghiệp (*Startup Permit*) có Business Finland thẩm định, chứ không thể chỉ mang laptop sang ở dài hạn.
 - **[Au Pair](/vi/blog/what-is-au-pair/):** Khác với Na Uy (đã bỏ từ 2024), Phần Lan vẫn giữ diện Au Pair cho người 17 đến 30 tuổi, tối đa 1 năm, làm việc nhẹ tối đa 25 tiếng/tuần và phải học thêm tiếng hoặc văn hóa Phần Lan/Thụy Điển. Có điều đây chỉ là diện giao lưu văn hóa, không giúp bạn đi thẳng tới thường trú.
 
 ## 2. Đường đi làm: Lao động thường, Chuyên gia và EU Blue Card
@@ -43,6 +44,8 @@ Mức thu nhập ròng tối thiểu của người bảo lãnh phụ thuộc n�
 
 Mỗi thành viên đi kèm sẽ cộng thêm (ví dụ ở vùng Helsinki, thêm 1 con nhỏ cộng **610 EUR**, tức ~17 triệu đồng, tổng là **1.820 EUR/tháng**, khoảng 50,9 triệu đồng). Nếu người bảo lãnh là công dân Phần Lan thì vợ/chồng và con nhỏ được miễn điều kiện thu nhập này.
 
+Về quyền đi làm, vợ/chồng hoặc bạn đời đi cùng theo diện đoàn tụ với người giữ giấy phép lao động, chuyên gia (*Specialist*) hay [EU Blue Card](/vi/blog/what-is-eu-blue-card/) được cấp **quyền làm việc không giới hạn** tại Phần Lan (làm thuê hoặc tự doanh đều được, không cần xin thêm giấy phép lao động riêng). Nếu nộp hồ sơ đi cùng người diện chuyên gia hoặc Blue Card qua luồng *fast-track* trên Enter Finland, hồ sơ gia đình cũng được xử lý nhanh theo diện ưu tiên.
+
 ## 5. Thường trú và quốc tịch: luật mới siết hơn trước nhiều
 
 Đây là phần nhiều người đọc bài cũ hay bị nhầm nhất.
@@ -58,6 +61,8 @@ Từ ngày **8/1/2026**, Phần Lan áp dụng luật mới theo hướng siết
 Từ ngày **1/10/2024**, thời gian cư trú chuẩn để xin quốc tịch tăng từ 5 năm lên **8 năm**. Nếu đạt trình độ ngôn ngữ theo quy định (tiếng Phần Lan hoặc Thụy Điển mức tương đương YKI 3), bạn vẫn có thể xin ở mốc **5 năm**.
 
 Ngoài ra từ ngày **17/12/2025**, Phần Lan siết thêm vụ tự chủ tài chính: nếu bạn nhận trợ cấp thất nghiệp hoặc trợ cấp xã hội quá 3 tháng trong vòng 2 năm trước khi nộp đơn thì thường sẽ không được duyệt quốc tịch. Số ngày ra nước ngoài cũng bị giới hạn tối đa 365 ngày trong toàn giai đoạn (và không quá 90 ngày trong năm liền trước khi có quyết định).
+
+- **Song tịch:** Phần Lan **cho phép giữ song tịch**, nên bạn không bị buộc phải từ bỏ quốc tịch Việt Nam khi nhập tịch Phần Lan.
 
 ## Tóm gọn cho ai lười đọc
 

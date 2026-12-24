@@ -28,6 +28,9 @@ Mình gom lại các quy định hiện hành để bạn dễ hình dung. Tiề
 - Dành cho người làm từ xa hoặc freelance cho công ty/khách hàng ngoài nước Ý, có thể nộp quanh năm tại lãnh sự quán.
 - Yêu cầu chính: thu nhập hợp pháp tham chiếu tầm **25.000 đến 28.000+ EUR/năm** (~699 đến 783+ triệu đồng), có bảo hiểm y tế hợp lệ tại Ý, chỗ ở ổn định và tối thiểu **6 tháng kinh nghiệm** trong lĩnh vực đang làm.
 
+### Quyền đi làm của vợ/chồng
+- Vợ hoặc chồng sang Ý theo giấy phép cư trú diện đoàn tụ gia đình (*permesso di soggiorno per motivi familiari*) được phép **đi làm thuê lẫn tự kinh doanh hợp pháp** (có thể bắt đầu làm việc ngay từ lúc có biên nhận nộp hồ sơ bưu điện hợp lệ, không cần xin giấy phép lao động riêng).
+
 ## 3. Du học
 
 Du học vẫn là đường vào Ý phổ biến nhất với sinh viên Việt vì học phí công lập khá dễ thở và nhiều suất học bổng theo thu nhập gia đình.
@@ -38,7 +41,7 @@ Du học vẫn là đường vào Ý phổ biến nhất với sinh viên Việt
 ## 4. Thường trú và quốc tịch
 
 - **[Thường trú](/vi/blog/permanent-residence-vs-citizenship/) (EU Long-Term / *Carta di Soggiorno*):** sau **5 năm** cư trú hợp pháp liên tục, chứng minh thu nhập ổn định và thi đỗ tiếng Ý mức **[A2](/vi/blog/cefr-a1-a2-b1-b2-explained/)**.
-- **Quốc tịch:** sau **10 năm** cư trú hợp pháp liên tục với người ngoài EU, đóng thuế đầy đủ, thu nhập ổn định và thi đỗ tiếng Ý mức **B1**.
+- **Quốc tịch:** sau **10 năm** cư trú hợp pháp liên tục với người ngoài EU, đóng thuế đầy đủ, thu nhập ổn định và thi đỗ tiếng Ý mức **B1**. Ý **cho phép song tịch** theo Luật số 91/1992, không yêu cầu từ bỏ quốc tịch gốc khi nhập tịch (tùy quy định của Việt Nam đối với trường hợp của bạn).
 
 *(Về giấy tờ: cả Ý lẫn Việt Nam đều đã tham gia Công ước [Apostille](/vi/blog/apostille-vs-consular-legalization/), giúp thủ tục công nhận giấy tờ công đỡ nhiều khâu hơn trước.)*
 

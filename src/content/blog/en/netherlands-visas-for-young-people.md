@@ -11,6 +11,7 @@ Mình gom lại các quy định và mức lương năm 2026 từ Cơ quan Di tr
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Hà Lan không có hiệp định Working Holiday với Việt Nam.
+- **Không có visa Digital Nomad.** Hà Lan không có diện visa riêng cho người làm từ xa cho công ty nước ngoài. Ngoài đường đi làm qua công ty bảo lãnh (*Kennismigrant* / *EU Blue Card*) hoặc năm tìm việc *Zoekjaar*, người làm tự do phải xin diện tự doanh (*Zelfstandig ondernemer*) theo hệ thống chấm điểm giá trị kinh tế khá khắt khe (hộ chiếu Việt Nam cũng không nằm trong nhóm hiệp định DAFT như Mỹ hay Nhật).
 - **Ở đủ 5 năm bằng bất kỳ visa nào cũng lên được thường trú quốc gia:** Không đúng. Thời gian du học và năm tìm việc (*Zoekjaar*) được xếp vào nhóm **cư trú tạm thời**, nên không tính vào mốc 5 năm xin thẻ thường trú quốc gia thường (đồng hồ tính từ lúc bạn chuyển sang thẻ dài hạn như đi làm).
 - **Nhập tịch Hà Lan luôn được giữ quốc tịch Việt Nam:** Phần lớn trường hợp là không. Hà Lan có chính sách **hạn chế song tịch** và thường yêu cầu thôi quốc tịch gốc khi nhập tịch, trừ vài ngoại lệ (như kết hôn với công dân Hà Lan hoặc luật nước gốc không cho từ bỏ quốc tịch).
 
@@ -35,6 +36,9 @@ Phải do công ty nằm trong danh sách bảo lãnh được IND công nhận 
 ### [EU Blue Card](/vi/blog/what-is-eu-blue-card/)
 - **Mức chuẩn:** **5.942 EUR/tháng** (~166 triệu đồng), ngang mức Kennismigrant từ 30 tuổi.
 - **Mức ưu đãi** (ngành thiếu nhân lực hoặc mới tốt nghiệp): **4.754 EUR/tháng** (~133 triệu đồng).
+
+### Quyền đi làm của vợ/chồng (partner) đi kèm
+Vợ/chồng hoặc bạn đời đăng ký hợp pháp đi cùng người giữ visa **Kennismigrant** hoặc **EU Blue Card** sẽ nhận thẻ cư trú với ghi chú tự do tiếp cận thị trường lao động (*Arbeid vrij toegestaan, TWV niet vereist*). Nghĩa là người đi kèm được **tự do đi làm thuê cho bất kỳ công ty nào** (không cần công ty đó phải là *recognized sponsor*) hoặc làm tự do mà không cần giấy phép lao động riêng.
 
 ## 4. Thường trú (PR) và quốc tịch
 

@@ -11,6 +11,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ cơ qu
 ## 1. Hiểu nhầm phổ biến
 
 - **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt.** Bỉ không ký chương trình này với Việt Nam, nên không thể xách ba lô sang vừa chơi vừa làm theo diện đó.
+- **Không có visa Digital Nomad.** Bỉ không cấp visa riêng cho người làm từ xa cho công ty hoặc khách hàng nước ngoài. Muốn ở lại làm việc trên 90 ngày, bạn vẫn phải đi qua diện có công ty bảo lãnh (Single Permit / EU Blue Card) hoặc xin thẻ tự doanh (*Professional Card*) xét duyệt khá gắt.
 - **Không có một mức lương sàn chung cho cả nước.** Ở Bỉ, quyền lao động do từng vùng quản lý (Flanders, Wallonia, Brussels). Cùng một vị trí nhưng công ty đặt trụ sở ở vùng nào thì bạn phải đạt đúng ngưỡng [lương gộp](/vi/blog/gross-vs-net-salary/) của vùng đó.
 - **Đừng nghĩ phí nhập tịch còn rẻ như trước.** Con số €150 cũ đã bỏ rồi. Theo luật mới cộng điều chỉnh hàng năm, phí đăng ký xin quốc tịch Bỉ hiện là **€1.030 (~28,8 triệu VND)**, nộp trước và rớt cũng không hoàn lại.
 
@@ -33,6 +34,8 @@ Mức lương gộp tối thiểu năm 2026 chia theo 3 vùng:
 
 Lợi thế của diện EU Blue Card là được miễn bước chứng minh không tuyển được người bản địa. Điều kiện cơ bản gồm hợp đồng tối thiểu 6 tháng và bằng đại học từ 3 năm trở lên (hoặc kinh nghiệm tương đương trong một số ngành như CNTT).
 
+- **Quyền đi làm của vợ/chồng đi kèm:** Vợ/chồng sang Bỉ theo diện đoàn tụ gia đình của người giữ **Single Permit** hoặc **EU Blue Card**, sau khi đăng ký địa chỉ và nhận thẻ cư trú (thẻ A), sẽ được cấp quyền tiếp cận thị trường lao động không giới hạn (*arbeidsmarkt: onbeperkt* / *marché du travail : illimité*). Người đi kèm được **tự do đi làm thuê hoặc tự doanh** tại Bỉ mà không cần xin giấy phép lao động riêng.
+
 ## 3. Đường du học và năm tìm việc (Search Year)
 
 Du học là cách dễ tiếp cận nhất với người trẻ chưa có offer sẵn từ Bỉ. Sau khi tốt nghiệp bậc cao đẳng/đại học hoặc thạc sĩ ở Bỉ, bạn có thể xin **Search Year** (năm định hướng) để ở lại tối đa **12 tháng** tìm việc hoặc mở công ty.
@@ -49,10 +52,12 @@ Trong thời gian làm thủ tục Search Year, bạn vẫn được đi làm đ
 
 Bỉ là một trong những nước Tây Âu có lộ trình vào quốc tịch khá rõ ràng nếu bạn đi làm đóng thuế đều đặn (bạn có thể xem thêm sự khác nhau giữa [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/)).
 
+- **Thẻ thường trú (tách riêng với quốc tịch):** Sau **5 năm** cư trú hợp pháp liên tục (thời gian du học hoặc Search Year không được tính đủ 100% cho diện cư trú dài hạn EU), bạn có thể xin quyền cư trú vô thời hạn qua **thẻ B** (vô thời hạn, gia hạn thẻ mỗi 5 năm), hoặc xin lên **thẻ K** (định cư vĩnh viễn, thẻ 10 năm) hay **thẻ L** (cư trú dài hạn EU, thẻ 10 năm, hỗ trợ chuyển sang các nước EU khác). Ở cấp liên bang (IBZ), việc cấp thẻ B/K/L không đòi bài thi quốc tịch, chỉ cần chứng minh thu nhập ổn định và bảo hiểm y tế (lưu ý một số vùng có thể áp dụng yêu cầu hội nhập địa phương riêng).
 - **Thời gian cư trú:** Đủ **5 năm** cư trú hợp pháp liên tục với quyền lưu trú dài hạn ngay trước thời điểm nộp hồ sơ xin quốc tịch theo diện tuyên bố (*nationality declaration*).
 - **Kinh nghiệm làm việc:** Chứng minh quá trình đóng góp kinh tế, thường là tối thiểu 468 ngày làm việc (hoặc thời gian tự doanh tương đương) trong vòng 5 năm.
 - **Ngôn ngữ:** Nâng lên chuẩn **[B1](/vi/blog/cefr-a1-a2-b1-b2-explained/)** ở một trong ba ngôn ngữ chính thức (Hà Lan, Pháp hoặc Đức), kèm hoàn thành chương trình hội nhập tùy vùng.
 - **Lệ phí:** **€1.030 (~28,8 triệu VND)** nộp online qua cổng MyMinfin trước khi mang hồ sơ ra ủy ban xã/phường (*commune* / *stad*).
+- **Song tịch:** Bỉ **cho phép giữ song tịch**, nên khi nhập tịch Bỉ bạn không bị phía Bỉ yêu cầu phải từ bỏ quốc tịch Việt Nam.
 
 Lưu ý thêm: từ 11/9/2026 Việt Nam đã tham gia Công ước Apostille, Bỉ không nằm trong danh sách phản đối (như Đức, Áo, Séc), nên giấy tờ dân sự có thể dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) thay vì hợp pháp hóa lãnh sự rườm rà.
 

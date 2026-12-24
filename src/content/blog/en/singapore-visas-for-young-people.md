@@ -13,6 +13,7 @@ Mình gom lại các quy định hiện hành từ Bộ Nhân lực Singapore ([
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/) Pass:** Việt Nam không nằm trong danh sách các nước tham gia chương trình này của Singapore.
 - **Ở làm việc đủ 2 năm là tự động được cấp PR:** Không có chuyện tự động. Singapore (ICA) xét duyệt PR theo tổng thể hồ sơ (ngành nghề, lương, độ tuổi, gắn bó với xã hội, nhân khẩu học) và **không công khai công thức hay số điểm đậu PR**.
 - **Nhập tịch Singapore mà vẫn giữ quốc tịch Việt:** Không được. Singapore **không công nhận song tịch**; muốn lấy hộ chiếu Singapore thì bạn bắt buộc phải từ bỏ quốc tịch gốc.
+- **Không có visa Digital Nomad:** Singapore không cấp visa làm việc từ xa cho lao động tự do hay nhân viên công ty nước ngoài; khách nhập cảnh diện du lịch/thăm thân bị cấm làm việc dưới mọi hình thức.
 
 ## 2. Employment Pass (EP) và khung tính điểm COMPASS
 
@@ -36,6 +37,8 @@ Ngoài ra còn 2 tiêu chí cộng điểm thưởng nếu làm đúng ngành **
 - Dành cho nhân sự kỹ thuật, chuyên viên bậc trung có bằng cao đẳng/đại học hoặc chứng chỉ nghề phù hợp.
 - **Mức lương tối thiểu khởi điểm:** từ **3.300 SGD/tháng** (~66,3 triệu đồng) với người trẻ và tăng dần theo độ tuổi.
 - Điểm khó là công ty phải còn **hạn ngạch (quota)** tuyển người nước ngoài và phải đóng phí thuế lao động nước ngoài (*levy*) hằng tháng.
+
+**Quyền làm việc cho vợ/chồng đi kèm:** Người giữ **EP** hoặc **S Pass** có lương cố định tối thiểu **6.000 SGD/tháng** (~120 triệu đồng) mới bảo lãnh được vợ/chồng theo diện **Dependant's Pass (DP)**. Tuy nhiên thẻ DP không tự động cho phép đi làm: muốn làm thuê cho công ty tại Singapore, vợ/chồng bắt buộc phải có chủ lao động xin riêng một giấy phép lao động hợp lệ (**EP**, **S Pass** hoặc **Work Permit**), còn **Letter of Consent (LOC)** hiện chỉ áp dụng cho người giữ DP tự đứng tên mở/điều hành doanh nghiệp đủ điều kiện (hoặc vợ/chồng của diện cao cấp ONE Pass).
 
 ## 4. Thường trú (PR) và quốc tịch
 

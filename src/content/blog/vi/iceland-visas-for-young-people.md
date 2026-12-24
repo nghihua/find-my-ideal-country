@@ -34,11 +34,16 @@ Học đại học/thạc sĩ tại Iceland là ngõ vào khả thi nhất cho n
 - **Làm thêm khi học:** Sinh viên toàn thời gian được phép làm tối đa **15 giờ/tuần** trong kỳ học (nhưng vẫn cần xin giấy phép làm việc gắn với thẻ sinh viên theo quy định).
 - **Sau tốt nghiệp:** Sinh viên tốt nghiệp bằng cấp tại trường đại học Iceland có thể xin **giấy phép tìm việc lên tới 18 tháng** để ở lại tìm vị trí chuyên môn và đổi sang thẻ lao động.
 
-## 4. Thường trú và quốc tịch 7 năm
+## 4. Quyền đi làm của vợ/chồng đi kèm
+
+Vợ/chồng hoặc bạn đời sống chung hợp pháp có thể xin thẻ cư trú diện đoàn tụ gia đình theo người đi làm chính. Theo hướng dẫn của Cục Di trú Iceland (*Ísland.is*), vợ/chồng của người giữ giấy phép lao động diện **chuyên gia (*expert knowledge*)** được phép đi làm tại Iceland mà **không cần xin giấy phép lao động riêng** sau khi có thẻ cư trú. Ngược lại, nếu người bảo lãnh giữ các loại giấy phép lao động phổ thông hoặc diện thiếu hụt nhân lực khác, vợ/chồng phải có hợp đồng lao động và xin cấp **giấy phép lao động riêng** trước khi bắt đầu làm việc.
+
+## 5. Thường trú và quốc tịch 7 năm
 
 - **Thường trú nhân:** Phải giữ thẻ cư trú hợp pháp đủ điều kiện liên tục trước khi nộp đơn (thời gian học chỉ được tính phần giới hạn), tự chủ tài chính và không vi phạm pháp luật (xem thêm [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/)).
 - **Quốc tịch Iceland:** Mốc chuẩn là **7 năm** cư trú hợp pháp liên tục (mỗi chu kỳ 12 tháng không được ở nước ngoài quá tổng cộng **90 ngày**).
-- **Điều kiện đi kèm:** Đang giữ thẻ thường trú nhân hợp lệ lúc nộp đơn, thi đỗ bài thi **tiếng Iceland** chính thức, chứng minh thu nhập hợp pháp, không nợ thuế và lý lịch sạch.
+- **Điều kiện đi kèm:** Đang giữ thẻ thường trú nhân hợp lệ lúc nộp đơn, thi đỗ bài thi **tiếng Iceland** chính thức (trình độ tương đương khoảng **[A2](/vi/blog/cefr-a1-a2-b1-b2-explained/)**, theo khung mục tiêu A1-A2 sau khoảng 240 giờ học trong mô tả của Ísland.is), chứng minh thu nhập hợp pháp, không nợ thuế và lý lịch sạch.
+- **Song tịch:** Iceland **cho phép giữ song tịch** (áp dụng từ năm 2003), tức bạn không bị bắt buộc phải bỏ quốc tịch gốc khi nhập tịch Iceland.
 
 Giấy tờ dân sự Việt Nam có thể dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) khi làm hồ sơ ở Iceland sau ngày 11/9/2026.
 

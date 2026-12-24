@@ -30,6 +30,7 @@ Nếu đã có bằng đại học (tối thiểu 3 năm) và nhận được h�
 - **Mức lương sàn chuẩn:** **50.700 EUR/năm** (~1,42 tỷ đồng) trước thuế.
 - **Mức lương ưu đãi** (cho ngành thiếu nhân lực hoặc sinh viên mới tốt nghiệp đại học trong vòng 3 năm): **45.934,20 EUR/năm** (~1,28 tỷ đồng) trước thuế.
 - Không cần mở tài khoản phong tỏa vì hợp đồng lao động đã chứng minh đủ thu nhập.
+- **Quyền đi làm của vợ/chồng đi kèm:** Vợ/chồng sang Đức theo diện đoàn tụ gia đình của người giữ **EU Blue Card** hoặc lao động tay nghề cao được cấp quyền làm việc tự do (*Erwerbstätigkeit erlaubt*), tức có thể đi làm thuê hoặc tự kinh doanh mà không cần xin giấy phép lao động riêng. Riêng vợ/chồng của người giữ **EU Blue Card** còn được miễn yêu cầu chứng chỉ tiếng Đức A1 khi nộp hồ sơ đoàn tụ.
 
 ## 4. Thẻ cơ hội tìm việc (Chancenkarte)
 
@@ -45,7 +46,13 @@ Các trường đại học công lập ở Đức nhìn chung vẫn miễn ho�
 - **Tài khoản phong tỏa (*Sperrkonto*):** **992 EUR/tháng** (~27,7 triệu đồng), tức **11.904 EUR/năm** (~333 triệu đồng).
 - **Sau khi tốt nghiệp:** sinh viên quốc tế được xin giấy phép tìm việc tại Đức tối đa 18 tháng để kiếm việc đúng ngành học.
 
-## 6. Thường trú và quốc tịch
+## 6. Làm tự do (Freiberufler) và chuyện làm từ xa
+
+Đức **không có visa Digital Nomad** dành cho nhân viên làm remote toàn thời gian cho một công ty nước ngoài duy nhất (nếu làm vậy dễ bị xem là lao động ngụy trang *Scheinselbständigkeit*).
+
+Thay vào đó, nếu làm chuyên môn độc lập (như CNTT, thiết kế, viết lách, dịch thuật, kỹ thuật, tư vấn, giảng dạy), bạn có thể xin giấy phép cư trú cho nghề tự do (**Freiberufler**, theo điều 21 khoản 5 Luật Cư trú *AufenthG*). Điều kiện cốt lõi là phải có bằng cấp hoặc năng lực chuyên môn phù hợp, thư xác nhận ý định hợp tác (*Absichtserklärung*) hoặc hợp đồng từ nhiều khách hàng (thường từ 2 khách hàng trở lên, có nhu cầu thực tế gắn với thị trường Đức), chứng minh đủ tài chính trang trải chi phí và bảo hiểm y tế hợp lệ tại Đức.
+
+## 7. Thường trú và quốc tịch
 
 - **[Thường trú](/vi/blog/permanent-residence-vs-citizenship/) (*Niederlassungserlaubnis*):** người giữ EU Blue Card có lợi thế rất lớn vì có thể xin thường trú chỉ sau **27 tháng** (với tiếng Đức A1) hoặc **21 tháng** (nếu đạt B1). Các diện lao động tay nghề thường cũng có lộ trình rút ngắn hơn trước (như 3 năm kèm tiếng B1 tùy trường hợp).
 - **Quốc tịch (*Einbürgerung*):** theo luật cải cách từ tháng 6/2024 (và sau khi bỏ mốc 3 năm vào 30/10/2025), thời gian cư trú chuẩn là **5 năm**, cần tự nuôi sống bản thân (không phụ thuộc trợ cấp xã hội), đạt tiếng Đức **B1** và thi đỗ bài kiểm tra công dân (*Einbürgerungstest*). Điểm cộng lớn nhất là Đức **cho phép giữ song tịch**.

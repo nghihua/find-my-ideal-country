@@ -22,7 +22,7 @@ Mình gom lại các quy định hiện hành từ cổng xuất nhập cảnh H
 ## 3. Đi làm: E-9 (EPS), E-7-4 và E-7-1
 
 ### Lao động phổ thông E-9 (chương trình EPS)
-- Dành cho các ngành sản xuất chế tạo, xây dựng, nông nghiệp, ngư nghiệp. Phải thi đỗ **EPS-TOPIK** và kiểm tra tay nghề qua kênh chính phủ Việt Nam (Trung tâm Lao động Ngoài nước, `colab.gov.vn`). Hợp đồng chuẩn tối đa **4 năm 10 tháng**.
+- Dành cho các ngành sản xuất chế tạo, xây dựng, nông nghiệp, ngư nghiệp. Phải thi đỗ **EPS-TOPIK** và kiểm tra tay nghề qua kênh chính phủ Việt Nam (Trung tâm Lao động Ngoài nước, `colab.gov.vn`). Hợp đồng chuẩn tối đa **4 năm 10 tháng**, và diện này **không được bảo lãnh vợ/chồng hay con cái sang sống cùng**.
 
 ### Chuyển lên kỹ năng tay nghề dài hạn (E-7-4)
 Dành cho người đã ở Hàn hợp pháp tối thiểu **4 năm** trong 10 năm gần nhất (diện E-9, E-10 hoặc H-2):
@@ -32,11 +32,20 @@ Dành cho người đã ở Hàn hợp pháp tối thiểu **4 năm** trong 10 n
 ### Lao động chuyên môn (E-7-1)
 - Dành cho kỹ sư, lập trình viên, thiết kế, chuyên viên văn phòng có bằng thạc sĩ hoặc cử nhân kèm kinh nghiệm phù hợp.
 - Mức lương [trước thuế](/vi/blog/gross-vs-net-salary/) tối thiểu khoảng **31,12 triệu KRW/năm** (~607 triệu đồng). Công ty bảo lãnh phải đáp ứng tỷ lệ nhân sự Hàn Quốc và không nợ thuế.
+- **Quyền làm việc của vợ/chồng (visa phụ thuộc F-3):** người giữ E-7 được bảo lãnh vợ/chồng theo visa **F-3**, nhưng F-3 **không tự động có quyền đi làm**. Muốn làm việc hợp pháp, người vợ/chồng phải xin giấy phép hoạt động ngoài tư cách cư trú tại cục xuất nhập cảnh (thường chỉ xét cho công việc chuyên môn đủ chuẩn, không áp dụng cho lao động phổ thông) hoặc tự xin chuyển sang visa lao động riêng (như E-7).
 
-## 4. Cư trú dài hạn tính điểm (F-2-7) và vĩnh trú (F-5)
+## 4. Visa làm việc từ xa: F-1-D (Workation)
+
+Hàn Quốc có visa **F-1-D (Workation / Digital Nomad)** cho người làm remote hoặc điều hành doanh nghiệp ở nước ngoài (cấm nhận việc hoặc tạo thu nhập từ công ty/khách hàng tại Hàn Quốc):
+
+- **Ngưỡng thu nhập:** dựa trên **GNI bình quân đầu người** năm trước của Hàn Quốc (quanh mức ~52,4 triệu KRW, tức ~1,02 tỷ đồng). Mốc chuẩn thường gặp là **2 lần GNI** (~104,8 triệu KRW/năm, ~2,04 tỷ đồng) nếu sống ở vùng thủ đô Seoul với nhóm từ 35 tuổi trở lên hoặc đi cùng gia đình. Sau khi chính thức hóa chương trình vào năm 2026, Bộ Tư pháp có áp dụng thang **1x đến 2x GNI** tùy độ tuổi (18–34 tuổi được mức thấp hơn) và khu vực ngoài Seoul.
+- **Điều kiện kèm theo:** có ít nhất **1 năm kinh nghiệm** làm việc ở công ty/doanh nghiệp ngoài Hàn Quốc, bảo hiểm y tế tư nhân tối thiểu **100 triệu KRW** (~1,95 tỷ đồng) và lý lịch tư pháp có Apostille.
+- **Thời hạn và định cư:** cấp từng năm (trước đây thí điểm tối đa **2 năm**, từ bản chính thức giữa năm 2026 được mở rộng gia hạn tới tối đa **3 năm**), nhưng **không cộng năm trực tiếp để lên vĩnh trú F-5**.
+
+## 5. Cư trú dài hạn tính điểm (F-2-7) và vĩnh trú (F-5)
 
 ### Visa F-2-7 (cần đạt 80/170 điểm)
-Khác với E-7 bị gắn vào một công ty bảo lãnh, F-2-7 cho phép bạn **tự do đổi việc**, làm nhiều ngành hoặc mở kinh doanh nhất định.
+Khác với E-7 bị gắn vào một công ty bảo lãnh, F-2-7 cho phép bạn **tự do đổi việc**, làm nhiều ngành hoặc mở kinh doanh nhất định. Khi người chính chuyển lên F-2-7, vợ/chồng đi kèm cũng được điều chỉnh sang diện phụ thuộc nhóm F-2 tương ứng, giúp quyền đi làm tại Hàn Quốc linh hoạt hơn hẳn so với F-3 (vẫn nên kiểm tra điều kiện chi tiết từng thời điểm trên HiKorea).
 
 **Cách tính thang 170 điểm của F-2-7:**
 - **Thu nhập năm trước (tối đa 60 điểm):** yếu tố nặng ký nhất, dựa trên giấy chứng nhận thu nhập nộp thuế năm gần nhất.

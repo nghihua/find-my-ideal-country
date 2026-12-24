@@ -14,6 +14,7 @@ Mình tổng hợp các quy định mới nhất từ Bộ Doanh nghiệp Irelan
 - **Có thẻ cư trú Ireland là tự do đi lại khắp châu Âu như Schengen:** Không đúng. Ireland thuộc [EU/EEA](/vi/blog/eu-eea-schengen-difference/) nhưng **không nằm trong khối Schengen**, nên bạn muốn sang Pháp, Đức hay Hà Lan du lịch vẫn phải xin visa Schengen riêng.
 - **Ireland cũng cấp [EU Blue Card](/vi/blog/what-is-eu-blue-card/):** Không có. Ireland không tham gia chương trình EU Blue Card mà dùng hệ thống giấy phép lao động riêng (Critical Skills và General).
 - **Thời gian du học (Stamp 2) được tính vào 5 năm xin quốc tịch:** Không tính nha. Đồng hồ quốc tịch chỉ bắt đầu tính khi bạn chuyển sang các thẻ làm việc đủ điều kiện (như Stamp 1 từ giấy phép lao động hoặc Stamp 4).
+- **Không có visa Digital Nomad:** Ireland không có visa dành riêng cho người làm việc từ xa cho công ty nước ngoài (diện Stamp 0 chỉ dành cho người độc lập tài chính/nghỉ hưu và cấm đi làm).
 
 ## 2. Du học (Stamp 2) và ở lại sau tốt nghiệp (Stamp 1G)
 
@@ -44,10 +45,12 @@ Dành cho các ngành thiếu nhân lực trọng điểm (công nghệ, kỹ th
 - **Mức lương chuẩn:** **36.605 EUR/năm** (~1,02 tỷ đồng).
 - **Một số ngành đặc thù** (trợ lý y tế, chăm sóc tại nhà, nông nghiệp/chế biến thực phẩm): **32.691 EUR/năm** (~914 triệu đồng).
 
+**Quyền làm việc cho vợ/chồng đi kèm:** Người giữ **CSEP** được bảo lãnh vợ/chồng hoặc bạn đời sang ngay lập tức và cấp thẻ **Stamp 1G** để đi làm tự do không cần giấy phép lao động riêng (chỉ hạn chế tự mở doanh nghiệp). Người giữ **GEP** cũng có thể bảo lãnh vợ/chồng sang cấp **Stamp 1G** theo diện đoàn tụ gia đình sau khi đáp ứng điều kiện cư trú và thu nhập (thường sau 12 tháng làm việc tại Ireland).
+
 ## 4. Thường trú (Stamp 4) và quốc tịch
 
 - **Stamp 4:** như trên, đi đường **CSEP** mất **21 tháng** (còn GEP thường mất 5 năm).
-- **Quốc tịch:** cần **5 năm (60 tháng)** cư trú hợp pháp được tính (*reckonable residence*, không tính Stamp 2) trong vòng 9 năm gần nhất, trong đó 12 tháng cuối phải ở liên tục. Ireland là nước nói tiếng Anh thuộc EU nên hộ chiếu Ireland rất giá trị về sau.
+- **Quốc tịch:** cần **5 năm (60 tháng)** cư trú hợp pháp được tính (*reckonable residence*, không tính Stamp 2) trong vòng 9 năm gần nhất, trong đó 12 tháng cuối phải ở liên tục. Ireland là nước nói tiếng Anh thuộc EU nên hộ chiếu Ireland rất giá trị về sau, và Ireland **cho phép giữ song tịch**, không bắt buộc từ bỏ quốc tịch gốc khi nhập tịch.
 
 *(Về thủ tục giấy tờ: cả Ireland lẫn Việt Nam đều đã tham gia Công ước [Apostille](/vi/blog/apostille-vs-consular-legalization/), giúp việc xác nhận giấy tờ công đỡ nhiều khâu hơn trước.)*
 

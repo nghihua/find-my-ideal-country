@@ -11,6 +11,7 @@ Tuy nhiên hệ thống visa Nhật đang chuyển mình khá mạnh, nhất là
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Nhật Bản không ký hiệp định Working Holiday với Việt Nam.
+- **Visa Digital Nomad (tối đa 6 tháng):** Nhật có visa Digital Nomad (nhóm *Designated Activities*) cho người làm từ xa có thu nhập từ **10.000.000 JPY/năm** (~1,62 tỷ đồng) kèm bảo hiểm y tế tư nhân tối thiểu **10.000.000 JPY**. Tuy nhiên visa này hạn tối đa **6 tháng, không được gia hạn** (phải rời Nhật ít nhất 6 tháng mới xin lại được), **không tính năm lên vĩnh trú**, và **chỉ mở cho hộ chiếu thuộc nhóm nước vừa được miễn visa ngắn hạn vừa có hiệp định thuế với Nhật** nên hộ chiếu Việt Nam hiện không thuộc diện xin được (trừ trường hợp có thêm quốc tịch đủ điều kiện).
 - **[Au Pair](/vi/blog/what-is-au-pair/):** Nhật Bản không có visa Au Pair chính thức.
 - **Nhập quốc tịch Nhật mà vẫn giữ quốc tịch Việt:** Nhật không công nhận song tịch. Muốn nhập tịch (thường sau 5 năm cư trú) thì bạn phải thôi quốc tịch gốc, nên nhiều người Việt chọn dừng ở **vĩnh trú (Permanent Residence)**.
 - **Visa kỹ năng đặc định số 1 (*Tokutei Ginou 1*) là định cư luôn:** Không phải. Diện số 1 giới hạn tối đa **5 năm** và không được bảo lãnh vợ/chồng hay con nhỏ. Phải lên tới **số 2** mới được gia hạn không giới hạn và đưa gia đình sang.
@@ -34,6 +35,7 @@ Từ ngày **1/4/2027**, Nhật chính thức triển khai chương trình **Iku
 ## 3. Visa Kỹ sư / Nhân văn (Gijinkoku) và đường nhanh HSP
 
 - **Visa Kỹ sư, Chuyên viên Nhân văn, Dịch vụ Quốc tế (*Gijinkoku*):** diện phổ biến nhất cho người có bằng đại học hoặc cao đẳng chuyên môn (*senmon*) tại Nhật và nhận được offer từ công ty Nhật. Được gia hạn dài hạn và bảo lãnh gia đình.
+- **Quyền làm việc của vợ/chồng đi theo (*Kazoku Taizai*):** vợ/chồng đi theo diện phụ thuộc của người giữ *Gijinkoku* (hoặc HSP) không tự động được làm toàn thời gian, nhưng có thể xin giấy phép hoạt động ngoài tư cách (*Shikakugai Katsudo Kyoka*) để làm thêm tối đa **28 tiếng/tuần** quanh năm (không được nâng lên 40 tiếng vào kỳ nghỉ như du học sinh). Nếu muốn làm toàn thời gian, người vợ/chồng phải tự chuyển sang visa lao động riêng (khác hẳn diện **SSW 1** vốn không được bảo lãnh vợ/chồng).
 - **Nhân lực chất lượng cao (HSP - tính điểm):** chấm điểm dựa trên bằng cấp, kinh nghiệm, lương (mốc sàn thường tầm **3.000.000 JPY/năm**, tức ~485 triệu đồng, dù điểm cộng cao thường rơi vào các mức lương cao hơn), độ tuổi, tiếng Nhật, bằng tốt nghiệp trường top.
   - Đạt **70 điểm:** đủ điều kiện nộp đơn xin **[vĩnh trú](/vi/blog/permanent-residence-vs-citizenship/)** sau **3 năm** (thay vì 10 năm).
   - Đạt **80 điểm trở lên:** đủ điều kiện nộp đơn xin vĩnh trú chỉ sau **1 năm** giữ mức điểm đó liên tục.

@@ -14,6 +14,7 @@ Trước khi tính gì tiếp, gạch trước 2 diện hay bị hiểu nhầm n
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Nhiều bạn thấy Úc hay New Zealand có nên tưởng Na Uy cũng mở. Không có đâu. Na Uy chỉ ký hiệp định song phương với vài nước như Úc, Canada, Nhật Bản, New Zealand, Argentina. Việt Nam chưa nằm trong danh sách. Ngay cả với người đủ điều kiện thì giấy phép cũng chỉ tối đa 1 năm, giới hạn 6 tháng mỗi công ty và không được tính vào thường trú.
 - **[Au Pair](/vi/blog/what-is-au-pair/):** Ai còn đọc bài cũ trên mạng về diện này thì bỏ qua đi. Na Uy đã bãi bỏ hoàn toàn chương trình Au Pair cho người ngoài EU/EEA từ ngày 15/3/2024.
+- **Không có visa Digital Nomad:** Na Uy không có thị thực dành cho người làm việc từ xa hưởng lương nước ngoài. Nếu muốn xin diện tự doanh (*self-employed*) với tư cách lao động có tay nghề, bạn bắt buộc phải có hợp đồng cung cấp dịch vụ với một doanh nghiệp tại Na Uy và đáp ứng mức thu nhập theo chuẩn UDI (quần đảo Svalbard có quy chế riêng nhưng không dẫn tới cư trú hay định cư ở đất liền Na Uy).
 
 ## 2. Đường chắc ăn nhất: Lao động có tay nghề (Skilled Worker)
 
@@ -50,12 +51,15 @@ Từ ngày 1/2/2025, Na Uy nâng chuẩn thu nhập của người bảo lãnh l
 
 Các diện đoàn tụ gia đình thông thường được tính vào mốc thường trú, miễn là giấy tờ chứng minh mối quan hệ rõ ràng, đầy đủ ngay từ đầu.
 
+Về quyền đi làm, khi được cấp thẻ cư trú diện đoàn tụ gia đình theo người giữ diện **lao động có tay nghề (*Skilled Worker*)**, vợ/chồng hoặc bạn đời được **quyền làm việc tự do tại Na Uy** (làm mọi ngành nghề mà không cần xin thêm giấy phép lao động riêng). Tuy nhiên, trong thời gian chờ quyết định xét duyệt hồ sơ lần đầu tại Na Uy thì chưa được phép đi làm nếu chưa có giấy phép khác còn hiệu lực.
+
 ## 5. Thường trú và quốc tịch
 
 Qua được Na Uy mới là bước đầu, còn hai mốc sau mới giúp bạn ở lại ổn định:
 
 - **[Thường trú](/vi/blog/permanent-residence-vs-citizenship/) (Permanent Residence):** sống hợp pháp ít nhất 3 năm trên các diện đủ điều kiện, tự nuôi sống được bản thân (tầm **341.373 NOK/năm**, tức ~896 triệu đồng, trong 12 tháng gần nhất) và có lý lịch sạch. Từ 1/9/2025, người từ 18 đến 67 tuổi không còn tính số giờ học bắt buộc nữa mà phải thi đỗ bài nói tiếng Na Uy trình độ [A2](/vi/blog/cefr-a1-a2-b1-b2-explained/) và bài thi kiến thức xã hội.
 - **Quốc tịch (Citizenship):** ở 8 trong 11 năm gần nhất (hoặc rút xuống 6 trong 10 năm nếu đủ mức thu nhập cao theo quy định), thi đỗ bài nói tiếng Na Uy B1 và bài công dân (*statsborgersprøven*) hoặc bài kiến thức xã hội bằng tiếng Na Uy.
+- **Song tịch:** Na Uy **cho phép giữ song tịch** từ ngày 1/1/2020, nên bạn không phải từ bỏ quốc tịch Việt Nam khi nhập tịch Na Uy (miễn pháp luật nước còn lại cũng cho phép).
 
 ## Tóm gọn cho ai lười đọc
 

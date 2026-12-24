@@ -13,6 +13,7 @@ Tuy vậy, vài năm gần đây Úc siết khá mạnh các yêu cầu về tu�
 - **Cứ nộp hồ sơ là được đi Working Holiday Úc (462):** Không còn kiểu ai nhanh tay thì được. Úc đã áp dụng **bốc thăm (ballot)** trước khi nộp đơn; phải trúng thăm và nhận thư mời thì mới được nộp hồ sơ chính thức.
 - **Tốt nghiệp xong ở Úc chắc chắn ở lại được tới 40–50 tuổi bằng visa 485:** Đã đổi rồi. Giới hạn tuổi của visa tốt nghiệp (Subclass 485) nay là **35 tuổi trở xuống** với phần lớn bằng cấp (chỉ thạc sĩ nghiên cứu và tiến sĩ mới giữ mốc dưới 50).
 - **Đạt 65 điểm là cầm chắc thẻ thường trú (PR):** 65 chỉ là điểm sàn để nộp bày tỏ nguyện vọng (EOI). Nhiều ngành phổ biến trên thực tế đòi điểm cạnh tranh cao hơn rất nhiều mới nhận được thư mời.
+- **Không có visa Digital Nomad:** Úc không cấp visa riêng cho dân làm việc từ xa (Digital Nomad). Nếu dùng visa du lịch thông thường, bạn không có quyền làm việc từ xa dài hạn hay mở đường lên thường trú.
 
 ## 2. Working Holiday (Subclass 462)
 
@@ -56,6 +57,8 @@ Với đa số bạn trẻ muốn tìm đường ở lại lâu dài, du học r
 - **Kinh nghiệm làm việc đúng ngành** (tối đa 20 điểm cộng gộp): làm ngoài Úc từ 3 năm (+5), 5 năm (+10), 8 năm (+15); làm tại Úc từ 1 năm (+5), 3 năm (+10), 5 năm (+15), 8 năm (+20).
 - **Điểm cộng khác:** học tối thiểu 2 năm tại Úc (+5), học tại vùng regional (+5), hoàn thành chương trình Professional Year (+5), dịch thuật NAATI (+5), thạc sĩ nghiên cứu/tiến sĩ STEM tại Úc (+10).
 - **Tình trạng hôn nhân & bảo lãnh:** độc thân hoặc vợ/chồng là công dân/PR Úc (+10), vợ/chồng có tiếng Anh + thẩm định tay nghề (+10), chỉ có tiếng Anh (+5); bảo lãnh bang **190** (+5 điểm) hoặc vùng regional **491** (+15 điểm).
+
+**Quyền làm việc cho vợ/chồng đi kèm:** Nếu đi cùng gia đình, vợ/chồng hoặc bạn đời hợp pháp (*de facto partner*) đứng chung hồ sơ trên visa **485**, **482** hay các diện thường trú/tạm trú tay nghề (**189/190/491**) đều được cấp quyền làm việc tự do tại Úc không giới hạn ngành nghề hay chủ lao động.
 
 ## 5. Quốc tịch
 

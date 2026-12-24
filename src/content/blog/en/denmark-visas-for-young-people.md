@@ -11,6 +11,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ Cơ qu
 ## 1. Hiểu nhầm phổ biến
 
 - **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt.** Đan Mạch không ký diện này với Việt Nam.
+- **Không có visa Digital Nomad.** Đan Mạch không có thị thực riêng cho người làm việc từ xa hưởng lương nước ngoài; muốn ở lại làm việc dài hạn bắt buộc phải có hợp đồng bảo lãnh theo diện lao động tại Đan Mạch hoặc diện khởi nghiệp được hội đồng chuyên môn thẩm định (*Start-up Denmark*).
 - **Đan Mạch không tham gia [EU Blue Card](/vi/blog/what-is-eu-blue-card/).** Dù là thành viên EU và [Schengen](/vi/blog/eu-eea-schengen-difference/), Đan Mạch giữ ngoại lệ về chính sách di trú và tự vận hành hệ thống giấy phép lao động riêng như Pay Limit Scheme hay Positive List.
 - **Làm thêm vượt giờ khi du học là bị theo dõi tự động.** SIRI đối chiếu trực tiếp với hệ thống thuế và thu nhập hàng tháng, nên chỉ cần làm lố trần 90 giờ/tháng trong kỳ học là có thể bị thu hồi thẻ.
 
@@ -32,7 +33,11 @@ Du học đại học/thạc sĩ là cách nhiều bạn trẻ Việt chọn đ�
 - **Kỳ nghỉ hè (tháng 6, 7, 8):** Được phép làm **toàn thời gian**.
 - **Lưu ý quan trọng:** Vì SIRI quét dữ liệu thuế tự động nên đừng để dồn giờ làm sang tháng sau hay nhận thêm ca vượt trần 90 giờ.
 
-## 4. Thường trú nhân và quốc tịch 9 năm
+## 4. Quyền đi làm của vợ/chồng đi kèm
+
+Vợ/chồng hoặc bạn đời sống chung hợp pháp của người giữ giấy phép lao động diện **Pay Limit Scheme** hoặc **Positive List** có thể nộp đơn theo diện thành viên gia đình đi cùng (*accompanying family*). Khi được cấp thẻ cư trú, người đi kèm có **toàn quyền làm việc** tại Đan Mạch (làm thuê cho bất kỳ chủ sử dụng lao động nào hoặc tự kinh doanh) mà không cần xin giấy phép lao động riêng.
+
+## 5. Thường trú nhân và quốc tịch 9 năm
 
 So với Phần Lan hay Pháp, chặng về đích ở Đan Mạch dài và khắt khe hơn (đọc thêm bài [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/)).
 
@@ -43,6 +48,7 @@ So với Phần Lan hay Pháp, chặng về đích ở Đan Mạch dài và kh�
   - Cư trú hợp pháp liên tục tối thiểu **9 năm** và đang giữ thẻ thường trú nhân.
   - Thi đỗ tiếng Đan Mạch **Prøve i Dansk 3 (PD3)** tương đương trình độ **[B2](/vi/blog/cefr-a1-a2-b1-b2-explained/)** và bài thi công dân (*indfødsretsprøven*).
   - Tự chủ tài chính nghiêm ngặt: có lịch sử làm việc toàn thời gian (thường tối thiểu 3,5 năm trong 4 năm gần nhất) và không nhận trợ cấp xã hội thuộc diện loại trừ.
+  - **Song tịch:** Đan Mạch **cho phép giữ song tịch** từ ngày 1/9/2015, tức bạn không bị buộc phải từ bỏ quốc tịch Việt Nam khi nhập tịch Đan Mạch (miễn tuân thủ quy định của nước còn lại).
 
 Giấy tờ dân sự từ Việt Nam làm hồ sơ ở Đan Mạch có thể dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) từ sau ngày 11/9/2026 (Đan Mạch không nằm trong danh sách phản đối Việt Nam).
 
