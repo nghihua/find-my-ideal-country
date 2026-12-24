@@ -12,6 +12,7 @@ import { showToast } from './toast';
 import { localizedRegionLabel } from './regionLabels';
 import { countrySlug } from './countrySlug';
 import { renderCountryFlagImg } from '../data/countryCodes';
+import { renderVisaSettlementCard } from './visaCard';
 
 // GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
 // time; every call site must no-op through the optional call.
@@ -374,6 +375,13 @@ const FIT_DIM_LABELS: Record<string, Parameters<typeof t>[0]> = {
   remote: 'fit.visa.remote',
   mobility: 'fit.visa.mobility',
   sponsored: 'fit.visa.sponsored',
+  unsponsored: 'fit.visa.unsponsored',
+  postgradBridge: 'fit.visa.postgradBridge',
+  vocational: 'fit.visa.vocational',
+  workingHoliday: 'fit.visa.workingHoliday',
+  settlement: 'fit.dim.settlement',
+  visaLanguage: 'fit.dim.visaLanguage',
+  partnerWork: 'fit.dim.partnerWork',
   lgbtq: 'dossier.rights.lgbtq',
   gender: 'dossier.rights.gender',
   expression: 'dossier.rights.expression',
@@ -482,7 +490,7 @@ function buildFitPanelHTML(data: CountryData): string {
                     'badge.climate.default') as Parameters<typeof t>[0],
                 );
                 detail = t('fit.climate.actual', { climate: climateLabel });
-              } else if (row.key === 'visa' && row.parts?.some((p) => p.bad)) {
+              } else if ((row.key === 'visa' || row.key === 'settlement' || row.key === 'visaLanguage' || row.key === 'partnerWork') && row.parts?.some((p) => p.bad)) {
                 const flaggedParts = row.parts.filter((p) => p.bad);
                 // Flagged paths group by cause: a personalized gate (passport/
                 // age/income) explains the exclusion; otherwise the cause is
@@ -633,6 +641,8 @@ function buildDossierHTML(data: CountryData): string {
       </div>
     </section>
 
+    ${renderVisaSettlementCard(data, getLocale(), t)}
+
     <section class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 space-y-3 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
       <div class="flex items-center justify-between gap-3">
         <h3 class="font-display font-medium text-xs uppercase tracking-wider text-[#1a73e8]">${t('dossier.practicalTitle')}</h3>
@@ -640,7 +650,7 @@ function buildDossierHTML(data: CountryData): string {
       </div>
       <p class="text-[10px] text-[#5f6368] leading-relaxed">${t('dossier.practicalDisclaimer')}</p>
       <div class="grid grid-cols-2 gap-2 text-xs">
-        <span class="text-[#5f6368]">${t('dossier.visaRoutes')}</span><span>${labeledVisaCell(practical)}</span>
+        ${data.visaProfile ? '' : `<span class="text-[#5f6368]">${t('dossier.visaRoutes')}</span><span>${labeledVisaCell(practical)}</span>`}
         <span class="text-[#5f6368]">${t('dossier.healthcare')}</span><span>${practicalValue(practical?.healthcare)}</span>
         <span class="text-[#5f6368]">${t('dossier.englishIndependence')}</span><span>${practicalValue(practical?.englishEase ? `${practical.englishEase}/5` : undefined)}</span>
         <span class="text-[#5f6368]">${t('dossier.tapWater')}</span><span>${practicalValue(practical?.tapWater)}</span>
@@ -648,7 +658,7 @@ function buildDossierHTML(data: CountryData): string {
         <span class="text-[#5f6368]">${t('dossier.naturalHazards')}</span><span>${practicalValue(hazardSummary)}</span>
         <span class="text-[#5f6368]">${t('dossier.taxProfile')}</span><span>${practicalValue(practical?.taxProfile)}</span>
       </div>
-      ${practical?.visaRouteNotes
+      ${!data.visaProfile && practical?.visaRouteNotes
         ? `<p class="text-xs text-[#5f6368] leading-relaxed">${(Object.entries(practical.visaRouteNotes) as ['remote' | 'mobility' | 'sponsored', string][])
             .map(([route, note]) => `${t(`fit.visa.${route}` as Parameters<typeof t>[0])}: ${note}`)
             .join(' ')}</p>`

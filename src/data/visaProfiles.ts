@@ -1,0 +1,1610 @@
+import type { VisaSettlementProfile } from './countries';
+
+/**
+ * Blog-backed structured visa & settlement profiles for young professionals
+ * and long-term relocation (docs/plan-visa-profiles-and-quiz.md Phase 2).
+ * Every entry maps 1:1 to a standardized *-visas-for-young-people.md post.
+ */
+export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
+  "Andorra": {
+    "blogSlug": "andorra-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Active Residency (Quota)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Active Company / Passive",
+        "savingsFloorUsd": 53483,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "D.3 Digital Nomad",
+        "incomeFloorUsd": 5034,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Youth Mobility"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 8,
+      "prYearsFastTrack": 5,
+      "prLanguageCefr": "A1",
+      "citizenshipYearsStandard": 20,
+      "citizenshipYearsFastTrack": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.immigracio.ad/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Australia": {
+    "blogSlug": "australia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Subclass 482 (Skills in Demand)",
+        "incomeFloorUsd": 4286
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Skilled 189 / 190 / 491",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Subclass 500 + 485",
+        "savingsFloorUsd": 19238,
+        "postStudyMonths": 24
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Work & Holiday 462",
+        "savingsFloorUsd": 3238
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 4,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://immi.homeaffairs.gov.au/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Austria": {
+    "blogSlug": "austria-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Red-White-Red / Blue Card",
+        "incomeFloorUsd": 3706,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Job Seeker (70 pts)"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 12m Job-Seeker",
+        "savingsFloorUsd": 16795,
+        "postStudyMonths": 12
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "B1",
+      "citizenshipYearsStandard": 10,
+      "citizenshipYearsFastTrack": 6,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "objected",
+    "sources": [
+      "https://www.migration.gv.at/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Belgium": {
+    "blogSlug": "belgium-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Single Permit / Blue Card",
+        "incomeFloorUsd": 3488,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Professional Card"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Search Year (12m)",
+        "savingsFloorUsd": 13632,
+        "postStudyMonths": 12
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://dofi.ibz.be/",
+      "https://www.belgium.be/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Canada": {
+    "blogSlug": "canada-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit (LMIA / GTS)"
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Express Entry / PNP",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study Permit + PGWP",
+        "savingsFloorUsd": 16305
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "IEC Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 3,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.canada.ca/en/services/immigration-citizenship.html"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "China": {
+    "blogSlug": "china-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Z Visa (Work Permit)"
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "K Visa (STEM)"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 4,
+      "prLanguageCefr": "unknown",
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "no-work-or-no-dependents",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.nia.gov.cn/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Czech Republic": {
+    "blogSlug": "czech-republic-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employee / Blue Card",
+        "incomeFloorUsd": 977,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Živnostenský list (Freelance)",
+        "savingsFloorUsd": 6828
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "objected",
+    "sources": [
+      "https://mzv.gov.cz/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Denmark": {
+    "blogSlug": "denmark-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Pay Limit / Positive List",
+        "incomeFloorUsd": 6593,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Start-up Denmark"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 8,
+      "prYearsFastTrack": 4,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 9,
+      "citizenshipLanguageCefr": "B2",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.nyidanmark.dk/en-GB"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Estonia": {
+    "blogSlug": "estonia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card / TRP",
+        "incomeFloorUsd": 3179,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Startup Visa",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Visa",
+        "incomeFloorUsd": 4236,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.politsei.ee/",
+      "https://startupestonia.ee/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Finland": {
+    "blogSlug": "finland-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Worker / Specialist / Blue Card",
+        "incomeFloorUsd": 1711,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Startup / Self-Employed"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + Job-Seeker (24m)",
+        "savingsFloorUsd": 10269,
+        "postStudyMonths": 24,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 6,
+      "prYearsFastTrack": 4,
+      "prLanguageCefr": "B1",
+      "citizenshipYearsStandard": 8,
+      "citizenshipYearsFastTrack": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "unknown",
+    "sources": [
+      "https://migri.fi/",
+      "https://www.studyinfinland.fi/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "France": {
+    "blogSlug": "france-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Passeport Talent / Blue Card",
+        "incomeFloorUsd": 3528,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Entrepreneur / Libérale"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + RECE"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "B1",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 2,
+      "citizenshipLanguageCefr": "B2",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://france-visas.gouv.fr/",
+      "https://www.service-public.fr/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Germany": {
+    "blogSlug": "germany-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card",
+        "incomeFloorUsd": 4094,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Chancenkarte / Freiberufler",
+        "savingsFloorUsd": 14004
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 18m Job-Seeker",
+        "savingsFloorUsd": 12733,
+        "postStudyMonths": 18
+      },
+      "vocational": {
+        "status": "available",
+        "programLabel": "Ausbildung",
+        "incomeFloorUsd": 1121,
+        "countsTowardPr": true
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prYearsFastTrack": 1.75,
+      "prLanguageCefr": "B1",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "objected",
+    "sources": [
+      "https://www.make-it-in-germany.com/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Greece": {
+    "blogSlug": "greece-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card",
+        "incomeFloorUsd": 2845,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Visa",
+        "incomeFloorUsd": 3743
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "1-Year Job-Seeker Permit",
+        "postStudyMonths": 12,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Work & Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://migration.gov.gr/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Hungary": {
+    "blogSlug": "hungary-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card",
+        "incomeFloorUsd": 2912,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "White Card",
+        "incomeFloorUsd": 3211,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "limited",
+        "programLabel": "Guest Worker (Quota)",
+        "countsTowardPr": false
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://enterhungary.gov.hu/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Iceland": {
+    "blogSlug": "iceland-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Specialist Work Permit",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Long-Term Remote Visa",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "18-Month Job-Seeker Permit",
+        "postStudyMonths": 18,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://island.is/en/o/directorate-of-immigration"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Ireland": {
+    "blogSlug": "ireland-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "CSEP / GEP",
+        "incomeFloorUsd": 3636,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Stamp 2 → Stamp 1G",
+        "savingsFloorUsd": 10716,
+        "postStudyMonths": 24,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prYearsFastTrack": 1.75,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://enterprise.gov.ie/",
+      "https://www.irishimmigration.ie/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Italy": {
+    "blogSlug": "italy-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card / Decreto Flussi",
+        "incomeFloorUsd": 3119,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Visa",
+        "incomeFloorUsd": 2229
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study → Work Conversion"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://vistoperitalia.esteri.it/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Japan": {
+    "blogSlug": "japan-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Gijinkoku / HSP",
+        "incomeFloorUsd": 1547,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "J-Find (Top-100 Grads)",
+        "savingsFloorUsd": 1236
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Digital Nomad (6m, Visa-Exempt)",
+        "incomeFloorUsd": 5166,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Ryugaku → Gijinkoku",
+        "savingsFloorUsd": 9261
+      },
+      "vocational": {
+        "status": "available",
+        "programLabel": "Ikusei Shuro → SSW 2",
+        "countsTowardPr": true
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 10,
+      "prYearsFastTrack": 1,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.isa.go.jp/en/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Latvia": {
+    "blogSlug": "latvia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card",
+        "incomeFloorUsd": 2912,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Digital Nomad Visa (OECD)",
+        "incomeFloorUsd": 4853,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.pmlp.gov.lv/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Malaysia": {
+    "blogSlug": "malaysia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employment Pass (EP)",
+        "incomeFloorUsd": 1198,
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "DE Rantau Nomad Pass",
+        "incomeFloorUsd": 2000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://www.imi.gov.my/",
+      "https://mdec.my/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Netherlands": {
+    "blogSlug": "netherlands-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Kennismigrant / EU Blue Card",
+        "incomeFloorUsd": 4669,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Orientation Year (Zoekjaar)",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Orientation Year (Zoekjaar)",
+        "postStudyMonths": 12,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://ind.nl/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "New Zealand": {
+    "blogSlug": "new-zealand-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "AEWV / SMC / Green List",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Post-Study Work Visa",
+        "savingsFloorUsd": 10716,
+        "postStudyMonths": 36
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (VN: 200/yr)",
+        "savingsFloorUsd": 2254,
+        "countsTowardPr": false
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.immigration.govt.nz/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Norway": {
+    "blogSlug": "norway-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Skilled Worker Permit",
+        "incomeFloorUsd": 4561,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study → Job Seeker",
+        "savingsFloorUsd": 17107,
+        "postStudyMonths": 12,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 8,
+      "citizenshipYearsFastTrack": 6,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "unknown",
+    "sources": [
+      "https://www.udi.no/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Poland": {
+    "blogSlug": "poland-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card / Work Permit",
+        "incomeFloorUsd": 3215,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Graduate Residence Permit"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gov.pl/web/udsc-en"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Portugal": {
+    "blogSlug": "portugal-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "D1 / D3 / EU Blue Card",
+        "incomeFloorUsd": 984,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "D7 / High-Skill Job Seeker",
+        "incomeFloorUsd": 984,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "D8 Digital Nomad",
+        "incomeFloorUsd": 3936,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "D4 Student Visa",
+        "savingsFloorUsd": 11809
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Youth Mobility"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://aima.gov.pt/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Russia": {
+    "blogSlug": "russia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "HQS / VKS",
+        "incomeFloorUsd": 2985,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "RVP Quota",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student -> VNZh (Red Diploma)"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://мвд.рф/",
+      "https://vietnam.mid.ru/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Singapore": {
+    "blogSlug": "singapore-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employment Pass / S Pass",
+        "incomeFloorUsd": 2536,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "unknown"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday Pass"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 4,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "unknown",
+    "sources": [
+      "https://www.mom.gov.sg/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "South Korea": {
+    "blogSlug": "south-korea-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "E-7-1 / E-7-4 / E-9",
+        "incomeFloorUsd": 1935,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "D-10 / F-2-7",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "F-1-D Workation",
+        "incomeFloorUsd": 3259,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "D-2 -> D-10",
+        "postStudyMonths": 36,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "available",
+        "programLabel": "EPS E-9 -> E-7-4",
+        "incomeFloorUsd": 1617,
+        "countsTowardPr": false
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "H-1 Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "unknown",
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.hikorea.go.kr/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Spain": {
+    "blogSlug": "spain-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card / Work",
+        "incomeFloorUsd": 3655,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Arraigo (2-yr)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Visa",
+        "incomeFloorUsd": 3047,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Student -> Work Conversion",
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "limited",
+        "programLabel": "Arraigo Socioformativo"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday Visa"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.inclusion.gob.es/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Sweden": {
+    "blogSlug": "sweden-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit (90% Median)",
+        "incomeFloorUsd": 3265,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Job-Seeker (Master/PhD) / Self-Employment"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Post-Study / Job-Seeker",
+        "postStudyMonths": 9,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday Visa"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 4,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.migrationsverket.se/en.html"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Switzerland": {
+    "blogSlug": "switzerland-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Permit L / B (8,500 Quota)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Cantonal Self-Employment"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student -> 6-Mo Job-Seeker L",
+        "savingsFloorUsd": 24247,
+        "postStudyMonths": 6
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 10,
+      "prYearsFastTrack": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 10,
+      "citizenshipYearsFastTrack": 5,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.sem.admin.ch/",
+      "https://www.ch.ch/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Taiwan": {
+    "blogSlug": "taiwan-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work ARC / Points System",
+        "incomeFloorUsd": 1452,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Employment Gold Card",
+        "incomeFloorUsd": 4843,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Digital Nomad Visa",
+        "incomeFloorUsd": 1667,
+        "savingsFloorUsd": 10000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "2-Yr Post-Study + APRC Credit",
+        "postStudyMonths": 24,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prYearsFastTrack": 3,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "unknown",
+    "sources": [
+      "https://goldcard.nat.gov.tw/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Thailand": {
+    "blogSlug": "thailand-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Non-Immigrant B / BOI",
+        "incomeFloorUsd": 733,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "LTR (10-Yr BOI)",
+        "incomeFloorUsd": 6667,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "DTV (5-Yr Remote)",
+        "savingsFloorUsd": 14657,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "unknown"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://www.thaievisa.go.th/",
+      "https://ltr.boi.go.th/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "United Kingdom": {
+    "blogSlug": "uk-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Skilled Worker",
+        "incomeFloorUsd": 4442,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Global Talent / HPI",
+        "savingsFloorUsd": 1623,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Graduate Visa",
+        "postStudyMonths": 18,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Youth Mobility Scheme"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prYearsFastTrack": 3,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 6,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gov.uk/browse/visas-immigration"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "United States": {
+    "blogSlug": "us-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "H-1B (Wage-Weighted) / L-1",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "EB-1A / EB-2 NIW / EB-5"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "F-1 -> OPT / STEM OPT",
+        "postStudyMonths": 36,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 3,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.uscis.gov/",
+      "https://travel.state.gov/"
+    ],
+    "verifiedAt": "2026-12-25"
+  }
+};

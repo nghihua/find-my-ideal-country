@@ -1,4 +1,4 @@
-import type { CountryData, PracticalFactors, QuizQuestion, SocialRightsKey } from '../data/countries';
+import type { CountryData, PracticalFactors, ProVisaRouteKey, QuizQuestion, SocialRightsKey } from '../data/countries';
 import { getSocialRightScore } from '../data/countries';
 import { getAllGlobalCountries } from '../data/globalCountries';
 import { VISA_PERSONALIZATION_ENABLED, WORKING_HOLIDAY_SCHEMES } from '../data/visaPartners';
@@ -75,13 +75,39 @@ export function closeQuiz() {
   delete modal.dataset.restored;
 }
 
+/** Migrates legacy saved quiz answers cleanly (e.g. old 'mobility' route ->
+ *  ['postgradBridge', 'workingHoliday']) without breaking restore flows. */
+function normalizeLegacyAnswers(answers: QuizAnswers): QuizAnswers {
+  const vp = answers.visaPath;
+  if (!Array.isArray(vp) || !vp.includes('mobility')) return answers;
+  const migrated = [...new Set(vp.flatMap((v) => v === 'mobility' ? ['postgradBridge', 'workingHoliday'] : [v]))];
+  return { ...answers, visaPath: migrated };
+}
+
+/** Conditional question visibility: passport/age only show when Working Holiday
+ *  is selected; income only shows when Remote/Nomad is selected. */
+export function getVisibleQuestions(questions: QuizQuestion[], answers: QuizAnswers): QuizQuestion[] {
+  const vp = Array.isArray(answers.visaPath)
+    ? answers.visaPath
+    : typeof answers.visaPath === 'string'
+      ? [answers.visaPath]
+      : [];
+  const wantsWH = vp.includes('workingHoliday');
+  const wantsRemote = vp.includes('remote');
+  return questions.filter((q) => {
+    if (q.id === 'passportCountry' || q.id === 'ageBand') return wantsWH;
+    if (q.id === 'incomeBandUsd') return wantsRemote;
+    return true;
+  });
+}
+
 /** Re-renders the results screen from a saved answer snapshot (see
  *  quizStore.loadQuizAnswers) so a page refresh doesn't erase the user's
  *  result. The answer set is deterministic, so the rebuilt ranking, match
  *  colors, and percentages equal the original run. Runs on every boot that
  *  has a saved quiz — closing the modal never suppresses it. */
 export function restoreQuizResults(answers: QuizAnswers): void {
-  userAnswers = answers;
+  userAnswers = normalizeLegacyAnswers(answers);
   calculateQuizResult();
   ga?.('event', 'quiz_restore');
   const modal = document.getElementById('quiz-modal')!;
@@ -91,8 +117,10 @@ export function restoreQuizResults(answers: QuizAnswers): void {
 }
 
 function renderQuizStep() {
-  const total = QUIZ_QUESTIONS_REF.length;
-  const q = QUIZ_QUESTIONS_REF[currentQuizStep];
+  const visible = getVisibleQuestions(QUIZ_QUESTIONS_REF, userAnswers);
+  const total = visible.length;
+  if (currentQuizStep >= total) currentQuizStep = Math.max(0, total - 1);
+  const q = visible[currentQuizStep];
   const pct = ((currentQuizStep + 1) / total) * 100;
 
   document.getElementById('quiz-progress')!.style.width = `${pct}%`;
@@ -184,7 +212,8 @@ function renderQuizStep() {
   });
   document.getElementById('continue-selection-btn')?.addEventListener('click', () => showQuizStep(currentQuizStep + 1));
   document.getElementById('skip-practical-btn')?.addEventListener('click', () => {
-    showQuizStep(Math.max(0, QUIZ_QUESTIONS_REF.findIndex(question => question.id === 'visaPath')));
+    const visible = getVisibleQuestions(QUIZ_QUESTIONS_REF, userAnswers);
+    showQuizStep(Math.max(0, visible.findIndex(question => question.id === 'visaPath')));
   });
 }
 
@@ -370,8 +399,19 @@ const INCOME_BAND_FLOORS: Record<string, number> = {
   '5k-plus': 5000,
 };
 
-/** Why a sourced visa route earned no real credit for this user. */
-type VisaFlag = 'passport' | 'age' | 'income';
+/** Why a sourced visa or settlement criterion earned reduced/zero credit. */
+type VisaFlag =
+  | 'passport'
+  | 'age'
+  | 'income'
+  | 'closed'
+  | 'noPrAccrual'
+  | 'prSelective'
+  | 'noDualCitizenship'
+  | 'restrictedDualCitizenship'
+  | 'languageGate'
+  | 'spouseConditional'
+  | 'spouseClosed';
 
 /** Soft-scores one country against one answer set. Returns null when the
  *  country has no dimension data (nothing to score). Pure evaluator: no DOM,
@@ -380,7 +420,7 @@ type VisaFlag = 'passport' | 'age' | 'income';
 export function scoreCountry(country: CountryData, answers: QuizAnswers): CountryFit | null {
   const dim = country.dimensions;
   if (!dim) return null;
-  activeAnswers = answers;
+  activeAnswers = normalizeLegacyAnswers(answers);
 
   let totalScore = 0;
   let maxPossible = 0;
@@ -812,92 +852,147 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   dimensionResults.push({ key: 'baseline', score: dim.foreignerOpenness * 0.8, max: 4 });
 
   const practical = country.practical;
+  const vp = country.visaProfile;
+  const settlementGoal = typeof activeAnswers.settlementGoal === 'string' && activeAnswers.settlementGoal !== 'no-preference'
+    ? activeAnswers.settlementGoal
+    : undefined;
+  const wantsLongTermSettlement = settlementGoal === 'pr'
+    || settlementGoal === 'citizenship-dual'
+    || settlementGoal === 'citizenship-any';
+
   // 'residency' means the user already holds the right to live there; there is
-  // no route data to score, so it stays informational instead of distorting the
-  // match percentage through a generic visaFit fallback. With multiple routes
-  // selected, the best available route wins.
+  // no route data to score. With multiple routes selected, the best route wins.
   const visaAnswers = selectedValues('visaPath').filter(v => v !== 'residency');
-  if (visaAnswers.length && practical) {
+  if (visaAnswers.length && (vp || practical)) {
     const visaParts: { key: string; bad: boolean; fallback?: string; flag?: VisaFlag }[] = [];
     let bestScore = 0;
     let bestReasons: string[] = [];
     let scored = false;
-    // Personalization inputs; every check below is skipped when its input is
-    // unknown ('prefer-not', 'other', or absent from older saved quizzes), so
-    // results stay byte-identical for users who answer nothing here. All gated
-    // by the temporary VISA_PERSONALIZATION_ENABLED switch so stale saved
-    // answers cannot personalize while the questions are hidden.
-    const passport = VISA_PERSONALIZATION_ENABLED && typeof activeAnswers.passportCountry === 'string' ? activeAnswers.passportCountry : undefined;
-    const ageBand = VISA_PERSONALIZATION_ENABLED && typeof activeAnswers.ageBand === 'string' ? activeAnswers.ageBand : undefined;
-    const incomeBand = VISA_PERSONALIZATION_ENABLED && typeof activeAnswers.incomeBandUsd === 'string' ? activeAnswers.incomeBandUsd : undefined;
+    // Conditional gates: passport/age only activate when workingHoliday is in
+    // visaPath; income only activates when remote is in visaPath — so toggling
+    // routes never leaks stale answers into scoring.
+    const wantsWH = visaAnswers.includes('workingHoliday');
+    const wantsRemote = visaAnswers.includes('remote');
+    const passport = VISA_PERSONALIZATION_ENABLED && wantsWH && typeof activeAnswers.passportCountry === 'string'
+      ? activeAnswers.passportCountry
+      : undefined;
+    const ageBand = VISA_PERSONALIZATION_ENABLED && wantsWH && typeof activeAnswers.ageBand === 'string'
+      ? activeAnswers.ageBand
+      : undefined;
+    const incomeBand = VISA_PERSONALIZATION_ENABLED && wantsRemote && typeof activeAnswers.incomeBandUsd === 'string'
+      ? activeAnswers.incomeBandUsd
+      : undefined;
+
     for (const ans of visaAnswers) {
-      const routeKey = ans as 'remote' | 'mobility' | 'sponsored';
-      const route = practical.visaRoutes?.[routeKey];
       let score = 0;
       const rs: string[] = [];
       let flag: VisaFlag | undefined;
-      if (route === 'available' || route === 'limited') {
-        score = route === 'available' ? 10 : 6;
-        rs.push(route === 'available'
-          ? t('reason.visa.available')
-          : t('reason.visa.limited'));
-        scored = true;
-        // Passport gate: only an officially enumerated partner list may exclude
-        // ('official-complete'); an unknown list never excludes. Skipped for
-        // 'other' passports and any route whose scheme data is absent.
-        if (ans === 'mobility' && passport && passport !== 'other') {
-          const scheme = WORKING_HOLIDAY_SCHEMES[country.name];
-          if (scheme?.listStatus === 'official-complete' && scheme.partners) {
-            if (!scheme.partners.includes(passport)) {
+      let fallbackDifficulty: string | undefined;
+
+      if (vp) {
+        const routeKey = ans as ProVisaRouteKey;
+        const detail = vp.routes[routeKey];
+        if (detail && detail.status !== 'unknown') {
+          scored = true;
+          if (detail.status === 'closed') {
+            score = 0;
+            rs.push(t('reason.visa.closed'));
+            flag = 'closed';
+          } else {
+            score = detail.status === 'available' ? 10 : 6;
+            rs.push(detail.status === 'available' ? t('reason.visa.available') : t('reason.visa.limited'));
+
+            // Working Holiday passport + uniform-age gates
+            if (ans === 'workingHoliday' && passport && passport !== 'other') {
+              const scheme = WORKING_HOLIDAY_SCHEMES[country.name];
+              if (scheme?.listStatus === 'official-complete' && scheme.partners) {
+                if (!scheme.partners.includes(passport)) {
+                  score = 0;
+                  rs.length = 0;
+                  rs.push(t('reason.visa.passportClosed'));
+                  flag = 'passport';
+                } else {
+                  const band = AGE_BAND_RANGES[ageBand ?? ''];
+                  if (band && (scheme.ageMin !== undefined || scheme.ageMax !== undefined)) {
+                    const [bandLo, bandHi] = band;
+                    const tooOld = scheme.ageMax !== undefined && bandLo > scheme.ageMax;
+                    const tooYoung = scheme.ageMin !== undefined && bandHi < scheme.ageMin;
+                    if (tooOld || tooYoung) {
+                      score = 0;
+                      rs.length = 0;
+                      rs.push(t(tooOld ? 'reason.visa.tooOld' : 'reason.visa.underAge'));
+                      flag = 'age';
+                    }
+                  }
+                }
+              }
+            }
+
+            // Remote income floor gate
+            if (ans === 'remote' && score > 0 && detail.incomeFloorUsd !== undefined
+              && incomeBand && INCOME_BAND_FLOORS[incomeBand] !== undefined
+              && INCOME_BAND_FLOORS[incomeBand] < detail.incomeFloorUsd) {
+              score = 1;
+              rs.length = 0;
+              rs.push(t('reason.visa.incomeShort'));
+              flag = 'income';
+            }
+
+            // Remote route-to-goal cap: dead-end nomad visas cap at 5 when the
+            // user explicitly wants PR or citizenship.
+            if (ans === 'remote' && score > 5 && wantsLongTermSettlement && detail.countsTowardPr === false) {
+              score = 5;
+              rs.length = 0;
+              rs.push(t('reason.visa.noPrAccrual'));
+              flag = 'noPrAccrual';
+            }
+          }
+        }
+      } else if (practical) {
+        // Tier-B fallback (~165 unblogged countries): map new route keys to
+        // legacy practical.visaRoutes or general visaFit; unknown skips cleanly.
+        const legacyKey = ans === 'sponsored'
+          ? 'sponsored'
+          : ans === 'remote'
+            ? 'remote'
+            : (ans === 'workingHoliday' || ans === 'postgradBridge')
+              ? 'mobility'
+              : undefined;
+        const route = legacyKey ? practical.visaRoutes?.[legacyKey] : undefined;
+        if (route === 'available' || route === 'limited') {
+          score = route === 'available' ? 10 : 6;
+          rs.push(route === 'available' ? t('reason.visa.available') : t('reason.visa.limited'));
+          scored = true;
+          if (ans === 'workingHoliday' && passport && passport !== 'other') {
+            const scheme = WORKING_HOLIDAY_SCHEMES[country.name];
+            if (scheme?.listStatus === 'official-complete' && scheme.partners && !scheme.partners.includes(passport)) {
               score = 0;
               rs.length = 0;
               rs.push(t('reason.visa.passportClosed'));
               flag = 'passport';
-            } else {
-              // Age gate: only whole-band exclusions demote (see
-              // AGE_BAND_RANGES). Uses the scheme's uniform band; schemes whose
-              // band varies by nationality carry none and are never age-scored.
-              const band = AGE_BAND_RANGES[ageBand ?? ''];
-              if (band && (scheme.ageMin !== undefined || scheme.ageMax !== undefined)) {
-                const [bandLo, bandHi] = band;
-                const tooOld = scheme.ageMax !== undefined && bandLo > scheme.ageMax;
-                const tooYoung = scheme.ageMin !== undefined && bandHi < scheme.ageMin;
-                if (tooOld || tooYoung) {
-                  score = 0;
-                  rs.length = 0;
-                  rs.push(t(tooOld ? 'reason.visa.tooOld' : 'reason.visa.underAge'));
-                  flag = 'age';
-                }
-              }
             }
           }
-        }
-        // Income gate: the whole band below the sourced floor → the route earns
-        // no real credit for this user.
-        if (ans === 'remote' && score > 0) {
-          const fact = practical.visaRouteFacts?.remote;
-          if (fact?.incomeFloorUsd !== undefined && incomeBand && INCOME_BAND_FLOORS[incomeBand] !== undefined
-            && INCOME_BAND_FLOORS[incomeBand] < fact.incomeFloorUsd) {
-            score = 1;
-            rs.length = 0;
-            rs.push(t('reason.visa.incomeShort'));
-            flag = 'income';
+          if (ans === 'remote' && score > 0) {
+            const fact = practical.visaRouteFacts?.remote;
+            if (fact?.incomeFloorUsd !== undefined && incomeBand && INCOME_BAND_FLOORS[incomeBand] !== undefined
+              && INCOME_BAND_FLOORS[incomeBand] < fact.incomeFloorUsd) {
+              score = 1;
+              rs.length = 0;
+              rs.push(t('reason.visa.incomeShort'));
+              flag = 'income';
+            }
           }
+        } else if (practical.visaFit && practical.visaFit !== 'unknown') {
+          score = practical.visaFit === 'easy' ? 10 : practical.visaFit === 'moderate' ? 6 : 2;
+          fallbackDifficulty = practical.visaFit;
+          scored = true;
         }
-      } else if (practical.visaFit && practical.visaFit !== 'unknown') {
-        score = practical.visaFit === 'easy' ? 10 : practical.visaFit === 'moderate' ? 6 : 2;
-        scored = true;
       }
-      // Fit-panel detail: a path is flagged when it earns no real credit for
-      // this country — unsourced (falling back to a weak general difficulty),
-      // or excluded by a personalized gate (`flag` records which one).
-      // A sourced 'limited' route keeps partial credit, so it is not flagged.
+
       visaParts.push({
         key: ans,
         bad: score < 6,
-        fallback: (route === 'available' || route === 'limited')
-          ? undefined
-          : (practical.visaFit && practical.visaFit !== 'unknown' ? practical.visaFit : undefined),
+        fallback: fallbackDifficulty,
         flag,
       });
       if (score > bestScore) { bestScore = score; bestReasons = rs; }
@@ -908,6 +1003,123 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       dimensionResults.push({ key: 'visa', score: bestScore, max: 10, parts: visaParts });
       reasons.push(...bestReasons);
     }
+  }
+
+  // Long-term settlement & dual citizenship (Tier-A only; Tier-B unknown skips)
+  if (wantsLongTermSettlement && vp) {
+    const s = vp.settlement;
+    let sScore: number | undefined;
+    let sFlag: VisaFlag | undefined;
+
+    const timelineScore = (years?: number): number => {
+      if (years === undefined) return 7;
+      if (years <= 5) return 10;
+      if (years <= 8) return 8;
+      if (years <= 10) return 5;
+      return 3;
+    };
+
+    if (settlementGoal === 'pr') {
+      if (s.prFeasibility === 'closed') {
+        sScore = 0;
+        sFlag = 'closed';
+      } else if (s.prFeasibility === 'selective-or-quota') {
+        sScore = 3;
+        sFlag = 'prSelective';
+        reasons.push(t('reason.visa.prSelective'));
+      } else if (s.prFeasibility === 'clear') {
+        const effYears = s.prYearsFastTrack !== undefined && s.prYearsFastTrack <= 3
+          ? s.prYearsFastTrack
+          : s.prYearsStandard;
+        if (effYears === undefined || effYears <= 5) sScore = 10;
+        else if (effYears <= 8) sScore = 7;
+        else sScore = 4;
+        reasons.push(t('reason.visa.prClear'));
+      }
+    } else if (settlementGoal === 'citizenship-dual' || settlementGoal === 'citizenship-any') {
+      if (s.dualCitizenship === 'unknown' && settlementGoal === 'citizenship-dual') {
+        sScore = undefined;
+      } else if (settlementGoal === 'citizenship-dual' && s.dualCitizenship === 'not-allowed') {
+        sScore = 1;
+        sFlag = 'noDualCitizenship';
+        reasons.push(t('reason.visa.noDualCitizenship'));
+      } else if (settlementGoal === 'citizenship-dual' && s.dualCitizenship === 'restricted') {
+        sScore = Math.min(4, timelineScore(s.citizenshipYearsStandard));
+        sFlag = 'restrictedDualCitizenship';
+        reasons.push(t('reason.visa.restrictedDualCitizenship'));
+      } else if (s.prFeasibility === 'selective-or-quota') {
+        sScore = 3;
+        sFlag = 'prSelective';
+        reasons.push(t('reason.visa.prSelective'));
+      } else if (s.prFeasibility === 'closed') {
+        sScore = 0;
+        sFlag = 'closed';
+      } else {
+        sScore = timelineScore(s.citizenshipYearsStandard);
+      }
+    }
+
+    if (sScore !== undefined) {
+      maxPossible += 10;
+      totalScore += sScore;
+      dimensionResults.push({
+        key: 'settlement',
+        score: sScore,
+        max: 10,
+        parts: sFlag ? [{ key: 'settlement', bad: true, flag: sFlag }] : undefined,
+      });
+    }
+  }
+
+  // Visa & settlement language gate (Tier-A only; skips when intermediate-b1-b2)
+  const visaLang = typeof activeAnswers.visaLanguage === 'string' ? activeAnswers.visaLanguage : undefined;
+  if ((visaLang === 'english-only' || visaLang === 'basic-a2') && vp) {
+    const s = vp.settlement;
+    const targetGate = settlementGoal === 'pr'
+      ? s.prLanguageCefr
+      : (settlementGoal === 'citizenship-dual' || settlementGoal === 'citizenship-any')
+        ? s.citizenshipLanguageCefr
+        : (s.prLanguageCefr !== 'unknown' ? s.prLanguageCefr : s.citizenshipLanguageCefr);
+    if (targetGate !== 'unknown') {
+      let lScore = 8;
+      let lFlag: VisaFlag | undefined;
+      if (visaLang === 'english-only') {
+        if (targetGate === 'none') lScore = 8;
+        else if (targetGate === 'A1' || targetGate === 'A2') lScore = 4;
+        else { lScore = 1; lFlag = 'languageGate'; }
+      } else {
+        if (targetGate === 'none' || targetGate === 'A1' || targetGate === 'A2') lScore = 8;
+        else if (targetGate === 'B1') { lScore = 3; lFlag = 'languageGate'; }
+        else { lScore = 1; lFlag = 'languageGate'; }
+      }
+      maxPossible += 8;
+      totalScore += lScore;
+      dimensionResults.push({
+        key: 'visaLanguage',
+        score: lScore,
+        max: 8,
+        parts: lFlag ? [{ key: 'visaLanguage', bad: true, flag: lFlag }] : undefined,
+      });
+      if (lFlag) reasons.push(t('reason.visa.languageGate'));
+    }
+  }
+
+  // Partner / spouse work rights (Tier-A only, scored only when partner needs work)
+  if (activeAnswers.partnerWork === 'partner-needs-work' && vp && vp.spouseWorkRights !== 'unknown') {
+    const sr = vp.spouseWorkRights;
+    const pScore = sr === 'open' ? 8 : sr === 'conditional' ? 4 : 0;
+    const pFlag: VisaFlag | undefined = sr === 'open' ? undefined : sr === 'conditional' ? 'spouseConditional' : 'spouseClosed';
+    maxPossible += 8;
+    totalScore += pScore;
+    dimensionResults.push({
+      key: 'partnerWork',
+      score: pScore,
+      max: 8,
+      parts: pFlag ? [{ key: 'partnerWork', bad: true, flag: pFlag }] : undefined,
+    });
+    if (sr === 'open') reasons.push(t('reason.visa.spouseOpen'));
+    else if (sr === 'conditional') reasons.push(t('reason.visa.spouseConditional'));
+    else reasons.push(t('reason.visa.spouseClosed'));
   }
   // Language comfort only discriminates when the user NEEDS day-one English
   // ("learn" accepts a barrier, and we have no local-language-learnability
@@ -1041,7 +1253,9 @@ function showFollowScreen() {
     </div>
   `;
   document.getElementById('follow-results-btn')?.addEventListener('click', calculateQuizResult);
-  document.getElementById('follow-back-btn')?.addEventListener('click', () => showQuizStep(QUIZ_QUESTIONS_REF.length - 1));
+  document.getElementById('follow-back-btn')?.addEventListener('click', () => {
+    showQuizStep(Math.max(0, getVisibleQuestions(QUIZ_QUESTIONS_REF, userAnswers).length - 1));
+  });
 
   // Social follow clicks: the author modal's links share the same
   // data-social-platform contract but report a different source.

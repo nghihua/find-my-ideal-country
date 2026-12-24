@@ -204,6 +204,26 @@ export const en = {
     'This age band is below the scheme’s stated minimum age; confirm the current limits on the official page',
   'reason.visa.incomeShort':
     'This income band is below the route’s stated floor on official guidance; thresholds change, so confirm the current figure',
+  'reason.visa.closed':
+    'This entry route is closed or unavailable on official guidance',
+  'reason.visa.noPrAccrual':
+    'This remote-work visa does not count toward permanent residence; plan a switch to a residence permit if settling long-term',
+  'reason.visa.prClear':
+    'Transparent permanent-residence pathway with clear timelines or points rules',
+  'reason.visa.prSelective':
+    'Permanent residence is selective, quota-capped, or opaque; do not assume automatic eligibility',
+  'reason.visa.noDualCitizenship':
+    'Naturalization requires renouncing your prior citizenship under local law',
+  'reason.visa.restrictedDualCitizenship':
+    'Dual citizenship is generally restricted, with only narrow legal exceptions',
+  'reason.visa.languageGate':
+    'PR or citizenship requires a higher local-language exam than your stated comfort band',
+  'reason.visa.spouseOpen':
+    'Accompanying spouses of qualifying skilled workers generally receive open work rights',
+  'reason.visa.spouseConditional':
+    'Accompanying spouses face separate permits, part-time caps, or conditions to work locally',
+  'reason.visa.spouseClosed':
+    'The main route generally bars dependents or forbids accompanying partners from working locally',
 
   // Quiz evidence labels (quotes pulled from the country profile)
   'evidence.costOfLiving': 'Cost of living',
@@ -244,6 +264,9 @@ export const en = {
   'fit.dim.priority': 'Top priority',
   'fit.dim.baseline': 'Foreigner-friendliness',
   'fit.dim.visa': 'Visa route',
+  'fit.dim.settlement': 'Long-term settlement',
+  'fit.dim.visaLanguage': 'Visa language exam',
+  'fit.dim.partnerWork': 'Partner work rights',
   'fit.dim.language': 'Language',
   'fit.dim.healthcare': 'Healthcare',
   'fit.dim.tax': 'Tax profile',
@@ -254,10 +277,22 @@ export const en = {
   'fit.visa.flag.passport': 'Closed to your passport: {items}',
   'fit.visa.flag.age': 'Age outside the scheme limits: {items}',
   'fit.visa.flag.income': 'Income below the route floor: {items}',
+  'fit.visa.flag.closed': 'No visa route available: {items}',
+  'fit.visa.flag.noPrAccrual': 'Does not count toward permanent residence: {items}',
+  'fit.visa.flag.prSelective': 'Permanent residence is selective or quota-capped: {items}',
+  'fit.visa.flag.noDualCitizenship': 'Must renounce prior citizenship: {items}',
+  'fit.visa.flag.restrictedDualCitizenship': 'Dual citizenship restricted: {items}',
+  'fit.visa.flag.languageGate': 'Higher language exam required: {items}',
+  'fit.visa.flag.spouseConditional': 'Partner work rights are conditional: {items}',
+  'fit.visa.flag.spouseClosed': 'No dependents or partner cannot work: {items}',
   'fit.visa.generalDifficulty': 'general difficulty: {difficulty}',
-  'fit.visa.remote': 'Remote-work route',
-  'fit.visa.mobility': 'Working-holiday route',
-  'fit.visa.sponsored': 'Sponsored job route',
+  'fit.visa.remote': 'Remote-work visa',
+  'fit.visa.mobility': 'Working holiday visa',
+  'fit.visa.sponsored': 'Employer-sponsored job',
+  'fit.visa.unsponsored': 'Job-seeker / talent visa',
+  'fit.visa.postgradBridge': 'Stay to work after studying',
+  'fit.visa.vocational': 'Paid vocational / skilled trade',
+  'fit.visa.workingHoliday': 'Working holiday',
   'fit.priority.safety': 'Safety (Your top priority)',
   'fit.priority.foodie': 'Food scene (Your top priority)',
   'fit.priority.wlb': 'Work-life balance (Your top priority)',
@@ -332,6 +367,41 @@ export const en = {
   'dossier.onWikipedia': '{name} on Wikipedia',
   'dossier.readFullGuide': 'Read the full country guide',
 
+  // Visa & Settlement profile card (docs/plan-visa-profiles-and-quiz.md Phase 3)
+  'visa.cardTitle': 'Visa and settlement',
+  'visa.readBlogCta': 'Read the full {name} visa guide (in Vietnamese)',
+  'visa.route.sponsored': 'Employer-sponsored job',
+  'visa.route.unsponsored': 'Job-seeker / talent visa',
+  'visa.route.remote': 'Remote work',
+  'visa.route.postgradBridge': 'Stay to work after studying',
+  'visa.route.vocational': 'Paid vocational / skilled trade',
+  'visa.route.workingHoliday': 'Working holiday',
+  'visa.status.available': 'Yes',
+  'visa.status.limited': 'Yes (restricted)',
+  'visa.status.closed': 'No',
+  'visa.status.unknown': 'Unknown',
+  'visa.metricPr': 'Permanent residence',
+  'visa.metricCitizenship': 'Citizenship',
+  'visa.metricDual': 'Dual citizenship',
+  'visa.metricLanguageSpouse': 'Language and partner',
+  'visa.years': '{n} yrs',
+  'visa.fastTrack': '{n} yrs fast-track',
+  'visa.prSelective': 'Selective / quota-capped',
+  'visa.prClosed': 'No direct path',
+  'visa.prUnknown': 'Not confirmed',
+  'visa.dual.allowed': 'Can keep old passport',
+  'visa.dual.restricted': 'Restricted, few exceptions',
+  'visa.dual.not-allowed': 'Must renounce old passport',
+  'visa.dual.unknown': 'Unknown',
+  'visa.langNone': 'No exam needed',
+  'visa.spouse.open': 'Partner can work freely',
+  'visa.spouse.conditional': 'Partner work conditional',
+  'visa.spouse.no-work-or-no-dependents': 'No dependents / no work',
+  'visa.spouse.unknown': 'Partner work rights unknown',
+  'visa.apostille.accepted': 'Apostille accepted',
+  'visa.apostille.objected': 'VN Apostille objected',
+  'visa.apostille.non-member': 'Consular legalization',
+
   // Search
   'search.noResults': 'No matching country found',
 
@@ -397,6 +467,7 @@ export const en = {
     "On this site's 10-point safety scale, {name} scores {safety}.",
   'guide.faqWlbQ': 'How is the work-life balance in {name}?',
   'guide.faqWlbA': '{name} scores {wlb} out of 10 for work-life balance.',
+  'guide.faqVisaQ': 'What are the main visa and settlement options in {name}?',
 
   // Blog (docs/seo-plan.md Phase 2)
   'blog.indexTitle': 'Blog',
@@ -413,6 +484,10 @@ export const en = {
   'blog.searchPlaceholder': 'Search by country, visa, or topic…',
   'blog.searchClear': 'Clear search',
   'blog.searchNoResults': 'No posts match “{query}”.',
+  'blog.countryCardTitle': 'Living profile for {name}',
+  'blog.countryCardBody': 'Compare living costs, safety, work-life balance, climate, and your quiz match.',
+  'blog.countryCardGuideCta': 'View {name} profile',
+  'blog.countryCardMapCta': 'Open on map',
   'blog.searchResultCountOne': '1 matching post',
   'blog.searchResultCount': '{count} matching posts',
   'blog.searchError': 'Could not load search index. Please try again.',

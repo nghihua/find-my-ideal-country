@@ -8,10 +8,11 @@
 // Per-field fallback ("Mixed Content Fallback", §7): a vi entry may translate
 // only some countries/fields yet; callers always merge localized ?? english.
 
-import type { CountryDossierProse, PracticalFactors, RegionalTemplate } from '../countries';
+import type { CountryDossierProse, PracticalFactors, RegionalTemplate, VisaSettlementLocalizedNotes } from '../countries';
 import type { FALLBACK_SENTENCES_VI } from './vi/templates';
 import { REGIONAL_TEMPLATES } from '../countries';
 import { CONTENT_EN } from './en';
+import { VISA_PROFILE_NOTES_EN } from './en/visaProfileNotes';
 
 const REGISTRY: Record<string, Record<string, CountryDossierProse>> = { en: CONTENT_EN };
 
@@ -42,6 +43,7 @@ export function getRegionalFallbackSentences(locale: string) {
 type NotePick = Partial<Pick<PracticalFactors, 'englishEaseNote' | 'airQualityNote' | 'hazardNote' | 'tapWaterNote' | 'healthcareNote' | 'taxProfileNote' | 'visaRouteNotes'>>;
 const PRACTICAL_NOTES: Record<string, Record<string, NotePick>> = {};
 const SOCIAL_NOTES: Record<string, Record<string, { newcomerNote: string }>> = {};
+const VISA_PROFILE_NOTES: Record<string, Record<string, VisaSettlementLocalizedNotes>> = { en: VISA_PROFILE_NOTES_EN };
 
 export function getLocalizedPracticalNotes(locale: string): Record<string, NotePick> | undefined {
   return PRACTICAL_NOTES[locale];
@@ -51,21 +53,27 @@ export function getLocalizedSocialWarmthNotes(locale: string): Record<string, { 
   return SOCIAL_NOTES[locale];
 }
 
+export function getLocalizedVisaProfileNotes(locale: string): Record<string, VisaSettlementLocalizedNotes> | undefined {
+  return VISA_PROFILE_NOTES[locale];
+}
+
 export async function loadContentLocale(locale: string): Promise<void> {
   if (locale === 'en' || REGISTRY[locale]) return;
   // Runtime-selected locale chunk (docs/i18n-plan.md §3.4): a static import
   // would bundle Vietnamese prose into the bundle every English user downloads.
   if (locale === 'vi') {
-    const [{ CONTENT_VI }, { REGIONAL_TEMPLATES_VI, FALLBACK_SENTENCES_VI }, { PRACTICAL_NOTES_VI }, { SOCIAL_NOTES_VI }] = await Promise.all([
+    const [{ CONTENT_VI }, { REGIONAL_TEMPLATES_VI, FALLBACK_SENTENCES_VI }, { PRACTICAL_NOTES_VI }, { SOCIAL_NOTES_VI }, { VISA_PROFILE_NOTES_VI }] = await Promise.all([
       import('./vi'),
       import('./vi/templates'),
       import('./vi/practicalNotes'),
       import('./vi/socialNotes'),
+      import('./vi/visaProfileNotes'),
     ]);
     REGISTRY.vi = CONTENT_VI;
     TEMPLATE_REGISTRY.vi = REGIONAL_TEMPLATES_VI;
     FALLBACK_SENTENCES.vi = FALLBACK_SENTENCES_VI;
     PRACTICAL_NOTES.vi = PRACTICAL_NOTES_VI as Record<string, NotePick>;
     SOCIAL_NOTES.vi = SOCIAL_NOTES_VI as Record<string, { newcomerNote: string }>;
+    VISA_PROFILE_NOTES.vi = VISA_PROFILE_NOTES_VI;
   }
 }

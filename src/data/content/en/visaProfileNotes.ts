@@ -1,0 +1,384 @@
+import type { VisaSettlementLocalizedNotes } from '../../countries';
+
+/**
+ * English display summaries for VISA_PROFILES (src/data/visaProfiles.ts).
+ */
+export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes> = {
+  "Andorra": {
+    "headline": "Outside the EU/Schengen with tight quotas, a €50,000 non-refundable fee for founders or passive stays, and 20 years to citizenship.",
+    "routeNotes": {
+      "sponsored": "Local employment requires staying at least 183 days/year, paying CASS insurance, and clearing government quota rounds.",
+      "unsponsored": "Opening a company requires over 34% ownership plus a €50,000 AFA fee; passive residency takes €1,000,000 (€400,000 in housing funds) plus €50,000.",
+      "remote": "The D.3 Digital Nomad visa waives the €50,000 fee and needs 90 days/year, but has tight quotas, Ministry approval, and €4,706/month income (300% minimum wage).",
+      "workingHoliday": "Andorra only runs Youth Mobility with select partner countries and has no Working Holiday for Vietnamese citizens."
+    },
+    "settlementNote": "Renewals step through 1+2+2+3 years (5 years for Spanish, French, or Portuguese citizens) to reach a 10-year card with A1 Catalan. Citizenship takes 20 continuous years (10 if educated locally or born to 10-year resident parents), a Catalan exam, and renouncing prior nationality.",
+    "spouseNote": "Spouses of active residents (usually applying after 3 months) can work if their contract fits the quota; passive-residency dependents cannot take local paid work."
+  },
+  "Australia": {
+    "headline": "Australia still offers the 462 Working Holiday, post-study 485, and points-tested PR for young applicants, though 2026–2027 raised age, English, and pay floors.",
+    "routeNotes": {
+      "sponsored": "The 2026–2027 Skills in Demand (482) employer-sponsored visa requires at least 79,423 AUD/year gross for Core Skills or 146,576 AUD/year for Specialist Skills.",
+      "unsponsored": "Points-tested 189/190 direct PR (or 5-year regional 491 to 191) sets a 65 EOI floor, under-45 age limit, and IELTS 6.0 each band, though actual invites run much higher.",
+      "postgradBridge": "Student visa 500 requires 29,710 AUD/year living funds; graduates ≤35 with IELTS 6.5 get 485 stays of 18 months (diploma/trade), 2 years (bachelor/coursework master’s), or 3 years (research/PhD).",
+      "workingHoliday": "Subclass 462 awards 1,500 spots/year via ballot to Vietnamese citizens aged 18–30 with a degree/diploma or 2 years of uni, IELTS 4.5 (PTE 30), and ~5,000 AUD."
+    },
+    "settlementNote": "189/190 grants direct PR through competitive SkillSelect rounds, while 491 transitions to 191 once regional time and income targets are met. Citizenship takes 4 lawful years (at least 12 months on PR) and allows dual nationality.",
+    "spouseNote": "Spouses or legal partners included on 485, 482, or 189/190/491 visas get full work rights with no employer or occupation restrictions."
+  },
+  "Austria": {
+    "headline": "Austria offers low public tuition and a clear points-based Red-White-Red Card, but eventually requires German, restricts dual citizenship, and rejects Vietnamese Apostilles.",
+    "routeNotes": {
+      "sponsored": "The Red-White-Red Card needs 55/90 points and 3,465 EUR/month gross (shortage jobs follow sector pay and skip AMS checks); 2026 EU Blue Card starts at 55,678 EUR/year.",
+      "unsponsored": "Very highly qualified workers scoring 70/100 get a 6-month job-seeker visa (no side work), alongside a self-employed route for businesses bringing economic value.",
+      "postgradBridge": "Public tuition is ~726.72 EUR/semester; 2026 proof of funds is 8,671 EUR/year (under 24) or 15,701 EUR/year (24+), with up to 12 months post-study to job-hunt or launch.",
+      "workingHoliday": "Austria runs Working Holiday agreements with select partners, not with Vietnam."
+    },
+    "settlementNote": "EU permanent residency takes 5 continuous years with steady income and B1 German. Citizenship takes 10 years (6 with strong integration and B2 German) and generally bans dual nationality.",
+    "spouseNote": "Spouses of Red-White-Red Card or EU Blue Card holders get a Red-White-Red Card Plus, allowing free employment or self-employment without a separate work permit."
+  },
+  "Belgium": {
+    "headline": "Belgium splits Single Permit pay floors across 3 regions (discounted under 30 in Flanders and Wallonia), with a clear 5-year path to PR, citizenship, and dual nationality.",
+    "routeNotes": {
+      "sponsored": "2026 pay floors: Flanders €48,912/year (under 30: €39,129.60; Blue Card €63,586), Wallonia €53,220 (€42,576; Blue Card €68,815), Brussels €3,703.44/month (Blue Card €4,748).",
+      "unsponsored": "Independent self-employment requires a Professional Card, and approvals face strict scrutiny.",
+      "postgradBridge": "For 2026/2027 study, show €12,744/year (or a sponsor earning €3,235.28/month net); graduates can take up to a 12-month Search Year to find work or start a business.",
+      "workingHoliday": "Belgium has Working Holiday deals with a few partner countries, not Vietnam."
+    },
+    "settlementNote": "After 5 continuous years (study and Search Year do not count 100% toward EU long-term PR), you can apply for a B/K/L card without a civic test. Citizenship also takes 5 years with 468 workdays, B1 Dutch/French/German, a €1,030 fee, and allows dual nationality.",
+    "spouseNote": "Once issued an A card, spouses of Single Permit or EU Blue Card holders can work or run a business freely without limits."
+  },
+  "Canada": {
+    "headline": "Canada ended SDS, tightened college PGWP eligibility, and keeps Express Entry scores high, though French proficiency and provincial nominations (PNP) remain solid openings.",
+    "routeNotes": {
+      "sponsored": "Closed Work Permits run through LMIA (TFWP), ~2-week Global Talent Stream processing, or LMIA-exempt Francophone Mobility outside Quebec with NCLC 5 French.",
+      "unsponsored": "Express Entry scores out of 1,200 CRS with general draws often 500+; French category draws and provincial nominations (+600 points) offer much stronger odds.",
+      "postgradBridge": "With SDS gone, prove 23,448 CAD/year outside Quebec from Sep 1, 2026, work 24 hrs/week; PGWP covers degree grads (CLB/NCLC 7) and shortage-field college grads (CLB/NCLC 5).",
+      "workingHoliday": "Canada runs an IEC Working Holiday program, but Vietnam is not on the partner list."
+    },
+    "settlementNote": "PR depends on Express Entry draws or PNP quotas. Once a permanent resident, spend 1,095 days (3 years) inside 5 years in Canada, pass basic language and citizenship tests to naturalize, and keep dual citizenship.",
+    "spouseNote": "Spouses of Closed Work Permit or PGWP holders qualify for an open work permit only if the principal works in TEER 0/1 or shortage TEER 2/3 with 16+ months left; for students, only 16+ month master’s or PhDs."
+  },
+  "China": {
+    "headline": "China is accessible for study or multi-year work via the Z visa and new STEM K visa, but its 5-star permanent residency is strictly vetted and dual citizenship is banned.",
+    "routeNotes": {
+      "sponsored": "Legal work needs a Z visa (Category A/B/C): standard Category B requires a bachelor’s and 2 years’ relevant experience; Category A (85+ points or 450,000+ RMB/year) gets 5–10 year permits.",
+      "unsponsored": "From Oct 1, 2025, the K visa lets young STEM grads from recognized universities (or STEM teachers/researchers) visit for academic exchange or startup scouting without a sponsor."
+    },
+    "settlementNote": "The 10-year 5-star PR card has two strict paths: senior roles or high pay/tax for 4 straight years (3+ years physical stay), or 5 years of marriage (9+ months/year in China plus funds). Naturalization is exceedingly rare and bans dual citizenship.",
+    "spouseNote": "Spouses on Q1 or S1 dependent permits cannot automatically work and must qualify for their own separate work permit."
+  },
+  "Czech Republic": {
+    "headline": "Czechia offers an accessible Employee Card pay floor, Živnostenský list freelancing, and dual citizenship, but study years count 50% toward PR and Vietnamese Apostilles are rejected.",
+    "routeNotes": {
+      "sponsored": "The Employee Card (up to 2 years) requires a listed vacancy and 22,400+ CZK/month; the 2026 EU Blue Card (up to 3 years) needs a 3+ year degree and 73,823+ CZK/month gross.",
+      "unsponsored": "Freelancers can get a long-term business visa via a Živnostenský list trade license, proving at least 156,500 CZK, housing, and a clean criminal record.",
+      "workingHoliday": "Czechia only has Working Holiday agreements with select partners, not Vietnam."
+    },
+    "settlementNote": "PR takes 5 continuous years (study time counts 50%) plus A2 Czech. Citizenship usually takes 5 years on PR (~10 years total), B1 Czech, a civic exam, and allows dual nationality.",
+    "spouseNote": "Long-term family-reunion spouses of Employee Card or EU Blue Card holders can work freely in Czechia without a separate work permit."
+  },
+  "Denmark": {
+    "headline": "Denmark welcomes high earners (Pay Limit) and shortage-list talent (Positive List), but PR sets an 8-year baseline (4 fast-track) and 9-year citizenship requires B2 Danish.",
+    "routeNotes": {
+      "sponsored": "Denmark skips the EU Blue Card in favor of Pay Limit (552,000 DKK/year, ~46,000/month), a 446,000 DKK/year supplementary track (Jobnet/EURES posting), and Positive List shortage tracks.",
+      "unsponsored": "Without an employer sponsor, the main self-directed route is Start-up Denmark, which requires expert panel approval.",
+      "workingHoliday": "Denmark has Working Holiday deals with a few partner countries, not Vietnam."
+    },
+    "settlementNote": "PR takes 8 years by default (4 years if you meet continuous work, high-income, and Prøve i Dansk 2 criteria). Citizenship takes 9 lawful years, active PR, self-sufficiency, Prøve i Dansk 3 (B2), a civic test, and allows dual nationality.",
+    "spouseNote": "Spouses or legal partners of Pay Limit or Positive List workers get full rights to take employment or run a business in Denmark."
+  },
+  "Estonia": {
+    "headline": "Estonia welcomes tech talent and founders via the EU Blue Card and Startup Visa (plus an 18-month max Digital Nomad visa that skips PR), though it restricts dual citizenship.",
+    "routeNotes": {
+      "sponsored": "2026 work TRPs and EU Blue Cards require a 6+ month contract, degree or experience, and €37,152/year gross (€35,664/year for shortage MINT fields).",
+      "unsponsored": "Scalable tech ventures approved by the Startup Committee qualify for a Startup Visa (€880/month living funds) and can convert to a founder TRP for up to 5 years.",
+      "remote": "The Digital Nomad D visa runs 1 year (plus one 6-month extension) with €3,960/month gross over the past 6 months, but does not count toward PR or citizenship.",
+      "workingHoliday": "Estonia has no Working Holiday agreement with Vietnam."
+    },
+    "settlementNote": "Long-term PR takes 5 continuous years on a work TRP, Blue Card, or Startup TRP (excluding Digital Nomad D visas). Citizenship takes 8 lawful years with B1 Estonian and restricts dual nationality.",
+    "spouseNote": "Spouses on work TRP, Blue Card, or Startup TRP can work freely (under a Startup D visa, employers must register with PPA); Digital Nomad dependents get no automatic local work rights."
+  },
+  "Finland": {
+    "headline": "Finland stays welcoming for students (A permit plus a 2-year post-study visa), though 2024–2026 laws raised PR to 6 years, citizenship to 8, and tightened financial rules.",
+    "routeNotes": {
+      "sponsored": "2026 A-type work permits start at 1,600 EUR/month (matching TES sector agreements) for general TTOL workers, or 3,937 EUR/month for Specialists and EU Blue Cards.",
+      "unsponsored": "Without an employer sponsor, you need an entrepreneur residence permit or a Startup Permit endorsed by Business Finland.",
+      "postgradBridge": "Degree students get an A permit (9,600 EUR/year proof of funds, 30 hrs/week average part-time work) and up to 2 years post-study to job-hunt or start a business.",
+      "workingHoliday": "Finland only has Working Holiday agreements with Australia, Canada, New Zealand, and Japan, not Vietnam."
+    },
+    "settlementNote": "From Jan 8, 2026, P permanent residency requires 6 years on an A permit, 2 years of work, and B1 Finnish/Swedish (4 years if taxable income exceeds 40,000 EUR/year, or faster for local degree grads at A2). Citizenship takes 8 years (5 with YKI 3), under 3 months of benefits in 2 years, and allows dual nationality.",
+    "spouseNote": "Spouses or partners of workers, specialists, or EU Blue Card holders get unrestricted rights to take employment or run a business in Finland."
+  },
+  "France": {
+    "headline": "France pairs low public tuition with a 2-year fast track to citizenship after a master’s and dual nationality, though naturalization now requires B2 French.",
+    "routeNotes": {
+      "sponsored": "Qualified Passeport Talent needs ~€39,582/year gross and the EU Blue Card €59,373+/year (labor-market exempt); standard salarié permits require proving no local/EU hire was found.",
+      "unsponsored": "Independent workers must apply under Entrepreneur / Profession libérale and prove income at least equal to the SMIC minimum wage.",
+      "postgradBridge": "Students can work up to 964 hours/year on payroll (no micro-entrepreneur status); master’s grads can get a RECE permit to stay for job-hunting or a startup.",
+      "workingHoliday": "France has Working Holiday deals with select partner countries, not Vietnam."
+    },
+    "settlementNote": "The 10-year PR card takes 5 continuous years (excluding student stays) with SMIC-level income, B1 French, and a civic exam. Citizenship takes 5 years (2 years after a 2-year French degree/master’s), a stable contract, B2 French in all 4 skills, a 40-question civic exam, and allows dual nationality.",
+    "spouseNote": "Legal spouses of Passeport Talent or EU Blue Card holders get a multi-year famille permit with full rights to work or open a business."
+  },
+  "Germany": {
+    "headline": "Germany offers the widest options for young Vietnamese, from paid Ausbildung training to Chancenkarte, EU Blue Card, and 5-year dual citizenship, though German and document legalization are required.",
+    "routeNotes": {
+      "sponsored": "The EU Blue Card needs a 3+ year degree, a 6+ month contract, and €50,700/year gross (or €45,934.20/year for shortage roles and graduates within 3 years).",
+      "unsponsored": "Chancenkarte gives up to 1 year to job-hunt (20 hrs/week part-time, €13,092/year blocked account); independent specialists with German clients can apply as Freiberufler.",
+      "postgradBridge": "Public universities are usually tuition-free or low-fee with an €11,904/year blocked account; graduates get up to 18 months to find a job in their field.",
+      "vocational": "Paid Ausbildung vocational training needs B1 German (B2 for nursing), pays from ~€1,048/month (€1,300–€1,500+/month in nursing), and leads smoothly to work permits and PR.",
+      "workingHoliday": "Germany only has Working Holiday agreements with select countries like Australia, New Zealand, Canada, Japan, and South Korea, not Vietnam."
+    },
+    "settlementNote": "EU Blue Card holders get PR after 27 months (A1 German) or 21 months (B1), while other skilled workers take ~3 years with B1. Citizenship takes 5 years (the 3-year fast track ended Oct 30, 2025), financial self-sufficiency, B1 German, a civic test, and allows dual nationality.",
+    "spouseNote": "Spouses of EU Blue Card or skilled workers can take employment or self-employment freely (Blue Card spouses are also exempt from the entry A1 German requirement)."
+  },
+  "Greece": {
+    "headline": "Suits high-earning remote workers (€3,500/mo net) or Blue Card hires with the 50% Article 5C tax cut, though study years barely count toward 7-year citizenship.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card needs a 6+ month contract, a degree (or 5 yrs experience, 3 yrs in IT), and ~€31,919/yr gross, with a 50% income tax cut for 7 years.",
+      "remote": "Digital Nomad Visa requires €3,500/mo net from abroad (+20% spouse, +15% per child); get a 12-month D visa at a consulate, then switch to a 2-year card.",
+      "postgradBridge": "Students can work 20 hrs/wk and get 12 months after graduating to job-hunt. Study years count 50% toward 5-year PR but barely count toward 7-year citizenship.",
+      "workingHoliday": "Greece has a Work and Holiday program, but it isn’t open to Vietnamese passports."
+    },
+    "settlementNote": "EU PR takes 5 continuous years (study years count 50%), while citizenship needs 7 qualifying years (183+ days/yr), tax records, and passing the PEGP B1 Greek exam. Dual citizenship is allowed and Vietnam Apostilles work after 11/9/2026.",
+    "spouseNote": "Spouses of Blue Card or qualifying work-permit holders can work or run a business right away without a separate permit, while Digital Nomad dependents can’t work for Greek employers."
+  },
+  "Hungary": {
+    "headline": "Clear 3-year National PR path via the EU Blue Card (from 1,001,048 HUF/mo gross), while the White Card and Guest Worker permits don’t count toward settlement.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card needs a 6+ month contract, a 3+ year degree (or 5+ yrs experience), and at least 1,001,048 HUF/mo gross (800,838 HUF/mo in shortage/health roles).",
+      "remote": "White Card requires €3,000/mo net for 6 months before applying. It’s capped at 2 years total (1+1), bars family sponsorship, and doesn’t count toward PR.",
+      "vocational": "Guest Worker permits for factory or seasonal jobs are capped at 35,000/yr, bar regular family sponsorship, and never lead to PR.",
+      "workingHoliday": "Hungary has a Working Holiday program, but it isn’t open to Vietnamese passports."
+    },
+    "settlementNote": "National PR takes 3 continuous years on an eligible permit like the EU Blue Card. Citizenship requires 8 years on PR plus a written and oral constitutional exam in Hungarian (roughly B1 to B2). Dual citizenship is allowed and Vietnam Apostilles are accepted after 11/9/2026.",
+    "spouseNote": "Spouses joining an EU Blue Card holder through Enter Hungary’s combined filing can work without a labor-market test, while White Card and Guest Worker holders can’t sponsor regular dependents."
+  },
+  "Iceland": {
+    "headline": "High union pay for specialists (900,000–1.4M+ ISK/mo), though non-EEA hiring is tight; studying locally for the 18-month job-seeker permit is the clearest bridge.",
+    "routeNotes": {
+      "sponsored": "Specialist permits pay union-scale 900,000–1,200,000+ ISK/mo (1.1M–1.4M+ in IT/health), with some experts taxed on only 75% of initial income.",
+      "remote": "Iceland’s long-stay remote work visa only covers temporary stays and never counts toward PR or settlement.",
+      "postgradBridge": "Students can work up to 15 hrs/wk (with a student work permit) and get up to 18 months after an Icelandic degree to job-hunt; study time counts up to ~2 years toward PR.",
+      "workingHoliday": "Iceland runs a Working Holiday program, but it isn’t open to Vietnamese passports."
+    },
+    "settlementNote": "PR requires continuous qualifying residence (study time capped at ~2 years) and financial self-sufficiency. Citizenship takes 7 continuous years (max 90 days/yr abroad) plus an Icelandic test around A2. Dual citizenship has been allowed since 2003 and Vietnam Apostilles work after 11/9/2026.",
+    "spouseNote": "Spouses of expert-knowledge permit holders can work freely once they get their residence card, while spouses on shortage or general permits need a job offer and a separate work permit."
+  },
+  "Ireland": {
+    "headline": "English-speaking EU hub where Critical Skills (CSEP) reaches Stamp 4 in 21 months and citizenship in 5 years, though it sits outside Schengen and has no Digital Nomad visa.",
+    "routeNotes": {
+      "sponsored": "From 1/3/2026, CSEP needs €40,904/yr gross (€36,848 for Irish grads; €68,911 non-shortage) for Stamp 4 in 21 months; GEP starts at €36,605/yr for Stamp 4 in 5 years.",
+      "postgradBridge": "Stamp 2 requires €10,000 living-cost proof plus tuition and allows 20 hrs/wk (40 in breaks); grads get 12–24 months on Stamp 1G, though Stamp 2 years don’t count toward citizenship.",
+      "workingHoliday": "Ireland runs a Working Holiday program, but Vietnam has no agreement."
+    },
+    "settlementNote": "Stamp 4 takes 21 months via CSEP (or 5 years via GEP). Citizenship needs 5 years (60 months) of reckonable stay within the last 9 years (excluding Stamp 2), with no non-English exam, dual citizenship allowed, and Apostille documents accepted.",
+    "spouseNote": "CSEP holders can bring a spouse right away on Stamp 1G with open work rights (excluding self-employment), while GEP holders usually wait around 12 months and meet income rules before sponsoring Stamp 1G."
+  },
+  "Italy": {
+    "headline": "Quota-exempt EU Blue Card and Digital Nomad (~€25,000–€28,000+/yr) routes plus low-tuition study, though citizenship takes 10 years and Italian B1.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card runs year-round outside quotas from ~€35,000/yr (~€28,000–€29,000 in IT/health), while standard work permits compete for Decreto Flussi quotas (164,850 slots in 2026).",
+      "remote": "The quota-exempt Digital Nomad visa needs ~€25,000–€28,000+/yr in income, health insurance, housing, and at least 6 months of prior experience.",
+      "postgradBridge": "Students can work up to 20 hrs/wk (max 1,040 hrs/yr) and convert their study permit to a work permit once they land a qualifying job.",
+      "workingHoliday": "Italy has bilateral Working Holiday agreements, but not with Vietnam."
+    },
+    "settlementNote": "EU PR takes 5 continuous years plus Italian A2, while citizenship takes 10 continuous years plus Italian B1. Dual citizenship is allowed under Law 91/1992 and Vietnam Apostilles are accepted.",
+    "spouseNote": "Spouses joining on family reunification can work as employees or be self-employed immediately once they hold a valid postal filing receipt, with no separate work permit."
+  },
+  "Japan": {
+    "headline": "Clear paths from Ikusei Shuro/SSW or Gijinkoku engineer visas to fast 1–3 year PR via HSP points, though Japan doesn’t allow dual citizenship.",
+    "routeNotes": {
+      "sponsored": "Gijinkoku covers university or senmon grads with a Japanese job offer; hitting HSP points (pay from ~¥3M/yr) cuts PR to 3 years (70 pts) or 1 year (80+ pts).",
+      "unsponsored": "J-Find gives graduates within 5 years from top-100 global universities (in 2+ rankings) up to 2 years to job-hunt or start a business, with ¥200,000 in savings.",
+      "remote": "Japan’s 6-month Digital Nomad visa (¥10M/yr, non-renewable, no PR credit) only covers visa-exempt tax-treaty nationalities, so Vietnamese passports aren’t eligible.",
+      "postgradBridge": "Students typically show ¥1.5M–¥2M+ in funds, can work 28 hrs/wk (40 hrs in long breaks) with permission, and switch to Gijinkoku once hired.",
+      "vocational": "From 1/4/2027, 3-year Ikusei Shuro (N5/A1 entry, job switch after 1–2 yrs) leads to SSW 1 (5-yr cap, no dependents) and SSW 2 (unlimited renewal, family sponsorship, PR).",
+      "workingHoliday": "Japan runs a wide Working Holiday scheme, but has no agreement with Vietnam."
+    },
+    "settlementNote": "Standard PR takes 10 years (5+ taxpaying years), or 3 years / 1 year via 70/80 HSP points with clean on-time tax, insurance, and Nenkin records. Citizenship takes 5 years with everyday Japanese, requires renouncing original nationality, and Japan accepts Apostille documents.",
+    "spouseNote": "Spouses on Gijinkoku or HSP dependent visas can get permission to work up to 28 hrs/wk year-round (or switch to a work visa for full-time). SSW 1 holders can’t bring dependents at all, unlike SSW 2."
+  },
+  "Latvia": {
+    "headline": "One of the EU’s lowest Blue Card floors (€2,178/mo shortage, €2,723/mo standard) with 10-day processing, while the OECD-only Digital Nomad visa doesn’t count toward PR.",
+    "routeNotes": {
+      "sponsored": "From 1/4/2026, the EU Blue Card needs €2,723/mo gross standard or €2,178/mo for shortage roles (IT, engineering, health), processes in ~10 days, and counts toward PR.",
+      "remote": "Digital Nomad Visa requires €4,538/mo and a 6+ month contract with an OECD-registered employer, lasts up to 2 years total, and doesn’t count toward PR.",
+      "workingHoliday": "Latvia has a Working Holiday scheme, but it isn’t open to Vietnamese passports."
+    },
+    "settlementNote": "PR takes 5 continuous years on an eligible permit like the EU Blue Card plus Latvian A2. Citizenship typically takes 5–10 years total with Latvian language, constitution, history, and anthem exams; dual citizenship is restricted for non-EU nationals, and Apostilles are accepted.",
+    "spouseNote": "Spouses on family reunification tied to an EU Blue Card or work permit can work freely without a labor-market test, while Digital Nomad dependents get no automatic local work rights."
+  },
+  "Malaysia": {
+    "headline": "Easy near-home base for remote workers via DE Rantau ($24,000/yr tech) or Employment Pass work, though Malaysia doubled EP salary floors from 1/6/2026 and PR is tough.",
+    "routeNotes": {
+      "sponsored": "From 1/6/2026, Employment Pass base floors doubled to 5,000 MYR/mo for Cat III (7,000 MYR in manufacturing, now eligible to bring dependents), 10,000 MYR for Cat II, and 20,000 MYR for Cat I.",
+      "remote": "MDEC’s DE Rantau Nomad Pass requires $24,000/yr for tech/digital roles or $60,000/yr for non-tech roles, letting remote workers live locally without a PR track."
+    },
+    "settlementNote": "MyPR permanent residence is strictly vetted with no automatic upgrade after holding an EP. Citizenship takes at least 10 of 12 years, Malay fluency, and renouncing prior nationality; Malaysia isn’t in Apostille, so Vietnamese documents still need consular legalization.",
+    "spouseNote": "Dependant Pass holders under EP Cat I–III and DE Rantau dependents have no automatic work rights and need an employer to sponsor a separate EP or qualifying pass."
+  },
+  "Netherlands": {
+    "headline": "English-friendly job market with a 12-month Zoekjaar permit (Dutch or top-200 grads) and 5-year PR, though study/Zoekjaar years don’t count toward PR and dual citizenship is restricted.",
+    "routeNotes": {
+      "sponsored": "2026 IND thresholds (excl. 8% holiday pay) via a recognized sponsor: €4,357/mo under 30, €5,942 at 30+ or standard Blue Card (€4,754 shortage/recent grad), and €3,122 after Zoekjaar.",
+      "unsponsored": "Grads from Dutch or top-200 global universities (in 2 of QS, THE, ARWU) within 3 years can take the 12-month unsponsored Zoekjaar permit, which doesn’t count toward national PR.",
+      "postgradBridge": "Dutch university grads get a 12-month Zoekjaar stay and a reduced €3,122/mo Kennismigrant threshold, though study and Zoekjaar years don’t count toward 5-year PR.",
+      "workingHoliday": "The Netherlands has a Working Holiday program, but Vietnam isn’t a partner country."
+    },
+    "settlementNote": "Both PR and citizenship require 5 continuous years on non-temporary permits plus the Dutch A2 integration exam. Naturalization usually requires renouncing prior nationality with narrow exceptions, and Vietnam Apostilles are accepted.",
+    "spouseNote": "Registered partners or spouses of Kennismigrant or EU Blue Card holders get free labor-market access and can work or be self-employed without a separate work permit."
+  },
+  "New Zealand": {
+    "headline": "Offers a 200/yr Working Holiday quota for Vietnam, up to 3-year Post-Study Work Visas, and a clear 6-point SMC or Green List path to Resident Visa and 5-year citizenship.",
+    "routeNotes": {
+      "sponsored": "From 10/3/2025, AEWV dropped its rigid median-wage rule (market pay applies), while the 35.00 NZD/hr median (from 9/3/2026) still governs 6-point SMC and Green List PR.",
+      "postgradBridge": "Students show 20,000 NZD/yr in living funds, can work 25 hrs/wk during term, and qualify for an open Post-Study Work Visa of up to 3 years depending on degree level.",
+      "workingHoliday": "Open to Vietnamese citizens aged 18–30 with a 3+ year degree, IELTS 4.5+, and 4,200 NZD (200 spots/yr, 12-month stay, max 3 months per employer)."
+    },
+    "settlementNote": "Holding a Resident Visa for 2 years with conditions met upgrades to an indefinite PRV. Citizenship takes 5 resident years (240+ days/yr, 1,350+ days total) with no non-English exam, dual citizenship allowed, and Apostilles accepted.",
+    "spouseNote": "AEWV holders in ANZSCO 1–3 jobs earning 80% of the median wage (28.00 NZD/hr) can sponsor an open partner work visa (levels 4–5 are tighter), and spouses get full-time work rights on SMC or Green List filings."
+  },
+  "Norway": {
+    "headline": "Fast 3-year PR on a Skilled Worker permit (from 545,400 NOK/yr), though public universities now charge tuition, study/job-hunt years don’t count toward PR, and there’s no Digital Nomad visa.",
+    "routeNotes": {
+      "sponsored": "Skilled Worker needs a bachelor’s (or 3-year trade qualification) plus an offer from 545,400 NOK/yr (624,700 NOK for master’s), counting straight toward 3-year PR.",
+      "postgradBridge": "Students pay 50,000–300,000+ NOK/yr in tuition, show 170,368 NOK/yr living funds, work 20 hrs/wk, and get 12 months to job-hunt, though none counts toward PR.",
+      "workingHoliday": "Norway only runs Working Holiday agreements with a few countries like Australia, Canada, Japan, New Zealand, and Argentina, excluding Vietnam."
+    },
+    "settlementNote": "PR takes 3 qualifying years, self-supporting income (~341,373 NOK/yr), A2 spoken Norwegian, and a social studies test. Citizenship takes 8 of 11 years (or 6 of 10 with high income) plus Norwegian B1, and dual citizenship has been allowed since 1/1/2020.",
+    "spouseNote": "Once granted family reunification linked to a Skilled Worker meeting the 3.2G income floor, a spouse can work in any industry without a separate work permit."
+  },
+  "Poland": {
+    "headline": "Attainable 2026 EU Blue Card floor (13,355.34 PLN/mo gross), 5-year EU PR, and dual citizenship allowed, though students must pick a Ministry-approved university to keep work rights.",
+    "routeNotes": {
+      "sponsored": "The 2026 EU Blue Card requires 13,355.34 PLN/mo gross, a 6+ month contract, and a degree (or 3 yrs IT / 5 yrs other experience); lower-paid roles use standard Karta Pobytu permits.",
+      "postgradBridge": "Full-time students at Ministry-approved universities can work without a permit, and grads can apply for a temporary residence card to job-hunt or start a business.",
+      "workingHoliday": "Poland has bilateral Working Holiday agreements, but not for Vietnamese passports."
+    },
+    "settlementNote": "Workers usually target the 5-year EU Long-Term Resident card (rather than Karta Stałego Pobytu for Polish ancestry or marriage). Citizenship via voivode recognition takes 2–3 more years on PR plus a state Polish B1 exam; dual citizenship is allowed and Vietnam Apostilles work after 11/9/2026.",
+    "spouseNote": "Spouses joining an EU Blue Card or qualifying residence-permit holder (2+ years or research) can work freely without a separate work permit."
+  },
+  "Portugal": {
+    "headline": "Portugal still offers 5-year PR via D8, D7, D4, or sponsored work, while citizenship rose to 10 years in May 2026.",
+    "routeNotes": {
+      "sponsored": "Work visas now require consular approval before arrival: D1 starts at €920/month, D3 at €1,074–€1,611/month, and EU Blue Card around €2,100–€2,200+/month.",
+      "unsponsored": "General job-seeker visas closed in October 2025 (leaving a tricky high-skill track), while D7 passive income stays open from €920/month.",
+      "remote": "The D8 Digital Nomad visa requires remote income from outside Portugal of at least €3,680/month gross (4x the 2026 minimum wage), averaged over 3 months.",
+      "postgradBridge": "D4 students pay €1,500–€3,500/year at public universities, show €11,040/year in funds, and may work part-time; after graduation you need an employer sponsor.",
+      "workingHoliday": "Portugal runs a youth mobility scheme with select partner countries, not Vietnam."
+    },
+    "settlementNote": "Permanent residence stays at 5 legal years with A2 Portuguese and steady income. Since May 19, 2026, citizenship takes 10 years from residence-card issuance, with dual nationality allowed.",
+    "spouseNote": "Spouses joining D8, D7, D1, D3, or EU Blue Card holders can work or self-employ freely once they get an AIMA card, though AIMA reunion waits can be long."
+  },
+  "Russia": {
+    "headline": "Russia’s cleanest paths are HQS/VKS employer sponsorship (facing a sharp March 2027 salary hike) or graduating with a red diploma straight to VNZh.",
+    "routeNotes": {
+      "sponsored": "VKS bypasses quotas, grants up to 3 years, and leads straight to VNZh; the floor stays 750,000 RUB/quarter through February 2027, jumping to 717,000 RUB/month (358,500 in priority fields) on March 1, 2027.",
+      "unsponsored": "Standard RVP temporary residence relies on annual regional quotas, and Decree 702 does not apply to Vietnamese citizens.",
+      "postgradBridge": "Full-time public university students can work without a separate permit; red-diploma grads apply straight for VNZh skipping RVP, while regular grads need work or quota RVP."
+    },
+    "settlementNote": "Standard applicants hold quota RVP for at least 8 months before VNZh (VKS and red-diploma grads skip this step), then stay 5 continuous years on VNZh (under 90 days abroad/year) and pass Russian, history, and law exams for citizenship; dual nationality is allowed.",
+    "spouseNote": "VKS spouses get simplified work permits exempt from quotas and VKS salary floors, while RVP holders may work freely only inside their issuing region."
+  },
+  "Singapore": {
+    "headline": "Singapore is great for earning via S Pass and Employment Pass (COMPASS), but PR has no public formula and citizenship bans dual nationality.",
+    "routeNotes": {
+      "sponsored": "You need a Singapore sponsor: S Pass starts at SGD 3,300/month (with quotas); EP starts at SGD 5,600 (SGD 6,200 in finance), rising to SGD 6,000 (SGD 6,600) on January 1, 2027 plus 40 COMPASS points.",
+      "workingHoliday": "Singapore runs a Working Holiday Pass, though Vietnam is not on the eligible list."
+    },
+    "settlementNote": "EP and S Pass holders usually apply for PR after 1–2 years of steady work, but ICA assesses holistically with no published score. Citizenship typically opens 2 years after PR and requires renouncing Vietnamese nationality.",
+    "spouseNote": "You need SGD 6,000/month to sponsor a Dependant’s Pass, which carries no automatic work rights; spouses need their own employer-sponsored EP, S Pass, or Work Permit (LOC applies only to qualifying business owners or ONE Pass)."
+  },
+  "South Korea": {
+    "headline": "South Korea splits blue-collar EPS E-9 to E-7-4 from the D-2/D-10/E-7-1 study-to-pro ladder, both feeding into F-2-7 and F-5 PR.",
+    "routeNotes": {
+      "sponsored": "E-7-1 sponsorship needs around KRW 31.12M/year; E-9 workers with 4+ years, 200/300 K-points, and KRW 25M–26M/year can upgrade to E-7-4.",
+      "unsponsored": "D-10 job-seeking lasts up to 3 years (annual renewal checks points or TOPIK/KIIP); scoring 80/170 for F-2-7 lets you switch employers freely.",
+      "remote": "F-1-D Workation lasts up to 3 years with 1+ year experience, KRW 100M insurance, and ~KRW 52.4M–104.8M/year income (1x–2x GNI), with zero credit toward F-5.",
+      "postgradBridge": "D-2 graduates from Korean colleges or higher switch to D-10 for up to 3 years, exempt from points and financial proof on the first switch.",
+      "vocational": "EPS E-9 recruits via EPS-TOPIK and COLAB into manufacturing, construction, farming, and fishing for up to 4 years 10 months, with an upgrade path to E-7-4.",
+      "workingHoliday": "South Korea offers H-1 working holidays to partner nations, excluding Vietnam."
+    },
+    "settlementNote": "Moving from F-2-7 to F-5-16 PR takes 3 continuous years on F-2-7, KIIP Level 5, and income around 2x GNI (~KRW 104M/year); standard naturalization restricts dual citizenship.",
+    "spouseNote": "E-9 workers cannot bring family. E-7 spouses on F-3 lack automatic work rights and need separate permission or their own E-7, whereas F-2-7 dependents have far more flexibility."
+  },
+  "Spain": {
+    "headline": "Spain offers an easy Digital Nomad path (€2,849/month), 30-hour student work rights, and 5-year PR, though citizenship takes 10 years without dual nationality.",
+    "routeNotes": {
+      "sponsored": "Employer sponsorship runs via a standard work permit or EU Blue Card, with salary floors typically above €41,000/year depending on the sector.",
+      "unsponsored": "Updated rules cut Arraigo Sociolaboral and Social presence to 2 years, though student-stay holders cannot simply wait 2 years to switch directly.",
+      "remote": "The Digital Nomad Visa requires €2,849/month gross in 2026 (200% of SMI), issued as a 1-year consular visa or up to a 3-year card in Spain.",
+      "postgradBridge": "Since May 2025, students get full-course permits, may work up to 30 hours/week, and convert more smoothly after graduation; study years count 50% toward 5-year PR.",
+      "vocational": "Arraigo Socioformativo lets residents with 2 years of stay join approved vocational training for a 1-year permit that converts to work afterward.",
+      "workingHoliday": "Spain runs working-holiday schemes with select partners, not Vietnam."
+    },
+    "settlementNote": "Long-term PR comes after 5 continuous years. Vietnamese citizens need 10 continuous years for citizenship, DELE A2 and CCSE exams, and must sign a renunciation of prior nationality.",
+    "spouseNote": "Spouses joining Digital Nomad or EU Blue Card holders get residence cards with full rights to work, self-employ, or work remotely without a separate permit."
+  },
+  "Sweden": {
+    "headline": "Sweden raised its work-permit salary floor to SEK 34,470/month (90% of median) and extended citizenship to 8 years with language and civics tests.",
+    "routeNotes": {
+      "sponsored": "Work permits require at least SEK 34,470/month (or SEK 28,725/month in select shortage exceptions), plus insurance and kollektivavtal terms.",
+      "unsponsored": "Master’s and PhD grads (60–330 credits) can get a 3–9 month job-seeker permit with SEK 13,000/month; self-employment needs 50%+ ownership and ~SEK 200,000 capital.",
+      "postgradBridge": "Students face no fixed weekly hour cap if study stays on track; Master’s and PhD grads can stay 3–9 months to find a job or launch a business.",
+      "workingHoliday": "Sweden runs a working-holiday visa for select partners, excluding Vietnam."
+    },
+    "settlementNote": "Permanent residence (PUT) remains open after 4 qualifying work years within 7 years with self-support. Under 2026 rules, citizenship takes 8 years plus Swedish exams (B1 reading/listening, A2 speaking/writing) and civics, with dual nationality allowed.",
+    "spouseNote": "Spouses or sambo partners joining work-permit or EU Blue Card holders can work or self-employ freely; the 3–9 month job-seeker permit does not allow dependents from abroad initially."
+  },
+  "Switzerland": {
+    "headline": "Switzerland has low tuition at top schools like ETH Zurich, but non-EU work permits face an 8,500/year quota and both C permits and citizenship take 10 years.",
+    "routeNotes": {
+      "sponsored": "You need a Swiss sponsor within an 8,500/year federal quota (4,500 B, 4,000 L permits), and employers must prove no Swiss or EU/EFTA candidate fits.",
+      "unsponsored": "No unsponsored work visa exists; self-employment is extremely narrow and must prove lasting economic value to the host canton.",
+      "postgradBridge": "Public tuition is modest (ETH Zurich ~CHF 4,540/year), though Zurich requires CHF 21,000/year in funds; students may work 15 hours/week after 6 months and get a non-renewable 6-month L job-seeker permit."
+    },
+    "settlementNote": "Standard C permanent residence takes 10 years (5 only for exceptional integration). Citizenship also takes 10 years with a C permit and local language (B1 spoken, A2 written), or 5 years if married 3 years to a Swiss citizen; dual nationality is allowed.",
+    "spouseNote": "Spouses of B, C, or Swiss citizens can work or self-employ freely nationwide after notifying the canton; short-term L holders lack automatic sponsorship and need cantonal approval."
+  },
+  "Taiwan": {
+    "headline": "Taiwan gives graduates a 2-year open stay that shaves 1–3 years off APRC permanent residence, plus a sponsor-free Gold Card for earners above TWD 160,000/month.",
+    "routeNotes": {
+      "sponsored": "Standard white-collar sponsorship starts at TWD 47,971/month and requires a bachelor’s plus 2 years of experience (waived with a master’s); Taiwan grads also have a points route.",
+      "unsponsored": "The Employment Gold Card bundles open work rights, visa, and residency with no employer sponsor, most commonly requiring TWD 160,000/month in gross salary.",
+      "remote": "The up-to-2-year Digital Nomad visa (USD 20,000/year at ages 20–29, USD 40,000 at 30+, plus USD 10,000 savings) covers visa-exempt passports only, excluding Vietnam.",
+      "postgradBridge": "Graduates from Taiwanese schools get up to 2 years of open job-seeking and deduct 1 year (associate/bachelor’s), 2 years (master’s), or 3 years (PhD) from 5-year APRC.",
+      "workingHoliday": "Taiwan runs working-holiday deals with partner countries, excluding Vietnam."
+    },
+    "settlementNote": "APRC permanent residence takes 5 continuous years (183+ days/year), cut to 3 years on a Gold Card (1 year for ultra-high earners) or reduced by 1–3 years for Taiwan degrees. Naturalization after 5 years usually requires renouncing prior nationality.",
+    "spouseNote": "Spouses of Gold Card holders can apply for an open work permit without an employer sponsor, while spouses of standard white-collar workers still need a separate company-sponsored permit."
+  },
+  "Thailand": {
+    "headline": "Thailand makes long stays easy with the 5-year DTV (THB 500,000 savings), but neither DTV nor LTR leads to PR, which is capped at 100 slots per nationality/year.",
+    "routeNotes": {
+      "sponsored": "Regular Non-B jobs require THB 2M company capital and a 4:1 Thai-to-foreign staff ratio (Asian salaries ~THB 25,000–35,000+/month); BOI firms waive 4:1 with floors of THB 35,000–75,000+.",
+      "unsponsored": "BOI’s 10-year LTR targets high earners (from USD 80,000/year) or senior specialists with tax perks, but carries zero credit toward PR.",
+      "remote": "The 5-year DTV grants up to 180 days per entry (plus one 180-day extension) with THB 500,000 held for 3 months; local Thai work is banned and years do not count toward PR."
+    },
+    "settlementNote": "PR requires 3+ continuous taxed years on Non-B work or Non-O marriage, a Thai interview, and a tight 100/nationality/year quota. Citizenship usually takes 5 more years on PR, fluent Thai reading/writing, and a declaration of intent to renounce prior nationality.",
+    "spouseNote": "Spouses on Non-O under a Non-B worker cannot work automatically and need their own Non-B and Work Permit; DTV dependents are also barred from Thai employers or local clients."
+  },
+  "United Kingdom": {
+    "headline": "The UK keeps 5-year ILR via Skilled Worker (GBP 41,700/year standard, GBP 33,400 new-entrant), while the Graduate visa drops to 18 months from January 1, 2027.",
+    "routeNotes": {
+      "sponsored": "Skilled Worker requires a licensed sponsor’s CoS and at least GBP 41,700/year; applicants under 26 or switching from Student/Graduate qualify for a GBP 33,400/year floor.",
+      "unsponsored": "HPI gives recent non-UK top-50 grads 2 years (3 for PhDs, GBP 1,270 savings, zero ILR credit); Global Talent needs no job offer and unlocks ILR in 3 years.",
+      "postgradBridge": "The Graduate visa allows open work for 18 months from January 1, 2027 (24 months through 2026; 36 for PhDs), though neither Student nor Graduate years count toward 5-year ILR.",
+      "workingHoliday": "The UK’s Youth Mobility Scheme excludes Vietnamese passport holders."
+    },
+    "settlementNote": "ILR takes 5 qualifying years on Skilled Worker (3 years on qualifying Global Talent). Citizenship usually opens 12 months after ILR (about 6 years total) with a civics test, and dual nationality is allowed.",
+    "spouseNote": "Spouses joining RQF 6+ Skilled Workers, HPI, or Global Talent holders can work freely (except pro sport); RQF 3–5 roles restrict dependents and spouses still need 5 years for ILR."
+  },
+  "United States": {
+    "headline": "The US offers no years-worked path to a green card, relying instead on F-1 OPT (up to 36 months for STEM), wage-weighted H-1B lotteries, or L-1 transfers.",
+    "routeNotes": {
+      "sponsored": "H-1B stays capped at 85,000/year and shifts in FY 2027 to wage-weighted draws (1 entry at Level I up to 4 at Level IV); L-1A/L-1B intracompany transfers after 1 year abroad skip the lottery.",
+      "unsponsored": "Strong profiles can self-petition for EB-1A or EB-2 NIW green cards; EB-5 investment requires USD 800,000 (TEA) or USD 1,050,000 and at least 10 full-time jobs.",
+      "postgradBridge": "F-1 graduates get 12 months of OPT in their major, and STEM grads at E-Verify employers get a 24-month extension (36 months total) before needing sponsorship."
+    },
+    "settlementNote": "Time alone does not grant a green card; most workers need employer sponsorship (EB-1/EB-2/EB-3), and Vietnam-born applicants are barred from the DV Lottery. Citizenship opens 5 years after a green card (3 if married to a US citizen), with dual nationality allowed.",
+    "spouseNote": "H-4 spouses of H-1B workers cannot work by default and only qualify for an H-4 EAD after I-140 approval (or a 6-year AC21 extension); L-2S spouses of L-1 holders can work right away."
+  }
+};

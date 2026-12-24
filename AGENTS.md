@@ -151,3 +151,13 @@ Model entries:
 
 Format rules:
 One line per country, grouped by region under `// <Region>` comments; single-word keys unquoted, multi-word single-quoted — except `"Côte d'Ivoire"`, double-quoted exactly as in `globalCountries.ts`; notes single-quoted using typographic apostrophes (’) only; ends with a period. Enforced by `node scripts/qc-social-warmth.mjs`.
+
+## Blog-backed visa & settlement profiles (`src/data/visaProfiles.ts`)
+
+Every country visa blog post (`src/content/blog/{vi,en}/<slug>-visas-for-young-people.md`) is the single source of truth for that destination's structured visa & settlement data (`docs/plan-visa-profiles-and-quiz.md`). Whenever a new country visa post (#36 onwards) is added or an existing post's thresholds change, update these in the same commit/PR:
+
+- `src/data/visaProfiles.ts` — structured routes (`sponsored`, `unsponsored`, `remote`, `postgradBridge`, `vocational`, `workingHoliday`), `settlement` (`prFeasibility`, years, CEFR gates, `dualCitizenship`), `spouseWorkRights`, `apostilleForVietnam`, `sources`, and `verifiedAt`.
+- `src/data/content/vi/visaProfileNotes.ts` — write natural, crisp Vietnamese first (Threads tone, max ~160 chars per `headline`/`routeNotes` line, zero em dashes `—`, zero ellipses `…`, period endings).
+- `src/data/content/en/visaProfileNotes.ts` — translate cleanly from the Vietnamese notes (typographic apostrophes `’`, period endings, 1:1 active route keys).
+- If the country runs a Working Holiday scheme, keep `WORKING_HOLIDAY_SCHEMES` in `src/data/visaPartners.ts` aligned (Australia merges Subclass 417 + 462).
+- Gate: run `node scripts/qc-visa-profiles.mjs`, `node scripts/qc-visa-facts.mjs`, `node scripts/qc-i18n.mjs`, and `npm run build` (`ASTRO_TELEMETRY_DISABLED=1` if sandboxed).

@@ -12,6 +12,7 @@ import { getAllGlobalCountries } from '../../../data/globalCountries';
 import { describeClimateProfile } from '../../../data/climateProfiles';
 import { localizedRegionLabel } from '../../../scripts/regionLabels';
 import { countrySlug } from '../../../scripts/countrySlug';
+import { renderVisaSettlementCard } from '../../../scripts/visaCard';
 import { getCountryFlagUrl } from '../../../data/countryCodes';
 import type { CountryData } from '../../../data/countries';
 
@@ -58,10 +59,14 @@ const faqCostAnswer = `${t('guide.faqCostA', { name: displayName, cost: country.
 const hazardNote = country.practical?.hazardNote;
 const faqSafetyAnswer = `${t('guide.faqSafetyA', { name: displayName, safety: country.safety })}${hazardNote ? ` ${hazardNote}` : ''}`;
 const faqWlbAnswer = `${t('guide.faqWlbA', { name: displayName, wlb: country.wlb })} ${country.workday}`;
+const visaCardHtml = renderVisaSettlementCard(country, locale, t);
 const faqEntries = [
   { q: t('guide.faqCostQ', { name: displayName }), a: faqCostAnswer },
   { q: t('guide.faqSafetyQ', { name: displayName }), a: faqSafetyAnswer },
   { q: t('guide.faqWlbQ', { name: displayName }), a: faqWlbAnswer },
+  ...(country.visaProfile
+    ? [{ q: t('guide.faqVisaQ', { name: displayName }), a: `${country.visaProfile.headline} ${country.visaProfile.settlementNote}` }]
+    : []),
 ];
 
 const jsonLd = [
@@ -202,6 +207,10 @@ const metrics = [
                         </ul>
                     </div>
                 </div>
+
+                {visaCardHtml && (
+                    <div class="max-w-3xl" set:html={visaCardHtml} />
+                )}
 
                 <!-- FAQ -->
                 <section class="max-w-3xl space-y-3">

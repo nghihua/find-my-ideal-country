@@ -3,7 +3,8 @@ import { COUNTRY_DATABASE, REGIONAL_TEMPLATES } from './countries';
 import { COUNTRY_CLIMATE_PROFILES, estimateClimateProfile } from './climateProfiles';
 import { COUNTRY_SOCIAL_WARMTH, estimateSocialWarmth } from './socialWarmth';
 import { PRACTICAL_FACTORS } from './practicalFactors';
-import { getContentRegistry, getRegionalTemplateRegistry, getRegionalFallbackSentences, getLocalizedPracticalNotes, getLocalizedSocialWarmthNotes } from './content';
+import { VISA_PROFILES } from './visaProfiles';
+import { getContentRegistry, getRegionalTemplateRegistry, getRegionalFallbackSentences, getLocalizedPracticalNotes, getLocalizedSocialWarmthNotes, getLocalizedVisaProfileNotes } from './content';
 import { costToVndRange } from './currency';
 
 export interface CountryMetadata {
@@ -1075,6 +1076,9 @@ export function getCompleteCountryProfile(
   // notes over the English sources; undefined for en.
   const notesVi = locale !== 'en' ? getLocalizedPracticalNotes(locale) : undefined;
   const socialNotesVi = locale !== 'en' ? getLocalizedSocialWarmthNotes(locale) : undefined;
+  const visaBase = VISA_PROFILES[name];
+  const visaNotes = getLocalizedVisaProfileNotes(locale)?.[name] ?? getLocalizedVisaProfileNotes('en')?.[name];
+  const visaProfile = visaBase && visaNotes ? { ...visaBase, ...visaNotes } : undefined;
 
   // 1. If curated in Tier 1 database, return assembled profile
   if (COUNTRY_DATABASE[name]) {
@@ -1106,6 +1110,7 @@ export function getCompleteCountryProfile(
         ...PRACTICAL_FACTORS[name],
         ...notesVi?.[name],
       },
+      ...(visaProfile ? { visaProfile } : {}),
       realityCheck: localized?.realityCheck ?? content?.realityCheck ?? "",
     };
   }
@@ -1143,6 +1148,7 @@ export function getCompleteCountryProfile(
       socialWarmth: warmthEntry?.warmth ?? estimateSocialWarmth(meta.region),
       socialWarmthNote: socialNotesVi?.[name]?.newcomerNote ?? warmthEntry?.newcomerNote,
       practical: { continent: continentFromRegion(meta.region), timezoneRegion: timezoneFromRegion(meta.region), ...PRACTICAL_FACTORS[name], ...notesVi?.[name] },
+      ...(visaProfile ? { visaProfile } : {}),
       realityCheck: localized?.realityCheck ?? content?.realityCheck ?? `Language immersion is beneficial for deeper integration.`
     };
   }

@@ -58,6 +58,70 @@ export interface VisaRouteFact {
   durationMonths?: number;
 }
 
+export type ProVisaRouteKey =
+  | 'sponsored'       // Employer-sponsored skilled work (Blue Card, EP, H-1B, Skilled Worker, Gijinkoku…)
+  | 'unsponsored'     // Job-seeker, points-based PR/work, top-uni talent, self-sponsored/startup
+  | 'remote'          // Digital Nomad / remote-employee / freelance visa
+  | 'postgradBridge'  // Local degree -> open post-study work permit -> work sponsorship
+  | 'vocational'      // Paid dual vocational or blue-collar-to-skilled ladder
+  | 'workingHoliday'; // Working Holiday / Youth Mobility
+
+export type ProVisaRouteStatus = 'available' | 'limited' | 'closed' | 'unknown';
+
+export interface ProVisaRouteDetail {
+  /** For workingHoliday, status reflects general scheme existence ('limited') while
+   *  visaPartners.ts handles exact per-passport eligibility (with AU 417+462 merged).
+   *  For all other routes, status reflects third-country (non-EU / Vietnamese) nationals. */
+  status: ProVisaRouteStatus;
+  /** Official program label for compact badges, e.g. 'EU Blue Card', 'DTV', 'Chancenkarte'. */
+  programLabel?: string;
+  /** Approximate monthly gross (or net, noted in copy) income floor in USD. */
+  incomeFloorUsd?: number;
+  /** Approximate liquid savings / blocked-account floor in USD. */
+  savingsFloorUsd?: number;
+  /** Open post-study work duration in months (postgradBridge only). */
+  postStudyMonths?: number;
+  /** True when time on this visa directly accrues toward Permanent Residence. */
+  countsTowardPr?: boolean;
+}
+
+export type CefrGate = 'none' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'unknown';
+
+export interface VisaSettlementFacts {
+  prFeasibility: 'clear' | 'selective-or-quota' | 'closed' | 'unknown';
+  prYearsStandard?: number;
+  prYearsFastTrack?: number;
+  prLanguageCefr: CefrGate;
+  citizenshipYearsStandard?: number;
+  citizenshipYearsFastTrack?: number;
+  citizenshipLanguageCefr: CefrGate;
+  dualCitizenship: 'allowed' | 'restricted' | 'not-allowed' | 'unknown';
+}
+
+export type SpouseWorkRights =
+  | 'open'
+  | 'conditional'
+  | 'no-work-or-no-dependents'
+  | 'unknown';
+
+export interface VisaSettlementProfile {
+  /** Slug under src/content/blog/{vi,en}/<blogSlug>.md — verified on disk by QC. */
+  blogSlug: string;
+  routes: Record<ProVisaRouteKey, ProVisaRouteDetail>;
+  settlement: VisaSettlementFacts;
+  spouseWorkRights: SpouseWorkRights;
+  apostilleForVietnam: 'accepted' | 'objected' | 'non-member' | 'unknown';
+  sources: string[];
+  verifiedAt: string; // YYYY-MM-DD
+}
+
+export interface VisaSettlementLocalizedNotes {
+  headline: string;
+  routeNotes: Partial<Record<ProVisaRouteKey, string>>;
+  settlementNote: string;
+  spouseNote: string;
+}
+
 /** Practical relocation indicators. Missing values remain unknown instead of being regionally inferred. */
 export interface PracticalFactors {
   visaFit?: 'easy' | 'moderate' | 'difficult' | 'unknown';
@@ -109,6 +173,7 @@ export interface CountryData {
   socialWarmth?: SocialWarmthLevel;
   socialWarmthNote?: string;
   practical?: PracticalFactors;
+  visaProfile?: VisaSettlementProfile & VisaSettlementLocalizedNotes;
   realityCheck: string;
   highlights?: string[];
 }

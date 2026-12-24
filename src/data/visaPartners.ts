@@ -19,7 +19,7 @@
  *  re-enable; see docs/plan-passport-visa-scoring.md. Gating scoring too (not
  *  just the questions) keeps stale saved answers from silently personalizing
  *  results while the questions are hidden. */
-export const VISA_PERSONALIZATION_ENABLED = false;
+export const VISA_PERSONALIZATION_ENABLED = true;
 
 export interface WorkingHolidayScheme {
   /** Passport countries with an agreement, only for official-complete lists. */
@@ -53,10 +53,13 @@ export const WORKING_HOLIDAY_SCHEMES: Record<string, WorkingHolidayScheme> = {
     verifiedAt: '2026-12-03',
   },
   'Australia': {
-    partners: ['Belgium', 'Canada', 'Cyprus', 'Denmark', 'Estonia', 'Finland', 'France', 'Germany', 'Ireland', 'Italy', 'Japan', 'Malta', 'Netherlands', 'Norway', 'South Korea', 'Sweden', 'Taiwan', 'United Kingdom'],
+    // Union of subclass 417 (18 partners) and subclass 462 (31 partners; Hong Kong
+    // from 417 is omitted because it is not a catalog country). Vietnam, China,
+    // India, Indonesia, and the Philippines participate via 462 pre-application ballot.
+    partners: ['Argentina', 'Austria', 'Belgium', 'Brazil', 'Canada', 'Chile', 'China', 'Cyprus', 'Czech Republic', 'Denmark', 'Ecuador', 'Estonia', 'Finland', 'France', 'Germany', 'Greece', 'Hungary', 'India', 'Indonesia', 'Ireland', 'Israel', 'Italy', 'Japan', 'Luxembourg', 'Malaysia', 'Malta', 'Mongolia', 'Netherlands', 'Norway', 'Papua New Guinea', 'Peru', 'Philippines', 'Poland', 'Portugal', 'San Marino', 'Singapore', 'Slovakia', 'Slovenia', 'South Korea', 'Spain', 'Sweden', 'Switzerland', 'Taiwan', 'Thailand', 'Turkey', 'United Kingdom', 'United States', 'Uruguay', 'Vietnam'],
     listStatus: 'official-complete',
-    sources: ['https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417', 'https://immi.homeaffairs.gov.au/what-we-do/whm-program/'],
-    verifiedAt: '2026-12-03',
+    sources: ['https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417', 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-and-holiday-462/first-work-and-holiday-462', 'https://immi.homeaffairs.gov.au/what-we-do/whm-program/'],
+    verifiedAt: '2026-12-25',
   },
   'Austria': {
     partners: ['Argentina', 'Australia', 'Canada', 'Chile', 'India', 'Israel', 'Japan', 'New Zealand', 'South Korea', 'Taiwan', 'United States'],

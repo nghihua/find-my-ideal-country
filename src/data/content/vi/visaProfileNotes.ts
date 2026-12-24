@@ -1,0 +1,384 @@
+import type { VisaSettlementLocalizedNotes } from '../../countries';
+
+/**
+ * Vietnamese display summaries for VISA_PROFILES (src/data/visaProfiles.ts).
+ */
+export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes> = {
+  "Andorra": {
+    "headline": "Ngoài EU/Schengen, hạn ngạch rất gắt, mở công ty hoặc diện thụ động mất €50.000 phí không hoàn lại, quốc tịch 20 năm.",
+    "routeNotes": {
+      "sponsored": "Làm thuê cho công ty bản địa cần ở ít nhất 183 ngày/năm, đóng bảo hiểm CASS và chờ xét theo từng đợt hạn ngạch.",
+      "unsponsored": "Mở công ty phải giữ trên 34% cổ phần cộng phí AFA €50.000; diện thụ động đầu tư €1.000.000 (€400.000 quỹ nhà ở) cộng €50.000.",
+      "remote": "D.3 Digital Nomad miễn phí €50.000, chỉ cần ở 90 ngày/năm nhưng suất rất ít, Bộ Kinh tế duyệt trước và lương từ €4.706/tháng (300% lương sàn).",
+      "workingHoliday": "Andorra chỉ có Youth Mobility cho một số nước đối tác, chưa mở Working Holiday cho người Việt."
+    },
+    "settlementNote": "Gia hạn theo nấc 1+2+2+3 năm (dân Tây Ban Nha, Pháp, Bồ Đào Nha còn 5 năm) để lên thẻ 10 năm kèm tiếng Catalan từ A1. Quốc tịch cần 20 năm ở liên tục (10 năm nếu học hoặc sinh tại đây có cha mẹ ở 10 năm), thi Catalan và phải bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng theo diện cư trú chủ động (thường nộp sau 3 tháng) được đi làm nếu đăng ký hợp đồng đúng hạn ngạch; diện thụ động bị cấm làm hưởng lương tại chỗ."
+  },
+  "Australia": {
+    "headline": "Úc vẫn có Working Holiday 462, du học lên 485 và tay nghề tính điểm cho người trẻ, nhưng 2026–2027 đã siết tuổi, tiếng Anh và lương sàn.",
+    "routeNotes": {
+      "sponsored": "Visa bảo lãnh Skills in Demand 482 năm 2026–2027 đòi lương trước thuế từ 79.423 AUD/năm (Core Skills) và 146.576 AUD/năm (Specialist Skills).",
+      "unsponsored": "Diện điểm 189/190 lên thẳng PR (hoặc 491 regional 5 năm lên 191) cần dưới 45 tuổi, IELTS 6.0 đều và sàn 65 điểm EOI, nhưng điểm mời thực tế cao hơn nhiều.",
+      "postgradBridge": "Du học 500 cần 29.710 AUD/năm; ra trường xin 485 ở 18 tháng (cao đẳng/nghề), 2 năm (đại học/thạc sĩ), 3 năm (nghiên cứu/tiến sĩ) nếu ≤35 tuổi, IELTS 6.5.",
+      "workingHoliday": "Visa 462 quay số (ballot) 1.500 suất/năm cho người Việt 18–30 tuổi, cần bằng cao đẳng/đại học hoặc 2 năm đại học, IELTS 4.5 (PTE 30) và ~5.000 AUD."
+    },
+    "settlementNote": "Diện 189/190 lên thẳng PR theo đợt rút SkillSelect cạnh tranh, còn 491 lên 191 khi đủ năm và thu nhập vùng regional. Quốc tịch xét sau 4 năm ở hợp pháp (ít nhất 12 tháng giữ PR) và được giữ song tịch.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp đi kèm visa 485, 482 hoặc 189/190/491 đều được đi làm thoải mái, không bị trói ngành hay chủ lao động."
+  },
+  "Austria": {
+    "headline": "Áo học phí công rẻ, thẻ Đỏ-Trắng-Đỏ tính điểm rõ, nhưng về lâu dài bắt buộc tiếng Đức, hạn chế song tịch và không nhận Apostille Việt Nam.",
+    "routeNotes": {
+      "sponsored": "Thẻ Đỏ-Trắng-Đỏ cần 55/90 điểm và lương gộp từ 3.465 EUR/tháng (ngành thiếu nhân lực theo sàn ngành, miễn xét AMS); Blue Card 2026 từ 55.678 EUR/năm.",
+      "unsponsored": "Nhân lực rất cao đạt 70/100 điểm được xin visa 6 tháng sang tìm việc (không được làm thêm), ngoài ra có diện tự doanh tạo giá trị kinh tế.",
+      "postgradBridge": "Học phí công ~726,72 EUR/kỳ; tài chính 2026 cần 8.671 EUR/năm (dưới 24 tuổi) hoặc 15.701 EUR/năm (từ 24 tuổi); ra trường được ở thêm 12 tháng tìm việc.",
+      "workingHoliday": "Áo chỉ mở Working Holiday với một số nước đối tác, chưa có cho Việt Nam."
+    },
+    "settlementNote": "Lên PR EU sau 5 năm ở liên tục kèm thu nhập ổn định và tiếng Đức B1. Quốc tịch cần 10 năm (rút còn 6 năm nếu hòa nhập tốt và có Đức B2), hầu như không cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo thẻ Đỏ-Trắng-Đỏ hoặc Blue Card được cấp thẻ Red-White-Red Plus, đi làm hay tự kinh doanh thoải mái không cần giấy phép riêng."
+  },
+  "Belgium": {
+    "headline": "Bỉ chia lương Single Permit theo 3 vùng (ưu đãi dưới 30 tuổi ở Flanders và Wallonia), mốc 5 năm lên PR và quốc tịch rõ ràng, cho giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Lương 2026: Flanders €48.912/năm (<30 tuổi €39.129,60; Blue Card €63.586), Wallonia €53.220 (€42.576; BC €68.815), Brussels €3.703,44/tháng (BC €4.748).",
+      "unsponsored": "Muốn tự doanh độc lập phải xin thẻ nghề nghiệp (Professional Card), hồ sơ bị soi khá kỹ.",
+      "postgradBridge": "Du học 2026/2027 chứng minh €12.744/năm (hoặc người bảo lãnh ròng €3.235,28/tháng); tốt nghiệp được xin Search Year tới 12 tháng tìm việc hay mở công ty.",
+      "workingHoliday": "Bỉ có chương trình Working Holiday với vài nước đối tác nhưng chưa ký với Việt Nam."
+    },
+    "settlementNote": "Sau 5 năm ở liên tục (năm học và Search Year không tính đủ 100% vào PR EU) xin được thẻ B/K/L không cần thi quốc tịch. Quốc tịch cũng 5 năm kèm 468 ngày làm việc, tiếng Hà Lan/Pháp/Đức B1, phí €1.030 và giữ được song tịch.",
+    "spouseNote": "Vợ/chồng theo Single Permit hoặc Blue Card sau khi nhận thẻ A được đi làm thuê hay tự doanh thoải mái."
+  },
+  "Canada": {
+    "headline": "Canada đã đóng SDS, siết PGWP bậc cao đẳng và điểm Express Entry vẫn cao ngất, nhưng biết tiếng Pháp hoặc đi tỉnh bang (PNP) vẫn sáng cửa.",
+    "routeNotes": {
+      "sponsored": "Closed Work Permit có luồng xin LMIA (TFWP), Global Talent Stream duyệt khoảng 2 tuần, hoặc Francophone Mobility miễn LMIA ngoài Quebec nếu đạt Pháp NCLC 5.",
+      "unsponsored": "Express Entry tính thang 1.200 điểm CRS, vòng chung thường 500+; đi đường ưu tiên tiếng Pháp hoặc đề cử tỉnh bang PNP (+600 điểm) dễ trúng mời hơn.",
+      "postgradBridge": "Từ 1/9/2026 chứng minh 23.448 CAD/năm ngoài Quebec (hết SDS), làm thêm 24 giờ/tuần; PGWP mở cho đại học (CLB/NCLC 7) và cao đẳng thiếu nhân lực (CLB/NCLC 5).",
+      "workingHoliday": "Canada có Working Holiday (IEC) nhưng hộ chiếu Việt Nam chưa có trong danh sách."
+    },
+    "settlementNote": "Lên PR qua đợt rút Express Entry hoặc chỉ tiêu tỉnh bang PNP. Có PR rồi thì ở thực tế đủ 1.095 ngày (3 năm) trong 5 năm gần nhất, đạt ngôn ngữ cơ bản, qua bài thi công dân là xin quốc tịch và giữ được song tịch.",
+    "spouseNote": "Vợ/chồng người giữ Closed Work Permit hoặc PGWP chỉ xin được giấy phép mở nếu người chính làm nghề TEER 0/1 hoặc TEER 2/3 thiếu nhân lực còn hạn từ 16 tháng; du học sinh chỉ mở cho thạc sĩ từ 16 tháng hoặc tiến sĩ."
+  },
+  "China": {
+    "headline": "Trung Quốc dễ sang học hoặc đi làm vài năm qua visa Z và visa K ngành STEM, nhưng thẻ xanh 5 sao xét cực gắt và không cho giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Đi làm dùng visa Z (nhóm A/B/C): nhóm B cần cử nhân và 2 năm kinh nghiệm đúng ngành; nhóm A đạt 85+ điểm hoặc lương ≥450.000 RMB/năm lấy thẻ 5–10 năm.",
+      "unsponsored": "Từ 1/10/2025, visa K cho người trẻ có bằng STEM từ trường uy tín (hoặc dạy/nghiên cứu STEM) sang giao lưu học thuật, khởi nghiệp không cần công ty bảo lãnh."
+    },
+    "settlementNote": "Thẻ thường trú 5 sao (hạn 10 năm) có hai cửa rất chặt: giữ chức cấp cao hoặc lương, thuế cao 4 năm liền (ở thực tế ≥3 năm), hoặc kết hôn 5 năm (ở ≥9 tháng/năm kèm tài chính). Nhập tịch cực hiếm và cấm song tịch.",
+    "spouseNote": "Vợ/chồng đi theo thẻ Q1 hay S1 không được tự động đi làm, phải tự đủ điều kiện xin giấy phép lao động riêng."
+  },
+  "Czech Republic": {
+    "headline": "Séc có Employee Card lương sàn vừa tầm, diện tự doanh Živnostenský list và giữ được song tịch, nhưng năm học tính nửa vào PR và không nhận Apostille Việt Nam.",
+    "routeNotes": {
+      "sponsored": "Employee Card (tối đa 2 năm) cần đăng tuyển hợp lệ, lương từ 22.400 CZK/tháng; Blue Card 2026 (tối đa 3 năm) cần đại học ≥3 năm và lương từ 73.823 CZK/tháng.",
+      "unsponsored": "Diện tự do xin visa kinh doanh dài hạn qua giấy phép Živnostenský list, cần tối thiểu 156.500 CZK, chỗ ở và lý lịch tư pháp.",
+      "workingHoliday": "Séc chỉ có Working Holiday với một số nước đối tác, chưa mở cho Việt Nam."
+    },
+    "settlementNote": "Thẻ PR xét sau 5 năm ở liên tục (thời gian học chỉ tính 50%) kèm tiếng Séc A2. Quốc tịch cần thêm 5 năm giữ PR (tổng ~10 năm), tiếng Séc B1, thi kiến thức và được giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo diện đoàn tụ dài hạn của người giữ Employee Card hoặc Blue Card được đi làm thoải mái tại Séc, không cần giấy phép lao động riêng."
+  },
+  "Denmark": {
+    "headline": "Đan Mạch mở đường cho lương cao (Pay Limit) hoặc ngành thiếu người (Positive List), nhưng PR mốc chuẩn 8 năm (rút 4 năm) và quốc tịch 9 năm cần tiếng B2.",
+    "routeNotes": {
+      "sponsored": "Không dùng Blue Card mà có Pay Limit 552.000 DKK/năm (~46.000/tháng), nhánh phụ 446.000 DKK/năm (đăng tuyển Jobnet/EURES) và diện ngành thiếu hụt Positive List.",
+      "unsponsored": "Không có công ty bảo lãnh thì chỉ còn cửa Start-up Denmark, dự án phải qua hội đồng chuyên môn duyệt.",
+      "workingHoliday": "Đan Mạch có Working Holiday với vài nước đối tác nhưng chưa ký với Việt Nam."
+    },
+    "settlementNote": "PR mốc chuẩn 8 năm (rút còn 4 năm nếu làm việc liên tục, thu nhập cao và đỗ tiếng Đan Mạch Prøve i Dansk 2). Quốc tịch đòi 9 năm ở hợp pháp, đang giữ PR, tự chủ tài chính, đỗ Prøve i Dansk 3 (B2) kèm thi công dân và cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp theo diện Pay Limit hay Positive List được đi làm thuê lẫn tự kinh doanh thoải mái tại Đan Mạch."
+  },
+  "Estonia": {
+    "headline": "Estonia chuộng dân tech và founder qua EU Blue Card, Startup Visa (Digital Nomad tối đa 18 tháng không tính lên PR), nhưng hạn chế giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Thẻ TRP đi làm và Blue Card 2026 cần hợp đồng từ 6 tháng, bằng cấp hoặc kinh nghiệm, lương gộp €37.152/năm (€35.664/năm cho ngành MINT thiếu hụt).",
+      "unsponsored": "Dự án tech có thể mở rộng toàn cầu được Startup Committee duyệt sẽ xin Startup Visa (cần €880/tháng sinh hoạt phí) rồi lên thẻ sáng lập tới 5 năm.",
+      "remote": "Visa D Digital Nomad tối đa 1 năm (gia hạn 6 tháng) cần lương gộp €3.960/tháng trong 6 tháng gần nhất, nhưng không tính năm lên PR hay quốc tịch.",
+      "workingHoliday": "Estonia chưa có hiệp định Working Holiday với Việt Nam."
+    },
+    "settlementNote": "PR dài hạn xét sau 5 năm ở liên tục trên thẻ TRP đi làm, Blue Card hoặc Startup (không tính visa D Digital Nomad). Quốc tịch cần 8 năm ở hợp pháp kèm tiếng Estonia B1 và hạn chế song tịch.",
+    "spouseNote": "Vợ/chồng theo thẻ TRP đi làm, Blue Card hoặc Startup TRP được tự do đi làm (nếu theo visa D Startup thì chủ phải đăng ký PPA); đi kèm Digital Nomad không được tự động làm tại chỗ."
+  },
+  "Finland": {
+    "headline": "Phần Lan vẫn thoáng đường du học (thẻ A, tìm việc 2 năm sau tốt nghiệp), nhưng luật 2024–2026 tăng PR lên 6 năm, quốc tịch 8 năm và siết tài chính.",
+    "routeNotes": {
+      "sponsored": "Thẻ đi làm loại A năm 2026 cần lương từ 1.600 EUR/tháng (theo sàn ngành TES) cho diện phổ thông TTOL, hoặc 3.937 EUR/tháng cho Chuyên gia và EU Blue Card.",
+      "unsponsored": "Không có công ty bảo lãnh thì phải xin thẻ tự doanh hoặc Startup Permit do Business Finland thẩm định.",
+      "postgradBridge": "Sinh viên đại học/thạc sĩ được cấp thẻ A (chứng minh 9.600 EUR/năm, làm thêm 30 giờ/tuần); ra trường xin visa tìm việc hoặc mở công ty tối đa 2 năm.",
+      "workingHoliday": "Phần Lan chỉ ký Working Holiday với Úc, Canada, New Zealand và Nhật Bản, chưa có Việt Nam."
+    },
+    "settlementNote": "Từ 8/1/2026, thẻ PR loại P cần 6 năm thẻ A, 2 năm đi làm và tiếng Phần/Thụy Điển B1 (còn 4 năm nếu thu nhập chịu thuế trên 40.000 EUR/năm, hoặc rút ngắn nếu tốt nghiệp đại học tại đây với mức A2). Quốc tịch cần 8 năm (5 năm nếu đạt YKI 3), không nhận trợ cấp quá 3 tháng trong 2 năm và giữ được song tịch.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời theo diện lao động, chuyên gia hoặc Blue Card được đi làm thuê lẫn tự doanh thoải mái tại Phần Lan."
+  },
+  "France": {
+    "headline": "Pháp học phí công rất nhẹ, tốt nghiệp thạc sĩ rút thời gian chờ quốc tịch còn 2 năm và cho giữ song tịch, nhưng chuẩn nhập tịch nâng lên tiếng Pháp B2.",
+    "routeNotes": {
+      "sponsored": "Passeport Talent cần lương gộp ~€39.582/năm, Blue Card từ €59.373/năm (miễn xét thị trường); diện salarié thường phải chứng minh không tuyển được người tại EU.",
+      "unsponsored": "Làm tự do phải xin diện Entrepreneur / Profession libérale và chứng minh thu nhập tối thiểu ngang mức lương sàn SMIC.",
+      "postgradBridge": "Sinh viên làm thêm tối đa 964 giờ/năm (cấm mở micro-entrepreneur); xong thạc sĩ được xin thẻ RECE ở lại tìm việc hoặc khởi nghiệp.",
+      "workingHoliday": "Pháp có Working Holiday với một số nước đối tác nhưng chưa áp dụng cho Việt Nam."
+    },
+    "settlementNote": "Thẻ PR 10 năm xét sau 5 năm ở liên tục (trừ thẻ sinh viên) với thu nhập ngang SMIC, tiếng Pháp B1 và thi công dân. Quốc tịch cần 5 năm (còn 2 năm nếu học ≥2 năm lấy bằng đại học/thạc sĩ tại Pháp), có hợp đồng ổn định, tiếng Pháp B2 đủ 4 kỹ năng, qua bài thi 40 câu và giữ được song tịch.",
+    "spouseNote": "Vợ/chồng kết hôn hợp pháp của người giữ Passeport Talent hoặc Blue Card được cấp thẻ famille nhiều năm, đi làm hay mở công ty thoải mái."
+  },
+  "Germany": {
+    "headline": "Đức nhiều cửa nhất cho người trẻ Việt: nghề Ausbildung hưởng lương, Chancenkarte, Blue Card và song tịch 5 năm, nhưng cần tiếng Đức và hợp pháp hóa lãnh sự.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card cần đại học ≥3 năm, hợp đồng ≥6 tháng, lương gộp €50.700/năm (hoặc €45.934,20/năm cho ngành thiếu người và người tốt nghiệp trong 3 năm).",
+      "unsponsored": "Chancenkarte cho tối đa 1 năm sang tìm việc (làm thêm 20 giờ/tuần, phong tỏa €13.092/năm); chuyên gia tự do có khách hàng tại Đức xin diện Freiberufler.",
+      "postgradBridge": "Đại học công thường miễn hoặc thu học phí rất nhẹ, phong tỏa €11.904/năm; tốt nghiệp được ở lại tối đa 18 tháng tìm việc đúng ngành.",
+      "vocational": "Học nghề kép Ausbildung cần tiếng Đức B1 (điều dưỡng B2), lương từ ~€1.048/tháng (điều dưỡng €1.300–€1.500+/tháng), dễ chuyển lên thẻ đi làm và PR.",
+      "workingHoliday": "Đức chỉ ký Working Holiday với vài nước như Úc, New Zealand, Canada, Nhật, Hàn, chưa có Việt Nam."
+    },
+    "settlementNote": "Giữ Blue Card xin được PR sau 27 tháng (tiếng Đức A1) hoặc 21 tháng (B1), còn diện tay nghề khác khoảng 3 năm kèm B1. Quốc tịch cần 5 năm (gói rút gọn 3 năm đã bỏ từ 30/10/2025), tự chủ tài chính, tiếng Đức B1, thi công dân và giữ được song tịch.",
+    "spouseNote": "Vợ/chồng theo người giữ Blue Card hoặc lao động tay nghề cao được đi làm thuê hay tự kinh doanh thoải mái (vợ/chồng Blue Card còn được miễn chứng chỉ tiếng Đức A1 đầu vào)."
+  },
+  "Greece": {
+    "headline": "Hợp với dân remote thu nhập từ €3.500/tháng sau thuế hoặc đi Blue Card giảm 50% thuế (Điều 5C), nhưng năm du học gần như không tính vào 7 năm quốc tịch.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card cần hợp đồng từ 6 tháng, bằng đại học (hoặc 5 năm kinh nghiệm, IT 3 năm), lương từ ~€31.919/năm (~892 triệu VND), giảm 50% thuế suốt 7 năm.",
+      "remote": "Digital Nomad cần thu nhập ngoài Hy Lạp sau thuế từ €3.500/tháng (~97,8 triệu VND, +20% vợ/chồng, +15% mỗi con). Xin visa D 12 tháng rồi sang đổi thẻ 2 năm.",
+      "postgradBridge": "Đi học được làm thêm 20 giờ/tuần, tốt nghiệp đại học ở lại 12 tháng tìm việc. Năm học tính 50% vào PR 5 năm nhưng gần như không tính vào 7 năm quốc tịch.",
+      "workingHoliday": "Hy Lạp có diện Work and Holiday nhưng chưa mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Lên PR EU mất 5 năm ở liên tục (năm học tính 50%), còn quốc tịch cần 7 năm (ở ít nhất 183 ngày/năm), đóng thuế đầy đủ và đỗ thi tiếng Hy Lạp B1 (PEGP). Hy Lạp cho giữ song tịch và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
+    "spouseNote": "Vợ/chồng đi theo người giữ Blue Card hoặc thẻ lao động đủ chuẩn được tự do đi làm, tự kinh doanh ngay. Riêng vợ/chồng diện Digital Nomad không được làm cho chủ tại Hy Lạp."
+  },
+  "Hungary": {
+    "headline": "Đường lên PR 3 năm khá rõ qua EU Blue Card (lương gộp từ 1.001.048 HUF/tháng), còn White Card và Guest Worker không tính năm định cư.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card cần hợp đồng 6+ tháng, bằng đại học 3+ năm (hoặc 5+ năm kinh nghiệm), lương 1.001.048 HUF/tháng (~76,1 triệu VND; y tế/thiếu hụt 800.838 HUF).",
+      "remote": "White Card cần thu nhập ròng €3.000/tháng (~83,9 triệu VND) đều 6 tháng trước khi nộp. Ở tối đa 2 năm (1+1), không bảo lãnh gia đình, không tính vào PR.",
+      "vocational": "Diện Guest Worker (nhà máy, thời vụ) giới hạn 35.000 suất/năm, không bảo lãnh gia đình diện thường và không lên được PR.",
+      "workingHoliday": "Hungary có chương trình Working Holiday nhưng không mở cho người Việt."
+    },
+    "settlementNote": "Thẻ PR quốc gia cần ở liên tục 3 năm trên thẻ đủ chuẩn như EU Blue Card. Muốn vào quốc tịch phải giữ PR đủ 8 năm và đỗ thi Hiến pháp (nói và viết bằng tiếng Hungary, tầm B1 đến B2). Hungary cho giữ song tịch và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
+    "spouseNote": "Vợ/chồng đi cùng người giữ EU Blue Card được nộp gộp trên Enter Hungary để đi làm luôn, không cần xét duyệt thị trường lao động. Còn diện White Card và Guest Worker không bảo lãnh gia đình diện thường được."
+  },
+  "Iceland": {
+    "headline": "Lương chuyên gia rất cao (900.000 đến 1,4 triệu+ ISK/tháng), nhưng cửa tuyển thẳng ngoài EEA hẹp. Đường dễ đi nhất là du học rồi ở lại 18 tháng tìm việc.",
+    "routeNotes": {
+      "sponsored": "Diện chuyên gia trả lương công đoàn 900.000–1.200.000+ ISK/tháng (~185–247 triệu VND; IT/y tế 1,1–1,4 triệu+), số ít chỉ tính thuế 75% thu nhập lúc đầu.",
+      "remote": "Iceland có visa remote dài ngày nhưng thực chất chỉ để ở ngắn hạn, không tính năm lên PR hay định cư.",
+      "postgradBridge": "Sinh viên được làm thêm 15 giờ/tuần (cần xin phép kèm thẻ học), tốt nghiệp đại học được ở lại tới 18 tháng tìm việc. Năm học tính tối đa ~2 năm vào PR.",
+      "workingHoliday": "Iceland có diện Working Holiday nhưng không mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Muốn lên PR phải giữ thẻ đủ chuẩn liên tục (năm học chỉ tính tối đa ~2 năm) và tự lo được tài chính. Quốc tịch cần 7 năm liên tục (vắng không quá 90 ngày/năm) kèm thi tiếng Iceland tầm A2. Cho giữ song tịch từ 2003 và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
+    "spouseNote": "Vợ/chồng theo diện chuyên gia có thẻ cư trú là đi làm thoải mái không cần giấy phép riêng. Nhưng nếu theo diện lao động thiếu hụt hay phổ thông, vợ/chồng phải có hợp đồng và tự xin giấy phép lao động."
+  },
+  "Ireland": {
+    "headline": "Nước EU nói tiếng Anh: đi diện Critical Skills (CSEP) 21 tháng lên Stamp 4, 5 năm vào quốc tịch, nhưng ngoài Schengen và không có Digital Nomad.",
+    "routeNotes": {
+      "sponsored": "Từ 1/3/2026, CSEP từ €40.904/năm (~1,14 tỷ VND; €36.848 mới ra trường tại chỗ; €68.911 ngoài ưu tiên) 21 tháng lên Stamp 4; GEP từ €36.605/năm mất 5 năm.",
+      "postgradBridge": "Du học Stamp 2 cần €10.000 (~280 triệu VND) phí sinh hoạt, làm 20 giờ/tuần (nghỉ 40 giờ); ra trường xin Stamp 1G 12–24 tháng, năm học không tính quốc tịch.",
+      "workingHoliday": "Ireland có chương trình Working Holiday nhưng chưa ký với Việt Nam."
+    },
+    "settlementNote": "Lên thẳng Stamp 4 sau 21 tháng diện CSEP (hoặc 5 năm diện GEP). Quốc tịch cần đủ 5 năm (60 tháng) cư trú hợp lệ trong 9 năm gần nhất (trừ Stamp 2), không thi tiếng khác ngoài tiếng Anh, giữ được song tịch và dùng tem Apostille.",
+    "spouseNote": "Người đi diện CSEP được bảo lãnh vợ/chồng sang ngay với thẻ Stamp 1G để đi làm thoải mái (chỉ hạn chế tự mở công ty). Còn diện GEP thường phải đợi khoảng 12 tháng đủ chuẩn thu nhập mới bảo lãnh được."
+  },
+  "Italy": {
+    "headline": "Blue Card và Digital Nomad (~€25.000–€28.000+/năm) không vướng hạn ngạch, du học học phí rẻ, nhưng quốc tịch mất 10 năm và cần tiếng Ý B1.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card nộp quanh năm từ ~€35.000/năm (~978 triệu+ VND; IT/y tế ~€28.000–€29.000), còn lao động thường phải săn suất Decreto Flussi (164.850 suất 2026).",
+      "remote": "Digital Nomad nộp quanh năm ngoài hạn ngạch: thu nhập từ ~€25.000–€28.000+/năm (~699–783+ triệu VND), có bảo hiểm, chỗ ở và ít nhất 6 tháng kinh nghiệm.",
+      "postgradBridge": "Du học sinh được làm thêm tối đa 20 giờ/tuần (không quá 1.040 giờ/năm) và tìm được việc phù hợp là chuyển sang thẻ đi làm được.",
+      "workingHoliday": "Ý có chương trình Working Holiday nhưng chưa áp dụng cho người Việt."
+    },
+    "settlementNote": "Thẻ PR dài hạn EU cần ở liên tục 5 năm kèm tiếng Ý A2. Quốc tịch cần ở liên tục 10 năm và tiếng Ý B1. Ý cho giữ song tịch (Luật 91/1992) và nhận tem Apostille.",
+    "spouseNote": "Vợ/chồng sang diện đoàn tụ gia đình được đi làm thuê hay tự kinh doanh luôn ngay khi cầm biên nhận nộp hồ sơ bưu điện, không cần giấy phép lao động riêng."
+  },
+  "Japan": {
+    "headline": "Đường đi rõ từ Ikusei Shuro/Tokutei Ginou hay Kỹ sư Gijinkoku lên vĩnh trú nhanh 1–3 năm qua điểm HSP, nhưng Nhật không cho giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Diện Gijinkoku cho người bằng đại học/senmon có offer Nhật; đạt HSP (lương từ ~3 triệu JPY/năm) rút vĩnh trú còn 3 năm (70 điểm) hoặc 1 năm (80+ điểm).",
+      "unsponsored": "J-Find cho người tốt nghiệp trong 5 năm từ trường top 100 (2+ bảng xếp hạng) sang Nhật 2 năm tìm việc hay khởi nghiệp, cần 200.000 JPY (~32,3 triệu VND).",
+      "remote": "Digital Nomad 6 tháng (10 triệu JPY/năm, không gia hạn/tính PR) chỉ mở cho nước được miễn visa ngắn hạn có hiệp định thuế, nên hộ chiếu Việt không xin được.",
+      "postgradBridge": "Du học chứng minh 1,5–2 triệu+ JPY (~242–323+ triệu VND), được làm thêm 28 giờ/tuần (40 giờ kỳ nghỉ dài) và chuyển sang Gijinkoku khi có công ty nhận.",
+      "vocational": "Từ 1/4/2027, Ikusei Shuro 3 năm (N5/A1, đổi chỗ sau 1–2 năm) nối lên Tokutei Ginou 1 (tối đa 5 năm, chưa bảo lãnh vợ/chồng) rồi loại 2 để ở lâu dài và lên PR.",
+      "workingHoliday": "Nhật Bản có diện Working Holiday với nhiều nước nhưng chưa ký với Việt Nam."
+    },
+    "settlementNote": "Xin vĩnh trú thường mất 10 năm ở Nhật (ít nhất 5 năm đi làm đóng thuế), hoặc 3 năm / 1 năm nếu đủ 70/80 điểm HSP, kèm điều kiện đóng đúng hạn thuế, bảo hiểm và Nenkin. Quốc tịch chỉ cần 5 năm và tiếng Nhật giao tiếp được, nhưng phải bỏ quốc tịch Việt; Nhật chấp nhận tem Apostille.",
+    "spouseNote": "Vợ/chồng theo diện Gijinkoku/HSP được xin phép làm thêm tối đa 28 giờ/tuần (muốn làm full-time phải tự đổi sang visa lao động). Diện Tokutei Ginou loại 1 không bảo lãnh gia đình được, chỉ loại 2 mới được."
+  },
+  "Latvia": {
+    "headline": "Blue Card rẻ thuộc top EU (€2.178/tháng ngành thiếu hụt, €2.723/tháng chuẩn), xét trong 10 ngày. Digital Nomad chỉ nhận hợp đồng khối OECD và không tính năm PR.",
+    "routeNotes": {
+      "sponsored": "Từ 1/4/2026, Blue Card cần lương gộp €2.723/tháng (~76,1 triệu VND) hoặc €2.178/tháng (~60,9 triệu VND) cho IT/kỹ thuật/y tế, xét ~10 ngày và tính năm lên PR.",
+      "remote": "Digital Nomad cần thu nhập €4.538/tháng (~126,8 triệu VND), hợp đồng 6+ tháng với công ty ở nước OECD, ở tối đa 2 năm và không tính năm lên PR.",
+      "workingHoliday": "Latvia có diện Working Holiday nhưng không mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Thẻ PR cần ở liên tục 5 năm trên thẻ tạm trú đủ chuẩn như EU Blue Card kèm tiếng Latvia A2. Quốc tịch thường mất tổng 5–10 năm tùy diện, phải thi tiếng Latvia, Hiến pháp, lịch sử, quốc ca, hạn chế song tịch với người ngoài EU và nhận tem Apostille.",
+    "spouseNote": "Vợ/chồng đi theo diện Blue Card hoặc thẻ lao động được đi làm hợp pháp luôn, không cần xét thị trường lao động. Còn người đi kèm Digital Nomad không tự động được đi làm tại Latvia."
+  },
+  "Malaysia": {
+    "headline": "Sống gần Việt Nam, dễ ở nhờ visa remote DE Rantau (24.000 USD/năm ngành tech) hoặc EP, nhưng lương sàn EP đã tăng gấp đôi từ 1/6/2026 và rất khó lên PR.",
+    "routeNotes": {
+      "sponsored": "Từ 1/6/2026, sàn EP tăng gấp đôi: Cat III từ 5.000 MYR/tháng (~31,3 triệu VND; sản xuất 7.000 MYR, bảo lãnh được gia đình), Cat II 10.000, Cat I 20.000 MYR.",
+      "remote": "DE Rantau Nomad Pass cần thu nhập từ 24.000 USD/năm (~627 triệu VND) cho ngành tech/digital hoặc 60.000 USD/năm (~1,57 tỷ VND) cho ngành khác, không dẫn lên PR."
+    },
+    "settlementNote": "Thẻ thường trú MyPR xét cực gắt, không có chuyện giữ EP vài năm là tự động lên. Quốc tịch cần ở ít nhất 10 trong 12 năm, biết tiếng Mã Lai và buộc bỏ quốc tịch gốc. Malaysia cũng chưa dùng Apostille nên giấy tờ Việt phải hợp pháp hóa lãnh sự.",
+    "spouseNote": "Vợ/chồng giữ thẻ phụ thuộc theo EP (Cat I–III) hay DE Rantau đều không tự động được đi làm tại chỗ, muốn đi làm phải có công ty bảo lãnh xin EP hoặc pass riêng."
+  },
+  "Netherlands": {
+    "headline": "Môi trường nói tiếng Anh tốt, có thẻ Zoekjaar 12 tháng (trường Hà Lan/top 200) và PR 5 năm, nhưng năm học và Zoekjaar không tính vào PR, hạn chế song tịch.",
+    "routeNotes": {
+      "sponsored": "Sàn lương 2026 (chưa tính 8% nghỉ lễ) qua chủ bảo lãnh IND: €4.357/tháng (dưới 30t), €5.942 (30t+ hoặc Blue Card; €4.754 thiếu hụt) và €3.122 từ Zoekjaar.",
+      "unsponsored": "Tốt nghiệp tại Hà Lan hoặc trường top 200 (2/3 bảng QS, THE, ARWU) trong 3 năm qua được xin Zoekjaar làm tự do 12 tháng, nhưng không tính vào PR quốc gia.",
+      "postgradBridge": "Ra trường ở Hà Lan được ở lại 12 tháng diện Zoekjaar và hưởng sàn €3.122/tháng lên Kennismigrant, nhưng năm học và Zoekjaar không tính vào PR 5 năm.",
+      "workingHoliday": "Hà Lan có diện Working Holiday nhưng chưa ký với Việt Nam."
+    },
+    "settlementNote": "PR và quốc tịch đều cần 5 năm ở liên tục trên thẻ không tạm thời kèm thi hội nhập tiếng Hà Lan A2. Nhập tịch thường phải bỏ quốc tịch gốc (trừ vài ngoại lệ) và giấy tờ Việt dùng được tem Apostille.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp đi cùng người giữ Kennismigrant hay EU Blue Card được đi làm thoải mái, không cần công ty bảo lãnh hay giấy phép lao động riêng."
+  },
+  "New Zealand": {
+    "headline": "Có Working Holiday cho người Việt (200 suất/năm), ở lại sau tốt nghiệp tới 3 năm và đường SMC 6 điểm hoặc Green List rõ ràng để lên PR và quốc tịch 5 năm.",
+    "routeNotes": {
+      "sponsored": "Từ 10/3/2025, AEWV bỏ sàn trung vị (trả theo giá thị trường), nhưng mốc 35,00 NZD/giờ (~491.000đ/giờ từ 9/3/2026) vẫn xét PR SMC 6 điểm và Green List.",
+      "postgradBridge": "Du học cần chứng minh 20.000 NZD/năm (~280 triệu VND) sinh hoạt phí, làm thêm 25 giờ/tuần khi học và ra trường xin Post-Study Work Visa tối đa 3 năm.",
+      "workingHoliday": "Mở cho người Việt 18–30 tuổi có bằng đại học 3+ năm, IELTS 4.5+, 4.200 NZD (~58,9 triệu VND). Chỉ 200 suất/năm, ở 12 tháng, làm tối đa 3 tháng mỗi chủ."
+    },
+    "settlementNote": "Giữ Resident Visa đủ 2 năm đạt điều kiện sẽ lên PRV ra vào vĩnh viễn. Quốc tịch cần 5 năm giữ thẻ cư trú (ít nhất 240 ngày/năm và tổng 1.350 ngày), không thi tiếng khác ngoài tiếng Anh, giữ được song tịch và nhận tem Apostille.",
+    "spouseNote": "Giữ AEWV nhóm nghề ANZSCO 1–3 lương từ 80% trung vị (28,00 NZD/giờ) thì bảo lãnh vợ/chồng sang đi làm tự do được (nhóm 4–5 siết hơn). Khi nộp SMC hay Green List thì vợ/chồng đi kèm được làm full-time."
+  },
+  "Norway": {
+    "headline": "Lên PR khá nhanh sau 3 năm diện Skilled Worker (lương từ 545.400 NOK/năm), nhưng đại học hết miễn phí, năm học/tìm việc không tính PR và không có Digital Nomad.",
+    "routeNotes": {
+      "sponsored": "Skilled Worker cần bằng đại học (hoặc nghề 3 năm) và offer từ 545.400 NOK/năm (~1,43 tỷ VND) cho cử nhân hoặc 624.700 NOK cho thạc sĩ, tính thẳng vào PR 3 năm.",
+      "postgradBridge": "Đóng học phí (50.000–300.000+ NOK/năm), chứng minh 170.368 NOK/năm (~447 triệu VND), làm thêm 20 giờ/tuần, ở lại 12 tháng tìm việc nhưng không tính vào PR.",
+      "workingHoliday": "Na Uy chỉ mở Working Holiday với vài nước như Úc, Canada, Nhật, New Zealand, Argentina, chưa có Việt Nam."
+    },
+    "settlementNote": "PR cần 3 năm giữ thẻ đủ chuẩn, thu nhập tự trang trải (~341.373 NOK/năm), đỗ nói tiếng Na Uy A2 và bài thi xã hội. Quốc tịch cần ở 8 trong 11 năm (hoặc 6 trong 10 năm nếu lương cao) kèm tiếng Na Uy B1; từ 1/1/2020 cho phép giữ song tịch.",
+    "spouseNote": "Vợ/chồng sang đoàn tụ theo người giữ Skilled Worker (đạt chuẩn thu nhập 3,2G) được đi làm thoải mái mọi ngành mà không cần giấy phép lao động riêng."
+  },
+  "Poland": {
+    "headline": "Sàn Blue Card 2026 khá ổn (13.355,34 PLN/tháng gộp), PR EU 5 năm và cho giữ song tịch, nhưng sinh viên phải học trường được Bộ Nội vụ duyệt mới được làm thêm.",
+    "routeNotes": {
+      "sponsored": "Blue Card 2026 cần từ 13.355,34 PLN/tháng (~84 triệu VND), hợp đồng 6+ tháng, bằng đại học (hoặc 3 năm IT/5 năm khác); thấp hơn xin Karta Pobytu thường.",
+      "postgradBridge": "Sinh viên chính quy ở trường đại học được Bộ Nội vụ duyệt mới được làm thêm không cần giấy phép; tốt nghiệp được xin thẻ tạm trú tìm việc hay mở công ty.",
+      "workingHoliday": "Ba Lan có diện Working Holiday nhưng không mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Dân đi làm thường nhắm thẻ PR dài hạn EU sau 5 năm ở liên tục (vì Karta Stałego Pobytu dành cho gốc Ba Lan hoặc kết hôn). Xin quốc tịch qua tỉnh trưởng cần thêm 2–3 năm giữ PR và bằng tiếng Ba Lan B1; cho giữ song tịch và nhận tem Apostille từ sau 11/9/2026.",
+    "spouseNote": "Vợ/chồng sang đoàn tụ theo người giữ Blue Card hoặc thẻ cư trú đủ chuẩn (từ 2 năm hoặc nghiên cứu) được đi làm thoải mái mà không cần giấy phép lao động riêng."
+  },
+  "Portugal": {
+    "headline": "Bồ Đào Nha vẫn cho lên PR sau 5 năm qua D8, D7, D4 hay đi làm bảo lãnh, nhưng quốc tịch đã tăng lên 10 năm từ 5/2026.",
+    "routeNotes": {
+      "sponsored": "Phải xin visa từ lãnh sự trước khi bay: D1 từ 920 EUR/tháng, D3 từ 1.074–1.611 EUR/tháng, còn EU Blue Card tầm 2.100–2.200+ EUR.",
+      "unsponsored": "Visa tìm việc đại trà đã đóng từ 10/2025 (chỉ còn nhánh chuyên môn cao rất vướng), còn D7 thu nhập thụ động vẫn mở từ 920 EUR/tháng.",
+      "remote": "Visa D8 Digital Nomad cần thu nhập remote từ ngoài Bồ Đào Nha tối thiểu 3.680 EUR/tháng trước thuế (4x lương sàn 2026), tính trung bình 3 tháng.",
+      "postgradBridge": "Du học D4 học phí công 1.500–3.500 EUR/năm, chứng minh 11.040 EUR/năm, được làm thêm; ra trường phải kiếm công ty bảo lãnh.",
+      "workingHoliday": "Bồ Đào Nha có chương trình trao đổi kỳ nghỉ cho vài nước đối tác, chưa mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Thẻ thường trú vẫn xét sau 5 năm ở hợp pháp kèm tiếng Bồ Đào Nha A2 và thu nhập ổn. Từ 19/5/2026, quốc tịch tăng lên 10 năm tính từ ngày cấp thẻ cư trú, vẫn cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo diện D8, D7, D1, D3 hay Blue Card được tự do đi làm hoặc tự kinh doanh sau khi có thẻ AIMA, nhưng chờ lịch hẹn đoàn tụ khá lâu."
+  },
+  "Russia": {
+    "headline": "Sang Nga gọn nhất là đi diện chuyên gia VKS có công ty bảo lãnh (sắp tăng sàn lương mạnh từ 3/2027) hoặc du học lấy bằng đỏ lên thẳng VNZh.",
+    "routeNotes": {
+      "sponsored": "VKS không dính quota, hạn tới 3 năm và lên thẳng VNZh; sàn 750.000 RUB/quý tới hết 2/2027, từ 1/3/2027 nhảy lên 717.000 RUB/tháng (358.500 nhóm ưu tiên).",
+      "unsponsored": "Thẻ tạm trú RVP phổ thông phụ thuộc hạn ngạch từng vùng hàng năm, còn Sắc lệnh 702 không áp dụng cho hộ chiếu Việt Nam.",
+      "postgradBridge": "Sinh viên công lập chính quy được làm thêm không cần giấy phép riêng; lấy bằng đỏ xin thẳng VNZh bỏ qua RVP, bằng thường vẫn phải đi diện làm hoặc RVP."
+    },
+    "settlementNote": "Đường thường phải giữ RVP ít nhất 8 tháng mới lên VNZh (VKS và bằng đỏ được bỏ qua bước này), rồi ở đủ 5 năm VNZh (ra nước ngoài tối đa 90 ngày/năm) và thi tiếng Nga, sử, luật để nhập tịch; Nga cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo chuyên gia VKS được xin giấy phép lao động diện đơn giản không áp quota hay sàn lương VKS, còn người giữ RVP chỉ đi làm tự do trong vùng cấp thẻ."
+  },
+  "Singapore": {
+    "headline": "Singapore dễ cày tiền qua S Pass và Employment Pass (COMPASS), nhưng xét PR hoàn toàn không công khai công thức và quốc tịch cấm song tịch.",
+    "routeNotes": {
+      "sponsored": "Cần công ty bảo lãnh: S Pass từ 3.300 SGD/tháng (có quota); EP 5.600 SGD (tài chính 6.200), từ 1/1/2027 lên 6.000 SGD (6.600) kèm 40 điểm COMPASS.",
+      "workingHoliday": "Singapore có Working Holiday Pass nhưng Việt Nam không nằm trong danh sách được cấp."
+    },
+    "settlementNote": "Giữ EP hay S Pass thường làm ổn định 1–2 năm rồi nộp PR, nhưng ICA xét tổng thể không công bố điểm đậu. Quốc tịch thường xét sau 2 năm giữ PR và bắt buộc bỏ quốc tịch Việt Nam.",
+    "spouseNote": "Lương từ 6.000 SGD/tháng mới bảo lãnh được thẻ phụ thuộc DP. DP không tự được đi làm mà vợ/chồng phải tự có chủ xin EP, S Pass hoặc Work Permit riêng (LOC chỉ cho chủ doanh nghiệp đủ chuẩn hoặc ONE Pass)."
+  },
+  "South Korea": {
+    "headline": "Hàn Quốc tách rõ đường thợ EPS E-9 lên E-7-4 và đường học D-2 sang D-10 rồi E-7-1, cùng hướng về F-2-7 và vĩnh trú F-5.",
+    "routeNotes": {
+      "sponsored": "E-7-1 cần công ty bảo lãnh với lương từ ~31,12 triệu KRW/năm; còn E-9 ở đủ 4 năm, đạt 200/300 điểm K-point và lương 25–26 triệu KRW/năm thì lên E-7-4.",
+      "unsponsored": "D-10 tìm việc tối đa 3 năm (gia hạn từng năm theo điểm hoặc TOPIK/KIIP); đạt 80/170 điểm F-2-7 thì tự do nhảy việc không cần chủ giữ.",
+      "remote": "Visa F-1-D tối đa 3 năm cần 1 năm kinh nghiệm, bảo hiểm 100 triệu KRW và thu nhập ~52,4–104,8 triệu KRW/năm (1x–2x GNI), không tính năm lên F-5.",
+      "postgradBridge": "Tốt nghiệp cao đẳng trở lên diện D-2 được chuyển sang D-10 tìm việc tối đa 3 năm, lần chuyển đầu được miễn xét điểm và chứng minh tài chính.",
+      "vocational": "Diện EPS E-9 thi EPS-TOPIK qua COLAB đi sản xuất, xây dựng, nông ngư tối đa 4 năm 10 tháng, đủ điều kiện sẽ lên được E-7-4.",
+      "workingHoliday": "Hàn Quốc có Working Holiday H-1 với nhiều nước nhưng chưa mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Từ F-2-7 lên vĩnh trú F-5-16 cần giữ F-2-7 liên tục 3 năm, xong KIIP bậc 5 và thu nhập tầm 2x GNI (~104 triệu KRW/năm); nhập tịch thường hạn chế song tịch.",
+    "spouseNote": "Diện E-9 không bảo lãnh được gia đình. Vợ/chồng F-3 theo E-7 không tự được đi làm mà phải xin phép riêng hoặc tự đổi sang E-7, còn theo F-2-7 dễ thở hơn nhiều."
+  },
+  "Spain": {
+    "headline": "Tây Ban Nha thoáng với Digital Nomad (2.849 EUR/tháng), du học được làm 30 giờ/tuần và PR 5 năm, nhưng quốc tịch mất 10 năm và không cho song tịch.",
+    "routeNotes": {
+      "sponsored": "Đi làm qua công ty bảo lãnh chọn giấy phép lao động thường hoặc EU Blue Card, mức lương thường trên 41.000 EUR/năm tùy ngành.",
+      "unsponsored": "Luật mới rút mốc Arraigo Sociolaboral và Social xuống 2 năm có mặt tại chỗ, nhưng giữ thẻ du học không thể ngồi chờ đủ 2 năm để đổi ngang.",
+      "remote": "Visa Digital Nomad cần thu nhập 2.849 EUR/tháng trước thuế năm 2026 (200% lương sàn SMI), xin visa 1 năm từ ngoài hoặc thẻ tới 3 năm tại chỗ.",
+      "postgradBridge": "Từ 5/2025, sinh viên được cấp thẻ trọn khóa, làm thêm tới 30 giờ/tuần và chuyển sang đi làm gọn hơn; năm học tính 50% vào PR 5 năm.",
+      "vocational": "Diện Arraigo Socioformativo cho người ở đủ 2 năm đăng ký học nghề được công nhận để lấy thẻ 1 năm, học xong chuyển sang đi làm.",
+      "workingHoliday": "Tây Ban Nha có Working Holiday với một số nước đối tác nhưng chưa ký với Việt Nam."
+    },
+    "settlementNote": "Thường trú mở sau 5 năm ở liên tục. Quốc tịch với người Việt cần 10 năm liên tục, thi tiếng DELE A2 và văn hóa CCSE, đồng thời phải ký cam kết bỏ quốc tịch gốc.",
+    "spouseNote": "Vợ/chồng theo diện Digital Nomad hay EU Blue Card được cấp thẻ cho phép đi làm thuê, tự doanh hoặc làm remote thoải mái mà không cần giấy phép riêng."
+  },
+  "Sweden": {
+    "headline": "Thụy Điển đã nâng sàn lương work permit lên 34.470 SEK/tháng (90% trung vị) và đẩy mốc quốc tịch lên 8 năm kèm thi tiếng, kiến thức xã hội.",
+    "routeNotes": {
+      "sponsored": "Work permit cần lương tối thiểu 34.470 SEK/tháng (hoặc 28.725 SEK/tháng ở vài ngành thiếu đặc thù), kèm bảo hiểm và chuẩn thỏa ước kollektivavtal.",
+      "unsponsored": "Thạc sĩ/Tiến sĩ (60–330 tín chỉ) xin được visa tìm việc 3–9 tháng với 13.000 SEK/tháng; còn tự doanh phải nắm từ 50% cổ phần và vốn tầm 200.000 SEK.",
+      "postgradBridge": "Sinh viên đi làm thêm không bị giới hạn giờ cố định miễn giữ tiến độ học; tốt nghiệp sau đại học được ở lại 3–9 tháng tìm việc hoặc khởi nghiệp.",
+      "workingHoliday": "Thụy Điển có Working Holiday với vài nước đối tác, không áp dụng cho Việt Nam."
+    },
+    "settlementNote": "Thường trú PUT vẫn xét sau 4 năm đi làm hợp pháp trong vòng 7 năm nếu tự chủ tài chính. Từ 2026, quốc tịch tăng lên 8 năm kèm thi tiếng Thụy Điển (đọc nghe B1, nói viết A2), kiến thức xã hội và vẫn giữ được song tịch.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời sambo theo work permit hay Blue Card được đi làm thoải mái không cần giấy phép riêng; diện tìm việc 3–9 tháng chưa bảo lãnh ngay được."
+  },
+  "Switzerland": {
+    "headline": "Thụy Sĩ có học phí trường top như ETH Zurich rất mềm, nhưng lao động ngoài EU bị siết quota 8.500 suất/năm và thẻ C lẫn quốc tịch đều mất 10 năm.",
+    "routeNotes": {
+      "sponsored": "Phải có công ty Thụy Sĩ bảo lãnh trong quota 8.500 suất/năm (4.500 thẻ B, 4.000 thẻ L) và chứng minh không tuyển được người trong khối Thụy Sĩ hay EU/EFTA.",
+      "unsponsored": "Không có visa lao động tự nộp; cửa tự doanh rất hẹp vì phải chứng minh dự án mang lại lợi ích kinh tế rõ rệt cho bang sở tại.",
+      "postgradBridge": "Học phí công mềm (ETH Zurich ~4.540 CHF/năm), Zurich cần sao kê 21.000 CHF/năm; sau 6 tháng được làm 15 giờ/tuần, ra trường chỉ có thẻ L tìm việc 6 tháng."
+    },
+    "settlementNote": "Thẻ thường trú C chuẩn mất 10 năm (hòa nhập xuất sắc mới xét sớm sau 5 năm). Quốc tịch cũng cần 10 năm, giữ thẻ C và tiếng địa phương (nói B1, viết A2), hoặc 5 năm nếu kết hôn 3 năm với người Thụy Sĩ; cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo thẻ B, C hay công dân Thụy Sĩ được tự do đi làm toàn quốc sau khi báo bang; riêng thẻ L ngắn hạn thường không bảo lãnh mặc định và cần bang duyệt."
+  },
+  "Taiwan": {
+    "headline": "Đài Loan rất thoáng cho du học sinh ở lại 2 năm tìm việc kèm trừ 1–3 năm lên thẻ vĩnh viễn APRC, cộng thêm Thẻ Vàng cho nhóm lương từ 160.000 TWD/tháng.",
+    "routeNotes": {
+      "sponsored": "Diện văn phòng cần chủ bảo lãnh từ 47.971 TWD/tháng, cử nhân + 2 năm kinh nghiệm (miễn nếu có thạc sĩ); tốt nghiệp tại Đài có thêm thang điểm.",
+      "unsponsored": "Thẻ Vàng (Gold Card) gộp sẵn visa, thẻ cư trú và quyền làm việc tự do không cần chủ bảo lãnh, phổ biến nhất là chứng minh lương từ 160.000 TWD/tháng.",
+      "remote": "Visa Digital Nomad tới 2 năm (20.000 USD/năm tuổi 20–29; 40.000 USD từ 30+ và 10.000 USD dự phòng) chỉ mở cho nước miễn visa, Việt Nam chưa xin được.",
+      "postgradBridge": "Tốt nghiệp tại Đài được ở lại tới 2 năm tìm việc tự do và trừ thẳng 1 năm (cao đẳng/cử nhân), 2 năm (thạc sĩ) hay 3 năm (tiến sĩ) vào mốc 5 năm APRC.",
+      "workingHoliday": "Đài Loan có Working Holiday với nhiều nước nhưng chưa ký với Việt Nam."
+    },
+    "settlementNote": "Thẻ vĩnh viễn APRC cần 5 năm liên tục (từ 183 ngày/năm), rút còn 3 năm với Thẻ Vàng (1 năm nhóm thu nhập siêu cao) hoặc trừ 1–3 năm nếu học tại Đài. Nhập tịch sau 5 năm đa phần phải bỏ quốc tịch gốc.",
+    "spouseNote": "Vợ/chồng theo Thẻ Vàng được tự xin giấy phép lao động mở không cần chủ bảo lãnh; còn theo diện văn phòng thường vẫn phải có công ty đứng ra xin phép riêng."
+  },
+  "Thailand": {
+    "headline": "Thái Lan cực dễ ở dài qua visa DTV 5 năm (chỉ cần 500.000 THB tiền mặt), nhưng cả DTV lẫn LTR đều không lên thẳng PR và quota PR chỉ 100 suất/nước/năm.",
+    "routeNotes": {
+      "sponsored": "Non-B công ty thường phải có vốn 2 triệu THB, tỷ lệ 4 Thái/1 ngoại (lương châu Á tầm 25.000–35.000+ THB/tháng); công ty BOI miễn 4:1, sàn 35.000–75.000+ THB.",
+      "unsponsored": "Visa LTR 10 năm của BOI cho nhóm thu nhập từ 80.000 USD/năm hoặc chuyên gia cấp cao kèm ưu đãi thuế, nhưng vẫn không tính năm lên PR.",
+      "remote": "Visa DTV 5 năm cho ở tối đa 180 ngày/lượt (gia hạn thêm 180 ngày) với sao kê 500.000 THB giữ 3 tháng; cấm nhận việc Thái và không lên PR."
+    },
+    "settlementNote": "Xin PR phải đi qua Non-B hoặc kết hôn Non-O đóng thuế đủ ít nhất 3 năm, cạnh tranh quota 100 suất/quốc tịch/năm và phỏng vấn tiếng Thái. Nhập tịch cần thêm 5 năm giữ PR, đọc viết tiếng Thái trôi chảy và ký tuyên bố ý định bỏ quốc tịch gốc.",
+    "spouseNote": "Vợ/chồng theo diện Non-B không tự được đi làm mà phải tự xin Non-B và Work Permit riêng; người đi kèm DTV cũng bị cấm nhận khách hay công ty Thái."
+  },
+  "United Kingdom": {
+    "headline": "Anh vẫn giữ ILR 5 năm qua Skilled Worker (41.700 GBP/năm hoặc 33.400 GBP cho người mới), nhưng Graduate visa giảm còn 18 tháng từ 1/1/2027.",
+    "routeNotes": {
+      "sponsored": "Skilled Worker cần thư CoS từ công ty được cấp phép và lương từ 41.700 GBP/năm; dưới 26 tuổi hoặc chuyển từ Student/Graduate được ưu đãi sàn 33.400 GBP/năm.",
+      "unsponsored": "HPI cho người tốt nghiệp top 50 thế giới ở lại 2 năm (PhD 3 năm, cần 1.270 GBP, không tính ILR); còn Global Talent không cần job offer và lên ILR sau 3 năm.",
+      "postgradBridge": "Graduate visa cho đi làm tự do 18 tháng từ 1/1/2027 (24 tháng hết 2026, tiến sĩ giữ 36 tháng), nhưng năm Student lẫn Graduate đều không tính vào ILR 5 năm.",
+      "workingHoliday": "Chương trình Youth Mobility Scheme của Anh không áp dụng cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Thường trú ILR cần 5 năm diện Skilled Worker (Global Talent đủ chuẩn rút còn 3 năm). Quốc tịch thường xét sau 12 tháng giữ ILR (tổng khoảng 6 năm), thi kiến thức công dân và cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo Skilled Worker bậc RQF 6+, HPI hay Global Talent được đi làm thoải mái (trừ thể thao chuyên nghiệp); nhóm RQF 3–5 bị siết bảo lãnh và người đi kèm vẫn phải đủ 5 năm mới lên ILR."
+  },
+  "United States": {
+    "headline": "Mỹ không có đường ở đủ năm là tự lên thẻ xanh, chủ yếu đi qua du học OPT (36 tháng STEM), xổ số H-1B theo bậc lương hoặc chuyển nội bộ L-1.",
+    "routeNotes": {
+      "sponsored": "H-1B giới hạn 85.000 suất/năm và từ FY 2027 bốc thăm theo bậc lương (Bậc I 1 vé, Bậc IV 4 vé); chuyển nội bộ L-1A/L-1B sau 1 năm làm ngoài Mỹ giúp né xổ số.",
+      "unsponsored": "Hồ sơ mạnh có thể tự nộp thẻ xanh EB-1A hoặc EB-2 NIW; đầu tư EB-5 cần 800.000 USD (vùng TEA) hoặc 1.050.000 USD và tạo ít nhất 10 việc làm.",
+      "postgradBridge": "Sinh viên F-1 được làm 12 tháng OPT đúng ngành; nhóm STEM làm cho công ty có E-Verify được gia hạn thêm 24 tháng (tổng 36 tháng) trước khi phải chuyển visa."
+    },
+    "settlementNote": "Ở đủ năm không tự ra thẻ xanh mà phải có công ty bảo lãnh EB-1/EB-2/EB-3; người sinh tại Việt Nam cũng không được dự xổ số DV. Có thẻ xanh rồi thì 5 năm (3 năm nếu cưới công dân Mỹ) được nhập tịch và giữ được song tịch.",
+    "spouseNote": "Vợ/chồng H-4 theo H-1B mặc định không được đi làm, chỉ xin được thẻ H-4 EAD sau khi duyệt đơn I-140 (hoặc gia hạn quá 6 năm); còn vợ/chồng L-2S theo L-1 được đi làm ngay."
+  }
+};
