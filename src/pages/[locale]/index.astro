@@ -1,15 +1,15 @@
 ---
-// Localized app shell: /en/ and /vi/ render this route (see docs/i18n-plan.md,
-// Phase 0). Astro i18n derives Astro.currentLocale from the URL, so every
-// component below resolves its strings for the right locale.
+// Landing / home page for Tui đi đâu at /en/ and /vi/.
+// Keeps the interactive map app at /{locale}/map/ and gives quiz-only visitors
+// an immediate, unmistakable entry at /{locale}/map/?quiz=1.
+import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
-import Header from '../../components/Header.astro';
-import MapContainer from '../../components/MapContainer.astro';
-import CountryPanel from '../../components/CountryPanel.astro';
-import QuizModal from '../../components/QuizModal.astro';
-import Toast from '../../components/Toast.astro';
-import AuthorModal from '../../components/AuthorModal.astro';
-import { initLocale } from '../../i18n';
+import { initLocale, tFor } from '../../i18n';
+import { getLocalizedName } from '../../i18n/countryNames';
+import { loadContentLocale } from '../../data/content';
+import { getAllGlobalCountries } from '../../data/globalCountries';
+import { localizedRegionLabel } from '../../scripts/regionLabels';
+import { countrySlug } from '../../scripts/countrySlug';
 
 export function getStaticPaths() {
   return [
@@ -19,18 +19,454 @@ export function getStaticPaths() {
 }
 
 const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
-
-// Loads the locale dictionary synchronously for this render so SSR t() lookups
-// resolve it (dynamic import happens once per build/locale, and once per
-// client boot — English users never download the Vietnamese chunk).
 await initLocale(locale);
+await loadContentLocale(locale);
+const t = tFor(locale);
+
+const allCountries = getAllGlobalCountries(locale);
+const countryCount = allCountries.length;
+const byName = new Map(allCountries.map((c) => [c.name, c]));
+
+const previewKeys = ['Portugal', 'Japan', 'Vietnam'];
+const previewCountries = previewKeys
+  .map((name) => byName.get(name))
+  .filter((c): c is NonNullable<typeof c> => Boolean(c))
+  .map((c) => ({
+    name: c.name,
+    displayName: getLocalizedName(c.name, locale),
+    regionLabel: localizedRegionLabel(c.region, locale),
+    slug: countrySlug(c.name),
+    icon: c.icon,
+    tagline: c.tagline,
+    cost: c.cost,
+    wlb: c.wlb,
+    safety: c.safety,
+    realityCheck: c.realityCheck,
+  }));
+
+const featuredKeys = ['Portugal', 'Japan', 'Vietnam'];
+const featuredCountries = featuredKeys
+  .map((name) => byName.get(name))
+  .filter((c): c is NonNullable<typeof c> => Boolean(c))
+  .map((c) => ({
+    name: c.name,
+    displayName: getLocalizedName(c.name, locale),
+    regionLabel: localizedRegionLabel(c.region, locale),
+    slug: countrySlug(c.name),
+    tagline: c.tagline,
+    cost: c.cost,
+    safety: c.safety,
+  }));
+
+const recentPosts = (
+  await getCollection('blog', ({ id }) => id.startsWith(`${locale}/`))
+)
+  .sort(
+    (a, b) =>
+      b.data.pubDate.valueOf() - a.data.pubDate.valueOf() ||
+      a.id.localeCompare(b.id),
+  )
+  .slice(0, 3);
+
+const postUrl = (id: string) => `/${locale}/blog/${id.slice(locale.length + 1)}/`;
+const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+});
+
+const quizHref = `/${locale}/map/?quiz=1`;
+const mapHref = `/${locale}/map/`;
+const title = t('home.docTitle');
+const description = t('home.docDescription');
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Tui đi đâu',
+    url: new URL(`${locale}/`, Astro.site).href,
+    description,
+    inLanguage: locale,
+  },
+];
 ---
 
-<Layout locale={locale}>
-    <Header />
-    <MapContainer />
-    <CountryPanel />
-    <QuizModal />
-    <Toast />
-    <AuthorModal />
+<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={`${locale}/`} jsonLd={jsonLd}>
+    <!-- Sticky Top Navigation with Signature 4-Color Bar & Persistent Quiz Shortcut -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-[#dadce0]">
+        <div class="google-accent-bar"></div>
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3" aria-label={t('home.navLabel')}>
+            <a href={`/${locale}/`} class="flex items-center gap-2.5 shrink-0 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]">
+                <span class="w-9 h-9 rounded-full bg-[#e8f0fe] flex items-center justify-center overflow-hidden">
+                    <img src="/logo.svg" alt="" width="36" height="36" class="w-7 h-7 object-contain" />
+                </span>
+                <span class="font-display font-medium text-base tracking-tight text-[#202124]">Tui đi đâu</span>
+            </a>
+
+            <div class="flex items-center gap-1 sm:gap-2 min-w-0">
+                <a href={mapHref} class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-full text-sm text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors whitespace-nowrap">{t('home.navMap')}</a>
+                <a href={`/${locale}/countries/`} class="hidden md:inline-flex items-center px-3 py-1.5 rounded-full text-sm text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors whitespace-nowrap">{t('header.countryGuides')}</a>
+                <a href={`/${locale}/blog/`} class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-full text-sm text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors whitespace-nowrap">{t('header.blog')}</a>
+                <a href={`/${locale}/about/`} class="hidden lg:inline-flex items-center px-3 py-1.5 rounded-full text-sm text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors whitespace-nowrap">{t('header.about')}</a>
+
+                <div class="flex items-center text-xs sm:text-sm mx-1" aria-label={t('header.langSwitch')}>
+                    <a href="/en/" lang="en" aria-current={locale === 'en' ? 'true' : undefined} class:list={['rounded-full px-2 py-1 transition-colors', locale === 'en' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4]']}>EN</a>
+                    <span class="text-[#dadce0]" aria-hidden="true">/</span>
+                    <a href="/vi/" lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class:list={['rounded-full px-2 py-1 transition-colors', locale === 'vi' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4]']}>VI</a>
+                </div>
+
+                <a href={quizHref} class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] active:bg-[#174ea6] text-white text-xs sm:text-sm font-medium whitespace-nowrap shadow-[0_1px_2px_rgba(60,64,67,0.3)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#1a73e8]">
+                    <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2L14.39 8.26L21 9.27L16.27 13.73L17.41 20.3L12 17.27L6.59 20.3L7.73 13.73L3 9.27L9.61 8.26L12 2Z"/>
+                    </svg>
+                    <span>{t('home.navQuizCta')}</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero: Asymmetric Split over a Subtle Cartographic Ocean Graticule -->
+        <section class="relative overflow-hidden bg-[#eef3fc] border-b border-[#dadce0]">
+            <!-- Quiet latitude/longitude graticule backdrop echoing the interactive map -->
+            <div class="pointer-events-none absolute inset-0 opacity-45" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(26,115,232,0.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(26,115,232,0.09) 1px, transparent 1px); background-size: 64px 64px;"></div>
+            <div class="pointer-events-none absolute -top-28 right-0 w-[34rem] h-[34rem] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.85)_0%,rgba(238,243,252,0)_70%)]" aria-hidden="true"></div>
+
+            <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Column: Direct Value Prop + Unmistakable Quiz-First Path -->
+                <div class="lg:col-span-7 space-y-6">
+                    <h1 class="font-display font-medium text-[2.25rem] sm:text-[3rem] lg:text-[3.35rem] leading-[1.08] tracking-[-0.025em] text-[#202124] max-w-[16ch]">
+                        {t('home.heroTitle')}
+                    </h1>
+                    <p class="text-base sm:text-lg text-[#3c4043] leading-relaxed max-w-[54ch]">
+                        {t('home.heroBody')}
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
+                        <a href={quizHref} class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] active:bg-[#174ea6] text-white font-display font-medium text-sm sm:text-base shadow-[0_2px_6px_rgba(26,115,232,0.35),0_1px_2px_rgba(60,64,67,0.2)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#1a73e8]">
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2L14.39 8.26L21 9.27L16.27 13.73L17.41 20.3L12 17.27L6.59 20.3L7.73 13.73L3 9.27L9.61 8.26L12 2Z"/>
+                            </svg>
+                            <span>{t('home.heroQuizCta')}</span>
+                        </a>
+
+                        <a href={mapHref} class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-[#f8f9fa] active:bg-[#f1f3f4] text-[#202124] border border-[#dadce0] font-display font-medium text-sm sm:text-base transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#1a73e8]">
+                            <svg class="w-4 h-4 text-[#1a73e8] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+                            </svg>
+                            <span>{t('home.heroMapCta')}</span>
+                        </a>
+                    </div>
+
+                    <!-- Clear inline cue for visitors who came only for the quiz -->
+                    <p class="flex items-start gap-2.5 text-sm text-[#3c4043] leading-relaxed max-w-[54ch] pt-1">
+                        <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1a73e8] shrink-0" aria-hidden="true"></span>
+                        <span>{t('home.quizShortcutNote')}</span>
+                    </p>
+                </div>
+
+                <!-- Right Column: Live Interactive Dossier Preview Sheet -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white border border-[#dadce0] rounded-3xl overflow-hidden shadow-[0_8px_24px_rgba(60,64,67,0.12),0_1px_3px_rgba(60,64,67,0.08)]">
+                        <div class="google-accent-bar"></div>
+                        <div class="p-5 sm:p-6 space-y-5">
+                            <!-- Switcher tabs for real sample countries -->
+                            <div class="flex items-center justify-between gap-2 flex-wrap">
+                                <span class="text-xs font-medium text-[#5f6368]">{t('home.previewLabel')}</span>
+                                <div role="tablist" aria-label={t('home.previewLabel')} class="inline-flex rounded-full bg-[#f1f3f4] p-1 gap-0.5">
+                                    {previewCountries.map((country, idx) => (
+                                        <button
+                                            type="button"
+                                            role="tab"
+                                            id={`preview-tab-${country.slug}`}
+                                            aria-selected={idx === 0 ? 'true' : 'false'}
+                                            aria-controls={`preview-panel-${country.slug}`}
+                                            data-preview-tab={country.slug}
+                                            class:list={[
+                                                'px-3 py-1 rounded-full text-xs font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]',
+                                                idx === 0
+                                                    ? 'bg-white text-[#1a73e8] shadow-[0_1px_2px_rgba(60,64,67,0.18)]'
+                                                    : 'text-[#5f6368] hover:text-[#202124]',
+                                            ]}
+                                        >
+                                            {country.displayName}
+                                        </button>
+                                    ))}
+                                </div>
+                            </div>
+
+                            {previewCountries.map((country, idx) => (
+                                <div
+                                    role="tabpanel"
+                                    id={`preview-panel-${country.slug}`}
+                                    aria-labelledby={`preview-tab-${country.slug}`}
+                                    data-preview-panel={country.slug}
+                                    hidden={idx !== 0}
+                                    class="space-y-4"
+                                >
+                                    <div class="space-y-1.5">
+                                        <div class="flex items-center gap-2 text-xs text-[#5f6368]">
+                                            <i class={`${country.icon} text-[#1a73e8]`} aria-hidden="true"></i>
+                                            <span>{country.regionLabel}</span>
+                                        </div>
+                                        <h2 class="font-display font-medium text-2xl text-[#202124] leading-tight">
+                                            {country.displayName}
+                                        </h2>
+                                        <p class="text-sm text-[#3c4043] leading-relaxed">
+                                            {country.tagline}
+                                        </p>
+                                    </div>
+
+                                    <!-- Real 3-metric snapshot -->
+                                    <dl class="grid grid-cols-3 gap-2">
+                                        <div class="rounded-2xl bg-[#f8f9fa] border border-[#e8eaed] p-3">
+                                            <dt class="text-[11px] text-[#5f6368] leading-snug">{t('panel.metricCost')}</dt>
+                                            <dd class="mt-1 text-xs sm:text-sm font-medium text-[#202124]">{country.cost}</dd>
+                                        </div>
+                                        <div class="rounded-2xl bg-[#f8f9fa] border border-[#e8eaed] p-3">
+                                            <dt class="text-[11px] text-[#5f6368] leading-snug">{t('panel.metricWorkLife')}</dt>
+                                            <dd class="mt-1 text-xs sm:text-sm font-medium text-[#202124]">{country.wlb}</dd>
+                                        </div>
+                                        <div class="rounded-2xl bg-[#f8f9fa] border border-[#e8eaed] p-3">
+                                            <dt class="text-[11px] text-[#5f6368] leading-snug">{t('panel.metricSafety')}</dt>
+                                            <dd class="mt-1 text-xs sm:text-sm font-medium text-[#137333]">{country.safety}</dd>
+                                        </div>
+                                    </dl>
+
+                                    <!-- Signature honest reality check -->
+                                    <div class="border-l-4 border-[#fbbc04] bg-[#fef7e0] rounded-r-2xl px-4 py-3 space-y-1">
+                                        <div class="text-xs font-medium text-[#b06000]">{t('home.previewRealityCheck')}</div>
+                                        <p class="text-xs sm:text-[13px] text-[#3c4043] leading-relaxed">{country.realityCheck}</p>
+                                    </div>
+
+                                    <div class="flex items-center gap-4 pt-1 text-sm">
+                                        <a href={`/${locale}/countries/${country.slug}/`} class="font-medium text-[#1a73e8] hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8] rounded">
+                                            {t('home.previewReadGuide', { name: country.displayName })}
+                                        </a>
+                                        <a href={`/${locale}/map/?country=${country.slug}`} class="text-[#5f6368] hover:text-[#1a73e8] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8] rounded">
+                                            {t('home.previewOpenMap')}
+                                        </a>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Three Ways to Use the Site -->
+        <section class="bg-white border-b border-[#dadce0]">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-16 space-y-8">
+                <h2 class="font-display font-medium text-2xl sm:text-3xl tracking-[-0.02em] text-[#202124]">
+                    {t('home.pathsTitle')}
+                </h2>
+
+                <div class="grid md:grid-cols-3 gap-8 md:gap-10">
+                    <div class="space-y-3 md:border-r md:border-[#e8eaed] md:pr-8">
+                        <div class="w-10 h-10 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2L14.39 8.26L21 9.27L16.27 13.73L17.41 20.3L12 17.27L6.59 20.3L7.73 13.73L3 9.27L9.61 8.26L12 2Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-medium text-lg text-[#202124]">{t('home.pathQuizTitle')}</h3>
+                        <p class="text-sm text-[#3c4043] leading-relaxed">{t('home.pathQuizBody')}</p>
+                        <a href={quizHref} class="inline-flex items-center text-sm font-medium text-[#1a73e8] hover:underline pt-1">
+                            {t('home.pathQuizAction')}
+                        </a>
+                    </div>
+
+                    <div class="space-y-3 md:border-r md:border-[#e8eaed] md:pr-8">
+                        <div class="w-10 h-10 rounded-full bg-[#e6f4ea] text-[#137333] flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-medium text-lg text-[#202124]">{t('home.pathMapTitle')}</h3>
+                        <p class="text-sm text-[#3c4043] leading-relaxed">{t('home.pathMapBody')}</p>
+                        <a href={mapHref} class="inline-flex items-center text-sm font-medium text-[#1a73e8] hover:underline pt-1">
+                            {t('home.pathMapAction')}
+                        </a>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="w-10 h-10 rounded-full bg-[#fef7e0] text-[#b06000] flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-medium text-lg text-[#202124]">{t('home.pathGuidesTitle')}</h3>
+                        <p class="text-sm text-[#3c4043] leading-relaxed">{t('home.pathGuidesBody', { count: countryCount })}</p>
+                        <a href={`/${locale}/countries/`} class="inline-flex items-center text-sm font-medium text-[#1a73e8] hover:underline pt-1">
+                            {t('home.pathGuidesAction')}
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Honest Methodology & Featured Dossiers -->
+        <section class="bg-[#eef3fc]">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-16 space-y-10">
+                <div class="max-w-2xl space-y-3">
+                    <h2 class="font-display font-medium text-2xl sm:text-3xl tracking-[-0.02em] text-[#202124]">
+                        {t('home.honestTitle')}
+                    </h2>
+                    <p class="text-sm sm:text-base text-[#3c4043] leading-relaxed">
+                        {t('home.honestBody')}
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="flex items-baseline justify-between gap-4 flex-wrap">
+                        <h3 class="font-display font-medium text-lg text-[#202124]">{t('home.featuredTitle')}</h3>
+                        <a href={`/${locale}/countries/`} class="text-sm font-medium text-[#1a73e8] hover:underline">
+                            {t('home.featuredAll', { count: countryCount })}
+                        </a>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-4">
+                        {featuredCountries.map((country) => (
+                            <a href={`/${locale}/countries/${country.slug}/`} class="group bg-white border border-[#dadce0] hover:border-[#1a73e8] rounded-2xl p-5 flex flex-col justify-between gap-4 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]">
+                                <div class="space-y-1.5">
+                                    <div class="text-xs text-[#5f6368]">{country.regionLabel}</div>
+                                    <h4 class="font-display font-medium text-lg text-[#202124] group-hover:text-[#1a73e8] transition-colors">
+                                        {country.displayName}
+                                    </h4>
+                                    <p class="text-sm text-[#3c4043] leading-relaxed line-clamp-2">{country.tagline}</p>
+                                </div>
+                                <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#f1f3f4] text-xs">
+                                    <span class="text-[#5f6368]">{country.cost}</span>
+                                    <span class="font-medium text-[#137333]">{t('panel.metricSafety')} {country.safety}</span>
+                                </div>
+                            </a>
+                        ))}
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Visa & Relocation Blog Posts -->
+        {recentPosts.length > 0 && (
+            <section class="bg-white border-t border-[#dadce0]">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-16 space-y-6">
+                    <div class="flex items-baseline justify-between gap-4 flex-wrap">
+                        <h2 class="font-display font-medium text-2xl sm:text-3xl tracking-[-0.02em] text-[#202124]">
+                            {t('home.blogTitle')}
+                        </h2>
+                        <a href={`/${locale}/blog/`} class="text-sm font-medium text-[#1a73e8] hover:underline">
+                            {t('home.blogAll')}
+                        </a>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        {recentPosts.map((post) => (
+                            <article class="flex flex-col justify-between gap-3 py-2 border-t border-[#e8eaed]">
+                                <div class="space-y-2">
+                                    <time datetime={post.data.pubDate.toISOString()} class="text-xs text-[#5f6368]">
+                                        {dateFormat.format(post.data.pubDate)}
+                                    </time>
+                                    <h3 class="font-display font-medium text-base text-[#202124] leading-snug">
+                                        <a href={postUrl(post.id)} class="hover:text-[#1a73e8] transition-colors">
+                                            {post.data.title}
+                                        </a>
+                                    </h3>
+                                    <p class="text-sm text-[#3c4043] leading-relaxed line-clamp-3">
+                                        {post.data.description}
+                                    </p>
+                                </div>
+                            </article>
+                        ))}
+                    </div>
+                </div>
+            </section>
+        )}
+
+        <!-- Quiet Closing Quiz Invitation -->
+        <section class="bg-white pb-14 sm:pb-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="rounded-3xl bg-[#e8f0fe] border border-[#d2e3fc] p-6 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                    <div class="space-y-2 max-w-xl">
+                        <h2 class="font-display font-medium text-2xl sm:text-3xl tracking-[-0.02em] text-[#174ea6]">
+                            {t('home.closingTitle')}
+                        </h2>
+                        <p class="text-sm sm:text-base text-[#3c4043] leading-relaxed">
+                            {t('home.closingBody')}
+                        </p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+                        <a href={quizHref} class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] text-white font-display font-medium text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#1a73e8]">
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2L14.39 8.26L21 9.27L16.27 13.73L17.41 20.3L12 17.27L6.59 20.3L7.73 13.73L3 9.27L9.61 8.26L12 2Z"/>
+                            </svg>
+                            <span>{t('home.closingQuizCta')}</span>
+                        </a>
+                        <a href={mapHref} class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white hover:bg-[#f8f9fa] text-[#174ea6] border border-[#d2e3fc] font-display font-medium text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#1a73e8]">
+                            {t('home.closingMapCta')}
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-[#dadce0] bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 text-sm text-[#5f6368] flex items-center justify-between gap-4 flex-wrap">
+            <span>© {new Date().getFullYear()} Tui đi đâu</span>
+            <div class="flex items-center gap-4 flex-wrap">
+                <a href={`/${locale}/`} class="hover:text-[#1a73e8] transition-colors">{t('home.footerHome')}</a>
+                <a href={mapHref} class="hover:text-[#1a73e8] transition-colors">{t('guide.backToMap')}</a>
+                <a href={`/${locale}/countries/`} class="hover:text-[#1a73e8] transition-colors">{t('header.countryGuides')}</a>
+                <a href={`/${locale}/blog/`} class="hover:text-[#1a73e8] transition-colors">{t('header.blog')}</a>
+                <a href={`/${locale}/about/`} class="hover:text-[#1a73e8] transition-colors">{t('header.about')}</a>
+            </div>
+        </div>
+    </footer>
+
+    <script is:inline>
+        (() => {
+            const tabs = Array.from(document.querySelectorAll('[data-preview-tab]'));
+            const panels = Array.from(document.querySelectorAll('[data-preview-panel]'));
+            if (!tabs.length || !panels.length) return;
+
+            const activeClasses = ['bg-white', 'text-[#1a73e8]', 'shadow-[0_1px_2px_rgba(60,64,67,0.18)]'];
+            const inactiveClasses = ['text-[#5f6368]', 'hover:text-[#202124]'];
+
+            function selectTab(slug) {
+                for (const tab of tabs) {
+                    const isActive = tab.getAttribute('data-preview-tab') === slug;
+                    tab.setAttribute('aria-selected', String(isActive));
+                    tab.tabIndex = isActive ? 0 : -1;
+                    if (isActive) {
+                        tab.classList.add(...activeClasses);
+                        tab.classList.remove(...inactiveClasses);
+                    } else {
+                        tab.classList.remove(...activeClasses);
+                        tab.classList.add(...inactiveClasses);
+                    }
+                }
+                for (const panel of panels) {
+                    panel.hidden = panel.getAttribute('data-preview-panel') !== slug;
+                }
+            }
+
+            tabs.forEach((tab, index) => {
+                tab.addEventListener('click', () => {
+                    selectTab(tab.getAttribute('data-preview-tab'));
+                });
+                tab.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        const next = e.key === 'ArrowRight'
+                            ? (index + 1) % tabs.length
+                            : (index - 1 + tabs.length) % tabs.length;
+                        const target = tabs[next];
+                        selectTab(target.getAttribute('data-preview-tab'));
+                        target.focus();
+                    }
+                });
+            });
+        })();
+    </script>
 </Layout>

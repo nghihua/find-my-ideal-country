@@ -1,0 +1,35 @@
+---
+// Interactive map & quiz app shell: /en/map/ and /vi/map/.
+// Supports ?country={slug} (pre-select a country) and ?quiz=1 (open the quiz modal).
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import MapContainer from '../../../components/MapContainer.astro';
+import CountryPanel from '../../../components/CountryPanel.astro';
+import QuizModal from '../../../components/QuizModal.astro';
+import Toast from '../../../components/Toast.astro';
+import AuthorModal from '../../../components/AuthorModal.astro';
+import { initLocale } from '../../../i18n';
+
+export function getStaticPaths() {
+  return [
+    { params: { locale: 'en' } },
+    { params: { locale: 'vi' } },
+  ];
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+
+// Loads the locale dictionary synchronously for this render so SSR t() lookups
+// resolve it (dynamic import happens once per build/locale, and once per
+// client boot — English users never download the Vietnamese chunk).
+await initLocale(locale);
+---
+
+<Layout locale={locale} canonicalPath={`${locale}/map/`}>
+    <Header />
+    <MapContainer />
+    <CountryPanel />
+    <QuizModal />
+    <Toast />
+    <AuthorModal />
+</Layout>

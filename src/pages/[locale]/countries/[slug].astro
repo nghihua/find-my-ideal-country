@@ -59,7 +59,7 @@ const neighbors = getAllGlobalCountries(locale).filter(
 );
 
 // App deep link: ?country={slug} pre-selects the country in the interactive map.
-const mapUrl = `/${locale}/?country=${slug}`;
+const mapUrl = `/${locale}/map/?country=${slug}`;
 
 // JSON-LD (docs/seo-plan.md §4): Country + FAQPage built from the profile —
 // the FAQ pairs are rendered visibly on the page too.

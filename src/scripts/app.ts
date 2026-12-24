@@ -159,16 +159,22 @@ window.addEventListener('load', async () => {
 
   await initWorldMap(selectCountry, resetZoom);
 
-  // Deep link (docs/seo-plan.md Phase 1): the static country-guide pages CTA
-  // to /{locale}/?country={slug}; once the map geometry is loaded we resolve
-  // the slug back to its canonical catalog name and pre-select it. Unknown
-  // slugs are ignored — the app just opens in its default state.
-  const deepLinkSlug = new URLSearchParams(window.location.search).get('country');
+  // Deep links:
+  // - ?country={slug} pre-selects the country in the interactive map (used by
+  //   the static country-guide pages).
+  // - ?quiz=1 (or ?quiz=true) opens the lifestyle quiz modal right away (used
+  //   by the landing page's quiz-first CTAs).
+  const params = new URLSearchParams(window.location.search);
+  const deepLinkSlug = params.get('country');
   if (deepLinkSlug) {
     const match = getAllGlobalCountries(getLocale()).find(
       (country) => countrySlug(country.name) === deepLinkSlug,
     );
     if (match) selectCountryByName(match.name);
+  }
+  const openQuizParam = params.get('quiz');
+  if (openQuizParam === '1' || openQuizParam === 'true') {
+    openQuiz();
   }
 
   // Event listeners

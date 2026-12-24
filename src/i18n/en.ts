@@ -432,6 +432,50 @@ export const en = {
   'about.authorBio':
     'Nghi Hua builds and updates Tui đi đâu, from the map and quiz to the country dossiers and visa posts.',
   'about.contactTitle': 'Contact',
+
+  // Landing / home page
+  'home.docTitle': 'Tui đi đâu | Living map, quiz & visa notes',
+  'home.docDescription':
+    'A lifestyle quiz, an interactive map of 200 countries, and short visa notes.',
+  'home.navLabel': 'Main navigation',
+  'home.navQuizCta': 'Take quiz',
+  'home.navMap': 'Map',
+  'home.heroTitle': 'Thinking of moving abroad, not sure where?',
+  'home.heroBody':
+    'I put a quick quiz, a map of 200 countries, and short visa notes in one place so you can get your bearings before deciding.',
+  'home.heroQuizCta': 'Take the quiz (about 2 min)',
+  'home.heroMapCta': 'Open the map',
+  'home.quizShortcutNote':
+    'Only here for the quiz? Click the button above to jump straight in, no account needed.',
+  'home.previewLabel': 'Preview a profile',
+  'home.previewRealityCheck': 'Reality check',
+  'home.previewReadGuide': 'Read full {name} guide',
+  'home.previewOpenMap': 'Open on map',
+  'home.pathsTitle': 'Three parts on this site',
+  'home.pathQuizTitle': '1. The quiz',
+  'home.pathQuizBody':
+    'Pick your budget, climate, safety, and visa needs to see your closest matches.',
+  'home.pathQuizAction': 'Take the quiz',
+  'home.pathMapTitle': '2. Interactive map',
+  'home.pathMapBody':
+    'Click any country to check solo living costs, weather, and practical notes.',
+  'home.pathMapAction': 'Open the map',
+  'home.pathGuidesTitle': '3. Country profiles',
+  'home.pathGuidesBody': '{count} separate pages spelling out the upsides and trade-offs.',
+  'home.pathGuidesAction': 'Browse all countries',
+  'home.honestTitle': 'Where does the data come from?',
+  'home.honestBody':
+    'Living costs reflect a modest monthly solo budget. English access, air quality, hazards, tap water, and visa routes draw from public sources (EF EPI, IQAir, ThinkHazard, CDC, and official immigration pages). Anything unverified is marked unknown.',
+  'home.featuredTitle': 'Three popular profiles',
+  'home.featuredAll': 'See all {count} countries',
+  'home.blogTitle': 'Recent visa notes',
+  'home.blogAll': 'See all posts',
+  'home.closingTitle': 'Short version if you skipped ahead',
+  'home.closingBody':
+    'Not sure where you fit? Take the 2-minute quiz first. Already have a few countries in mind? Open the map to compare costs and trade-offs.',
+  'home.closingQuizCta': 'Take the quiz',
+  'home.closingMapCta': 'Open the map',
+  'home.footerHome': 'Home',
 } as const;
 
 export type UIStrings = typeof en;

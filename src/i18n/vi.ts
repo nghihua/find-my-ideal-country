@@ -406,4 +406,46 @@ export const vi: UIStrings = {
   'about.authorBio':
     'Nghi Hua làm và cập nhật Tui đi đâu, từ bản đồ, bài trắc nghiệm cho tới các bài tổng hợp visa.',
   'about.contactTitle': 'Liên hệ',
+  'home.docTitle': 'Tui đi đâu | Bản đồ sống, quiz và ghi chú visa',
+  'home.docDescription':
+    'Quiz tìm nước hợp lối sống, bản đồ 200 quốc gia và ghi chú visa ngắn gọn.',
+  'home.navLabel': 'Điều hướng chính',
+  'home.navQuizCta': 'Làm quiz',
+  'home.navMap': 'Bản đồ',
+  'home.heroTitle': 'Muốn ra nước ngoài nhưng chưa biết chọn nước nào?',
+  'home.heroBody':
+    'Mình gom lại bài quiz lọc nhanh, bản đồ 200 nước và các bài visa ngắn gọn để bạn dễ hình dung trước khi đi.',
+  'home.heroQuizCta': 'Làm quiz (tầm 2 phút)',
+  'home.heroMapCta': 'Mở bản đồ',
+  'home.quizShortcutNote':
+    'Chỉ vào để làm quiz? Bấm nút trên để vào thẳng, không cần tài khoản.',
+  'home.previewLabel': 'Xem thử một hồ sơ',
+  'home.previewRealityCheck': 'Lưu ý thực tế',
+  'home.previewReadGuide': 'Xem chi tiết về {name}',
+  'home.previewOpenMap': 'Mở trên bản đồ',
+  'home.pathsTitle': 'Trên trang có 3 phần',
+  'home.pathQuizTitle': '1. Bài quiz',
+  'home.pathQuizBody':
+    'Chọn chi phí, khí hậu, độ an toàn, visa rồi xem các nước hợp nhất.',
+  'home.pathQuizAction': 'Làm quiz',
+  'home.pathMapTitle': '2. Bản đồ tương tác',
+  'home.pathMapBody':
+    'Bấm vào từng nước để xem chi phí một người, thời tiết và lưu ý thực tế.',
+  'home.pathMapAction': 'Xem bản đồ',
+  'home.pathGuidesTitle': '3. Hồ sơ từng nước',
+  'home.pathGuidesBody': '{count} trang riêng ghi rõ điểm cộng và điểm trừ.',
+  'home.pathGuidesAction': 'Xem danh sách',
+  'home.honestTitle': 'Số liệu lấy từ đâu?',
+  'home.honestBody':
+    'Chi phí là mức tiết kiệm cho một người mỗi tháng. Các mục tiếng Anh, không khí, thiên tai, nước máy và visa tra từ nguồn công khai (EF EPI, IQAir, ThinkHazard, CDC, trang di trú). Chưa kiểm chứng được thì ghi rõ là chưa rõ.',
+  'home.featuredTitle': 'Ba nước thường được xem',
+  'home.featuredAll': 'Xem đủ {count} nước',
+  'home.blogTitle': 'Bài mới về visa',
+  'home.blogAll': 'Xem tất cả',
+  'home.closingTitle': 'Tóm gọn cho ai lười đọc',
+  'home.closingBody':
+    'Chưa rõ đi đâu thì làm quiz tầm 2 phút trước. Đã nhắm sẵn vài nước thì mở bản đồ so sánh chi phí và điểm trừ.',
+  'home.closingQuizCta': 'Làm quiz',
+  'home.closingMapCta': 'Mở bản đồ',
+  'home.footerHome': 'Trang chủ',
 };

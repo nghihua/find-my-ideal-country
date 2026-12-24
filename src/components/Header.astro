@@ -16,7 +16,7 @@ const nameOf = (l: string) => LOCALE_DISPLAY_NAMES[l as keyof typeof LOCALE_DISP
 <header class="fixed top-4 left-4 right-4 md:right-auto z-30 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 pointer-events-none">
     <!-- Main Branding Pill / Card -->
     <div class="bg-white border border-[#dadce0] rounded-full sm:rounded-2xl px-4 py-2.5 pointer-events-auto flex items-center justify-between gap-3 shadow-[0_2px_6px_rgba(60,64,67,0.15),0_1px_2px_rgba(60,64,67,0.3)] hover:shadow-[0_4px_8px_3px_rgba(60,64,67,0.15)] transition-shadow">
-        <div class="flex items-center gap-3">
+        <a href={`/${current}/`} class="flex items-center gap-3 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]">
             <!-- Brand mark (public/logo.svg) -->
             <div class="w-9 h-9 rounded-full bg-[#e8f0fe] flex items-center justify-center shrink-0 overflow-hidden">
                 <img src="/logo.svg" alt="" width="36" height="36" class="w-7 h-7 object-contain" />
@@ -27,7 +27,7 @@ const nameOf = (l: string) => LOCALE_DISPLAY_NAMES[l as keyof typeof LOCALE_DISP
                 </h1>
                 <p class="text-[11px] text-[#5f6368] hidden sm:block font-normal">{t('header.brand.subtitle')}</p>
             </div>
-        </div>
+        </a>
 
         <!-- Language switcher: prerendered dropdown over all UI_LOCALES -->
         <details id="lang-switch" class="relative group">
@@ -40,7 +40,7 @@ const nameOf = (l: string) => LOCALE_DISPLAY_NAMES[l as keyof typeof LOCALE_DISP
             <div class="absolute right-0 top-full mt-2 w-44 bg-white border border-[#dadce0] rounded-2xl p-1.5 space-y-0.5 z-50 shadow-[0_8px_24px_rgba(60,64,67,0.2)] pointer-events-auto">
                 {shownLocales.map((l) => (
                     <a
-                        href={`/${l}/`}
+                        href={`/${l}/map/`}
                         lang={l}
                         aria-current={l === current ? 'true' : undefined}
                         class:list={["flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-sm transition-colors", l === current ? "bg-[#e8f0fe] text-[#1a73e8] font-medium" : "text-[#202124] hover:bg-[#f1f3f4]"]}
