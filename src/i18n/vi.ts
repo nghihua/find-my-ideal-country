@@ -383,6 +383,13 @@ export const vi: UIStrings = {
   'blog.prevPage': 'Trước',
   'blog.nextPage': 'Sau',
   'blog.pageOf': 'Trang {current} / {total}',
+  'blog.searchLabel': 'Tìm kiếm bài viết',
+  'blog.searchPlaceholder': 'Tìm theo quốc gia, visa hoặc chủ đề…',
+  'blog.searchClear': 'Xóa tìm kiếm',
+  'blog.searchNoResults': 'Không tìm thấy bài viết nào khớp với “{query}”.',
+  'blog.searchResultCountOne': '1 bài viết phù hợp',
+  'blog.searchResultCount': '{count} bài viết phù hợp',
+  'blog.searchError': 'Không tải được dữ liệu tìm kiếm. Vui lòng thử lại.',
 
   // About page (docs/seo-plan.md Phase 2)
   'about.docTitle': 'Giới thiệu | Tui đi đâu',

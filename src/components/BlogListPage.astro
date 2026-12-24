@@ -87,7 +87,45 @@ const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', 
             <p class="text-base text-[#5f6368] leading-relaxed">{description}</p>
         </div>
 
-        <ul class="space-y-3">
+        <div
+            data-blog-search
+            data-index-url={`/${locale}/blog/search-index.json`}
+            data-published-template={t('blog.published', { date: '{date}' })}
+            data-no-results-template={t('blog.searchNoResults', { query: '{query}' })}
+            data-count-one-label={t('blog.searchResultCountOne')}
+            data-count-template={t('blog.searchResultCount', { count: '{count}' })}
+            data-error-label={t('blog.searchError')}
+            class="space-y-2"
+        >
+            <div class="relative flex items-center rounded-full border border-[#dadce0] bg-white px-4 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)] focus-within:border-[#1a73e8] focus-within:ring-2 focus-within:ring-[#1a73e8]/15 transition-all">
+                <span class="material-symbols-rounded text-[20px] text-[#5f6368] mr-2.5 shrink-0 select-none" aria-hidden="true">search</span>
+                <label for="blog-search-input" class="sr-only">{t('blog.searchLabel')}</label>
+                <input
+                    id="blog-search-input"
+                    type="text"
+                    role="searchbox"
+                    inputmode="search"
+                    enterkeyhint="search"
+                    autocomplete="off"
+                    spellcheck="false"
+                    placeholder={t('blog.searchPlaceholder')}
+                    class="w-full bg-transparent text-sm sm:text-base text-[#202124] placeholder:text-[#5f6368] focus:outline-none"
+                />
+                <button
+                    id="blog-search-clear"
+                    type="button"
+                    aria-label={t('blog.searchClear')}
+                    class="hidden ml-2 w-7 h-7 rounded-full inline-flex items-center justify-center text-[#5f6368] hover:bg-[#f1f3f4] hover:text-[#202124] shrink-0 transition-colors"
+                >
+                    <span class="material-symbols-rounded text-[18px]" aria-hidden="true">close</span>
+                </button>
+            </div>
+            <p id="blog-search-status" role="status" aria-live="polite" class="hidden px-2 text-xs text-[#5f6368] font-medium"></p>
+        </div>
+
+        <ul id="blog-search-results" class="hidden space-y-3" aria-label={t('blog.searchLabel')}></ul>
+
+        <ul id="blog-post-list" class="space-y-3">
             {posts.map((post) => (
                 <li>
                     <a
@@ -108,6 +146,7 @@ const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', 
 
         {totalPages > 1 && (
             <nav
+                id="blog-pagination"
                 class="flex flex-wrap items-center justify-between gap-3 pt-2"
                 aria-label={t('blog.paginationLabel')}
             >
@@ -187,4 +226,5 @@ const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', 
     </main>
 
     <GuideFooter locale={locale} />
+    <script src="../scripts/blog-search.ts"></script>
 </Layout>

@@ -409,6 +409,13 @@ export const en = {
   'blog.prevPage': 'Previous',
   'blog.nextPage': 'Next',
   'blog.pageOf': 'Page {current} of {total}',
+  'blog.searchLabel': 'Search blog posts',
+  'blog.searchPlaceholder': 'Search by country, visa, or topic…',
+  'blog.searchClear': 'Clear search',
+  'blog.searchNoResults': 'No posts match “{query}”.',
+  'blog.searchResultCountOne': '1 matching post',
+  'blog.searchResultCount': '{count} matching posts',
+  'blog.searchError': 'Could not load search index. Please try again.',
 
   // About page (docs/seo-plan.md Phase 2)
   'about.docTitle': 'About | Tui đi đâu',
