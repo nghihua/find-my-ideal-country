@@ -16,7 +16,7 @@ export const vi: UIStrings = {
   'header.searchLabel': 'Tìm quốc gia hoặc điểm đến',
   'header.searchPlaceholder': 'Nhập tên quốc gia...',
   'header.langSwitch': 'Đổi ngôn ngữ',
-  'header.countryGuides': 'Cẩm nang quốc gia',
+  'header.countryGuides': 'Hồ sơ các nước',
   'header.blog': 'Blog',
   'header.about': 'Giới thiệu',
   'panel.regionFallback': 'Khu vực',
@@ -352,10 +352,10 @@ export const vi: UIStrings = {
   'guide.docTitle':
     'Sống ở {name}: chi phí, cân bằng công việc & ưu nhược điểm thẳng thắn | Tui đi đâu',
   'guide.backToMap': 'Bản đồ tương tác',
-  'guide.allCountries': 'Toàn bộ cẩm nang quốc gia',
-  'guide.indexTitle': 'Cẩm nang quốc gia',
+  'guide.allCountries': 'Tất cả các nước',
+  'guide.indexTitle': 'Hồ sơ các nước',
   'guide.indexSubtitle':
-    'Chi phí sinh hoạt, cân bằng công việc – cuộc sống và ưu/nhược điểm thẳng thắn cho {count} điểm đến, chính những hồ sơ mà ứng dụng đang dùng.',
+    'Tổng hợp nhanh chi phí sống, nhịp sinh hoạt cùng điểm cộng và điểm trừ của {count} nước để bạn tiện tra cứu.',
   'guide.climateTitle': 'Khí hậu',
   'guide.neighbors': 'Các quốc gia khác tại {region}',
   'guide.exploreOnMap': 'Khám phá {name} trên bản đồ tương tác',

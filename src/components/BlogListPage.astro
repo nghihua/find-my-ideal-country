@@ -1,7 +1,7 @@
 ---
 // Shared blog listing view used by both /{locale}/blog/ (page 1) and
-// /{locale}/blog/page/{n}/ (page 2+). Renders crawlable static HTML with
-// accessible, Google-styled pagination controls.
+// /{locale}/blog/page/{n}/ (page 2+). Follows the landing page's cartographic
+// header band + max-w-6xl layout while keeping all blog-search hooks intact.
 import Layout from '../layouts/Layout.astro';
 import GuideNav from './GuideNav.astro';
 import GuideFooter from './GuideFooter.astro';
@@ -72,156 +72,172 @@ const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', 
 ---
 
 <Layout locale={locale} appShell={false} title={docTitle} description={description} canonicalPath={canonicalPath} jsonLd={[jsonLd]}>
-    <GuideNav locale={locale} switchPath={switchPath} leadHref={`/${locale}/map/`} leadLabel={t('guide.backToMap')} />
+    <GuideNav locale={locale} switchPath={switchPath} />
 
-    <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
-        <div class="space-y-2">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-[#202124]">{title}</h1>
-                {totalPages > 1 && (
-                    <span class="text-xs uppercase tracking-wider text-[#5f6368] font-medium">
-                        {t('blog.pageOf', { current: currentPage, total: totalPages })}
-                    </span>
-                )}
-            </div>
-            <p class="text-base text-[#5f6368] leading-relaxed">{description}</p>
-        </div>
+    <main>
+        <!-- Cartographic Header Band with Search -->
+        <section class="relative overflow-hidden bg-[#eef3fc] border-b border-[#dadce0]">
+            <div class="pointer-events-none absolute inset-0 opacity-45" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(26,115,232,0.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(26,115,232,0.09) 1px, transparent 1px); background-size: 64px 64px;"></div>
+            <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-6">
+                <div class="max-w-2xl space-y-2.5">
+                    <div class="flex flex-wrap items-baseline gap-3">
+                        <h1 class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-medium tracking-[-0.025em] text-[#202124]">{title}</h1>
+                        {totalPages > 1 && (
+                            <span class="text-sm text-[#5f6368] font-normal">
+                                {t('blog.pageOf', { current: currentPage, total: totalPages })}
+                            </span>
+                        )}
+                    </div>
+                    <p class="text-base sm:text-lg text-[#3c4043] leading-relaxed">{description}</p>
+                </div>
 
-        <div
-            data-blog-search
-            data-index-url={`/${locale}/blog/search-index.json`}
-            data-published-template={t('blog.published', { date: '{date}' })}
-            data-no-results-template={t('blog.searchNoResults', { query: '{query}' })}
-            data-count-one-label={t('blog.searchResultCountOne')}
-            data-count-template={t('blog.searchResultCount', { count: '{count}' })}
-            data-error-label={t('blog.searchError')}
-            class="space-y-2"
-        >
-            <div class="relative flex items-center rounded-full border border-[#dadce0] bg-white px-4 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.06)] focus-within:border-[#1a73e8] focus-within:ring-2 focus-within:ring-[#1a73e8]/15 transition-all">
-                <span class="material-symbols-rounded text-[20px] text-[#5f6368] mr-2.5 shrink-0 select-none" aria-hidden="true">search</span>
-                <label for="blog-search-input" class="sr-only">{t('blog.searchLabel')}</label>
-                <input
-                    id="blog-search-input"
-                    type="text"
-                    role="searchbox"
-                    inputmode="search"
-                    enterkeyhint="search"
-                    autocomplete="off"
-                    spellcheck="false"
-                    placeholder={t('blog.searchPlaceholder')}
-                    class="w-full bg-transparent text-sm sm:text-base text-[#202124] placeholder:text-[#5f6368] focus:outline-none"
-                />
-                <button
-                    id="blog-search-clear"
-                    type="button"
-                    aria-label={t('blog.searchClear')}
-                    class="hidden ml-2 w-7 h-7 rounded-full inline-flex items-center justify-center text-[#5f6368] hover:bg-[#f1f3f4] hover:text-[#202124] shrink-0 transition-colors"
+                <div
+                    data-blog-search
+                    data-index-url={`/${locale}/blog/search-index.json`}
+                    data-published-template={t('blog.published', { date: '{date}' })}
+                    data-no-results-template={t('blog.searchNoResults', { query: '{query}' })}
+                    data-count-one-label={t('blog.searchResultCountOne')}
+                    data-count-template={t('blog.searchResultCount', { count: '{count}' })}
+                    data-error-label={t('blog.searchError')}
+                    class="max-w-xl space-y-2"
                 >
-                    <span class="material-symbols-rounded text-[18px]" aria-hidden="true">close</span>
-                </button>
+                    <div class="relative flex items-center rounded-full border border-[#dadce0] bg-white px-4 py-2.5 shadow-[0_1px_2px_rgba(60,64,67,0.08)] focus-within:border-[#1a73e8] focus-within:ring-2 focus-within:ring-[#1a73e8]/15 transition-all">
+                        <span class="material-symbols-rounded text-[20px] text-[#5f6368] mr-2.5 shrink-0 select-none" aria-hidden="true">search</span>
+                        <label for="blog-search-input" class="sr-only">{t('blog.searchLabel')}</label>
+                        <input
+                            id="blog-search-input"
+                            type="text"
+                            role="searchbox"
+                            inputmode="search"
+                            enterkeyhint="search"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder={t('blog.searchPlaceholder')}
+                            class="w-full bg-transparent text-sm sm:text-base text-[#202124] placeholder:text-[#5f6368] focus:outline-none"
+                        />
+                        <button
+                            id="blog-search-clear"
+                            type="button"
+                            aria-label={t('blog.searchClear')}
+                            class="hidden ml-2 w-7 h-7 rounded-full inline-flex items-center justify-center text-[#5f6368] hover:bg-[#f1f3f4] hover:text-[#202124] shrink-0 transition-colors"
+                        >
+                            <span class="material-symbols-rounded text-[18px]" aria-hidden="true">close</span>
+                        </button>
+                    </div>
+                    <p id="blog-search-status" role="status" aria-live="polite" class="hidden px-2 text-xs text-[#5f6368] font-medium"></p>
+                </div>
             </div>
-            <p id="blog-search-status" role="status" aria-live="polite" class="hidden px-2 text-xs text-[#5f6368] font-medium"></p>
-        </div>
+        </section>
 
-        <ul id="blog-search-results" class="hidden space-y-3" aria-label={t('blog.searchLabel')}></ul>
+        <!-- Post Grid -->
+        <section class="bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-10">
+                <ul id="blog-search-results" class="hidden grid md:grid-cols-2 gap-4" aria-label={t('blog.searchLabel')}></ul>
 
-        <ul id="blog-post-list" class="space-y-3">
-            {posts.map((post) => (
-                <li>
-                    <a
-                        href={postUrl(post.id)}
-                        class="group block bg-white border border-[#dadce0] hover:border-[#1a73e8] rounded-2xl p-5 sm:p-6 space-y-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)] hover:shadow-[0_4px_8px_3px_rgba(60,64,67,0.15)] transition-all"
-                    >
-                        <span class="block text-[11px] uppercase tracking-wider text-[#5f6368] font-medium">
-                            {t('blog.published', { date: dateFormat.format(post.data.pubDate) })}
-                        </span>
-                        <span class="block font-display text-lg sm:text-xl font-medium text-[#202124] group-hover:text-[#1a73e8]">
-                            {post.data.title}
-                        </span>
-                        <span class="block text-sm text-[#5f6368] leading-relaxed">{post.data.description}</span>
-                    </a>
-                </li>
-            ))}
-        </ul>
-
-        {totalPages > 1 && (
-            <nav
-                id="blog-pagination"
-                class="flex flex-wrap items-center justify-between gap-3 pt-2"
-                aria-label={t('blog.paginationLabel')}
-            >
-                {prevUrl ? (
-                    <a
-                        href={prevUrl}
-                        rel="prev"
-                        class="inline-flex items-center gap-1 rounded-full border border-[#dadce0] bg-white px-4 py-2 text-sm font-medium text-[#202124] hover:border-[#1a73e8] hover:text-[#1a73e8] transition-colors shadow-[0_1px_2px_rgba(60,64,67,0.06)]"
-                    >
-                        <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_left</span>
-                        <span>{t('blog.prevPage')}</span>
-                    </a>
-                ) : (
-                    <span
-                        aria-disabled="true"
-                        class="inline-flex items-center gap-1 rounded-full border border-[#dadce0]/60 bg-white/60 px-4 py-2 text-sm font-medium text-[#9aa0a6] cursor-not-allowed select-none"
-                    >
-                        <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_left</span>
-                        <span>{t('blog.prevPage')}</span>
-                    </span>
-                )}
-
-                <ul class="flex items-center gap-1">
-                    {pageItems.map((item) =>
-                        item === 'ellipsis' ? (
-                            <li class="px-1.5 text-sm text-[#5f6368] select-none" aria-hidden="true">…</li>
-                        ) : (
-                            <li>
-                                {item === currentPage ? (
-                                    <span
-                                        aria-current="page"
-                                        class="inline-flex items-center justify-center min-w-[2.25rem] h-9 px-3 rounded-full bg-[#e8f0fe] text-[#1a73e8] text-sm font-medium"
-                                    >
-                                        {item}
+                <ul id="blog-post-list" class="grid md:grid-cols-2 gap-4">
+                    {posts.map((post) => (
+                        <li>
+                            <a
+                                href={postUrl(post.id)}
+                                class="group h-full flex flex-col justify-between gap-3 bg-white border border-[#dadce0] hover:border-[#1a73e8] rounded-2xl p-5 sm:p-6 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]"
+                            >
+                                <div class="space-y-2">
+                                    <span class="block text-xs text-[#5f6368]">
+                                        {t('blog.published', { date: dateFormat.format(post.data.pubDate) })}
                                     </span>
-                                ) : (
-                                    <a
-                                        href={pageUrl(item)}
-                                        class="inline-flex items-center justify-center min-w-[2.25rem] h-9 px-3 rounded-full text-sm font-medium text-[#5f6368] hover:bg-[#f1f3f4] hover:text-[#202124] transition-colors"
-                                    >
-                                        {item}
-                                    </a>
-                                )}
-                            </li>
-                        ),
-                    )}
+                                    <span class="block font-display text-lg sm:text-xl font-medium text-[#202124] group-hover:text-[#1a73e8] leading-snug transition-colors">
+                                        {post.data.title}
+                                    </span>
+                                    <span class="block text-sm text-[#3c4043] leading-relaxed">{post.data.description}</span>
+                                </div>
+                            </a>
+                        </li>
+                    ))}
                 </ul>
 
-                {nextUrl ? (
-                    <a
-                        href={nextUrl}
-                        rel="next"
-                        class="inline-flex items-center gap-1 rounded-full border border-[#dadce0] bg-white px-4 py-2 text-sm font-medium text-[#202124] hover:border-[#1a73e8] hover:text-[#1a73e8] transition-colors shadow-[0_1px_2px_rgba(60,64,67,0.06)]"
+                {totalPages > 1 && (
+                    <nav
+                        id="blog-pagination"
+                        class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-[#e8eaed]"
+                        aria-label={t('blog.paginationLabel')}
                     >
-                        <span>{t('blog.nextPage')}</span>
-                        <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_right</span>
-                    </a>
-                ) : (
-                    <span
-                        aria-disabled="true"
-                        class="inline-flex items-center gap-1 rounded-full border border-[#dadce0]/60 bg-white/60 px-4 py-2 text-sm font-medium text-[#9aa0a6] cursor-not-allowed select-none"
-                    >
-                        <span>{t('blog.nextPage')}</span>
-                        <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_right</span>
-                    </span>
-                )}
-            </nav>
-        )}
+                        {prevUrl ? (
+                            <a
+                                href={prevUrl}
+                                rel="prev"
+                                class="inline-flex items-center gap-1 rounded-full border border-[#dadce0] bg-white px-4 py-2 text-sm font-medium text-[#202124] hover:border-[#1a73e8] hover:text-[#1a73e8] transition-colors"
+                            >
+                                <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_left</span>
+                                <span>{t('blog.prevPage')}</span>
+                            </a>
+                        ) : (
+                            <span
+                                aria-disabled="true"
+                                class="inline-flex items-center gap-1 rounded-full border border-[#dadce0]/60 bg-white/60 px-4 py-2 text-sm font-medium text-[#9aa0a6] cursor-not-allowed select-none"
+                            >
+                                <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_left</span>
+                                <span>{t('blog.prevPage')}</span>
+                            </span>
+                        )}
 
-        <section class="bg-[#e8f0fe] border border-[#d2e3fc] rounded-2xl p-5 sm:p-6 space-y-2">
-            <p class="text-sm text-[#202124] leading-relaxed">
-                <a href={`/${locale}/countries/`} class="text-[#1a73e8] font-medium hover:underline">{t('guide.allCountries')}</a>
-                <span class="text-[#dadce0] mx-2" aria-hidden="true">·</span>
-                <a href={`/${locale}/about/`} class="text-[#1a73e8] font-medium hover:underline">{t('header.about')}</a>
-            </p>
+                        <ul class="flex items-center gap-1">
+                            {pageItems.map((item) =>
+                                item === 'ellipsis' ? (
+                                    <li class="px-1.5 text-sm text-[#5f6368] select-none" aria-hidden="true">…</li>
+                                ) : (
+                                    <li>
+                                        {item === currentPage ? (
+                                            <span
+                                                aria-current="page"
+                                                class="inline-flex items-center justify-center min-w-[2.25rem] h-9 px-3 rounded-full bg-[#e8f0fe] text-[#1a73e8] text-sm font-medium"
+                                            >
+                                                {item}
+                                            </span>
+                                        ) : (
+                                            <a
+                                                href={pageUrl(item)}
+                                                class="inline-flex items-center justify-center min-w-[2.25rem] h-9 px-3 rounded-full text-sm font-medium text-[#5f6368] hover:bg-[#f1f3f4] hover:text-[#202124] transition-colors"
+                                            >
+                                                {item}
+                                            </a>
+                                        )}
+                                    </li>
+                                ),
+                            )}
+                        </ul>
+
+                        {nextUrl ? (
+                            <a
+                                href={nextUrl}
+                                rel="next"
+                                class="inline-flex items-center gap-1 rounded-full border border-[#dadce0] bg-white px-4 py-2 text-sm font-medium text-[#202124] hover:border-[#1a73e8] hover:text-[#1a73e8] transition-colors"
+                            >
+                                <span>{t('blog.nextPage')}</span>
+                                <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_right</span>
+                            </a>
+                        ) : (
+                            <span
+                                aria-disabled="true"
+                                class="inline-flex items-center gap-1 rounded-full border border-[#dadce0]/60 bg-white/60 px-4 py-2 text-sm font-medium text-[#9aa0a6] cursor-not-allowed select-none"
+                            >
+                                <span>{t('blog.nextPage')}</span>
+                                <span class="material-symbols-rounded text-[18px]" aria-hidden="true">chevron_right</span>
+                            </span>
+                        )}
+                    </nav>
+                )}
+
+                <section class="rounded-3xl bg-[#e8f0fe] border border-[#d2e3fc] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <div class="space-y-1 max-w-xl">
+                        <h2 class="font-display font-medium text-xl text-[#174ea6]">{t('home.closingTitle')}</h2>
+                        <p class="text-sm text-[#3c4043] leading-relaxed">{t('home.closingBody')}</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2.5 shrink-0">
+                        <a href={`/${locale}/map/?quiz=1`} class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] text-white text-sm font-medium transition-colors">{t('home.closingQuizCta')}</a>
+                        <a href={`/${locale}/countries/`} class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-white hover:bg-[#f8f9fa] text-[#174ea6] border border-[#d2e3fc] text-sm font-medium transition-colors">{t('guide.allCountries')}</a>
+                    </div>
+                </section>
+            </div>
         </section>
     </main>
 

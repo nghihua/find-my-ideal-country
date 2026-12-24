@@ -1,8 +1,6 @@
 ---
-// Country-guides index (docs/seo-plan.md §6): all catalog countries grouped by
-// region, linking to every dossier page — a sitemap for humans that spreads
-// crawl equity to all ~200 static pages per locale. Reachable from the app
-// header ("Country guides").
+// Country-guides index: cartographic header band matching the landing page,
+// followed by a spacious max-w-6xl regional directory of all catalog countries.
 import Layout from '../../../layouts/Layout.astro';
 import GuideNav from '../../../components/GuideNav.astro';
 import GuideFooter from '../../../components/GuideFooter.astro';
@@ -30,8 +28,6 @@ const countries = getAllGlobalCountries(locale);
 const title = t('guide.indexTitle');
 const description = t('guide.indexSubtitle', { count: countries.length });
 
-// Group by metadata region, preserving catalog order; region labels localize
-// through the same shared helper the client dossier uses.
 const regions: { region: string; label: string; countries: CountryData[] }[] = [];
 {
   const byRegion = new Map<string, CountryData[]>();
@@ -47,30 +43,41 @@ const regions: { region: string; label: string; countries: CountryData[] }[] = [
 ---
 
 <Layout locale={locale} appShell={false} title={`${title}${locale === 'vi' ? ' | ' : ' — '}Tui đi đâu`} description={description} canonicalPath={`${locale}/countries/`}>
-    <!-- Guide chrome: brand → app, back to map, Blog/About, language switch. -->
-    <GuideNav locale={locale} switchPath="countries/" leadHref={`/${locale}/map/`} leadLabel={t('guide.backToMap')} />
+    <GuideNav locale={locale} switchPath="countries/" />
 
-    <main class="max-w-3xl mx-auto px-4 py-8 space-y-8">
-        <div class="space-y-2">
-            <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-tight text-[#202124]">{title}</h1>
-            <p class="text-base text-[#5f6368] leading-relaxed">{description}</p>
-        </div>
+    <main>
+        <!-- Cartographic Header Band -->
+        <section class="relative overflow-hidden bg-[#eef3fc] border-b border-[#dadce0]">
+            <div class="pointer-events-none absolute inset-0 opacity-45" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(26,115,232,0.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(26,115,232,0.09) 1px, transparent 1px); background-size: 64px 64px;"></div>
+            <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-3">
+                <h1 class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-medium tracking-[-0.025em] text-[#202124]">{title}</h1>
+                <p class="text-base sm:text-lg text-[#3c4043] leading-relaxed max-w-2xl">{description}</p>
+            </div>
+        </section>
 
-        {regions.map(({ label, countries: group }) => (
-            <section class="space-y-3">
-                <h2 class="font-display text-lg font-medium text-[#1a73e8] uppercase tracking-wider text-sm">{label}</h2>
-                <ul class="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                    {group.map((country) => (
-                        <li>
-                            <a href={`/${locale}/countries/${countrySlug(country.name)}/`} class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white border border-[#dadce0] hover:bg-[#f1f3f4] text-sm text-[#202124] transition-colors">
-                                <i class={`${country.icon} text-[#5f6368] text-xs shrink-0`} aria-hidden="true"></i>
-                                <span class="truncate">{getLocalizedName(country.name, locale)}</span>
-                            </a>
-                        </li>
-                    ))}
-                </ul>
-            </section>
-        ))}
+        <!-- Regional Country Directory -->
+        <section class="bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-10">
+                {regions.map(({ label, countries: group }) => (
+                    <section class="space-y-3.5">
+                        <div class="flex items-baseline justify-between gap-2 pb-2 border-b border-[#e8eaed]">
+                            <h2 class="font-display text-lg sm:text-xl font-medium text-[#202124]">{label}</h2>
+                            <span class="text-xs text-[#5f6368]">{group.length}</span>
+                        </div>
+                        <ul class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5">
+                            {group.map((country) => (
+                                <li>
+                                    <a href={`/${locale}/countries/${countrySlug(country.name)}/`} class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-[#dadce0] hover:border-[#1a73e8] hover:bg-[#f8f9fa] text-sm text-[#202124] hover:text-[#1a73e8] transition-colors">
+                                        <i class={`${country.icon} text-[#5f6368] text-xs shrink-0`} aria-hidden="true"></i>
+                                        <span class="truncate">{getLocalizedName(country.name, locale)}</span>
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
+                    </section>
+                ))}
+            </div>
+        </section>
     </main>
 
     <GuideFooter locale={locale} />

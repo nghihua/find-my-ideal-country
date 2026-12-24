@@ -1,51 +1,53 @@
 ---
-// Shared guide-page navigation (docs/seo-plan.md Phases 1–2): brand → app, an
-// optional lead link (e.g. back to the map or to all posts), Country guides /
-// Blog / About links, and the same-page EN/VI language switch. Every /{locale}/… guide,
-// blog, and about page renders this; `switchPath` is the path after the locale
-// prefix that the language switcher targets on the current page.
+// Shared site navigation for all non-map pages (home, blog, country guides,
+// about). Matches the landing page's sticky top bar, signature 4-color strip,
+// max-w-6xl frame, EN/VI switch, and persistent quiz shortcut.
 import { tFor } from '../i18n';
 
 interface Props {
   locale: string;
   /** Path after /{locale}/ that the EN/VI switcher targets on this page. */
   switchPath: string;
-  /** Optional lead link rendered next to the brand. */
+  /** Kept optional for backwards compatibility with existing callers. */
   leadHref?: string;
   leadLabel?: string;
 }
 
-const { locale, switchPath, leadHref, leadLabel } = Astro.props;
+const { locale, switchPath } = Astro.props;
 const t = tFor(locale);
 const section = switchPath.split('/')[0];
+const quizHref = `/${locale}/map/?quiz=1`;
+const mapHref = `/${locale}/map/`;
 ---
 
-<header class="border-b border-[#dadce0] bg-white">
-    <!-- Google 4-Color Accent Strip: same signature element as the quiz/author
-         modals and the country panel in the app shell. -->
-    <div class="google-accent-bar shrink-0"></div>
-    <nav class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3" aria-label={t('guide.backToMap')}>
-        <div class="flex items-center gap-4 min-w-0">
-            <a href={`/${locale}/`} class="flex items-center gap-2 shrink-0">
-                <span class="w-8 h-8 rounded-full bg-[#e8f0fe] flex items-center justify-center overflow-hidden">
-                    <img src="/logo.svg" alt="" width="32" height="32" class="w-6 h-6 object-contain" />
-                </span>
-                <span class="font-display font-medium text-sm text-[#202124] truncate">Tui đi đâu</span>
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-[#dadce0]">
+    <div class="google-accent-bar"></div>
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3" aria-label={t('home.navLabel')}>
+        <a href={`/${locale}/`} class="flex items-center gap-2.5 shrink-0 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]">
+            <span class="w-9 h-9 rounded-full bg-[#e8f0fe] flex items-center justify-center overflow-hidden">
+                <img src="/logo.svg" alt="" width="36" height="36" class="w-7 h-7 object-contain" />
+            </span>
+            <span class="font-display font-medium text-base tracking-tight text-[#202124]">Tui đi đâu</span>
+        </a>
+
+        <div class="flex items-center gap-1 sm:gap-2 min-w-0">
+            <a href={mapHref} class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-full text-sm text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors whitespace-nowrap">{t('home.navMap')}</a>
+            <a href={`/${locale}/countries/`} aria-current={section === 'countries' ? 'true' : undefined} class:list={['hidden md:inline-flex items-center px-3 py-1.5 rounded-full text-sm whitespace-nowrap transition-colors', section === 'countries' ? 'bg-[#e8f0fe] text-[#1a73e8] font-medium' : 'text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4]']}>{t('header.countryGuides')}</a>
+            <a href={`/${locale}/blog/`} aria-current={section === 'blog' ? 'true' : undefined} class:list={['hidden sm:inline-flex items-center px-3 py-1.5 rounded-full text-sm whitespace-nowrap transition-colors', section === 'blog' ? 'bg-[#e8f0fe] text-[#1a73e8] font-medium' : 'text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4]']}>{t('header.blog')}</a>
+            <a href={`/${locale}/about/`} aria-current={section === 'about' ? 'true' : undefined} class:list={['hidden lg:inline-flex items-center px-3 py-1.5 rounded-full text-sm whitespace-nowrap transition-colors', section === 'about' ? 'bg-[#e8f0fe] text-[#1a73e8] font-medium' : 'text-[#3c4043] hover:text-[#1a73e8] hover:bg-[#f1f3f4]']}>{t('header.about')}</a>
+
+            <div class="flex items-center text-xs sm:text-sm mx-1" aria-label={t('header.langSwitch')}>
+                <a href={`/en/${switchPath}`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class:list={['rounded-full px-2 py-1 transition-colors', locale === 'en' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4]']}>EN</a>
+                <span class="text-[#dadce0]" aria-hidden="true">/</span>
+                <a href={`/vi/${switchPath}`} lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class:list={['rounded-full px-2 py-1 transition-colors', locale === 'vi' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4]']}>VI</a>
+            </div>
+
+            <a href={quizHref} class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] active:bg-[#174ea6] text-white text-xs sm:text-sm font-medium whitespace-nowrap shadow-[0_1px_2px_rgba(60,64,67,0.3)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#1a73e8]">
+                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2L14.39 8.26L21 9.27L16.27 13.73L17.41 20.3L12 17.27L6.59 20.3L7.73 13.73L3 9.27L9.61 8.26L12 2Z"/>
+                </svg>
+                <span>{t('home.navQuizCta')}</span>
             </a>
-            {leadHref && leadLabel && (
-                <a href={leadHref} class="text-sm text-[#5f6368] hover:text-[#1a73e8] rounded-full px-2.5 py-1 hover:bg-[#f1f3f4] transition-colors truncate">{leadLabel}</a>
-            )}
-        </div>
-        <div class="flex items-center gap-2.5 shrink-0 text-sm">
-            <a href={`/${locale}/countries/`} title={t('header.countryGuides')} aria-label={t('header.countryGuides')} aria-current={section === 'countries' ? 'true' : undefined} class:list={['inline-flex items-center gap-1.5 truncate rounded-full px-2.5 py-1', section === 'countries' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>
-                <i class="fa-solid fa-book-open text-[11px] md:hidden" aria-hidden="true"></i>
-                <span class="hidden md:inline">{t('header.countryGuides')}</span>
-            </a>
-            <a href={`/${locale}/blog/`} aria-current={section === 'blog' ? 'true' : undefined} class:list={['truncate rounded-full px-2.5 py-1', section === 'blog' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>{t('header.blog')}</a>
-            <a href={`/${locale}/about/`} aria-current={section === 'about' ? 'true' : undefined} class:list={['hidden sm:inline truncate rounded-full px-2.5 py-1', section === 'about' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>{t('header.about')}</a>
-            <a href={`/en/${switchPath}`} lang="en" aria-current={locale === 'en' ? 'true' : undefined} class:list={['rounded-full px-2 py-1', locale === 'en' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>EN</a>
-            <span class="text-[#dadce0]" aria-hidden="true">/</span>
-            <a href={`/vi/${switchPath}`} lang="vi" aria-current={locale === 'vi' ? 'true' : undefined} class:list={['rounded-full px-2 py-1', locale === 'vi' ? 'text-[#1a73e8] font-medium bg-[#e8f0fe]' : 'text-[#5f6368] hover:text-[#1a73e8] hover:bg-[#f1f3f4] transition-colors']}>VI</a>
         </div>
     </nav>
 </header>

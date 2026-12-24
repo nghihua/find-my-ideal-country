@@ -1,6 +1,5 @@
 ---
-// Shared guide-page footer (docs/seo-plan.md Phases 1–2): copyright plus
-// Blog / About / app links so every static page carries internal links.
+// Shared footer matching the landing page's max-w-6xl frame and link set.
 import { tFor } from '../i18n';
 
 interface Props {
@@ -12,12 +11,14 @@ const t = tFor(locale);
 ---
 
 <footer class="border-t border-[#dadce0] bg-white">
-    <div class="max-w-3xl mx-auto px-4 py-4 text-sm text-[#5f6368] flex items-center justify-between gap-3 flex-wrap">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 text-sm text-[#5f6368] flex items-center justify-between gap-4 flex-wrap">
         <span>© {new Date().getFullYear()} Tui đi đâu</span>
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-4 flex-wrap">
+            <a href={`/${locale}/`} class="hover:text-[#1a73e8] transition-colors">{t('home.footerHome')}</a>
+            <a href={`/${locale}/map/`} class="hover:text-[#1a73e8] transition-colors">{t('guide.backToMap')}</a>
+            <a href={`/${locale}/countries/`} class="hover:text-[#1a73e8] transition-colors">{t('header.countryGuides')}</a>
             <a href={`/${locale}/blog/`} class="hover:text-[#1a73e8] transition-colors">{t('header.blog')}</a>
             <a href={`/${locale}/about/`} class="hover:text-[#1a73e8] transition-colors">{t('header.about')}</a>
-            <a href={`/${locale}/map/`} class="hover:text-[#1a73e8] transition-colors">{t('guide.backToMap')}</a>
         </div>
     </div>
 </footer>
