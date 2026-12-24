@@ -10,6 +10,7 @@ import { loadContentLocale } from '../../../data/content';
 import { getAllGlobalCountries } from '../../../data/globalCountries';
 import { localizedRegionLabel } from '../../../scripts/regionLabels';
 import { countrySlug } from '../../../scripts/countrySlug';
+import { getCountryFlagUrl } from '../../../data/countryCodes';
 import type { CountryData } from '../../../data/countries';
 
 export function getStaticPaths() {
@@ -68,7 +69,7 @@ const regions: { region: string; label: string; countries: CountryData[] }[] = [
                             {group.map((country) => (
                                 <li>
                                     <a href={`/${locale}/countries/${countrySlug(country.name)}/`} class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-[#dadce0] hover:border-[#1a73e8] hover:bg-[#f8f9fa] text-sm text-[#202124] hover:text-[#1a73e8] transition-colors">
-                                        <i class={`${country.icon} text-[#5f6368] text-xs shrink-0`} aria-hidden="true"></i>
+                                        <img src={getCountryFlagUrl(country.name)} width="24" height="18" alt="" aria-hidden="true" loading="lazy" decoding="async" class="inline-block w-6 h-[18px] rounded-[3px] object-cover ring-1 ring-black/10 shrink-0" />
                                         <span class="truncate">{getLocalizedName(country.name, locale)}</span>
                                     </a>
                                 </li>

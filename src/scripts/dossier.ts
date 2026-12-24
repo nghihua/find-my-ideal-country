@@ -11,6 +11,7 @@ import { clearQuizAnswers, loadQuizAnswers } from './quizStore';
 import { showToast } from './toast';
 import { localizedRegionLabel } from './regionLabels';
 import { countrySlug } from './countrySlug';
+import { renderCountryFlagImg } from '../data/countryCodes';
 
 // GA4 gtag is injected by Layout.astro only when PUBLIC_GA4_ID is set at build
 // time; every call site must no-op through the optional call.
@@ -18,8 +19,14 @@ const ga = (window as any).gtag as ((...args: any[]) => void) | undefined;
 
 export function renderCountryDossier(data: CountryData) {
   ga?.('event', 'dossier_open', { country: data.name });
+  const flagHtml = renderCountryFlagImg(data.name, {
+    lazy: false,
+    className:
+      'block w-7 h-[21px] rounded-[4px] object-cover ring-1 ring-black/10 shrink-0 shadow-[0_1px_2px_rgba(60,64,67,0.12)]',
+  });
   document.getElementById('panel-icon')!.innerHTML =
-    `<i class="${data.icon}"></i>`;
+    flagHtml ||
+    `<span class="w-7 h-7 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center text-xs"><i class="${data.icon}"></i></span>`;
   document.getElementById('panel-region')!.textContent = localizedRegionLabel(
     data.region,
   );

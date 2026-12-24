@@ -48,6 +48,20 @@ registerRoute(
   'GET',
 );
 
+// Country flag SVGs in public/flags/ are excluded from the app-shell precache;
+// cache visited flags on demand so revisited dossiers still show them offline.
+registerRoute(
+  ({ url }) => url.origin === self.location.origin && url.pathname.startsWith('/flags/'),
+  new StaleWhileRevalidate({
+    cacheName: 'country-flags',
+    plugins: [
+      new ExpirationPlugin({ maxEntries: 80, maxAgeSeconds: 60 * 60 * 24 * 90 }),
+      new CacheableResponsePlugin({ statuses: [200] }),
+    ],
+  }),
+  'GET',
+);
+
 // Google Fonts CSS/binaries and Font Awesome live on CDNs; cache them so the
 // offline shell keeps its typography and icons. Status 0 = opaque
 // cross-origin responses (no-cors font fetches).

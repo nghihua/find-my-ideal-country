@@ -42,6 +42,9 @@ export default defineConfig({
           'android-chrome-512x512.png',
           'maskable-icon-512x512.png',
         ],
+        // Keep the 200 vendored country flags (~1.3 MB raw) out of the initial
+        // app-shell precache; src/sw.ts runtime-caches visited flags instead.
+        globIgnores: ['flags/**'],
       },
       // Registration is done by src/scripts/sw-register.ts via a plain
       // navigator.serviceWorker.register('/sw.js'); do not let the plugin

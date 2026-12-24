@@ -12,6 +12,7 @@ import { getAllGlobalCountries } from '../../../data/globalCountries';
 import { describeClimateProfile } from '../../../data/climateProfiles';
 import { localizedRegionLabel } from '../../../scripts/regionLabels';
 import { countrySlug } from '../../../scripts/countrySlug';
+import { getCountryFlagUrl } from '../../../data/countryCodes';
 import type { CountryData } from '../../../data/countries';
 
 export async function getStaticPaths() {
@@ -105,7 +106,7 @@ const metrics = [
                         <span>{t('guide.allCountries')}</span>
                     </a>
                     <p class="text-sm text-[#5f6368] flex items-center gap-2">
-                        <i class={`${country.icon} text-[#1a73e8]`} aria-hidden="true"></i>
+                        <img src={getCountryFlagUrl(country.name)} width="28" height="21" alt="" aria-hidden="true" decoding="async" class="inline-block w-7 h-[21px] rounded-[4px] object-cover ring-1 ring-black/10 shrink-0 shadow-[0_1px_2px_rgba(60,64,67,0.12)]" />
                         <span>{regionLabel}</span>
                     </p>
                     <h1 class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-medium tracking-[-0.025em] text-[#202124]">{displayName}</h1>
@@ -238,7 +239,7 @@ const metrics = [
                             {neighbors.map((neighbor) => (
                                 <li>
                                     <a href={`/${locale}/countries/${countrySlug(neighbor.name)}/`} class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-[#dadce0] hover:border-[#1a73e8] hover:bg-[#f8f9fa] text-sm text-[#202124] transition-colors">
-                                        <i class={`${neighbor.icon} text-[#5f6368] text-xs`} aria-hidden="true"></i>
+                                        <img src={getCountryFlagUrl(neighbor.name)} width="20" height="15" alt="" aria-hidden="true" loading="lazy" decoding="async" class="inline-block w-5 h-[15px] rounded-[2px] object-cover ring-1 ring-black/10 shrink-0" />
                                         <span>{getLocalizedName(neighbor.name, locale)}</span>
                                     </a>
                                 </li>

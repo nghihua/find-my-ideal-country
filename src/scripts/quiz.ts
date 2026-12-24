@@ -9,6 +9,7 @@ import { localizedRegionLabel } from './regionLabels';
 import { t, getLocale } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
 import { saveQuizAnswers, type QuizAnswers } from './quizStore';
+import { renderCountryFlagImg } from '../data/countryCodes';
 
 /** Minimum safety score (out of 10) that can satisfy the "World-Class Public
  *  Safety" non-negotiable. Below this band the priority is treated as a
@@ -1362,9 +1363,10 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
           <i class="fa-solid fa-sparkles text-[#34a853]"></i> ${t('quiz.matchPercent', { percent: best.matchPercent })}
         </div>
         <div>
-          <div class="w-14 h-14 mx-auto mb-2 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center text-2xl shadow-[0_1px_3px_rgba(60,64,67,0.15)]">
-            <i class="${c.icon}"></i>
-          </div>
+          ${renderCountryFlagImg(c.name, {
+            lazy: false,
+            className: 'mx-auto mb-2.5 block w-16 h-12 rounded-md object-cover ring-1 ring-black/10 shadow-[0_2px_6px_rgba(60,64,67,0.16)]',
+          }) || `<div class="w-14 h-14 mx-auto mb-2 rounded-full bg-[#e8f0fe] text-[#1a73e8] flex items-center justify-center text-2xl shadow-[0_1px_3px_rgba(60,64,67,0.15)]"><i class="${c.icon}"></i></div>`}
           <span class="text-[11px] font-medium tracking-wide uppercase text-[#5f6368]">${localizedRegionLabel(c.region)}</span>
           <h3 class="font-display text-2xl sm:text-3xl font-medium text-[#202124] mt-0.5">${t('quiz.youShouldLiveIn', { name: getLocalizedName(c.name, getLocale()) })}</h3>
           <p class="text-xs sm:text-sm text-[#5f6368] max-w-lg mx-auto mt-1 font-normal leading-relaxed">"${c.tagline}"</p>
@@ -1471,14 +1473,14 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
         </div>
         ${flaggedTop.map(f => `
         <div class="text-xs text-[#3c4043] flex flex-wrap items-center gap-x-2 gap-y-0.5">
-          <i class="${f.country.icon} text-[#5f6368]"></i>
+          ${renderCountryFlagImg(f.country.name, { className: 'inline-block w-5 h-[15px] rounded-[2px] object-cover ring-1 ring-black/10 shrink-0' }) || `<i class="${f.country.icon} text-[#5f6368]"></i>`}
           <span class="font-medium">${getLocalizedName(f.country.name, getLocale())}</span>
           <span class="text-[#5f6368]">· ${f.rightsFlags!.map(({ key, tier }) =>
             `${t(`dossier.rights.${key}`)}: ${t((`badge.rights.tier${tier}`) as Parameters<typeof t>[0])}`).join(' · ')}</span>
         </div>`).join('')}
         ${safetyNearMisses.map(f => `
         <div class="text-xs text-[#3c4043] flex flex-wrap items-center gap-x-2 gap-y-0.5">
-          <i class="${f.country.icon} text-[#5f6368]"></i>
+          ${renderCountryFlagImg(f.country.name, { className: 'inline-block w-5 h-[15px] rounded-[2px] object-cover ring-1 ring-black/10 shrink-0' }) || `<i class="${f.country.icon} text-[#5f6368]"></i>`}
           <span class="font-medium">${getLocalizedName(f.country.name, getLocale())}</span>
           <span class="text-[#5f6368]">· ${t('quiz.safetyFlaggedLine', { value: f.country.safety })}</span>
         </div>`).join('')}
@@ -1495,12 +1497,12 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
         ${runner ? `
         <div class="grid grid-cols-1 ${wildcard ? 'sm:grid-cols-2' : ''} gap-2.5">
           <button id="fly-runner-btn" class="py-2.5 px-3 rounded-full bg-white hover:bg-[#f8f9fa] border border-[#dadce0] text-[#202124] font-medium text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
-            <i class="${runner.country.icon} text-[#1a73e8]"></i>
+            ${renderCountryFlagImg(runner.country.name, { className: 'inline-block w-5 h-[15px] rounded-[2px] object-cover ring-1 ring-black/10 shrink-0' }) || `<i class="${runner.country.icon} text-[#1a73e8]"></i>`}
             <span>${t('quiz.runnerUp', { name: getLocalizedName(runner.country.name, getLocale()), percent: runner.matchPercent })}</span>
           </button>
           ${wildcard ? `
           <button id="fly-wildcard-btn" class="py-2.5 px-3 rounded-full bg-white hover:bg-[#f8f9fa] border border-[#dadce0] text-[#202124] font-medium text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">
-            <i class="fa-solid fa-compass text-[#ea4335]"></i>
+            ${renderCountryFlagImg(wildcard.country.name, { className: 'inline-block w-5 h-[15px] rounded-[2px] object-cover ring-1 ring-black/10 shrink-0' }) || `<i class="fa-solid fa-compass text-[#ea4335]"></i>`}
             <span>${t('quiz.wildcard', { name: getLocalizedName(wildcard.country.name, getLocale()), percent: wildcard.matchPercent })}</span>
           </button>
           ` : ''}
