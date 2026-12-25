@@ -111,6 +111,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Ở hợp pháp liên tục 1 năm (kể cả gia hạn du lịch, không rời nước quá 14 ngày) để xin thường trú; giữ thẻ 5 năm thì được nhập tịch và giữ song tịch.",
     "spouseNote": "Vợ/chồng theo diện Temporary Employment Permit hoặc QRP không được làm việc hưởng lương tại chỗ nếu chưa có giấy phép lao động riêng."
   },
+  "Bolivia": {
+    "headline": "Có visa lao động bảo lãnh, cư trú tự túc hoặc đầu tư, 3 năm lên thường trú và giữ song tịch; chưa có visa làm từ xa hay Working Holiday.",
+    "routeNotes": {
+      "sponsored": "Xin Visa de Objeto Determinado 30 ngày rồi đổi sang tạm trú lao động 1–3 năm. Hợp đồng cần Bộ Lao động xác nhận và công ty bị giới hạn 15% nhân sự ngoại.",
+      "unsponsored": "Chưa có diện du mục số riêng. Người tự doanh, nhà đầu tư hoặc có thu nhập thụ động xin tạm trú chứng minh tài chính hợp pháp tại DIGEMIG."
+    },
+    "settlementNote": "Đủ 3 năm tạm trú liên tục được xin thường trú (không thi CEFR). Quốc tịch cần 3 năm, rút còn 2 năm nếu có vợ/chồng hoặc con Bolivia; cho phép song tịch.",
+    "spouseNote": "Vợ/chồng cần xin tạm trú diện gia đình và thẻ CIE riêng tại SEGIP trước khi đi làm hợp pháp; được hưởng quyền lao động bình đẳng theo Luật 370."
+  },
   "Bosnia and Herzegovina": {
     "headline": "Không có Digital Nomad hay Working Holiday; đi làm theo hạn ngạch vùng 7.427 suất/năm, PR 5 năm và quốc tịch 8 năm bắt bỏ tịch cũ.",
     "routeNotes": {
@@ -262,6 +271,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR mốc chuẩn 8 năm (rút còn 4 năm nếu làm việc liên tục, thu nhập cao và đỗ tiếng Đan Mạch Prøve i Dansk 2). Quốc tịch đòi 9 năm ở hợp pháp, đang giữ PR, tự chủ tài chính, đỗ Prøve i Dansk 3 (B2) kèm thi công dân và cho giữ song tịch.",
     "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp theo diện Pay Limit hay Positive List được đi làm thuê lẫn tự kinh doanh thoải mái tại Đan Mạch."
   },
+  "Dominican Republic": {
+    "headline": "Không có visa du mục số hay Lao động Kỳ nghỉ. Nổi bật nhờ diện Rentista 2.000 USD/tháng, đầu tư 200.000 USD lên thẳng thường trú và quốc tịch nhanh.",
+    "routeNotes": {
+      "sponsored": "Residencia Temporal Laboral gia hạn 1 năm/lần, tính vào thường trú. Doanh nghiệp chịu hạn ngạch 80/20 (tối đa 20% lao động nước ngoài).",
+      "unsponsored": "Diện Rentista cần thu nhập thụ động 2.000 USD/tháng (+250 USD/người phụ thuộc), Pensionado 1.500 USD/tháng. Đầu tư 200.000 USD lên thẳng thường trú."
+    },
+    "settlementNote": "Tạm trú 5 năm lên thường trú (đầu tư 200.000 USD lên thẳng). Quốc tịch sau 2 năm thường trú (6 tháng nếu đầu tư hoặc kết hôn), cho phép song tịch.",
+    "spouseNote": "Vợ/chồng theo diện phụ thuộc được cấp thẻ cư trú và Cédula để sinh sống, nhưng cần giấy phép lao động riêng nếu muốn đi làm tại chỗ."
+  },
   "Ecuador": {
     "headline": "Dùng USD, nhiều diện tạm trú tính vào thường trú sau 21 tháng, không thi tiếng khi lên PR và giữ song tịch, nhưng hộ chiếu Việt Nam phải xin visa du lịch.",
     "routeNotes": {
@@ -410,6 +428,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Lên thẳng Stamp 4 sau 21 tháng diện CSEP (hoặc 5 năm diện GEP). Quốc tịch cần đủ 5 năm (60 tháng) cư trú hợp lệ trong 9 năm gần nhất (trừ Stamp 2), không thi tiếng khác ngoài tiếng Anh, giữ được song tịch và dùng tem Apostille.",
     "spouseNote": "Người đi diện CSEP được bảo lãnh vợ/chồng sang ngay với thẻ Stamp 1G để đi làm thoải mái (chỉ hạn chế tự mở công ty). Còn diện GEP thường phải đợi khoảng 12 tháng đủ chuẩn thu nhập mới bảo lãnh được."
   },
+  "Israel": {
+    "headline": "Visa B-1 chuyên gia yêu cầu lương 27.132 ILS/tháng (~8.200 USD), tối đa 63 tháng; không có diện du mục số và không có lộ trình thường trú từ đi làm.",
+    "routeNotes": {
+      "sponsored": "B-1 chuyên gia đòi lương 27.132 ILS/tháng (~8.200 USD), tối đa 5 năm 3 tháng; diện Hi-Tech duyệt nhanh 6-10 ngày làm việc nhưng không tính vào thường trú.",
+      "unsponsored": "Innovation Visa (B-2) tối đa 24 tháng qua vườn ươm IIA duyệt; không được hưởng lương tại chỗ và không cộng thời gian vào thường trú."
+    },
+    "settlementNote": "Không có lộ trình thường trú chuẩn từ việc làm. Nhập tịch diện thường cần 3/5 năm giữ thẻ thường trú, biết tiếng Do Thái và từ bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng đi kèm B-1 Hi-Tech được xin giấy phép làm việc mở (EAS); diện B-1 thường không tự động có quyền đi làm tại chỗ."
+  },
   "Italy": {
     "headline": "Blue Card và Digital Nomad (~€25.000–€28.000+/năm) không vướng hạn ngạch, du học học phí rẻ, nhưng quốc tịch mất 10 năm và cần tiếng Ý B1.",
     "routeNotes": {
@@ -465,6 +492,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR diện B cần 7 năm giữ giấy phép lao động và 3 năm cư trú liên tục; quốc tịch cần 7 năm cư trú, tiếng Kiswahili cơ bản, giữ song tịch.",
     "spouseNote": "Thẻ phụ thuộc (Dependant Pass) chỉ cho cư trú, không tự được đi làm; vợ hoặc chồng muốn làm việc phải xin riêng Class D hoặc Class G."
+  },
+  "Kuwait": {
+    "headline": "Cư trú phụ thuộc bảo lãnh lao động Điều 18; không có thường trú chuẩn, không visa làm từ xa, cấm song tịch và chưa dùng tem Apostille.",
+    "routeNotes": {
+      "sponsored": "Diện Điều 18 cần chủ lao động Kuwait bảo lãnh và cấp phép qua PAM; chuyển việc sau 1 năm có đồng ý hoặc 3 năm, không cộng dồn thường trú.",
+      "unsponsored": "Điều 24 tự bảo lãnh (phí 500 KWD/năm) và diện nhà đầu tư xét duyệt rất chặt, cần nguồn thu độc lập hoặc vốn lớn theo Luật 114/2024."
+    },
+    "settlementNote": "Không có thường trú chuẩn từ đi làm; nhập tịch xét 20 năm (15 năm với công dân Ả Rập), cần tiếng Ả Rập, Hồi giáo và cấm hai quốc tịch.",
+    "spouseNote": "Người bảo lãnh Điều 22 cần lương từ 800 KWD/tháng (~2.570 USD); vợ/chồng không tự động đi làm, phải xin giấy phép lao động riêng."
   },
   "Laos": {
     "headline": "Lào không có visa làm việc từ xa hay Working Holiday; đi làm hợp pháp cần visa lao động LA-B2 kèm giấy phép MoLSW và hạn ngạch.",
@@ -525,6 +561,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thẻ thường trú MyPR xét cực gắt, không có chuyện giữ EP vài năm là tự động lên. Quốc tịch cần ở ít nhất 10 trong 12 năm, biết tiếng Mã Lai và buộc bỏ quốc tịch gốc. Malaysia cũng chưa dùng Apostille nên giấy tờ Việt phải hợp pháp hóa lãnh sự.",
     "spouseNote": "Vợ/chồng giữ thẻ phụ thuộc theo EP (Cat I–III) hay DE Rantau đều không tự động được đi làm tại chỗ, muốn đi làm phải có công ty bảo lãnh xin EP hoặc pass riêng."
   },
+  "Maldives": {
+    "headline": "Miễn phí visa tại sân bay 30 ngày nhưng chưa có visa làm từ xa độc lập, chưa dùng Apostille và không có thường trú từ lao động.",
+    "routeNotes": {
+      "sponsored": "Visa lao động cần chủ bảo lãnh qua hệ thống Xpat kèm hạn ngạch và ký quỹ, phí 350 MVR/tháng, chủ yếu ngành resort, không tính thường trú.",
+      "unsponsored": "Visa kinh doanh cần duyệt trước, phí 750 MVR mỗi 3 tháng. Diện cư trú đầu tư cần gửi hoặc đầu tư từ 250.000 USD trong 5 năm."
+    },
+    "settlementNote": "Không có thường trú từ đi làm. Nhập tịch theo Luật 4/69 cần 12 năm ở hợp pháp, theo đạo Hồi Sunni, giỏi tiếng Dhivehi và bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng giữ visa phụ thuộc không tự động được đi làm; muốn làm việc hợp pháp phải tự xin giấy phép lao động riêng qua hệ thống Xpat."
+  },
   "Malta": {
     "headline": "Nước EU/Schengen nói tiếng Anh: có Nomad €42.000/năm (tối đa 4 năm, không PR), KEI €45.000 và SEI €30.000, nhưng PR 5 năm đòi tiếng Maltese A2.",
     "routeNotes": {
@@ -560,6 +605,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Giữ Residente Temporal đủ 4 năm liên tục (trừ diện sinh viên) là lên PR không cần thi tiếng. Nhập tịch sau 5 năm (2 năm nếu cưới người Mexico hoặc có con sinh tại đây), thi tiếng Tây Ban Nha tầm A2 và lịch sử văn hóa; người nhập tịch phải ký bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng đi kèm diện Unidad Familiar được giảm 50% phí thẻ INM nhưng phải xin thêm giấy phép làm việc tại INM nếu muốn nhận việc hay kinh doanh tại chỗ."
   },
+  "Moldova": {
+    "headline": "Có e-Visa, visa làm từ xa từ 9/2025, IT Park thuế gộp 7%, vợ/chồng được đi làm mở và giữ song tịch; chưa có visa tìm việc sau tốt nghiệp.",
+    "routeNotes": {
+      "sponsored": "Diện Type D/AM kèm thẻ tạm trú làm việc qua IGM; lương sàn 2026 là 6.300 MDL/tháng (~335 USD), hạn 1–2 năm và có tính thường trú.",
+      "unsponsored": "Mở SRL góp vốn từ 522.000 MDL (~27.796 USD) hoặc tạo 1 việc làm; riêng MITP áp thuế gộp 7% và cấp thẻ chuyên gia IT đến 4 năm.",
+      "remote": "Luật mới (Điều 37²) mở thẻ tạm trú 2 năm cho người làm từ xa nước ngoài, thu nhập từ 52.200 MDL/tháng (~2.780 USD) trong 6 tháng gần nhất."
+    },
+    "settlementNote": "Thường trú sau 5 năm (3 năm nếu kết hôn dân bản địa), cần tiếng Romania. Quốc tịch 10 năm (8/3 năm rút gọn), thi B2, Hiến pháp và giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo thẻ đoàn tụ gia đình (Điều 40) được đi làm, kinh doanh hoặc tự do tại chỗ mà không cần xin giấy phép lao động riêng."
+  },
   "Monaco": {
     "headline": "Không thuế thu nhập, không visa làm từ xa hay Working Holiday; sống tại Monaco cần bảo lãnh việc làm khắt khe hoặc tiền gửi từ €500.000.",
     "routeNotes": {
@@ -569,6 +624,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Cư trú liên tục 10 năm xin thẻ 10 năm; quốc tịch xét sau 10 năm đủ tuổi 18 theo Sắc lệnh Hoàng thân, không cho giữ song tịch.",
     "spouseNote": "Vợ/chồng đi kèm cư trú cần tự xin giấy phép lao động riêng qua chủ lao động nếu muốn làm việc tại Monaco."
+  },
+  "Mongolia": {
+    "headline": "Việt Nam được miễn visa 30 ngày, không có visa làm từ xa; đi làm cần chủ đóng phí gấp đôi lương sàn, thường trú bị khống chế 0,5% dân số.",
+    "routeNotes": {
+      "sponsored": "Visa lao động HG (nhóm C) gia hạn hàng năm; công ty đăng tuyển nội địa 14 ngày và đóng phí 1.584.000 MNT/tháng (gấp đôi lương sàn), có tính thường trú.",
+      "unsponsored": "Không có visa tìm việc. Diện đầu tư (T/B1) yêu cầu vốn 100.000 USD (từ 25% cổ phần), thẻ đầu 1 năm, gia hạn tới 3 năm, có tính thường trú.",
+      "workingHoliday": "Mông Cổ có thỏa thuận Working Holiday song phương với Úc (giới hạn suất, 18-30 tuổi), nhưng chưa mở chương trình này cho công dân Việt Nam."
+    },
+    "settlementNote": "Thường trú cần 5 năm cư trú hợp pháp nhưng bị khống chế 0,5% dân số (mỗi nước tối đa 0,17%). Nhập tịch cần 5 năm, thi tiếng Mông Cổ và phải bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng theo thẻ gia đình (nhóm F) được cư trú hợp pháp nhưng không tự động có quyền đi làm; muốn làm việc tại chỗ phải xin giấy phép riêng."
   },
   "Montenegro": {
     "headline": "Chưa vào EU/Schengen, bắt bỏ quốc tịch cũ khi nhập tịch; có Digital Nomad 2+2 năm và mua nhà €150.000 nhưng đều không tính PR.",
@@ -598,6 +663,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thường trú nhân thường xét sau 5 năm làm việc liên tục nhưng rất tùy nghi. Nhập tịch cần 10 năm cư trú hợp pháp và buộc từ bỏ quốc tịch cũ.",
     "spouseNote": "Vợ hoặc chồng hợp pháp khác giới được cấp giấy phép phụ thuộc theo người chính, nhưng cần xin giấy phép hoặc xác nhận riêng để đi làm tại chỗ."
+  },
+  "Nepal": {
+    "headline": "Chưa có visa làm từ xa, Working Holiday hay thường trú từ đi làm; nhập tịch hạn chế, cấm song tịch và chưa dùng tem Apostille.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động xin giấy phép qua Bộ Lao động và chứng minh thiếu nhân lực bản địa; visa gia hạn từng năm, phí 75 USD/tháng (tư nhân), không tính thường trú.",
+      "unsponsored": "Visa kinh doanh qua Cục Công nghiệp cần FDI tối thiểu 20 triệu NPR (~134.517 USD, miễn sàn cho ngành IT); diện cư trú 20.000 USD/năm thường cho người hưu trí."
+    },
+    "settlementNote": "Nepal không có thường trú chuẩn từ diện đi làm. Nhập tịch thường chỉ qua kết hôn hoặc xét duyệt đặc biệt, cần biết tiếng Nepal và bắt buộc bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng được cấp visa phụ thuộc để cư trú nhưng không tự động được đi làm; muốn làm hưởng lương phải tự xin giấy phép lao động riêng."
   },
   "Netherlands": {
     "headline": "Môi trường nói tiếng Anh tốt, có thẻ Zoekjaar 12 tháng (trường Hà Lan/top 200) và PR 5 năm, nhưng năm học và Zoekjaar không tính vào PR, hạn chế song tịch.",
@@ -913,6 +987,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Xin PR phải đi qua Non-B hoặc kết hôn Non-O đóng thuế đủ ít nhất 3 năm, cạnh tranh quota 100 suất/quốc tịch/năm và phỏng vấn tiếng Thái. Nhập tịch cần thêm 5 năm giữ PR, đọc viết tiếng Thái trôi chảy và ký tuyên bố ý định bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo diện Non-B không tự được đi làm mà phải tự xin Non-B và Work Permit riêng; người đi kèm DTV cũng bị cấm nhận khách hay công ty Thái."
   },
+  "Tunisia": {
+    "headline": "Người Việt phải xin visa tại đại sứ quán; chỉ còn diện bảo lãnh việc làm hoặc lập công ty, chưa có visa du mục số hay ở lại sau tốt nghiệp.",
+    "routeNotes": {
+      "sponsored": "Chủ doanh nghiệp phải xin duyệt hợp đồng lao động và chứng minh thiếu nhân sự nội địa; công ty xuất khẩu được miễn theo hạn ngạch.",
+      "unsponsored": "Không có thị thực tìm việc; có thể lập công ty SUARL/SARL, xin nhãn Startup Act hoặc cư trú thu nhập thụ động để đổi thẻ hàng năm."
+    },
+    "settlementNote": "Cư trú hợp pháp liên tục 5 năm được xin thẻ thường trú thông thường (2 năm/lần) hoặc xin nhập tịch kèm yêu cầu tiếng Ả Rập; cho phép song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm giữ thẻ phụ thuộc không được tự do đi làm; phải tự tìm chủ lao động xin duyệt hợp đồng tại Bộ Lao động."
+  },
   "Turkey": {
     "headline": "Việt Nam được e-Visa du lịch từ 9/2025, nhưng không nằm trong diện Digital Nomad; đi làm cần Çalışma İzni, 5 năm lên quốc tịch và 8 năm thường trú.",
     "routeNotes": {
@@ -966,5 +1049,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Nộp thẳng PR (Residencia Permanente) miễn thi tiếng. Quốc tịch pháp lý (Ciudadanía Legal) cần 5 năm (3 năm nếu có gia đình), giữ song tịch; lưu ý vụ ghi Nationality/Place of Birth trên hộ chiếu 2025–2026.",
     "spouseNote": "Vợ/chồng hoặc bạn đời đăng ký hợp pháp khi nộp hồ sơ đoàn tụ nhận giấy chờ và thẻ tạm Cédula là được đi làm tự do như công dân Uruguay."
+  },
+  "Uzbekistan": {
+    "headline": "Cấp e-Visa 30 ngày (20 USD), nổi bật với IT Visa 3 năm cho dân công nghệ (30.000 USD/năm); chưa có visa tìm việc sau tốt nghiệp và cấm song tịch.",
+    "routeNotes": {
+      "sponsored": "Doanh nghiệp xin xác nhận lao động qua my.gov.uz rồi làm visa loại E; công ty thuộc IT Park được miễn giấy phép lao động thông thường.",
+      "unsponsored": "IT Visa 3 năm (thu nhập từ 30.000 USD/năm qua IT Park) hoặc mua nhà mới xây từ 100.000 USD (Karakalpakstan), 200.000 USD (tỉnh), 300.000 USD (Tashkent).",
+      "remote": "Chưa có thị thực làm từ xa độc lập; dân công nghệ thu nhập 30.000 USD/năm gắn với pháp nhân IT Park có thể xin IT Visa 3 năm."
+    },
+    "settlementNote": "Thẻ thường trú 5 năm qua cư trú liên tục hoặc mua nhà mới xây; nhập tịch sau 5 năm giữ thẻ thường trú, thi tiếng Uzbek và phải bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng theo visa IT hoặc visa lao động được cư trú nhưng không tự động đi làm; cần giấy phép riêng hoặc làm cho đơn vị thuộc IT Park."
   }
 };

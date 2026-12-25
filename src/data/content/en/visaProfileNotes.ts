@@ -111,6 +111,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "One continuous year of legal stay (including renewed visitor extensions, with no more than 14 days absent total) qualifies for PR with no language exam. Citizenship opens after 5 years as a PR with strict presence rules and dual citizenship allowed.",
     "spouseNote": "Dependents of Temporary Employment Permit or QRP holders cannot take local salaried jobs without their own work permit, and local work can jeopardize QRP status."
   },
+  "Bolivia": {
+    "headline": "Offers employer-sponsored work, self-employed/investor residency, 3-year PR, and dual citizenship; no standalone digital nomad or working holiday visa.",
+    "routeNotes": {
+      "sponsored": "Enter on a 30-day Visa de Objeto Determinado and convert to 1–3 year work residency at DIGEMIG. Contracts need Ministry of Labor endorsement and face a 15% foreign-staff cap.",
+      "unsponsored": "No standalone remote-work visa exists. Self-employed, investor, or passive-income applicants use DIGEMIG temporary residency with proof of solvency and lawful activity."
+    },
+    "settlementNote": "Three continuous years of temporary residency lead to permanent residency without a CEFR exam. Citizenship takes 3 years (2 with Bolivian spouse/children) and dual citizenship is allowed.",
+    "spouseNote": "Spouses must obtain their own family-tie temporary residency and SEGIP CIE card before working legally; once regularized, Ley 370 grants equal work rights."
+  },
   "Bosnia and Herzegovina": {
     "headline": "No standalone digital nomad or working holiday visa. Employer-sponsored work permits under regional quotas are the main route.",
     "routeNotes": {
@@ -262,6 +271,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR takes 8 years by default (4 years if you meet continuous work, high-income, and Prøve i Dansk 2 criteria). Citizenship takes 9 lawful years, active PR, self-sufficiency, Prøve i Dansk 3 (B2), a civic test, and allows dual nationality.",
     "spouseNote": "Spouses or legal partners of Pay Limit or Positive List workers get full rights to take employment or run a business in Denmark."
   },
+  "Dominican Republic": {
+    "headline": "No standalone digital nomad or working holiday visa; stands out for its $2,000/mo Rentista route, $200k investor direct PR, and fast-track citizenship.",
+    "routeNotes": {
+      "sponsored": "Residencia Temporal Laboral renews annually and counts toward PR. Employers must follow the 80/20 quota (max 20% foreign headcount and payroll).",
+      "unsponsored": "Rentista requires $2,000/mo foreign passive income (+$250/dependent) and Pensionado $1,500/mo. A $200,000 USD investment grants direct permanent residency."
+    },
+    "settlementNote": "5 years temporary residency to PR (direct PR for $200k investors). Citizenship after 2 years of PR (6 months for investors or spouses); dual citizenship allowed.",
+    "spouseNote": "Dependent spouses receive residency and a foreigner Cédula to live and bank locally, but do not gain automatic open local work rights without separate authorization."
+  },
   "Ecuador": {
     "headline": "Uses USD with multiple temporary routes counting toward 21-month PR (no language test) and dual citizenship, but ordinary Vietnamese passports need a tourist visa.",
     "routeNotes": {
@@ -410,6 +428,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Stamp 4 takes 21 months via CSEP (or 5 years via GEP). Citizenship needs 5 years (60 months) of reckonable stay within the last 9 years (excluding Stamp 2), with no non-English exam, dual citizenship allowed, and Apostille documents accepted.",
     "spouseNote": "CSEP holders can bring a spouse right away on Stamp 1G with open work rights (excluding self-employment), while GEP holders usually wait around 12 months and meet income rules before sponsoring Stamp 1G."
   },
+  "Israel": {
+    "headline": "B-1 Foreign Expert requires 27,132 ILS/mo (~$8,200 USD) and caps at 63 months; no digital nomad visa and no standard work-to-PR pathway.",
+    "routeNotes": {
+      "sponsored": "B-1 Expert requires 27,132 ILS/mo (~$8,200 USD) for up to 5 years 3 months; Hi-Tech fast-track runs 6–10 business days, with no PR accrual.",
+      "unsponsored": "Innovation Visa (B-2) lasts up to 24 months via an IIA-approved incubator; no local wage employment and no PR credit."
+    },
+    "settlementNote": "No standard work-to-PR route exists. Non-Law-of-Return naturalization (§5) needs 3 of 5 years on PR, Hebrew knowledge, and renouncing prior citizenship.",
+    "spouseNote": "Hi-Tech B-1 spouses can obtain open EAS work authorization; standard B-1 spouses do not receive automatic local work rights."
+  },
   "Italy": {
     "headline": "Quota-exempt EU Blue Card and Digital Nomad (~€25,000–€28,000+/yr) routes plus low-tuition study, though citizenship takes 10 years and Italian B1.",
     "routeNotes": {
@@ -465,6 +492,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Category B PR requires 7 yrs on work permits and 3 yrs continuous residence (3 yrs married for spouses); citizenship takes 7 yrs, basic Kiswahili, dual allowed.",
     "spouseNote": "Dependant Pass grants residence only and does not allow automatic employment; partners must obtain an independent Class D or Class G permit to work."
+  },
+  "Kuwait": {
+    "headline": "Residency relies on employer-sponsored Article 18 work permits; no standard PR, digital nomad visa, or Apostille.",
+    "routeNotes": {
+      "sponsored": "Article 18 requires a local employer sponsor and PAM permit matching your degree; job transfer is allowed after 1 year with consent or 3 years, with no PR credit.",
+      "unsponsored": "Article 24 self-sponsorship (KWD 500/yr fee) and investor routes under Law 114/2024 are strictly screened and require independent income or major capital."
+    },
+    "settlementNote": "No standard PR from work; citizenship is highly discretionary after 20 years (15 for Arab nationals), requiring Arabic, Islam, and no dual citizenship.",
+    "spouseNote": "Article 22 family sponsorship requires a KWD 800/month salary (approx. $2,570 USD); spouses cannot work automatically and need a separate permit."
   },
   "Laos": {
     "headline": "Laos offers no digital nomad or Working Holiday visa; formal employment requires an LA-B2 labor visa, MoLSW work permit, and foreign labor quota.",
@@ -525,6 +561,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "MyPR permanent residence is strictly vetted with no automatic upgrade after holding an EP. Citizenship takes at least 10 of 12 years, Malay fluency, and renouncing prior nationality; Malaysia isn’t in Apostille, so Vietnamese documents still need consular legalization.",
     "spouseNote": "Dependant Pass holders under EP Cat I–III and DE Rantau dependents have no automatic work rights and need an employer to sponsor a separate EP or qualifying pass."
   },
+  "Maldives": {
+    "headline": "Free 30-day tourist arrival with IMUGA, but no standalone digital nomad visa, non-Apostille, and no permanent residence path from work.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Work Visa via Xpat requires quota slots, nationality deposit, and MVR 350/month fee, centered on resorts with no PR credit.",
+      "unsponsored": "Business Visa needs pre-approval (MVR 750 per 3 months). Corporate Resident Visa requires USD 250,000 deposit or approved investment for 5 years."
+    },
+    "settlementNote": "No standard PR from work. Citizenship under Law No. 4/69 takes 12 years, Sunni Muslim adherence, Dhivehi fluency, and renouncing prior citizenship.",
+    "spouseNote": "A Dependent Visa grants residence only with no automatic work rights; a spouse must secure an independent Work Visa through Xpat to work."
+  },
   "Malta": {
     "headline": "English-speaking EU/Schengen state: €42,000/yr Nomad (4-yr cap, no PR), €45,000 KEI and €30,000 SEI, but 5-yr EU PR requires A2 Maltese.",
     "routeNotes": {
@@ -560,6 +605,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Four consecutive years on non-student Residente Temporal lead straight to PR with no language exam. Citizenship takes 5 years (2 via a Mexican spouse or child) plus ~A2 Spanish and history exams; naturalized citizens must renounce their prior citizenship.",
     "spouseNote": "Spouses under Unidad Familiar get 50% off INM card fees but must apply separately to INM for permission to work or run a business locally."
   },
+  "Moldova": {
+    "headline": "Offers an e-Visa, a 2025 digital nomad permit, a 7% IT Park single tax, open spouse work rights, and dual citizenship; no post-study job-seeker visa.",
+    "routeNotes": {
+      "sponsored": "Type D/AM visa plus an IGM work residence permit; 2026 minimum wage is 6,300 MDL/month (~$335 USD), valid 1–2 years and counting toward PR.",
+      "unsponsored": "Invest 522,000 MDL (~$27,796 USD) in an SRL or create one average-wage job for a 2-year PR-eligible permit; MITP offers a 7% single tax and IT permits up to 4 years.",
+      "remote": "Article 37² (effective Sept 2025) grants a renewable 2-year remote-work permit for foreign-entity work requiring 52,200 MDL/month (~$2,780 USD) over the prior 6 months."
+    },
+    "settlementNote": "Permanent residence opens after 5 continuous years (3 if married to a citizen) with Romanian proficiency. Under Law No. 253/2025, citizenship takes 10 years (8 stateless, 3 marriage), B2 Romanian, a Constitution exam, and allows dual nationality.",
+    "spouseNote": "Under Article 40 of Law No. 200/2010, family-reunification spouses may work, freelance, or run a business in Moldova without a separate work permit."
+  },
   "Monaco": {
     "headline": "Zero personal income tax, no remote or WHV route; residency requires strict employer sponsorship or a €500,000+ bank deposit.",
     "routeNotes": {
@@ -569,6 +624,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "10 years of continuous stay unlocks the 10-year card; citizenship needs 10 years after age 18, French, Prince’s decree, no dual nationality.",
     "spouseNote": "Dependent spouses of foreign residents do not get automatic work rights and must obtain a separate employer-sponsored work permit."
+  },
+  "Mongolia": {
+    "headline": "No remote visa; Vietnamese get 30-day visa-free entry. Work requires HG/C sponsorship (2x min-wage employer fee) and PR faces a strict 0.5% population cap.",
+    "routeNotes": {
+      "sponsored": "HG (C-class) work visa, 1-year renewable; employer runs a 14-day local ad and pays 1,584,000 MNT/mo (~$437 USD, 2x 792,000 MNT min wage). Counts toward PR.",
+      "unsponsored": "No job-seeker visa. Investor (T/B1) route requires $100,000 USD capital and ≥25% equity; 1-year initial permit, up to 3-year renewals. Counts toward PR.",
+      "workingHoliday": "Mongolia runs a bilateral Work and Holiday pact with Australia only (capped, ages 18–30); it is not open to Vietnamese passports."
+    },
+    "settlementNote": "PR requires 5 legal years under a strict 0.5% population cap (0.17% per country). Citizenship needs 5 years, Mongolian exam, and renouncing prior nationality.",
+    "spouseNote": "Dependents on family (F) visas can reside locally but lack open work rights; taking a local job requires their own employer-sponsored work permit."
   },
   "Montenegro": {
     "headline": "Outside EU and Schengen with strict single-citizenship rules; Digital Nomad (2+2 yrs) and €150k property permits exist but exclude PR.",
@@ -598,6 +663,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Permanent residence is typically sought after 5 years of continuous work stay on a discretionary basis; citizenship takes 10 years and requires renouncing prior nationality.",
     "spouseNote": "Dependent permits cover legally married opposite-sex spouses only; local employment requires separate work authorization or explicit endorsement."
+  },
+  "Nepal": {
+    "headline": "No live digital nomad visa, working holiday, or work-based PR; naturalization is restricted, dual citizenship is barred, and non-Apostille.",
+    "routeNotes": {
+      "sponsored": "Employers must clear a labor-market check and obtain a Department of Labor permit plus MoHA approval; annual Working Visa ($75/mo private) gives no PR credit.",
+      "unsponsored": "Business Visa via DoI requires NPR 20M (~$134,517) minimum FDI (waived for eligible IT industries); the $20,000/yr Residential route is typically for retirees."
+    },
+    "settlementNote": "Nepal offers no standard permanent residence from work visas. Naturalization is largely restricted to marriage or rare discretion, requires Nepali literacy, and bars dual citizenship.",
+    "spouseNote": "Dependent or relationship visas let spouses reside in Nepal but grant no automatic work rights; paid employment requires their own employer-sponsored work permit."
   },
   "Netherlands": {
     "headline": "English-friendly job market with a 12-month Zoekjaar permit (Dutch or top-200 grads) and 5-year PR, though study/Zoekjaar years don’t count toward PR and dual citizenship is restricted.",
@@ -913,6 +987,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR requires 3+ continuous taxed years on Non-B work or Non-O marriage, a Thai interview, and a tight 100/nationality/year quota. Citizenship usually takes 5 more years on PR, fluent Thai reading/writing, and a declaration of intent to renounce prior nationality.",
     "spouseNote": "Spouses on Non-O under a Non-B worker cannot work automatically and need their own Non-B and Work Permit; DTV dependents are also barred from Thai employers or local clients."
   },
+  "Tunisia": {
+    "headline": "Embassy visa required for ordinary Vietnamese passports; only employer-sponsored work and company formation remain, with no nomad or post-study visa.",
+    "routeNotes": {
+      "sponsored": "Employers need Ministry of Employment approval proving no local candidate fits; Investment Law exporting firms hold quota exemptions (30% then 10%).",
+      "unsponsored": "No job-seeker visa exists; founders can form a SUARL/SARL, apply for the Startup Act label, or seek a non-working passive-income residence card."
+    },
+    "settlementNote": "Five years of continuous legal stay qualifies for a renewable 2-year ordinary card or naturalization with Arabic proficiency; dual citizenship is allowed.",
+    "spouseNote": "Dependent carte de séjour holders do not get open work rights; they need their own approved Tunisian employment contract to work locally."
+  },
   "Turkey": {
     "headline": "Ordinary Vietnamese passports got direct e-Visa access in Sept 2025, but Digital Nomad excludes Vietnam; work permits offer a 5-year citizenship track.",
     "routeNotes": {
@@ -966,5 +1049,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Residencia Permanente is applied for directly with no Spanish exam. Ciudadanía Legal takes 5 years (3 years with spouse/family in Uruguay) and allows dual nationality; verify current DNIC passport nationality/place-of-birth formatting following the 2025–2026 changes.",
     "spouseNote": "Legally married spouses or court-registered partners (concubino) receive open work rights as soon as their residency filing and provisional Cédula are issued."
+  },
+  "Uzbekistan": {
+    "headline": "Offers a $20 30-day e-Visa and a 3-year IT Visa ($30k/yr via IT Park), with no post-study job-seeker visa and strictly no dual citizenship.",
+    "routeNotes": {
+      "sponsored": "Employers secure a work confirmation via my.gov.uz before a Type E work visa (1-year standard); IT Park resident employers are exempt from standard permits.",
+      "unsponsored": "3-year IT Visa ($30k/yr IT income via IT Park) or new-build property residency: $300k Tashkent, $200k select regions, $100k Karakalpakstan and others.",
+      "remote": "No standalone foreign-only nomad visa; remote tech earners ($30k/yr) must link with an IT Park resident entity to qualify for the 3-year multiple-entry IT Visa."
+    },
+    "settlementNote": "5-year PR card via continuous legal stay or new-build property; citizenship takes 5 years on PR, everyday Uzbek test, and renouncing prior citizenship.",
+    "spouseNote": "Dependents of IT Visa or work visa holders get residence, not automatic work rights; spouses need their own work permit or an IT Park resident employer."
   }
 };
