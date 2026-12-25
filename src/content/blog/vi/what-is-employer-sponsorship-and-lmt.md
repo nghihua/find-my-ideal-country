@@ -8,7 +8,7 @@ Mới tìm hiểu visa đi làm nước ngoài, rất nhiều bạn bị khựng
 
 ## 1. Hiểu nhầm phổ biến
 
-- **"Bảo lãnh lao động" giống bảo lãnh người thân định cư:** Không. Ở đây **bảo lãnh (employer sponsorship)** chỉ có nghĩa là **công ty tuyển bạn đứng ra nộp hồ sơ với cơ quan di trú/lao động** để chứng minh họ có vị trí thật, trả đúng mức lương theo luật và muốn thuê bạn hợp pháp.
+- **"Bảo lãnh lao động" giống bảo lãnh người thân định cư:** Không. Ở đây **bảo lãnh (employer sponsorship)** chỉ có nghĩa là **công ty tuyển bạn đứng ra nộp hồ sơ với cơ quan di trú/lao động** để chứng minh họ thật sự đang cần tuyển vị trí đó, trả đúng mức lương theo luật và muốn thuê bạn hợp pháp.
 - **Công ty nào cũng bảo lãnh được:** Không phải. Nhiều nước (như Anh, Hà Lan, Ireland, Úc) chỉ cho phép những công ty đã đăng ký **giấy phép bảo lãnh (*recognized/licensed sponsor*)** tuyển người ngoài nước.
 
 ## 2. Xét thị trường lao động (LMT) là gì

@@ -273,6 +273,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR opens after 21 continuous months of temporary stay (≤90 days/yr absent), no language test. Citizenship takes 3 years on PR with Spanish/civics exams; dual nationality is allowed.",
     "spouseNote": "Legally married spouses or registered partners receive an Amparo residency visa granting full local employment and self-employment rights after getting a cédula."
   },
+  "Egypt": {
+    "headline": "No standard work-to-PR path, digital nomad visa, or working holiday; naturalization opens after 10 legal years, with dual citizenship allowed on approval.",
+    "routeNotes": {
+      "sponsored": "Employers file annually with the Ministry of Labour under Labor Law 14/2025, subject to a labor test and a 10% foreign staff cap (up to 20% under GAFI).",
+      "unsponsored": "Property or bank deposits of $50k to $200k+ grant renewable 1-, 3-, or 5-year residency; citizenship by investment starts at $250k donation or $300k real estate."
+    },
+    "settlementNote": "No standard work-to-PR card exists; residents renew temporary permits. Citizenship opens after 10 continuous legal years with Arabic knowledge, and dual nationality needs Interior Ministry permission.",
+    "spouseNote": "Dependent residency grants stay only and no automatic work rights. Spouses must secure their own employer-sponsored Ministry of Labour work permit to work locally."
+  },
   "Estonia": {
     "headline": "Estonia welcomes tech talent and founders via the EU Blue Card and Startup Visa (plus an 18-month max Digital Nomad visa that skips PR), though it restricts dual citizenship.",
     "routeNotes": {
@@ -425,6 +434,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Standard PR takes 10 years (5+ taxpaying years), or 3 years / 1 year via 70/80 HSP points with clean on-time tax, insurance, and Nenkin records. Citizenship takes 5 years with everyday Japanese, requires renouncing original nationality, and Japan accepts Apostille documents.",
     "spouseNote": "Spouses on Gijinkoku or HSP dependent visas can get permission to work up to 28 hrs/wk year-round (or switch to a work visa for full-time). SSW 1 holders can’t bring dependents at all, unlike SSW 2."
   },
+  "Jordan": {
+    "headline": "Tightly restricted work sponsorship, no digital nomad or working holiday visa, no standard PR track, and Jordan does not accept Vietnamese Apostilles.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored via mol.gov.jo with annual renewal; closed-profession rules reserve admin, accounting, sales, and many trades for Jordanians.",
+      "unsponsored": "No job-seeker or freelance visa. 5-year residency starts at JOD 150,000 real estate outside Amman; CBI requires active projects from JOD 500,000.",
+      "postgradBridge": "Student residence bars working, offers no post-study job-seeker visa, and earns no PR credit; graduates need a separate employer-sponsored permit."
+    },
+    "settlementNote": "No standard work-to-PR route (5-year cards are investor-only). Under Law No. 6/1954, naturalization requires Arabic, Cabinet approval, and renunciation (Art. 13).",
+    "spouseNote": "Spouses receive dependent residency to live in Jordan but no automatic work rights; local employment requires an independent MoL work permit."
+  },
   "Kazakhstan": {
     "headline": "Vietnamese passports get 30-day visa-free entry, a $3,000/mo Neo Nomad visa (no PR credit), and a 10-year IT PR track via Astana Hub.",
     "routeNotes": {
@@ -435,6 +454,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR takes 5 years plus 1,320 MCI (~5.71M KZT) or direct entry via IT/scarce skills; citizenship bans dual nationality and requires a Kazakh exam.",
     "spouseNote": "Dependent C3 spouses cannot work automatically and must obtain their own employer-sponsored work permit or exempt status."
+  },
+  "Kenya": {
+    "headline": "Requires an eTA ($30), no working holiday, and non-Apostille; offers Class N Digital Nomad and Class D employer-sponsored permits.",
+    "routeNotes": {
+      "sponsored": "Class D requires proof no qualified Kenyan is available plus a Kenyan understudy plan; KES 500,000/yr issuance fee and KES 20,000 processing fee.",
+      "unsponsored": "Class G requires USD 100,000 invested capital (KES 250,000/yr fee); Class K is for age 35+ with USD 24,000/yr assured foreign passive income.",
+      "remote": "Class N runs 1-2 yrs (USD 1,000/yr fee, no local work); original USD 55,000/yr floor was later reported at USD 24,000/yr so verify on eFNS.",
+      "postgradBridge": "Student Pass does not grant open work rights, there is no post-study job-seeker visa, and study years do not count directly toward PR."
+    },
+    "settlementNote": "Category B PR requires 7 yrs on work permits and 3 yrs continuous residence (3 yrs married for spouses); citizenship takes 7 yrs, basic Kiswahili, dual allowed.",
+    "spouseNote": "Dependant Pass grants residence only and does not allow automatic employment; partners must obtain an independent Class D or Class G permit to work."
   },
   "Laos": {
     "headline": "Laos offers no digital nomad or Working Holiday visa; formal employment requires an LA-B2 labor visa, MoLSW work permit, and foreign labor quota.",
@@ -558,6 +588,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "4 continuous legal years qualify for a 10-year residence card under Law 02-03; 5 years plus Arabic allow discretionary citizenship with dual status.",
     "spouseNote": "Spouses of foreign workers need their own ANAPEC-approved CTE contract to work locally; spouses of Moroccan citizens are exempt and work freely."
+  },
+  "Namibia": {
+    "headline": "Namibia offers a 6-month remote visa with no PR credit; work permits are renewable, and citizenship requires 10 years plus renunciation.",
+    "routeNotes": {
+      "sponsored": "Employer must advertise locally, prove no qualified Namibian is available, and nominate a local understudy; permits last 1 to 2 years and renew.",
+      "unsponsored": "Business investor permit via NIPDB lasts up to 5 years with no fixed capital floor, judged on job creation, skills transfer, and priority sectors.",
+      "remote": "Digital Nomad Visa requires USD 2,000/mo solo (plus USD 1,000 spouse, USD 500 child), lasts 6 months, cannot renew for 12 months, and gives no PR credit."
+    },
+    "settlementNote": "Permanent residence is typically sought after 5 years of continuous work stay on a discretionary basis; citizenship takes 10 years and requires renouncing prior nationality.",
+    "spouseNote": "Dependent permits cover legally married opposite-sex spouses only; local employment requires separate work authorization or explicit endorsement."
   },
   "Netherlands": {
     "headline": "English-friendly job market with a 12-month Zoekjaar permit (Dutch or top-200 grads) and 5-year PR, though study/Zoekjaar years don’t count toward PR and dual citizenship is restricted.",
@@ -707,6 +747,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Standard applicants hold quota RVP for at least 8 months before VNZh (VKS and red-diploma grads skip this step), then stay 5 continuous years on VNZh (under 90 days abroad/year) and pass Russian, history, and law exams for citizenship; dual nationality is allowed.",
     "spouseNote": "VKS spouses get simplified work permits exempt from quotas and VKS salary floors, while RVP holders may work freely only inside their issuing region."
+  },
+  "Rwanda": {
+    "headline": "Free 30-day entry waiver via La Francophonie, no digital nomad or Working Holiday visa; 10-year Class L-1 PR and 15-year citizenship.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored H1/H2 permits filed via IremboGov cost 150,000 RWF (~$102 USD), run 1 to 3 years, and count toward 10-year PR.",
+      "unsponsored": "Sector-based investor and entrepreneur permits (RDB setup plus office inspection) and a 90-day job-search visa exist, with no points-based route.",
+      "postgradBridge": "U1 student permits carry no open work rights; the P2 permit (50,000 RWF, up to 1 year) requires a job contract, with no standalone job-seeker visa."
+    },
+    "settlementNote": "Class L-1 permanent residence requires 10 years of legal stay with no language exam. Citizenship takes 15 continuous years, an official-language oath (Kinyarwanda, English, or French), and allows dual nationality.",
+    "spouseNote": "Spouses receive an M2 dependent permit matching the principal’s validity, but need their own separate work permit to take paid local employment."
   },
   "Saudi Arabia": {
     "headline": "Zero personal income tax on salaries, no remote-work or post-study job-seeker visa, and paid Premium Residency as the only clear permanent-stay path.",

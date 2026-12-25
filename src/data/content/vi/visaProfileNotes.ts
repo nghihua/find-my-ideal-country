@@ -273,6 +273,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Đủ 21 tháng tạm trú liên tục (vắng ≤90 ngày/năm) được xin PR, không thi tiếng; sau 3 năm giữ PR được thi quốc tịch tiếng Tây Ban Nha và giữ song tịch.",
     "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp được cấp visa Amparo và có quyền làm việc tại chỗ hoặc tự kinh doanh sau khi nhận cédula."
   },
+  "Egypt": {
+    "headline": "Không có PR chuẩn qua lao động, không có visa làm từ xa hay Working Holiday; nhập tịch sau 10 năm cư trú hợp pháp, giữ song tịch nếu được duyệt.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động xin giấy phép ở Bộ Lao động, gia hạn hàng năm, kiểm tra thị trường và bị trần 10% nhân sự nước ngoài (có thể lên 20% diện GAFI).",
+      "unsponsored": "Thẻ cư trú 1, 3, 5 năm khi gửi tiết kiệm hoặc mua nhà từ 50.000 đến 200.000 USD; quốc tịch đầu tư từ 250.000 USD tài trợ hoặc 300.000 USD bất động sản."
+    },
+    "settlementNote": "Không có thẻ PR chuẩn theo diện đi làm, chỉ gia hạn tạm trú. Đủ 10 năm cư trú hợp pháp có thể xin nhập tịch kèm tiếng Ả Rập; song tịch cần Bộ Nội vụ duyệt.",
+    "spouseNote": "Vợ hoặc chồng nhận thẻ tạm trú phụ thuộc để ở cùng, nhưng không tự được đi làm. Muốn làm tại chỗ phải có công ty bảo lãnh xin giấy phép lao động riêng."
+  },
   "Estonia": {
     "headline": "Estonia chuộng dân tech và founder qua EU Blue Card, Startup Visa (Digital Nomad tối đa 18 tháng không tính lên PR), nhưng hạn chế giữ song tịch.",
     "routeNotes": {
@@ -425,6 +434,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Xin vĩnh trú thường mất 10 năm ở Nhật (ít nhất 5 năm đi làm đóng thuế), hoặc 3 năm / 1 năm nếu đủ 70/80 điểm HSP, kèm điều kiện đóng đúng hạn thuế, bảo hiểm và Nenkin. Quốc tịch chỉ cần 5 năm và tiếng Nhật giao tiếp được, nhưng phải bỏ quốc tịch Việt; Nhật chấp nhận tem Apostille.",
     "spouseNote": "Vợ/chồng theo diện Gijinkoku/HSP được xin phép làm thêm tối đa 28 giờ/tuần (muốn làm full-time phải tự đổi sang visa lao động). Diện Tokutei Ginou loại 1 không bảo lãnh gia đình được, chỉ loại 2 mới được."
   },
+  "Jordan": {
+    "headline": "Bảo lãnh lao động bị siết ngành, không có visa làm từ xa hay Working Holiday; thiếu diện thường trú chuẩn và không nhận Apostille Việt Nam.",
+    "routeNotes": {
+      "sponsored": "Cần công ty bảo lãnh qua mol.gov.jo, gia hạn hàng năm. Nhiều ngành hành chính, kế toán, bán hàng và kỹ thuật bị giữ riêng cho công dân Jordan.",
+      "unsponsored": "Không có visa tìm việc hay tự do. Mua nhà từ 150.000 JOD (ngoài Amman) được cư trú 5 năm; nhập tịch đầu tư cần vốn dự án từ 500.000 JOD.",
+      "postgradBridge": "Thẻ sinh viên cấm làm thêm, không có visa tìm việc sau tốt nghiệp và không cộng năm định cư. Muốn ở lại làm phải có công ty bảo lãnh riêng."
+    },
+    "settlementNote": "Không có thường trú chuẩn từ đi làm (thẻ 5 năm chỉ cho nhà đầu tư). Nhập tịch theo Luật 1954 cần tiếng Ả Rập, Nội các duyệt và bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng được cấp thẻ phụ thuộc để ở cùng nhưng không tự động có quyền đi làm; muốn làm việc tại chỗ phải có công ty bảo lãnh giấy phép riêng."
+  },
   "Kazakhstan": {
     "headline": "Người Việt được miễn thị thực 30 ngày, có Neo Nomad 3.000 USD/tháng (không tính thường trú) và diện IT Astana Hub lên thẻ 10 năm.",
     "routeNotes": {
@@ -435,6 +454,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thường trú cần 5 năm hợp pháp và ~5,71 triệu KZT (1.320 MCI) hoặc miễn nếu qua IT/nghề hiếm; quốc tịch cấm song tịch và phải thi tiếng Kazakh.",
     "spouseNote": "Vợ/chồng đi kèm diện C3 không được tự động đi làm; muốn làm việc hợp pháp phải tự xin giấy phép lao động hoặc visa diện miễn trừ riêng."
+  },
+  "Kenya": {
+    "headline": "Cần eTA ($30), chưa vào Apostille và không có Working Holiday; có diện Digital Nomad Class N và lao động bảo lãnh Class D.",
+    "routeNotes": {
+      "sponsored": "Class D yêu cầu công ty Kenya chứng minh không tuyển được người bản địa, có kế hoạch đào tạo người kế cận; phí 500.000 KES/năm.",
+      "unsponsored": "Class G cần vốn đầu tư tối thiểu 100.000 USD (phí 250.000 KES/năm); Class K dành cho người từ 35 tuổi có thu nhập thụ động 24.000 USD/năm.",
+      "remote": "Class N cấp 1–2 năm (phí 1.000 USD/năm), cấm làm cho công ty Kenya; ngưỡng 55.000 USD/năm (có bản điều chỉnh 24.000 USD cần xác nhận).",
+      "postgradBridge": "Student Pass không tự cho đi làm và không có visa ở lại tìm việc sau tốt nghiệp; thời gian học cũng không tính thẳng vào PR."
+    },
+    "settlementNote": "PR diện B cần 7 năm giữ giấy phép lao động và 3 năm cư trú liên tục; quốc tịch cần 7 năm cư trú, tiếng Kiswahili cơ bản, giữ song tịch.",
+    "spouseNote": "Thẻ phụ thuộc (Dependant Pass) chỉ cho cư trú, không tự được đi làm; vợ hoặc chồng muốn làm việc phải xin riêng Class D hoặc Class G."
   },
   "Laos": {
     "headline": "Lào không có visa làm việc từ xa hay Working Holiday; đi làm hợp pháp cần visa lao động LA-B2 kèm giấy phép MoLSW và hạn ngạch.",
@@ -558,6 +588,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Đủ 4 năm cư trú hợp pháp liên tục xét thẻ 10 năm theo Luật 02-03; 5 năm và biết tiếng Ả Rập xin quốc tịch, được phép song tịch.",
     "spouseNote": "Vợ chồng người lao động nước ngoài phải tự xin CTE qua ANAPEC để đi làm; vợ chồng công dân Morocco được miễn ANAPEC và làm việc tự do."
+  },
+  "Namibia": {
+    "headline": "Namibia mở visa làm từ xa 6 tháng nhưng không tính định cư, nhập tịch cần 10 năm và phải bỏ quốc tịch cũ.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động phải chứng minh không có công dân Namibia phù hợp, kèm kế hoạch đào tạo người bản địa; giấy phép 1 đến 2 năm và có thể gia hạn.",
+      "unsponsored": "Giấy phép kinh doanh qua NIPDB tối đa 5 năm, không có mức vốn cứng nhưng xét theo tạo việc làm, chuyển giao kỹ năng và ngành ưu tiên.",
+      "remote": "Visa làm việc từ xa yêu cầu 2.000 USD/tháng, ở tối đa 6 tháng, không gia hạn và chờ 12 tháng mới nộp lại; không tích lũy định cư."
+    },
+    "settlementNote": "Thường trú nhân thường xét sau 5 năm làm việc liên tục nhưng rất tùy nghi. Nhập tịch cần 10 năm cư trú hợp pháp và buộc từ bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ hoặc chồng hợp pháp khác giới được cấp giấy phép phụ thuộc theo người chính, nhưng cần xin giấy phép hoặc xác nhận riêng để đi làm tại chỗ."
   },
   "Netherlands": {
     "headline": "Môi trường nói tiếng Anh tốt, có thẻ Zoekjaar 12 tháng (trường Hà Lan/top 200) và PR 5 năm, nhưng năm học và Zoekjaar không tính vào PR, hạn chế song tịch.",
@@ -707,6 +747,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Đường thường phải giữ RVP ít nhất 8 tháng mới lên VNZh (VKS và bằng đỏ được bỏ qua bước này), rồi ở đủ 5 năm VNZh (ra nước ngoài tối đa 90 ngày/năm) và thi tiếng Nga, sử, luật để nhập tịch; Nga cho giữ song tịch.",
     "spouseNote": "Vợ/chồng theo chuyên gia VKS được xin giấy phép lao động diện đơn giản không áp quota hay sàn lương VKS, còn người giữ RVP chỉ đi làm tự do trong vùng cấp thẻ."
+  },
+  "Rwanda": {
+    "headline": "Miễn phí visa nhập cảnh 30 ngày nhờ khối Pháp ngữ, chưa có visa làm từ xa hay Working Holiday; PR cần 10 năm và quốc tịch 15 năm.",
+    "routeNotes": {
+      "sponsored": "Giấy phép H1/H2 do chủ bảo lãnh qua IremboGov, phí 150.000 RWF (~102 USD), hạn 1 đến 3 năm và cộng vào mốc thường trú 10 năm.",
+      "unsponsored": "Có diện đầu tư, doanh nhân theo ngành (đăng ký RDB, thẩm định văn phòng) và visa tìm việc 90 ngày; chưa có diện tự do tính điểm.",
+      "postgradBridge": "Thẻ sinh viên U1 không tự động cho đi làm; diện P2 (50.000 RWF, tối đa 1 năm) cần hợp đồng lao động, không có visa tìm việc riêng."
+    },
+    "settlementNote": "Thường trú Hạng L-1 cần đủ 10 năm cư trú hợp pháp (miễn thi tiếng). Quốc tịch cần 15 năm liên tục, tuyên thệ ngôn ngữ chính thức, giữ song tịch.",
+    "spouseNote": "Vợ hoặc chồng nhận thẻ phụ thuộc M2 theo thời hạn người chính; muốn đi làm hưởng lương tại chỗ bắt buộc xin giấy phép lao động riêng."
   },
   "Saudi Arabia": {
     "headline": "Thuế thu nhập lương 0%, không có visa làm từ xa hay tìm việc sau tốt nghiệp; thường trú rõ nhất là Premium Residency trả phí.",

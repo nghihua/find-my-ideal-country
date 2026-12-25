@@ -1230,6 +1230,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Egypt": {
+    "blogSlug": "egypt-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Work Permit (Law 14/2025)",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Property / Deposit Residency",
+        "savingsFloorUsd": 50000,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://visa2egypt.gov.eg/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.egyptcitizenship.gov.eg/",
+      "https://www.gafi.gov.eg/",
+      "https://www.manpower.gov.eg/",
+      "https://www.nafeza.gov.eg/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Estonia": {
     "blogSlug": "estonia-visas-for-young-people",
     "routes": {
@@ -1895,6 +1941,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Jordan": {
+    "blogSlug": "jordan-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "MoL Work Permit",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Real Estate Residency / CBI",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Residence → Employer MoL",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 4,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://eservices.moi.gov.jo/",
+      "https://www.moi.gov.jo/",
+      "https://www.mol.gov.jo/",
+      "https://www.invest.jo/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Kazakhstan": {
     "blogSlug": "kazakhstan-visas-for-young-people",
     "routes": {
@@ -1945,6 +2037,58 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://astanahub.com/",
       "https://aifc.kz/",
       "https://oq.gov.kz/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Kenya": {
+    "blogSlug": "kenya-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Class D Employment Permit",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Class G Investor / Class K (35+)",
+        "incomeFloorUsd": 2000,
+        "savingsFloorUsd": 100000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Class N Digital Nomad Permit",
+        "incomeFloorUsd": 4583,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Pass (No Job-Seeker)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 7,
+      "prYearsFastTrack": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "no-work-or-no-dependents",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://www.etakenya.go.ke/",
+      "https://immigration.go.ke/",
+      "https://fns.immigration.go.ke/",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
     ],
     "verifiedAt": "2026-12-25"
@@ -2522,6 +2666,55 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.diplomatie.ma",
       "https://taechir.travail.gov.ma",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Namibia": {
+    "blogSlug": "namibia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employment Permit (1–2 yrs)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Investor / Business Permit (up to 5 yrs)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Digital Nomad Visa (6m)",
+        "incomeFloorUsd": 2000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://mha.gov.na/",
+      "https://eservices.mhaiss.gov.na/",
+      "https://nipdb.com/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.lac.org.na/",
+      "https://namibiaembassyusa.org/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -3209,6 +3402,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://мвд.рф/",
       "https://vietnam.mid.ru/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Rwanda": {
+    "blogSlug": "rwanda-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Class H1/H2 Work Permit",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor / Entrepreneur",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "P2 Graduate Permit",
+        "postStudyMonths": 12,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 10,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 15,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.migration.gov.rw",
+      "https://www.irembo.gov.rw",
+      "https://www.rdb.rw",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.visitrwanda.com"
     ],
     "verifiedAt": "2026-12-25"
   },
