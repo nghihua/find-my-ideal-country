@@ -4,7 +4,7 @@ description: "Visa Uzbekistan 2026: e-Visa 30 ngày giá 20 USD; nổi bật v�
 pubDate: 2026-12-25T14:04:45+07:00
 ---
 
-Uzbekistan đang đẩy mạnh thu hút dân công nghệ và outsourcing ở Trung Á. Điểm cộng lớn là hộ chiếu Việt Nam xin [**e-Visa**](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) rất nhanh và có **IT Visa 3 năm** cho chuyên gia ngành IT. Tuy nhiên, nước này **chưa có [Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/) độc lập**, không có visa ở lại tìm việc sau tốt nghiệp và **nghiêm ngặt cấm [song tịch](/vi/blog/how-dual-citizenship-works/)**.
+Uzbekistan đang đẩy mạnh thu hút dân công nghệ và outsourcing ở Trung Á. Điểm cộng lớn là hộ chiếu Việt Nam xin [**e-Visa**](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) rất nhanh và có **IT Visa 3 năm** cho chuyên gia ngành IT. Tuy nhiên, nước này **chưa có [Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/) độc lập**, không có visa ở lại tìm việc sau tốt nghiệp và **cấm [song tịch](/vi/blog/how-dual-citizenship-works/)**.
 
 Số liệu bên dưới mình tra từ [e-visa.gov.uz](https://e-visa.gov.uz/), [my.gov.uz](https://my.gov.uz/) và [it-park.uz](https://it-park.uz/) (tỷ giá cuối tháng 12/2026: 1 USD ≈ 12.085 UZS ≈ 26.100 VND, 1.000.000 UZS ≈ 2,16 triệu VND).
 
@@ -40,7 +40,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 
 - **Thẻ thường trú (PR, thẻ sinh trắc học 5 năm):** Có thể đạt qua **5 năm** cư trú tạm trú hợp pháp liên tục (không vắng quá 6 tháng/lần hoặc 12 tháng cộng dồn) hoặc qua diện mua nhà mới xây ở trên. Không bắt buộc thi tiếng Uzbek ở bước PR.
 - **Quốc tịch:** Cần **5 năm** giữ thẻ PR liên tục (ở tối thiểu 183 ngày/năm), thu nhập hợp pháp và **đỗ bài kiểm tra tiếng Uzbek giao tiếp** qua `my.gov.uz` (chưa ấn định bậc CEFR chính thức).
-- **[Song tịch](/vi/blog/how-dual-citizenship-works/):** **Tuyệt đối không cho phép**. Điều 12 Luật Quốc tịch bắt buộc từ bỏ quốc tịch cũ khi nhập tịch.
+- **[Song tịch](/vi/blog/how-dual-citizenship-works/):** **Không cho phép.** Điều 12 Luật Quốc tịch bắt buộc từ bỏ quốc tịch cũ khi nhập tịch.
 
 ## Tóm gọn cho ai lười đọc
 

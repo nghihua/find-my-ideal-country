@@ -70,6 +70,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Lên PR EU sau 5 năm ở liên tục kèm thu nhập ổn định và tiếng Đức B1. Quốc tịch cần 10 năm (rút còn 6 năm nếu hòa nhập tốt và có Đức B2), hầu như không cho giữ song tịch.",
     "spouseNote": "Vợ/chồng theo thẻ Đỏ-Trắng-Đỏ hoặc Blue Card được cấp thẻ Red-White-Red Plus, đi làm hay tự kinh doanh thoải mái không cần giấy phép riêng."
   },
+  "Bahamas": {
+    "headline": "BEATS cho làm việc từ xa (1 năm, tối đa 3 năm) nhưng không tính thường trú; work permit cần hơn 20 năm mới xét PR, nhập tịch không giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Giấy phép lao động gia hạn hàng năm; chủ phải đăng báo 3 ngày và xin xác nhận Bộ Lao động. Chỉ xét thường trú sau hơn 20 năm cư trú hợp pháp.",
+      "unsponsored": "Thường trú kinh tế từ 1/2025 đòi đầu tư tối thiểu 1.000.000 USD (nhà đất hoặc trái phiếu NHTW), giữ ít nhất 10 năm và xét duyệt chọn lọc.",
+      "remote": "BEATS: phí nộp 25 USD, giấy phép 1.000 USD/năm (500 USD/người phụ thuộc), tối đa 3 năm, cần thu nhập ngoài nước và bảo hiểm y tế. Không tính PR."
+    },
+    "settlementNote": "Lao động thường cần hơn 20 năm cư trú liên tục để xin PR (giáo viên, y tá 10 năm). Nhập tịch cần 10 năm PR (6 năm ở thực tế) và bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng theo người giữ work permit chỉ có thẻ cư trú phụ thuộc, cần giấy phép lao động riêng mới được đi làm."
+  },
   "Bahrain": {
     "headline": "Làm việc bảo lãnh qua LMRA, thuế TNCN 0%; chưa có visa làm việc từ xa hay Working Holiday. Định cư dài hạn chủ yếu qua Golden Residency 10 năm.",
     "routeNotes": {
@@ -111,6 +121,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Ở hợp pháp liên tục 1 năm (kể cả gia hạn du lịch, không rời nước quá 14 ngày) để xin thường trú; giữ thẻ 5 năm thì được nhập tịch và giữ song tịch.",
     "spouseNote": "Vợ/chồng theo diện Temporary Employment Permit hoặc QRP không được làm việc hưởng lương tại chỗ nếu chưa có giấy phép lao động riêng."
   },
+  "Bhutan": {
+    "headline": "Không có thường trú chuẩn từ lao động; đặc khu GMC năm 2026 mở visa làm từ xa (cọc 10.000 USD, phí 2.800 USD/năm), chưa dùng Apostille và cấm song tịch.",
+    "routeNotes": {
+      "sponsored": "Chủ bảo lãnh qua Bộ Lao động và Cục Nhập cư, kiểm tra kỹ nhân lực bản địa; giấy phép 1 năm gia hạn được, không tính thường trú.",
+      "unsponsored": "Không có visa tìm việc chung; đặc khu GMC nhận nhà đầu tư lập doanh nghiệp theo lộ trình riêng, không dẫn tới thường trú.",
+      "remote": "Visa làm từ xa GMC (2026) miễn phí SDF và không yêu cầu mức lương; cọc hoàn lại 10.000 USD (token TER) và phí 2.800 USD/năm."
+    },
+    "settlementNote": "Không có thường trú chuẩn từ đi làm; nhập tịch cần 20 năm cư trú đăng ký, giỏi tiếng Dzongkha, chờ Hoàng gia duyệt và bỏ quốc tịch cũ.",
+    "spouseNote": "Thẻ phụ thuộc chỉ cho phép cư trú, không tự động đi làm; vợ/chồng phải tự xin bảo lãnh và giấy phép lao động riêng."
+  },
   "Bolivia": {
     "headline": "Có visa lao động bảo lãnh, cư trú tự túc hoặc đầu tư, 3 năm lên thường trú và giữ song tịch; chưa có visa làm từ xa hay Working Holiday.",
     "routeNotes": {
@@ -129,6 +149,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thường trú sau 5 năm cư trú liên tục (vắng tối đa 10 tháng, mỗi chuyến 6 tháng). Quốc tịch sau 8 năm và phải bỏ quốc tịch cũ.",
     "spouseNote": "Người bảo lãnh cần thẻ cư trú từ 1 năm trở lên. Vợ hoặc chồng muốn đi làm vẫn phải xin giấy phép lao động riêng trừ khi đã có thường trú."
+  },
+  "Botswana": {
+    "headline": "Du lịch cần xin e-Visa trước, chưa có visa làm từ xa hay Working Holiday; PR xét từ 5 năm, quốc tịch 10/12 năm và hạn chế song tịch.",
+    "routeNotes": {
+      "sponsored": "Giấy phép lao động và cư trú tối đa 5 năm xét theo thang điểm PBS; chủ phải chứng minh không tuyển được người bản địa, có tính PR.",
+      "unsponsored": "Không có visa tìm việc hay làm từ xa. Nhà đầu tư/giám đốc xin giấy phép 5 năm theo thang điểm PBS (thường 50%), cần chứng minh vốn và tuyển dân địa phương."
+    },
+    "settlementNote": "PR xét sau 5 năm cư trú hợp pháp liên tục (không thi ngôn ngữ). Quốc tịch cần 10/12 năm cộng 12 tháng cuối, biết Setswana, hạn chế song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm chỉ nhận thẻ cư trú phụ thuộc, không tự động đi làm; muốn làm việc hay kinh doanh phải tự xin giấy phép lao động riêng."
   },
   "Brazil": {
     "headline": "Brazil có Digital Nomad VITEM XIV dễ tiếp cận ($1.500/tháng hoặc $18.000), VITEM XI cho vợ/chồng làm tự do, quốc tịch 4 năm giữ song tịch.",
@@ -366,6 +395,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Giữ Blue Card xin được PR sau 27 tháng (tiếng Đức A1) hoặc 21 tháng (B1), còn diện tay nghề khác khoảng 3 năm kèm B1. Quốc tịch cần 5 năm (gói rút gọn 3 năm đã bỏ từ 30/10/2025), tự chủ tài chính, tiếng Đức B1, thi công dân và giữ được song tịch.",
     "spouseNote": "Vợ/chồng theo người giữ Blue Card hoặc lao động tay nghề cao được đi làm thuê hay tự kinh doanh thoải mái (vợ/chồng Blue Card còn được miễn chứng chỉ tiếng Đức A1 đầu vào)."
   },
+  "Ghana": {
+    "headline": "Chưa có visa làm từ xa hay Working Holiday; vào Ghana cần visa trước và sổ tiêm sốt vàng da, lên thường trú sau 5/7 năm ở hợp pháp.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động xin Work và Residence Permit qua GIS, chứng minh thiếu nhân sự bản địa, gia hạn từng năm và tính vào mốc thường trú 5/7 năm.",
+      "unsponsored": "Luật GIPA 2026 (Act 1173) bỏ sàn 200k/500k USD phi thương mại; góp 50.000 USD được 2 suất quota tự động, ngành thương mại cần 500.000 USD tiền mặt."
+    },
+    "settlementNote": "Thường trú cần ở 5/7 năm (liên tục 12 tháng cuối), không thi tiếng. Nhập tịch cần 5/7 năm, biết tiếng bản địa và cho phép song tịch.",
+    "spouseNote": "Thẻ phụ thuộc không tự động cho đi làm; vợ/chồng muốn làm việc tại Ghana phải có chủ bảo lãnh và xin Work Permit riêng qua GIS."
+  },
   "Greece": {
     "headline": "Hợp với dân remote thu nhập từ €3.500/tháng sau thuế hoặc đi Blue Card giảm 50% thuế (Điều 5C), nhưng năm du học gần như không tính vào 7 năm quốc tịch.",
     "routeNotes": {
@@ -448,6 +486,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thẻ PR dài hạn EU cần ở liên tục 5 năm kèm tiếng Ý A2. Quốc tịch cần ở liên tục 10 năm và tiếng Ý B1. Ý cho giữ song tịch (Luật 91/1992) và nhận tem Apostille.",
     "spouseNote": "Vợ/chồng sang diện đoàn tụ gia đình được đi làm thuê hay tự kinh doanh luôn ngay khi cầm biên nhận nộp hồ sơ bưu điện, không cần giấy phép lao động riêng."
   },
+  "Jamaica": {
+    "headline": "Có giấy phép lao động MLSS và diện tự doanh, không có visa làm từ xa hay Working Holiday; thường trú và quốc tịch đều xét sau 5 năm, giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Doanh nghiệp xin giấy phép lao động qua MLSS kèm bằng chứng tuyển dụng nội địa; phí 195.500 JMD/năm, cộng 17.250 JMD xử lý, có tính thường trú.",
+      "unsponsored": "Diện tự doanh hoặc đầu tư vẫn phải xin giấy phép lao động qua MLSS và JAMPRO, không miễn tự động, cũng không có visa tìm việc."
+    },
+    "settlementNote": "Thường trú xét sau 5 năm cư trú hợp pháp liên tục, phí 100.000 JMD; quốc tịch sau 5 năm cộng dồn kèm 12 tháng cuối, cho phép song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm được xin gia hạn cư trú theo diện phụ thuộc nhưng không tự động đi làm, phải xin giấy phép lao động riêng qua MLSS."
+  },
   "Japan": {
     "headline": "Lộ trình rõ từ Ikusei Shuro/Tokutei Ginou hay Kỹ sư Gijinkoku lên vĩnh trú nhanh 1–3 năm qua điểm HSP, nhưng Nhật không cho giữ song tịch.",
     "routeNotes": {
@@ -520,6 +567,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thẻ PR cần ở liên tục 5 năm trên thẻ tạm trú đủ chuẩn như EU Blue Card kèm tiếng Latvia A2. Quốc tịch thường mất tổng 5–10 năm tùy diện, phải thi tiếng Latvia, Hiến pháp, lịch sử, quốc ca, hạn chế song tịch với người ngoài EU và nhận tem Apostille.",
     "spouseNote": "Vợ/chồng đi theo diện Blue Card hoặc thẻ lao động được đi làm hợp pháp luôn, không cần xét thị trường lao động. Còn người đi kèm Digital Nomad không tự động được đi làm tại Latvia."
+  },
+  "Lebanon": {
+    "headline": "Không có thường trú chuẩn, không có visa làm từ xa hay Working Holiday; đi làm bắt buộc chủ bảo lãnh và chưa dùng tem Apostille.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động xin duyệt trước tại Bộ Lao động và thẻ cư trú 1 năm ở General Security; nhiều ngành dành riêng cho công dân Lebanon.",
+      "unsponsored": "Không có visa tìm việc; diện tự túc chỉ giới hạn ở cư trú đầu tư hoặc chứng minh tài chính kèm tiền gửi bảo lãnh."
+    },
+    "settlementNote": "Không có thường trú chuẩn từ lao động; nhập tịch rất hiếm qua sắc lệnh tổng thống (mốc 5 năm hoặc kết hôn với chồng Lebanon), cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng nhận thẻ cư trú phụ thuộc, không tự động được làm việc và phải tự xin giấy phép lao động riêng tại Bộ Lao động."
   },
   "Liechtenstein": {
     "headline": "Không có Digital Nomad hay Working Holiday; vào bằng Permit B diện chuyên gia bị siết hạn ngạch, PR 5 năm (A2) và quốc tịch 30 năm bắt bỏ tịch cũ.",
@@ -842,6 +898,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Không có thường trú tự động từ Iqama; chỉ có Premium Residency vĩnh viễn 800k SAR. Quốc tịch cần 10+ năm, giỏi tiếng Ả Rập, duyệt Hoàng gia, cấm song tịch.",
     "spouseNote": "Vợ/chồng đi kèm Iqama tốn phí 400 SAR/tháng và phải xin phép riêng qua Ajeer để đi làm. Diện Premium Residency được miễn phí và đi làm tư nhân tự do."
   },
+  "Senegal": {
+    "headline": "Chưa có visa làm từ xa hay Working Holiday; cư trú đi qua hợp đồng lao động hoặc lập công ty, quốc tịch 10 năm và cho phép song tịch.",
+    "routeNotes": {
+      "sponsored": "Công ty nộp hợp đồng cho Direction du Travail duyệt trước khi làm; thẻ ngoại kiều 5 năm gia hạn được, tính vào mốc 10 năm xét quốc tịch.",
+      "unsponsored": "Không có visa tự doanh hay tìm việc; lập công ty SUARL/SARL qua APIX để xin thẻ ngoại kiều 5 năm, luật OHADA không ấn định vốn tối thiểu."
+    },
+    "settlementNote": "Chưa có thẻ thường trú riêng, thay bằng thẻ ngoại kiều 5 năm gia hạn liên tục; quốc tịch cần 10 năm (5 năm nếu kết hôn), cho phép song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm được cấp thẻ ngoại kiều theo diện gia đình, nhưng muốn đi làm tại chỗ phải tự có hợp đồng được Direction du Travail duyệt."
+  },
   "Serbia": {
     "headline": "Serbia chưa có Digital Nomad hay Working Holiday, nhưng giấy phép đơn nhất 3 năm giúp rút PR xuống còn 3 năm miễn thi tiếng và vợ/chồng đi làm tự do.",
     "routeNotes": {
@@ -977,6 +1042,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thẻ vĩnh viễn APRC cần 5 năm liên tục (từ 183 ngày/năm), rút còn 3 năm với Thẻ Vàng (1 năm nhóm thu nhập siêu cao) hoặc trừ 1–3 năm nếu học tại Đài. Nhập tịch sau 5 năm đa phần phải bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo Thẻ Vàng được tự xin giấy phép lao động mở không cần chủ bảo lãnh; còn theo diện văn phòng thường vẫn phải có công ty đứng ra xin phép riêng."
   },
+  "Tanzania": {
+    "headline": "Có e-Visa 90 ngày nhưng chưa có visa làm từ xa; giấy phép Class B tối đa 8 năm, không có thường trú chuẩn, chưa dùng Apostille và cấm song tịch.",
+    "routeNotes": {
+      "sponsored": "Class B cần giấy phép lao động từ Bộ Lao động kèm kế hoạch đào tạo người bản xứ thay thế. Hạn 2 năm/lần, tối đa 8 năm tổng cộng.",
+      "unsponsored": "Class A dành cho nhà đầu tư (thường từ 500.000 USD tại đất liền). Zanzibar có diện cư trú mua nhà C-11 từ 100.000 USD nhưng không kèm quyền làm việc."
+    },
+    "settlementNote": "Không có thường trú chuẩn từ diện Class B. Nhập tịch đòi 7 năm cư trú trong 10 năm kèm 12 tháng liền kề, biết tiếng Swahili hoặc Anh, cấm song tịch.",
+    "spouseNote": "Thẻ phụ thuộc Dependent Pass không cấp quyền đi làm; vợ/chồng muốn làm việc phải tự xin giấy phép lao động và cư trú riêng."
+  },
   "Thailand": {
     "headline": "Thái Lan cực dễ ở dài qua visa DTV 5 năm (chỉ cần 500.000 THB tiền mặt), nhưng cả DTV lẫn LTR đều không lên thẳng PR và quota PR chỉ 100 suất/nước/năm.",
     "routeNotes": {
@@ -986,6 +1060,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Xin PR phải đi qua Non-B hoặc kết hôn Non-O đóng thuế đủ ít nhất 3 năm, cạnh tranh quota 100 suất/quốc tịch/năm và phỏng vấn tiếng Thái. Nhập tịch cần thêm 5 năm giữ PR, đọc viết tiếng Thái trôi chảy và ký tuyên bố ý định bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo diện Non-B không tự được đi làm mà phải tự xin Non-B và Work Permit riêng; người đi kèm DTV cũng bị cấm nhận khách hay công ty Thái."
+  },
+  "Timor-Leste": {
+    "headline": "Chưa có visa làm từ xa hay Working Holiday; diện lao động SEFOPE và kinh doanh Class II dẫn tới thường trú, cho phép song tịch, chưa dùng Apostille.",
+    "routeNotes": {
+      "sponsored": "Visa lao động (VTB) 1 năm gia hạn được, cần công ty bảo lãnh và duyệt SEFOPE; phí chính phủ 100 USD, cộng dồn lên thẻ tạm trú.",
+      "unsponsored": "Visa kinh doanh Class II ban đầu 6 tháng, gia hạn 2 năm qua công ty đăng ký SERVE; ưu đãi TradeInvest cần vốn từ 500.000 USD."
+    },
+    "settlementNote": "Luật 11/2017 cho phép xin thường trú sau 6 năm tạm trú (hoặc 10 năm cư trú hợp pháp). Nhập tịch sau 10 năm, biết Tetum hoặc Bồ Đào Nha, cho phép song tịch.",
+    "spouseNote": "Vợ/chồng được cấp tạm trú phụ thuộc nhưng không tự động đi làm; muốn làm việc tại chỗ phải tự xin visa lao động riêng."
   },
   "Tunisia": {
     "headline": "Người Việt phải xin visa tại đại sứ quán; chỉ còn diện bảo lãnh việc làm hoặc lập công ty, chưa có visa du mục số hay ở lại sau tốt nghiệp.",
@@ -1005,6 +1088,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thường trú dài hạn cần 8 năm (du học tính 50%, không nhận trợ cấp 3 năm); nhập tịch thường cần 5 năm cư trú (kết hôn 3 năm), cho giữ song tịch.",
     "spouseNote": "Giấy phép cư trú gia đình (aile ikamet) không kèm quyền đi làm tự động; vợ hoặc chồng muốn làm việc hợp pháp phải xin giấy phép lao động riêng."
+  },
+  "Ukraine": {
+    "headline": "Chưa có visa làm từ xa hay Working Holiday; hộ chiếu Việt cần visa C. Làm việc D-04 theo lương tối thiểu 2026, đầu tư 100.000 USD có thể xin PR.",
+    "routeNotes": {
+      "sponsored": "Visa D-04 kèm giấy phép lao động và TRP, gia hạn 1–3 năm. Đã bỏ mức 10 lần lương tối thiểu; từ 2026 chỉ đòi mức sàn 8.647 UAH/tháng.",
+      "unsponsored": "Đầu tư đăng ký từ 100.000 USD vào công ty tại Ukraine được xét giấy phép nhập cư (PR). Nhóm IT chuyên môn cao có hạn ngạch riêng 5.000 người."
+    },
+    "settlementNote": "Luật 3180-IX mở xét PR sau 5 năm TRP liên tục (trừ du học). Quốc tịch cần 5 năm cư trú, thi tiếng Ukraine và Hiến pháp. Việt Nam chưa thuộc 34 nước đa tịch.",
+    "spouseNote": "Vợ/chồng giữ TRP đoàn tụ (D-14, D-15) không tự động đi làm mà cần giấy phép lao động riêng; có thẻ thường trú mới được miễn giấy phép này."
   },
   "United Arab Emirates": {
     "headline": "UAE miễn thuế thu nhập cá nhân và dễ sang làm qua công ty, Green Visa 5 năm hay Virtual Work 1 năm, nhưng hoàn toàn không có lộ trình lên PR hay quốc tịch.",
