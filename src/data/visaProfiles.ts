@@ -271,6 +271,61 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Croatia": {
+    "blogSlug": "croatia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card / Work Permit",
+        "incomeFloorUsd": 3236,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Self-Employment (d.o.o.)",
+        "savingsFloorUsd": 28403,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Stay",
+        "incomeFloorUsd": 3876,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 12m Job-Seeker",
+        "savingsFloorUsd": 5582,
+        "postStudyMonths": 12,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "limited",
+        "programLabel": "Shortage Work Permit",
+        "incomeFloorUsd": 1124,
+        "countsTowardPr": true
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "B1",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://mup.gov.hr/aliens-281621/281621",
+      "https://mup.gov.hr/aliens-281621/stay-and-work/digital-nomads/286833"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Czech Republic": {
     "blogSlug": "czech-republic-visas-for-young-people",
     "routes": {
@@ -870,6 +925,102 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Lithuania": {
+    "blogSlug": "lithuania-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card / Work TRP",
+        "incomeFloorUsd": 3096,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Startup Visa",
+        "savingsFloorUsd": 14805,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 12m Job-Seeker",
+        "savingsFloorUsd": 7402,
+        "postStudyMonths": 12,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.migracija.lt/",
+      "https://startupvisalithuania.com/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Luxembourg": {
+    "blogSlug": "luxembourg-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Salaried / EU Blue Card",
+        "incomeFloorUsd": 2965,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Self-Employed Permit",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 12m Job-Seeker",
+        "savingsFloorUsd": 19973,
+        "postStudyMonths": 12
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://guichet.public.lu/",
+      "https://mae.gouvernement.lu/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Malaysia": {
     "blogSlug": "malaysia-visas-for-young-people",
     "routes": {
@@ -910,6 +1061,59 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://www.imi.gov.my/",
       "https://mdec.my/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Malta": {
+    "blogSlug": "malta-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Single Permit / SEI / KEI / Blue Card",
+        "incomeFloorUsd": 2675,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Startup Residence Programme",
+        "savingsFloorUsd": 26750,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Nomad Residence Permit",
+        "incomeFloorUsd": 3745,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 9m Job-Seeker",
+        "savingsFloorUsd": 9630,
+        "postStudyMonths": 9,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday (Not VN)"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://identita.gov.mt/",
+      "https://residencymalta.gov.mt/",
+      "https://komunita.gov.mt/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -1512,6 +1716,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://www.thaievisa.go.th/",
       "https://ltr.boi.go.th/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "United Arab Emirates": {
+    "blogSlug": "uae-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Visa / Green Visa",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Golden Visa / Job-Seeker",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Virtual Work Visa (1-Yr)",
+        "incomeFloorUsd": 3500,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Top-Grad Golden / Job-Seeker",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "unknown",
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://u.ae/en/information-and-services/visa-and-emirates-id",
+      "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-outside-the-uae",
+      "https://www.mohre.gov.ae/",
+      "https://icp.gov.ae/",
+      "https://www.gdrfad.gov.ae/en"
     ],
     "verifiedAt": "2026-12-25"
   },

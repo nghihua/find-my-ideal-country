@@ -68,6 +68,19 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thẻ thường trú 5 sao (hạn 10 năm) có hai cửa rất chặt: giữ chức cấp cao hoặc lương, thuế cao 4 năm liền (ở thực tế ≥3 năm), hoặc kết hôn 5 năm (ở ≥9 tháng/năm kèm tài chính). Nhập tịch cực hiếm và cấm song tịch.",
     "spouseNote": "Vợ/chồng đi theo thẻ Q1 hay S1 không được tự động đi làm, phải tự đủ điều kiện xin giấy phép lao động riêng."
   },
+  "Croatia": {
+    "headline": "Croatia có Digital Nomad tới 18 tháng (không tính PR), EU Blue Card 4 năm cho dân IT, thẻ lao động 3 năm và hạn chế song tịch.",
+    "routeNotes": {
+      "sponsored": "Blue Card (tới 4 năm) cần lương gộp €3.024/tháng (IT miễn bằng nếu có 3/7 năm kinh nghiệm); thẻ lao động 3 năm từ €1.050/tháng.",
+      "unsponsored": "Không có visa tìm việc không bảo lãnh; tự mở công ty (d.o.o.) đòi góp €26.544,56 vốn và thuê ít nhất 3 nhân sự Croatia/EEA.",
+      "remote": "Digital Nomad cần €3.622,50/tháng (hoặc €43.470/12 tháng, €65.205/18 tháng), ở tối đa 18 tháng, chờ 6 tháng mới nộp lại, không tính PR.",
+      "postgradBridge": "Chứng minh €362,25/tháng cộng €869,40 vé về, làm thêm 20 giờ/tuần; tốt nghiệp ở lại 12 tháng tìm việc, năm học tính 50% vào PR.",
+      "vocational": "Ngành thiếu hụt (xây dựng, du lịch, sản xuất) miễn test HZZ nhưng vẫn cần ý kiến HZZ, lương sàn từ €1.050/tháng và hạn tới 3 năm.",
+      "workingHoliday": "Croatia có chương trình Working Holiday với một số nước đối tác nhưng chưa mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Thường trú dài hạn sau 5 năm ở liên tục (học tính 50%, Digital Nomad không tính) kèm tiếng Croatia B1. Quốc tịch cần 8 năm, tiếng B1, thi văn hóa và thường phải bỏ quốc tịch gốc.",
+    "spouseNote": "Vợ/chồng theo EU Blue Card sang ngay và đi làm tự do; diện thẻ lao động thường chờ 1–2 năm; diện Digital Nomad không được làm cho chủ tại Croatia."
+  },
   "Czech Republic": {
     "headline": "Séc có Employee Card lương sàn vừa tầm, diện tự doanh Živnostenský list và giữ được song tịch, nhưng năm học tính nửa vào PR và không nhận Apostille Việt Nam.",
     "routeNotes": {
@@ -210,6 +223,28 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thẻ PR cần ở liên tục 5 năm trên thẻ tạm trú đủ chuẩn như EU Blue Card kèm tiếng Latvia A2. Quốc tịch thường mất tổng 5–10 năm tùy diện, phải thi tiếng Latvia, Hiến pháp, lịch sử, quốc ca, hạn chế song tịch với người ngoài EU và nhận tem Apostille.",
     "spouseNote": "Vợ/chồng đi theo diện Blue Card hoặc thẻ lao động được đi làm hợp pháp luôn, không cần xét thị trường lao động. Còn người đi kèm Digital Nomad không tự động được đi làm tại Latvia."
   },
+  "Lithuania": {
+    "headline": "EU Blue Card từ €2.893,68/tháng, Startup Visa 2+3 năm và du học làm 40 giờ/tuần, nhưng không có Digital Nomad Visa và hạn chế song tịch.",
+    "routeNotes": {
+      "sponsored": "Blue Card miễn hạn ngạch từ €3.617,10/tháng (1,5x BDU) hoặc €2.893,68/tháng (1,2x BDU) cho ngành thiếu hụt; thẻ thường chịu hạn ngạch 24.706 suất.",
+      "unsponsored": "Startup Visa qua thẩm định Startup Lithuania cấp TRP 2 năm (gia hạn tới 5 năm), chứng minh €13.836/năm (1x MMA 2026) và tính thẳng vào PR.",
+      "postgradBridge": "Sinh viên chính quy được làm 40 giờ/tuần, chứng minh €6.918/năm; tốt nghiệp xin thẻ 12 tháng tìm việc và năm học tính 100% vào PR khi có bằng.",
+      "workingHoliday": "Lithuania có thỏa thuận trao đổi thanh niên với Canada, New Zealand và Nhật Bản, chưa mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "PR mở sau 5 năm ở liên tục kèm thi tiếng Lithuania A2 (€57) và Hiến pháp (€21). Quốc tịch cần 10 năm liên tục, đỗ hai bài thi trên và thường phải bỏ quốc tịch gốc; Lithuania nhận tem Apostille của Việt Nam.",
+    "spouseNote": "Người giữ EU Blue Card hoặc Startup Visa được bảo lãnh vợ/chồng ngay không phải đợi 2 năm, và vợ/chồng có thẻ đoàn tụ được đi làm tự do không cần giấy phép lao động riêng."
+  },
+  "Luxembourg": {
+    "headline": "Lương cao, 5 năm lên quốc tịch giữ song tịch, nhưng Blue Card sàn €65.652/năm mọi ngành, không có Digital Nomad hay Working Holiday cho người Việt.",
+    "routeNotes": {
+      "sponsored": "Blue Card 2026 sàn €65.652/năm (miễn xét ADEM, bỏ mức giảm IT); lao động thường qua ADEM 3 tuần, lương từ €2.771,33/tháng (có nghề €3.325,59).",
+      "unsponsored": "Không có visa tìm việc từ nước ngoài; diện tự doanh (travailleur indépendant) đòi kế hoạch kinh doanh, giấy phép Bộ Kinh tế và chứng minh lợi ích.",
+      "postgradBridge": "Chứng minh 80% REVIS (€1.555,52/tháng), làm thêm 15 giờ/tuần; xong thạc sĩ/tiến sĩ được ở 12 tháng tìm việc (năm học tính 50% vào PR, 100% quốc tịch).",
+      "workingHoliday": "Luxembourg có Working Holiday 12 tháng cho 7 nước/vùng (Úc, Canada, Chile, Nhật, New Zealand, Hàn, Đài Loan), chưa mở cho Việt Nam."
+    },
+    "settlementNote": "PR EU sau 5 năm (năm học tính 50%), không thi ngôn ngữ, phí €80. Quốc tịch sau 5 năm (tính cả năm học), miễn phí hồ sơ, thi nghe B1/nói A2 tiếng Luxembourg, khóa Vivre ensemble và giữ được song tịch.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp theo diện đoàn tụ của người giữ Blue Card hoặc giấy phép lao động được tự do đi làm thuê hay tự doanh không cần giấy phép riêng."
+  },
   "Malaysia": {
     "headline": "Sống gần Việt Nam, dễ ở nhờ visa remote DE Rantau (24.000 USD/năm ngành tech) hoặc EP, nhưng lương sàn EP đã tăng gấp đôi từ 1/6/2026 và rất khó lên PR.",
     "routeNotes": {
@@ -218,6 +253,18 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thẻ thường trú MyPR xét cực gắt, không có chuyện giữ EP vài năm là tự động lên. Quốc tịch cần ở ít nhất 10 trong 12 năm, biết tiếng Mã Lai và buộc bỏ quốc tịch gốc. Malaysia cũng chưa dùng Apostille nên giấy tờ Việt phải hợp pháp hóa lãnh sự.",
     "spouseNote": "Vợ/chồng giữ thẻ phụ thuộc theo EP (Cat I–III) hay DE Rantau đều không tự động được đi làm tại chỗ, muốn đi làm phải có công ty bảo lãnh xin EP hoặc pass riêng."
+  },
+  "Malta": {
+    "headline": "Nước EU/Schengen nói tiếng Anh: có Nomad €42.000/năm (tối đa 4 năm, không PR), KEI €45.000 và SEI €30.000, nhưng PR 5 năm đòi tiếng Maltese A2.",
+    "routeNotes": {
+      "sponsored": "Từ 8/2025, SEI cần €30.000/năm (~834 triệu VND), Blue Card ~€38.100–€38.600+, KEI €45.000 (~1,25 tỷ). Single Permit phí €600.",
+      "unsponsored": "Không có visa tìm việc nếu chưa học tại chỗ. Startup Residence cho founder cần vốn €25.000 (~695 triệu VND) và ở >183 ngày/năm.",
+      "remote": "Nomad Residence Permit cần thu nhập €42.000/năm (~1,17 tỷ VND), ở ít nhất 5 tháng/năm để gia hạn (tối đa 4 năm) và không tính PR.",
+      "postgradBridge": "Chứng minh ~€9.000/năm (~250 triệu VND), làm thêm 20 giờ/tuần sau 90 ngày; tốt nghiệp được ở lại 9 tháng tìm việc, năm học không tính PR.",
+      "workingHoliday": "Malta chỉ ký Working Holiday với Úc, New Zealand, Nhật Bản và Andorra, chưa mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Thường trú dài hạn EU mất 5 năm liên tục trên thẻ đi làm (trừ sinh viên và Nomad), học khóa I Belong và thi tiếng Maltese MQF Level 2 (A2). Quốc tịch theo luật là 5 năm trong 7 năm (tiếng Anh hoặc Maltese), cho giữ song tịch, nhưng xét duyệt tùy nghi nên thực tế thường lâu hơn.",
+    "spouseNote": "Single Permit thường đợi 1 năm và đạt lương ròng ~€22.728/năm (hoặc luồng nhanh KEI/SEI từ €50.000/năm gộp) để bảo lãnh vợ/chồng, nhưng vợ/chồng vẫn phải xin giấy phép lao động riêng. Thẻ phụ thuộc Nomad không được làm cho chủ Malta."
   },
   "Netherlands": {
     "headline": "Môi trường nói tiếng Anh tốt, có thẻ Zoekjaar 12 tháng (trường Hà Lan/top 200) và PR 5 năm, nhưng năm học và Zoekjaar không tính vào PR, hạn chế song tịch.",
@@ -359,6 +406,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Xin PR phải đi qua Non-B hoặc kết hôn Non-O đóng thuế đủ ít nhất 3 năm, cạnh tranh quota 100 suất/quốc tịch/năm và phỏng vấn tiếng Thái. Nhập tịch cần thêm 5 năm giữ PR, đọc viết tiếng Thái trôi chảy và ký tuyên bố ý định bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo diện Non-B không tự được đi làm mà phải tự xin Non-B và Work Permit riêng; người đi kèm DTV cũng bị cấm nhận khách hay công ty Thái."
+  },
+  "United Arab Emirates": {
+    "headline": "UAE miễn thuế thu nhập cá nhân và dễ sang làm qua công ty, Green Visa 5 năm hay Virtual Work 1 năm, nhưng hoàn toàn không có đường lên PR hay quốc tịch.",
+    "routeNotes": {
+      "sponsored": "Visa lao động chuẩn 2 năm do công ty bảo lãnh qua MOHRE; đủ bằng Cử nhân và lương từ 15.000 AED/tháng sẽ tự đứng tên Green Visa 5 năm.",
+      "unsponsored": "Golden Visa 10 năm đòi lương cơ bản 30.000 AED/tháng hoặc bất động sản 2 triệu AED; Job-Seeker 60–120 ngày cho bậc kỹ năng 1–3 hoặc top 500 đại học.",
+      "remote": "Virtual Work Visa 1 năm (ICP hoặc GDRFA Dubai) cần việc ngoài UAE, lương từ 3.500 USD/tháng, bảo hiểm y tế UAE và không tính vào định cư.",
+      "postgradBridge": "Không có visa tìm việc tự động sau tốt nghiệp; ra trường cần chủ bảo lãnh, xin Job-Seeker 60–120 ngày hoặc Golden Visa nếu GPA đạt chuẩn."
+    },
+    "settlementNote": "UAE không có hệ thống thường trú nhân (PR) truyền thống; kể cả Golden Visa 10 năm vẫn là visa có thời hạn phải gia hạn. Quốc tịch chỉ cấp rất hiếm qua đề cử đặc biệt (cho giữ song tịch), còn cửa nhập tịch thông thường gần như đóng.",
+    "spouseNote": "Lương từ 4.000 AED/tháng (hoặc 3.000 AED kèm chỗ ở) được bảo lãnh vợ/chồng, nhưng người đi kèm phải có Relative Work Permit của MOHRE và NOC mới được đi làm."
   },
   "United Kingdom": {
     "headline": "Anh vẫn giữ ILR 5 năm qua Skilled Worker (41.700 GBP/năm hoặc 33.400 GBP cho người mới), nhưng Graduate visa giảm còn 18 tháng từ 1/1/2027.",

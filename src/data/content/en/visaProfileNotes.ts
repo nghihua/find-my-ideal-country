@@ -68,6 +68,19 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "The 10-year 5-star PR card has two strict paths: senior roles or high pay/tax for 4 straight years (3+ years physical stay), or 5 years of marriage (9+ months/year in China plus funds). Naturalization is exceedingly rare and bans dual citizenship.",
     "spouseNote": "Spouses on Q1 or S1 dependent permits cannot automatically work and must qualify for their own separate work permit."
   },
+  "Croatia": {
+    "headline": "Croatia offers an 18-month Digital Nomad stay (no PR accrual), a 4-year EU Blue Card with an IT track, 3-year work permits, and restricted dual citizenship.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card (up to 4 years) needs €3,024/month gross (IT grads or 3 of 7 years’ experience); standard 3-year work permits start at €1,050/month.",
+      "unsponsored": "No unsponsored job-seeker visa; self-employment via a d.o.o. requires €26,544.56 capital and hiring at least 3 local/EEA full-time staff.",
+      "remote": "Digital Nomad stay needs €3,622.50/month (or €43,470/12m, €65,205/18m), runs up to 18 months with a 6-month gap before reapplying, and skips PR.",
+      "postgradBridge": "Prove €362.25/month plus €869.40 return fare, work 20 hrs/week, and get 12 months post-study to job-hunt; study years count 50% toward PR.",
+      "vocational": "Shortage trades (construction, hospitality, manufacturing) skip the HZZ labor test with HZZ approval, starting at €1,050/month for up to 3 years.",
+      "workingHoliday": "Croatia runs Working Holiday deals with select partner countries, not with Vietnam."
+    },
+    "settlementNote": "Long-term PR takes 5 continuous years (study counts 50%, Digital Nomad 0%) plus B1 Croatian. Citizenship takes 8 years, B1 Croatian, a civic exam, and usually renouncing prior nationality.",
+    "spouseNote": "EU Blue Card spouses join immediately with open work rights; standard work-permit holders usually wait 1–2 years; Digital Nomad dependents cannot work for Croatian employers."
+  },
   "Czech Republic": {
     "headline": "Czechia offers an accessible Employee Card pay floor, Živnostenský list freelancing, and dual citizenship, but study years count 50% toward PR and Vietnamese Apostilles are rejected.",
     "routeNotes": {
@@ -210,6 +223,28 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR takes 5 continuous years on an eligible permit like the EU Blue Card plus Latvian A2. Citizenship typically takes 5–10 years total with Latvian language, constitution, history, and anthem exams; dual citizenship is restricted for non-EU nationals, and Apostilles are accepted.",
     "spouseNote": "Spouses on family reunification tied to an EU Blue Card or work permit can work freely without a labor-market test, while Digital Nomad dependents get no automatic local work rights."
   },
+  "Lithuania": {
+    "headline": "EU Blue Card from €2,893.68/mo, 2+3-year Startup Visa, and 40 hr/wk student work rights, though there is no Digital Nomad visa and dual citizenship is restricted.",
+    "routeNotes": {
+      "sponsored": "Quota-exempt Blue Card starts at €3,617.10/mo (1.5x BDU) or €2,893.68/mo (1.2x BDU) in shortage fields; standard work TRPs share a 24,706 annual quota.",
+      "unsponsored": "Startup Visa requires Startup Lithuania approval, grants a 2-year TRP (extendable to 5 years), requires €13,836/yr in funds (1x 2026 MMA), and counts toward PR.",
+      "postgradBridge": "Degree students may work 40 hrs/wk and show €6,918/yr in funds; graduates get a 12-month job-seeker TRP, and study years count 100% toward PR upon graduation.",
+      "workingHoliday": "Lithuania has bilateral youth-mobility schemes with Canada, New Zealand, and Japan, but none with Vietnam."
+    },
+    "settlementNote": "PR opens after 5 continuous years plus Lithuanian A2 (€57) and Constitution (€21) exams. Citizenship takes 10 continuous years, the same exams, and generally renouncing prior nationality; Vietnam Apostilles are accepted.",
+    "spouseNote": "EU Blue Card and Startup Visa holders bypass the 2-year family-reunification wait, and spouses on reunion TRPs can work freely without a separate work permit."
+  },
+  "Luxembourg": {
+    "headline": "High salaries and a 5-year path to dual citizenship, though the EU Blue Card sets a single €65,652/yr floor across all sectors and Vietnam has no DNV or WHV.",
+    "routeNotes": {
+      "sponsored": "2026 EU Blue Card starts at €65,652/yr (ADEM-exempt, IT discount abolished); standard salaried permits need a 3-week ADEM check and €2,771.33/mo (€3,325.59 skilled).",
+      "unsponsored": "No offshore job-seeker visa; self-employed permits (travailleur indépendant) require a business plan, Ministry authorization, and proof of economic interest.",
+      "postgradBridge": "Show 80% REVIS (€1,555.52/mo) and work up to 15h/wk; master’s/PhD grads get 12 months to job-hunt or launch (study counts 50% toward PR, 100% toward citizenship).",
+      "workingHoliday": "Luxembourg runs a 12-month Working Holiday with 7 partners (AU, CA, CL, JP, NZ, KR, TW), not Vietnam."
+    },
+    "settlementNote": "EU long-term PR takes 5 years (study counts 50%) with an €80 fee and no language exam. Citizenship takes 5 years (study counts 100%) with €0 filing fee, Sproochentest (A2 speaking/B1 listening), the free Vivre ensemble course, and allows dual nationality.",
+    "spouseNote": "Spouses or registered partners joining an EU Blue Card or salaried permit holder get direct labor-market access to work or be self-employed without a separate work permit."
+  },
   "Malaysia": {
     "headline": "Easy near-home base for remote workers via DE Rantau ($24,000/yr tech) or Employment Pass work, though Malaysia doubled EP salary floors from 1/6/2026 and PR is tough.",
     "routeNotes": {
@@ -218,6 +253,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "MyPR permanent residence is strictly vetted with no automatic upgrade after holding an EP. Citizenship takes at least 10 of 12 years, Malay fluency, and renouncing prior nationality; Malaysia isn’t in Apostille, so Vietnamese documents still need consular legalization.",
     "spouseNote": "Dependant Pass holders under EP Cat I–III and DE Rantau dependents have no automatic work rights and need an employer to sponsor a separate EP or qualifying pass."
+  },
+  "Malta": {
+    "headline": "English-speaking EU/Schengen state: €42,000/yr Nomad (4-yr cap, no PR), €45,000 KEI and €30,000 SEI, but 5-yr EU PR requires A2 Maltese.",
+    "routeNotes": {
+      "sponsored": "Since Aug 2025, SEI requires €30,000/yr gross, EU Blue Card ~€38,100–€38,600+, and KEI €45,000/yr. Standard Single Permit first-time fee is €600.",
+      "unsponsored": "No general job-seeker visa without a local degree; Startup Residence requires €25,000 paid-up capital, an innovative business, and 183+ days/yr.",
+      "remote": "Nomad Residence Permit requires €42,000/yr gross, 5+ months/yr in Malta to renew up to 4 years total, and does not count toward PR.",
+      "postgradBridge": "Prove 75% of minimum wage (~€9,000/yr) and work 20 hrs/wk after 90 days; grads get 9 months to job-hunt, and study years do not count toward PR.",
+      "workingHoliday": "Malta runs Working Holiday agreements only with Australia, New Zealand, Japan, and Andorra, not Vietnam."
+    },
+    "settlementNote": "EU Long-Term Residence takes 5 continuous years on qualifying work permits (excluding study and Nomad), the I Belong course, and MQF Level 2 (A2) Maltese. Statutory naturalization is 5 years in 7 (English or Maltese) with dual citizenship allowed, though ministerial discretion makes approval uncertain and often slower.",
+    "spouseNote": "Standard Single Permit holders usually wait 1 year and need ~€22,728/yr net (€50,000+ gross for KEI/SEI fast-track) to sponsor a spouse, who still needs a separate work permit. Nomad dependents cannot work locally."
   },
   "Netherlands": {
     "headline": "English-friendly job market with a 12-month Zoekjaar permit (Dutch or top-200 grads) and 5-year PR, though study/Zoekjaar years don’t count toward PR and dual citizenship is restricted.",
@@ -359,6 +406,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR requires 3+ continuous taxed years on Non-B work or Non-O marriage, a Thai interview, and a tight 100/nationality/year quota. Citizenship usually takes 5 more years on PR, fluent Thai reading/writing, and a declaration of intent to renounce prior nationality.",
     "spouseNote": "Spouses on Non-O under a Non-B worker cannot work automatically and need their own Non-B and Work Permit; DTV dependents are also barred from Thai employers or local clients."
+  },
+  "United Arab Emirates": {
+    "headline": "The UAE offers 0% personal income tax via employer sponsorship, 5-year Green Visas, or 1-year Virtual Work, but has no standard PR or citizenship path.",
+    "routeNotes": {
+      "sponsored": "Standard 2-year work visas require an employer sponsor via MOHRE; a bachelor’s degree and AED 15,000/month qualify for a self-sponsored 5-year Green Visa.",
+      "unsponsored": "The 10-year Golden Visa requires AED 30,000/month basic salary or AED 2M property; the 60–120-day Job-Seeker visa covers MOHRE levels 1–3 or top-500 grads.",
+      "remote": "The 1-year Virtual Work Visa (ICP or GDRFA Dubai) requires remote work outside the UAE, USD 3,500/month income, UAE health insurance, and grants zero PR credit.",
+      "postgradBridge": "No automatic post-study work permit exists; graduates must secure an employer sponsor, apply for a 60–120-day Job-Seeker visa, or qualify for a Golden Visa."
+    },
+    "settlementNote": "The UAE has no traditional PR system; even the 10-year Golden Visa remains a renewable fixed-term residency. Citizenship is practically closed outside rare sovereign nominations (which allow dual nationality).",
+    "spouseNote": "Earning AED 4,000/month (or AED 3,000 plus housing) allows sponsoring a spouse, who cannot work automatically and needs an employer-filed MOHRE Relative Work Permit plus a sponsor NOC."
   },
   "United Kingdom": {
     "headline": "The UK keeps 5-year ILR via Skilled Worker (GBP 41,700/year standard, GBP 33,400 new-entrant), while the Graduate visa drops to 18 months from January 1, 2027.",
