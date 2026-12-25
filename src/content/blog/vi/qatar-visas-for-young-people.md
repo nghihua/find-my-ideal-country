@@ -1,7 +1,7 @@
 ---
 title: "Visa Qatar cho người trẻ muốn định cư"
 description: "Visa Qatar 2026: thuế thu nhập lương 0%, đã bỏ NOC khi đổi việc, không có Digital Nomad hay Apostille, thẻ thường trú giới hạn 100 suất/năm."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:03:51+07:00
 ---
 
 Qatar là điểm đến đi làm tích lũy tiền rất mạnh ở vùng Vịnh: **thuế thu nhập cá nhân trên lương 0%**, hạ tầng hiện đại, lại đã bỏ giấy không phản đối (**NOC**) khi đổi việc. Có điều giống phần lớn các nước Vùng Vịnh, nơi này hợp để **đi làm kiếm tiền vài năm**, chứ không hợp để đặt mục tiêu lấy [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) hay quốc tịch.

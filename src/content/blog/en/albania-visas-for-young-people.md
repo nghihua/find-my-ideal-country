@@ -1,7 +1,7 @@
 ---
 title: "Visa Albania cho người trẻ muốn định cư"
 description: "Visa Albania 2026: ngoài EU/Schengen, Digital Nomad tính vào PR 5 năm, thuế Person Fizik 0% đến 14 triệu ALL/năm (hết 2029), quốc tịch 7 năm giữ song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:44:05+07:00
 ---
 
 Albania ít ồn ào hơn các nước Tây Âu, chi phí sống mềm, lại có một điểm rất hiếm so với mặt bằng châu Âu: thẻ [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) ở đây **có tính vào [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) 5 năm**, và hộ kinh doanh nhỏ được **miễn thuế thu nhập 0%** tới tận cuối năm 2029.

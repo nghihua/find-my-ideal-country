@@ -1,7 +1,7 @@
 ---
 title: "Visa Montenegro cho người trẻ muốn định cư"
 description: "Visa Montenegro 2026: chưa vào EU/Schengen, Digital Nomad €1.800–€2.400/tháng miễn thuế (không tính PR), nhà đất €150.000, d.o.o. €5.000 thuế/năm."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:43:30+07:00
 ---
 
 Montenegro nằm sát Croatia trên bờ biển Adriatic, cảnh đẹp và đã dùng sẵn đồng euro (dù chưa vào EU hay Schengen). Hồi **17/1/2026**, nước này vừa siết lại luật cư trú cho người mua nhà và chủ công ty *d.o.o.*, đồng thời giữ diện [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) miễn thuế nhưng **không tính năm lên [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/)**.

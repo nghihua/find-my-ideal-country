@@ -1,7 +1,7 @@
 ---
 title: "Miễn visa, e-Visa, Visa on Arrival và visa dán khác nhau chỗ nào"
 description: "Phân biệt dễ hiểu 4 kiểu nhập cảnh phổ biến: miễn visa, e-Visa, Visa on Arrival và visa dán đại sứ quán, kèm lỗi hay gặp với hộ chiếu Việt Nam."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:08:36+07:00
 ---
 
 Mới tìm hiểu đi nước ngoài, rất nhiều bạn hay gộp chung *miễn visa*, *e-Visa* với *Visa on Arrival* làm một. Tới lúc ra sân bay mới tá hỏa vì thiếu giấy duyệt trước, hoặc tưởng sang du lịch rồi ở lại đi làm luôn được. Mình tách gọn 4 kiểu dưới đây cho dễ nhớ:

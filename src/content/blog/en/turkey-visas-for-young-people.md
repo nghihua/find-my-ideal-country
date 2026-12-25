@@ -1,7 +1,7 @@
 ---
 title: "Visa Thổ Nhĩ Kỳ cho người trẻ muốn định cư"
 description: "Visa Thổ Nhĩ Kỳ 2026: VN được e-Visa du lịch từ 9/2025 nhưng không có Digital Nomad; đi làm Çalışma İzni, 5 năm lên quốc tịch giữ song tịch, nhà đất $200k."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:44:05+07:00
 ---
 
 Tin vui cho người Việt đi du lịch Thổ Nhĩ Kỳ là từ **1/9/2025**, hộ chiếu phổ thông Việt Nam đã được xin thẳng [**e-Visa**](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) mà không còn bắt có sẵn visa Mỹ/Anh/Schengen nữa. Nhưng nếu bạn định ở hẳn để làm remote hay định cư thì phải cẩn thận: **Digital Nomad Visa không mở cho Việt Nam**, còn thẻ cư trú du lịch (*ikamet*) lại bị **siết ở hơn 1.169 khu phố**.

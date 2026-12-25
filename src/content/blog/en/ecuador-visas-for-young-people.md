@@ -1,7 +1,7 @@
 ---
 title: "Visa Ecuador cho người trẻ muốn định cư"
 description: "Visa Ecuador 2026: dùng USD, Digital Nomad $1.446/tháng (3× SBU) hay Profesional đều tính vào PR 21 tháng miễn thi tiếng, giữ song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:14:09+07:00
 ---
 
 Ecuador là một trong số rất ít nước Nam Mỹ dùng thẳng **đô la Mỹ (USD)**, mà lại cho **gần như mọi diện tạm trú (kể cả [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/)) tính thẳng vào [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) chỉ sau 21 tháng**, không thi tiếng và giữ được [song tịch](/vi/blog/how-dual-citizenship-works/). Điểm khó nằm ngay ở bước đầu: **hộ chiếu Việt Nam không được miễn visa du lịch** mà phải xin trước qua lãnh sự.

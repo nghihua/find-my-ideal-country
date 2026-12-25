@@ -1,7 +1,7 @@
 ---
 title: "Visa Ấn Độ cho người trẻ muốn định cư"
 description: "Visa Ấn Độ 2026: đi làm diện E cần lương từ 25.000 USD/năm, không có Digital Nomad hay PR tay nghề, nhập tịch 12 năm và cấm song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:03:23+07:00
 ---
 
 Nếu bạn định sang Ấn Độ đi làm vài năm trong ngành công nghệ, sản xuất hay quản lý dự án ở Bengaluru, Mumbai hay Delhi, diện visa lao động khá rõ ràng: có công ty [bảo lãnh](/vi/blog/what-is-employer-sponsorship-and-lmt/) và lương trên **25.000 USD/năm** là đi được. Ngược lại, nếu bạn tính đường ở hẳn lấy [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) hay làm remote dài hạn thì Ấn Độ **hầu như đóng kín**.

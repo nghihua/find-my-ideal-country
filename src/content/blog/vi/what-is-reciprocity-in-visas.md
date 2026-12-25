@@ -12,17 +12,17 @@ Trong luật xuất nhập cảnh, **đối ứng** nghĩa là **nước A chỉ
 
 Quyền lợi này không chỉ là miễn visa du lịch mà còn áp dụng cho nhiều loại thẻ khác:
 - **Working Holiday:** Hầu như nước nào cũng ký **song phương**. Vì vậy Úc (462) hay New Zealand mở cho Việt Nam, còn Canada, Nhật, Anh, Pháp, Đức thì chưa.
-- **Digital Nomad Visa (một số nước):** Ví dụ sắc lệnh **EO 86** của Philippines ghi rõ muốn xin DNV thì nước gốc của bạn cũng phải có diện tương tự cho công dân Philippines. **Nhật Bản** thì giới hạn DNV cho các nước được miễn visa ngắn hạn và có hiệp định tránh đánh thuế hai lần.
+- **Digital Nomad Visa (một số nước):** Ví dụ sắc lệnh **EO 86** của Philippines ghi rõ muốn xin diện này thì nước gốc của bạn cũng phải có diện tương tự cho công dân Philippines. **Nhật Bản** thì giới hạn Digital Nomad cho các nước được miễn visa ngắn hạn và có hiệp định tránh đánh thuế hai lần.
 - **Thẻ thường trú (PR) kết hôn hoặc hạn ngạch:** Như ở **Philippines**, cả diện kết hôn **13(a)** lẫn **13 Quota** đều đòi đối ứng. Vì Việt Nam thường bị xếp chưa đối ứng tương đương, vợ/chồng người Việt kết hôn với công dân Philippines hay phải nhận thẻ cư trú tạm **TRV** gia hạn từng năm thay vì lên thẳng PR 13(a).
 
-## 2. Nó không phải lỗi hồ sơ cá nhân
+## 2. Hồ sơ đẹp cỡ nào cũng không gỡ được
 
-Bị vướng **nguyên tắc đối ứng** không phải vì bạn thiếu tiền, thiếu bằng cấp hay hồ sơ xấu, mà do **thỏa thuận giữa hai chính phủ** chưa có. Bạn không thể tự "lách" hoặc nộp giải trình để vượt qua điều kiện này.
+Bị vướng **nguyên tắc đối ứng** không liên quan tới chuyện bạn thiếu tiền, thiếu bằng cấp hay hồ sơ yếu, mà do **hai nước chưa ký thỏa thuận**. Bạn không thể nộp giải trình hay xin du di để qua được bước này.
 
 ## 3. Nên làm gì khi gặp diện vướng đối ứng
 
 - **Kiểm tra danh sách quốc tịch trước khi tính tiền:** Đừng đọc bài blog tiếng Anh (vốn hay viết cho hộ chiếu Mỹ, Anh, EU) rồi mặc định hộ chiếu Việt Nam cũng dùng được diện đó.
-- **Xem diện thay thế:** Ví dụ không xin được DNV Nhật thì chuyển sang diện lao động hoặc du học; không có Working Holiday ở Đức thì cân nhắc *Ausbildung* hoặc *Chancenkarte*; vướng *13(a)* ở Philippines thì xác nhận trước với Cục Di trú về *TRV*.
+- **Xem diện thay thế:** Ví dụ không xin được Digital Nomad Nhật thì chuyển sang diện lao động hoặc du học; không có Working Holiday ở Đức thì cân nhắc *Ausbildung* hoặc *Chancenkarte*; vướng *13(a)* ở Philippines thì xác nhận trước với Cục Di trú về *TRV*.
 
 ## Tóm gọn cho ai lười đọc
 

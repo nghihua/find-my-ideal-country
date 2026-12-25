@@ -1,7 +1,7 @@
 ---
 title: "Visa Armenia cho người trẻ muốn định cư"
 description: "Visa Armenia 2026: từ 11/2026 đổi cổng sang mcs-permits.am và bỏ thẻ 10 năm; thuế IE IT 1%, PR và quốc tịch 3 năm giữ song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:14:57+07:00
 ---
 
 Armenia hay được đặt cạnh Georgia như một điểm trú chân chi phí mềm cho dân IT làm remote nhờ **thuế doanh thu ngành công nghệ chỉ 1%**, mốc xin [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) và nhập tịch đều là **3 năm** và được giữ [song tịch](/vi/blog/how-dual-citizenship-works/). Nhưng từ **1/11/2026**, nước này vừa thay đổi luật di trú khá lớn: đóng cổng cũ `workpermit.am`, tăng lệ phí thẻ và **bỏ cấp mới thẻ cư trú đặc biệt 10 năm**.

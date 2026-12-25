@@ -1,7 +1,7 @@
 ---
 title: "Visa Panama cho người trẻ muốn định cư"
 description: "Visa Panama 2026: VN không có Friendly Nations; Digital Nomad $36k/năm (9+9 tháng, không tính PR), nhà đất $300k–$500k, quốc tịch 5 năm bắt bỏ tịch cũ."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:44:05+07:00
 ---
 
 Panama là trung tâm tài chính dùng đô la Mỹ, lại đánh thuế theo lãnh thổ (thu nhập ngoài nước không bị đánh thuế tại chỗ) nên dân đầu tư và làm remote quốc tế rất thích. Có điều với hộ chiếu Việt Nam, ba thứ trên mạng hay quảng cáo nhất lại **không dễ dùng** như tưởng: **không có *Friendly Nations***, diện [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) không tính vào [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/), và **nhập tịch bắt buộc bỏ quốc tịch Việt Nam**.

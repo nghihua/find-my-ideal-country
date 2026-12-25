@@ -1,7 +1,7 @@
 ---
 title: "Visa Campuchia cho người trẻ muốn định cư"
 description: "Visa Campuchia 2026: đi làm cần EB + giấy phép MLVT, không có PR chuẩn hay Apostille, CM2H $100k lên thẻ 10 năm, nhập tịch 7 năm giữ song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:04:13+07:00
 ---
 
 Campuchia sát cạnh Việt Nam, đi lại dễ, hộ chiếu Việt Nam được miễn visa 30 ngày và có rất nhiều bạn trẻ qua Phnom Penh hoặc Siem Reap đi làm. Có điều chuyện gia hạn visa làm việc **EB** bây giờ đã khác xa mấy năm trước: Bộ Lao động (**MLVT**) siết rất gắt **giấy phép lao động** kèm mức phạt nặng, trong khi nước này lại **không có [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) chuẩn** cho người đi làm thường.

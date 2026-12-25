@@ -1,7 +1,7 @@
 ---
 title: "Visa Paraguay cho người trẻ muốn định cư"
 description: "Visa Paraguay 2026: VN có Visa on Arrival 30 ngày tại ASU; cư trú tạm 2 năm lên PR miễn thi tiếng, thuế ngoài nước 0%, quốc tịch 5 năm hạn chế song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:14:57+07:00
 ---
 
 Paraguay hay được cộng đồng làm remote gọi là "nơi dễ lấy [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) nhất Nam Mỹ": không đòi ký quỹ lớn, **thuế thu nhập ngoài nước 0%**, lại không bắt thi tiếng khi lên PR. Có điều nhiều bài cũ trên mạng vẫn viết "sang là xin PR thẳng", trong khi **Luật 6984/2022** đã bắt giữ **2 năm tạm trú trước**.

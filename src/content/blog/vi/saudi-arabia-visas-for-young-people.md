@@ -1,7 +1,7 @@
 ---
 title: "Visa Ả Rập Xê Út cho người trẻ muốn định cư"
 description: "Visa Ả Rập Xê Út 2026: thuế lương 0%, không có Digital Nomad; có 7 diện Premium Residency (vĩnh viễn 800k SAR), vợ/chồng Iqama mất phí 400 SAR/tháng."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:03:51+07:00
 ---
 
 Ả Rập Xê Út (Saudi Arabia) đang chi rất mạnh để hút nhân sự quốc tế làm các siêu dự án công nghệ, xây dựng, tài chính và y tế, với điểm cộng quen thuộc là **thuế thu nhập cá nhân trên lương 0%**. Năm 2024 nước này mở rộng thêm **7 diện *Premium Residency*** cho người muốn ở dài hạn không phụ thuộc công ty [bảo lãnh](/vi/blog/what-is-employer-sponsorship-and-lmt/), nhưng nếu bạn đi diện lao động *Iqama* thường thì sẽ **không tự tích lũy năm lên [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/)**.

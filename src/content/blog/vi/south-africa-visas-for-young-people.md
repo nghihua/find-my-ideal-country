@@ -1,7 +1,7 @@
 ---
 title: "Visa Nam Phi cho người trẻ muốn định cư"
 description: "Visa Nam Phi 2026: Digital Nomad 3 năm (R650.976/năm, không tính PR), General Work 100 điểm, Critical Skills lên PR 5 năm và giữ song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:14:32+07:00
 ---
 
 Nam Phi có nền kinh tế lớn nhất châu Phi và vừa cải tổ mạnh luật di trú từ cuối 2024–2025: mở **Remote Work Visitor Visa (tối đa 3 năm)**, chuyển diện đi làm **General Work** sang **thang 100 điểm**, và Tòa án Hiến pháp vừa cho phép giữ [song tịch](/vi/blog/how-dual-citizenship-works/) trở lại hồi tháng 5/2025.

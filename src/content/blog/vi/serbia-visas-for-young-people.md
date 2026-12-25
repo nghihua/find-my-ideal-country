@@ -1,7 +1,7 @@
 ---
 title: "Visa Serbia cho người trẻ muốn định cư"
 description: "Visa Serbia 2026: giấy phép đơn nhất 3 năm lên PR 3 năm miễn thi tiếng, vợ/chồng đi làm tự do, chưa có Digital Nomad và quốc tịch hạn chế song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:44:18+07:00
 ---
 
 Nếu hỏi nước châu Âu ngoài EU nào đang được dân IT và làm remote chuộng nhất vài năm gần đây, Serbia luôn nằm ở top đầu. Từ đợt cải cách năm 2024, nước này gộp giấy phép cư trú và lao động thành **Single Permit 3 năm**, rút thời gian chờ [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) xuống còn đúng **3 năm không thi tiếng**, và cho **vợ/chồng đi làm tự do ngay**.

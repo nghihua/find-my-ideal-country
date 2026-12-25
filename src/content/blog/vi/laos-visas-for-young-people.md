@@ -1,7 +1,7 @@
 ---
 title: "Visa Lào cho người trẻ muốn định cư"
 description: "Visa Lào 2026: đi làm cần LA-B2 + giấy phép MoLSW, chưa có Apostille hay Digital Nomad, nhập tịch 10 năm đòi đọc viết tiếng Lào và cấm song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:14:32+07:00
 ---
 
 Lào gần Việt Nam, đi lại dễ, hộ chiếu Việt Nam được miễn visa 30 ngày nên nhiều người trẻ qua Vientiane, Luang Prabang hay các khu kinh tế làm việc vài năm. Nhưng cũng giống Campuchia, muốn đi làm hợp pháp bạn phải làm đủ bộ **visa lao động `LA-B2` + giấy phép MoLSW + thẻ tạm trú**, còn chuyện xin [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) hay nhập tịch thì khá hạn chế và **cấm [song tịch](/vi/blog/how-dual-citizenship-works/)**.

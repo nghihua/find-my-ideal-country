@@ -1,7 +1,7 @@
 ---
 title: "Visa Peru cho người trẻ muốn định cư"
 description: "Visa Peru 2026: Rentista $1.000/tháng lên PR 3 năm miễn thi tiếng, vợ/chồng đi làm tự do; Digital Nomad chưa mở, quốc tịch sắp tăng từ 2 lên 5 năm."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T13:04:13+07:00
 ---
 
 Peru hay được nhắc tới trong nhóm các nước Nam Mỹ lấy [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) và nhập tịch khá nhanh với mức sống dễ chịu. Tuy nhiên tới cuối năm 2026, có hai thay đổi thực tế bạn cần biết trước: **Digital Nomad Visa dù đã ký luật từ 2023 nhưng vẫn chưa mở cổng nộp**, và **luật mới 32421 chuẩn bị kéo dài mốc quốc tịch từ 2 năm lên 5 năm**.
