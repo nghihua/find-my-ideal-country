@@ -284,6 +284,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR dài hạn xét sau 5 năm ở liên tục trên thẻ TRP đi làm, Blue Card hoặc Startup (không tính visa D Digital Nomad). Quốc tịch cần 8 năm ở hợp pháp kèm tiếng Estonia B1 và hạn chế song tịch.",
     "spouseNote": "Vợ/chồng theo thẻ TRP đi làm, Blue Card hoặc Startup TRP được tự do đi làm (nếu theo visa D Startup thì chủ phải đăng ký PPA); đi kèm Digital Nomad không được tự động làm tại chỗ."
   },
+  "Fiji": {
+    "headline": "Chưa có diện remote hay lao động kỳ nghỉ; đi làm cần công ty bảo lãnh, tự thân cần vốn đầu tư FJD 50.000 trở lên.",
+    "routeNotes": {
+      "sponsored": "Work Permit ngắn hạn (dưới 1 năm) hoặc dài hạn (tối đa 3 năm, gia hạn được); chủ phải chứng minh thiếu lao động Fiji và có kế hoạch đào tạo người bản xứ.",
+      "unsponsored": "Diện đầu tư từ FJD 50.000 (3 năm) đến FJD 250.000 (7 năm), tùy ngành nghề. Diện thu nhập đảm bảo yêu cầu từ 45 tuổi và gửi FJD 100.000 tại ngân hàng Fiji.",
+      "postgradBridge": "Student Permit không cho đi làm và không có visa ở lại tìm việc sau tốt nghiệp; muốn ở tiếp phải có công ty bảo lãnh Work Permit mới."
+    },
+    "settlementNote": "Có thể xin thường trú nhân sau 5 năm cư trú hợp pháp; xét quốc tịch khi ở 5 trên 10 năm gần nhất, biết tiếng Anh và được giữ song tịch.",
+    "spouseNote": "Vợ hoặc chồng đi kèm theo diện co-extensive chỉ được cư trú, không được tự do đi làm tại chỗ trừ khi xin Work Permit riêng."
+  },
   "Finland": {
     "headline": "Phần Lan vẫn thoáng đường du học (thẻ A, tìm việc 2 năm sau tốt nghiệp), nhưng luật 2024–2026 tăng PR lên 6 năm, quốc tịch 8 năm và siết tài chính.",
     "routeNotes": {
@@ -445,6 +455,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thẻ PR cần ở liên tục 5 năm trên thẻ tạm trú đủ chuẩn như EU Blue Card kèm tiếng Latvia A2. Quốc tịch thường mất tổng 5–10 năm tùy diện, phải thi tiếng Latvia, Hiến pháp, lịch sử, quốc ca, hạn chế song tịch với người ngoài EU và nhận tem Apostille.",
     "spouseNote": "Vợ/chồng đi theo diện Blue Card hoặc thẻ lao động được đi làm hợp pháp luôn, không cần xét thị trường lao động. Còn người đi kèm Digital Nomad không tự động được đi làm tại Latvia."
   },
+  "Liechtenstein": {
+    "headline": "Không có Digital Nomad hay Working Holiday; vào bằng Permit B diện chuyên gia bị siết hạn ngạch, PR 5 năm (A2) và quốc tịch 30 năm bắt bỏ tịch cũ.",
+    "routeNotes": {
+      "sponsored": "Chủ bảo lãnh xin Permit B diện chuyên gia/quản lý theo hạn ngạch rất hẹp, phải chứng minh không tuyển được người bản địa/EEA; tính PR.",
+      "postgradBridge": "Sinh viên hệ L được làm thêm tối đa 35% giờ học nếu đúng ngành và được duyệt; không có visa tìm việc sau tốt nghiệp, không tính PR."
+    },
+    "settlementNote": "Permit C cần 5 năm giữ Permit B liên tục, tiếng Đức A2 và thi công dân. Quốc tịch cần 30 năm (hoặc 10 năm qua bầu cử xã), Đức B1, bắt bỏ tịch cũ.",
+    "spouseNote": "Bảo lãnh vợ/chồng xét duyệt chặt theo thu nhập, nhà ở và bảo hiểm; quyền đi làm phụ thuộc loại thẻ của người bảo lãnh và sự chấp thuận từ APA."
+  },
   "Lithuania": {
     "headline": "EU Blue Card từ €2.893,68/tháng, Startup Visa 2+3 năm và du học làm 40 giờ/tuần, nhưng không có Digital Nomad Visa và hạn chế song tịch.",
     "routeNotes": {
@@ -511,6 +530,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Giữ Residente Temporal đủ 4 năm liên tục (trừ diện sinh viên) là lên PR không cần thi tiếng. Nhập tịch sau 5 năm (2 năm nếu cưới người Mexico hoặc có con sinh tại đây), thi tiếng Tây Ban Nha tầm A2 và lịch sử văn hóa; người nhập tịch phải ký bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng đi kèm diện Unidad Familiar được giảm 50% phí thẻ INM nhưng phải xin thêm giấy phép làm việc tại INM nếu muốn nhận việc hay kinh doanh tại chỗ."
   },
+  "Monaco": {
+    "headline": "Không thuế thu nhập, không visa làm từ xa hay Working Holiday; sống tại Monaco cần bảo lãnh việc làm khắt khe hoặc tiền gửi từ €500.000.",
+    "routeNotes": {
+      "sponsored": "Chủ phải qua xét duyệt ưu tiên tại Service de l’Emploi (công dân, cư dân, vùng giáp ranh); thẻ 1 năm, lên 3 rồi 10 năm.",
+      "unsponsored": "Phải xin visa D của Pháp trước, ký quỹ ngân hàng Monaco (thực tế từ €500.000, nhiều ngân hàng đòi €1M+), thuê nhà tại chỗ.",
+      "postgradBridge": "Thẻ sinh viên 1 năm gia hạn theo khóa học; không có visa ở lại tìm việc sau tốt nghiệp và cần chủ bảo lãnh để đi làm."
+    },
+    "settlementNote": "Cư trú liên tục 10 năm xin thẻ 10 năm; quốc tịch xét sau 10 năm đủ tuổi 18 theo Sắc lệnh Hoàng thân, không cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm cư trú cần tự xin giấy phép lao động riêng qua chủ lao động nếu muốn làm việc tại Monaco."
+  },
   "Montenegro": {
     "headline": "Chưa vào EU/Schengen, bắt bỏ quốc tịch cũ khi nhập tịch; có Digital Nomad 2+2 năm và mua nhà €150.000 nhưng đều không tính PR.",
     "routeNotes": {
@@ -550,6 +579,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Giữ Resident Visa đủ 2 năm đạt điều kiện sẽ lên PRV ra vào vĩnh viễn. Quốc tịch cần 5 năm giữ thẻ cư trú (ít nhất 240 ngày/năm và tổng 1.350 ngày), không thi tiếng khác ngoài tiếng Anh, giữ được song tịch và nhận tem Apostille.",
     "spouseNote": "Giữ AEWV nhóm nghề ANZSCO 1–3 lương từ 80% trung vị (28,00 NZD/giờ) thì bảo lãnh vợ/chồng sang đi làm tự do được (nhóm 4–5 siết hơn). Khi nộp SMC hay Green List thì vợ/chồng đi kèm được làm full-time."
+  },
+  "North Macedonia": {
+    "headline": "Không có diện làm việc từ xa hay lao động kỳ nghỉ; người Việt chủ yếu đi qua giấy phép lao động theo hạn ngạch hoặc mở công ty DOO/DOOEL vốn từ 5.000 EUR.",
+    "routeNotes": {
+      "sponsored": "Cần doanh nghiệp bảo lãnh qua hạn ngạch năm và xét thị trường lao động; giấy phép tạm trú cấp 1 năm, gia hạn được và tính vào mốc 5 năm thường trú.",
+      "unsponsored": "Có thể lập công ty DOO/DOOEL vốn tối thiểu 5.000 EUR rồi tự bổ nhiệm giám đốc để xin tạm trú làm việc; diện mua nhà 40.000 EUR chỉ dành cho EU/OECD.",
+      "postgradBridge": "Sinh viên hệ chính quy được làm tối đa 90 giờ/tháng trong năm học và toàn thời gian dịp hè; không có visa tìm việc sau tốt nghiệp."
+    },
+    "settlementNote": "Thường trú cần 5 năm ở liên tục (vắng tối đa 6 tháng/lần, 10 tháng tổng); quốc tịch cần 7 năm, tiếng Macedonia cơ bản và thường phải bỏ quốc tịch cũ.",
+    "spouseNote": "Người bảo lãnh cần cư trú hợp pháp 1 năm để xin đoàn tụ cho vợ/chồng; người đi kèm có thể xin giấy phép lao động riêng để đi làm tại địa phương."
   },
   "Norway": {
     "headline": "Lên PR khá nhanh sau 3 năm diện Skilled Worker (lương từ 545.400 NOK/năm), nhưng đại học hết miễn phí, năm học/tìm việc không tính PR và không có Digital Nomad.",
@@ -689,6 +728,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR sau 3 năm cư trú tạm thời liên tục, không thi tiếng. Nhập tịch sau thêm 3 năm PR (tổng 6 năm), không thi tiếng nhưng thường phải bỏ quốc tịch cũ.",
     "spouseNote": "Vợ hoặc chồng đi diện đoàn tụ gia đình theo người có giấy phép đơn nhất được đi làm tự do tại Serbia, không cần xin giấy phép lao động riêng."
+  },
+  "Seychelles": {
+    "headline": "Làm việc từ xa dễ tới 1 năm qua Workcation (€45), nhưng định cư lâu dài rất hẹp: cần GOP hoặc đầu tư lớn trên 1 triệu USD.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động xin xác nhận từ Bộ Lao động trước khi ICS cấp GOP (1–2 năm, gia hạn được), phí xử lý 1.000 SCR và 700 SCR mỗi tháng.",
+      "unsponsored": "Đầu tư trực tiếp từ 1 triệu USD trở lên có thể xin cư trú dài hạn; giấy phép tự doanh vẫn đòi hỏi duyệt lao động và hồ sơ chặt.",
+      "remote": "Chương trình Workcation cho ở từ 30 ngày đến 1 năm với phí €45, chứng minh đủ tiền sống, nhưng không được tính thời gian vào PR."
+    },
+    "settlementNote": "PR xét rất chọn lọc sau 5 năm cư trú hợp pháp diện đủ điều kiện; quốc tịch cần 5 năm PR hoặc 10–15 năm cư trú, thi 80% và cho song tịch.",
+    "spouseNote": "Giấy phép người phụ thuộc không cho phép làm việc tại Seychelles; vợ hoặc chồng muốn đi làm phải tự xin GOP riêng."
   },
   "Singapore": {
     "headline": "Singapore dễ cày tiền qua S Pass và Employment Pass (COMPASS), nhưng xét PR hoàn toàn không công khai công thức và quốc tịch cấm song tịch.",

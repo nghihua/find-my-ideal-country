@@ -1277,6 +1277,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Fiji": {
+    "blogSlug": "fiji-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit (Short/Long-Term)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor / Assured Income (45+)",
+        "savingsFloorUsd": 21645,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Permit (no PSW)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "no-work-or-no-dependents",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.immigration.gov.fj",
+      "https://www.foreignaffairs.gov.fj",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.finance.gov.fj",
+      "https://www.parliament.gov.fj"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Finland": {
     "blogSlug": "finland-visas-for-young-people",
     "routes": {
@@ -1992,6 +2040,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Liechtenstein": {
+    "blogSlug": "liechtenstein-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Permit B (Quota / AuG)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "closed"
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Permit L (No PSW)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 30,
+      "citizenshipYearsFastTrack": 10,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.llv.li/",
+      "https://www.gesetze.li/",
+      "https://www.integration.li/",
+      "https://www.uni.li/",
+      "https://www.hcch.net/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Lithuania": {
     "blogSlug": "lithuania-visas-for-young-people",
     "routes": {
@@ -2292,6 +2386,55 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Monaco": {
+    "blogSlug": "monaco-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Permis de Travail + Carte de Séjour",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Independent Means (€500k+ Deposit)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Card (No Job-Seeker Visa)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 10,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://monservicepublic.gouv.mc/",
+      "https://service-public-particuliers.gouv.mc/",
+      "https://www.gouv.mc/",
+      "https://www.france-visas.gouv.fr/",
+      "https://www.legimonaco.mc/",
+      "https://www.justice.mc/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Montenegro": {
     "blogSlug": "montenegro-visas-for-young-people",
     "routes": {
@@ -2470,6 +2613,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "accepted",
     "sources": [
       "https://www.immigration.govt.nz/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "North Macedonia": {
+    "blogSlug": "north-macedonia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit + TRP (Quota)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "DOO / DOOEL Founder TRP",
+        "savingsFloorUsd": 5350,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student TRP (No Job-Seeker)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A1",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "A1",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.mfa.gov.mk/",
+      "https://www.mvr.gov.mk/",
+      "https://av.gov.mk/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.refworld.org/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -3122,6 +3313,58 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.nsz.gov.rs/",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
       "https://www.paragraf.rs/propisi/zakon_o_strancima.html"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Seychelles": {
+    "blogSlug": "seychelles-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Gainful Occupation Permit (GOP)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor PR ($1M+) / Self-Employed",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Workcation Retreat Program",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 15,
+      "citizenshipYearsFastTrack": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "no-work-or-no-dependents",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.ics.gov.sc/",
+      "https://seychelles.govtas.com/",
+      "https://www.employment.gov.sc/",
+      "https://www.tourism.gov.sc/",
+      "https://www.mfa.gov.sc/",
+      "https://www.investinseychelles.com/",
+      "https://www.statehouse.gov.sc/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.seychelles.com/"
     ],
     "verifiedAt": "2026-12-25"
   },

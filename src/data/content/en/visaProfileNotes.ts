@@ -284,6 +284,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Long-term PR takes 5 continuous years on a work TRP, Blue Card, or Startup TRP (excluding Digital Nomad D visas). Citizenship takes 8 lawful years with B1 Estonian and restricts dual nationality.",
     "spouseNote": "Spouses on work TRP, Blue Card, or Startup TRP can work freely (under a Startup D visa, employers must register with PPA); Digital Nomad dependents get no automatic local work rights."
   },
+  "Fiji": {
+    "headline": "No digital nomad or working holiday visa. Work requires employer sponsorship; unsponsored routes start at FJD 50,000 investment or age 45+ savings.",
+    "routeNotes": {
+      "sponsored": "Short-term (up to 1 yr) or long-term (up to 3 yrs, renewable) Work Permit. Employer must prove no local Fijian is available and submit a training plan.",
+      "unsponsored": "Investor Permit starts at FJD 50,000 (3 yrs) to FJD 250,000+ (7 yrs). Assured Income Permit requires age 45+ and FJD 100,000 local bank deposit.",
+      "postgradBridge": "Student Permit bars employment and offers no post-study job-seeker visa. Graduates need a separate employer-sponsored Work Permit to stay."
+    },
+    "settlementNote": "PR is discretionary after 5 yrs lawful residence (Reg. 51). Citizenship requires 5 of the last 10 yrs residence, English, and allows dual citizenship.",
+    "spouseNote": "Spouses on a co-extensive dependent permit may reside in Fiji only; local employment requires their own separate Work Permit."
+  },
   "Finland": {
     "headline": "Finland stays welcoming for students (A permit plus a 2-year post-study visa), though 2024–2026 laws raised PR to 6 years, citizenship to 8, and tightened financial rules.",
     "routeNotes": {
@@ -445,6 +455,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR takes 5 continuous years on an eligible permit like the EU Blue Card plus Latvian A2. Citizenship typically takes 5–10 years total with Latvian language, constitution, history, and anthem exams; dual citizenship is restricted for non-EU nationals, and Apostilles are accepted.",
     "spouseNote": "Spouses on family reunification tied to an EU Blue Card or work permit can work freely without a labor-market test, while Digital Nomad dependents get no automatic local work rights."
   },
+  "Liechtenstein": {
+    "headline": "No Digital Nomad or Working Holiday visas. Entry relies on ultra-scarce quota Permit B sponsorship; Permit C takes 5 years (A2) and citizenship takes 30 years with renunciation required.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Permit B for indispensable managers/specialists under strict annual quotas; requires labor-market priority test (no local/EEA/Swiss hire). Counts toward PR.",
+      "postgradBridge": "Student Permit L allows study-related work up to 35% of study load with prior approval. No post-study job-seeker visa; temporary L-permit years generally do not count toward Permit C."
+    },
+    "settlementNote": "Permit C requires 5 continuous years on Permit B (Art. 27 Abs. 3 AuG), German A2, and a civics exam. Citizenship takes 30 years ordinary residence (or 10 years via municipal ballot vote), German B1, and mandatory renunciation of prior citizenship.",
+    "spouseNote": "Family reunification for third-country sponsors is tightly vetted (housing, income, insurance). Work rights depend on the sponsor’s permit status and APA approval."
+  },
   "Lithuania": {
     "headline": "EU Blue Card from €2,893.68/mo, 2+3-year Startup Visa, and 40 hr/wk student work rights, though there is no Digital Nomad visa and dual citizenship is restricted.",
     "routeNotes": {
@@ -511,6 +530,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Four consecutive years on non-student Residente Temporal lead straight to PR with no language exam. Citizenship takes 5 years (2 via a Mexican spouse or child) plus ~A2 Spanish and history exams; naturalized citizens must renounce their prior citizenship.",
     "spouseNote": "Spouses under Unidad Familiar get 50% off INM card fees but must apply separately to INM for permission to work or run a business locally."
   },
+  "Monaco": {
+    "headline": "Zero personal income tax, no remote or WHV route; residency requires strict employer sponsorship or a €500,000+ bank deposit.",
+    "routeNotes": {
+      "sponsored": "Employers must clear statutory hiring priority at Service de l’Emploi; permits progress from 1-year to 3-year and 10-year cards.",
+      "unsponsored": "Requires a French long-stay Type D visa first, local housing, and bank reference (commonly €500,000+ deposit, €1M+ at major banks).",
+      "postgradBridge": "1-year student residency tied to study; no post-study job-seeker visa exists, so working requires a separate sponsored permit."
+    },
+    "settlementNote": "10 years of continuous stay unlocks the 10-year card; citizenship needs 10 years after age 18, French, Prince’s decree, no dual nationality.",
+    "spouseNote": "Dependent spouses of foreign residents do not get automatic work rights and must obtain a separate employer-sponsored work permit."
+  },
   "Montenegro": {
     "headline": "Outside EU and Schengen with strict single-citizenship rules; Digital Nomad (2+2 yrs) and €150k property permits exist but exclude PR.",
     "routeNotes": {
@@ -550,6 +579,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Holding a Resident Visa for 2 years with conditions met upgrades to an indefinite PRV. Citizenship takes 5 resident years (240+ days/yr, 1,350+ days total) with no non-English exam, dual citizenship allowed, and Apostilles accepted.",
     "spouseNote": "AEWV holders in ANZSCO 1–3 jobs earning 80% of the median wage (28.00 NZD/hr) can sponsor an open partner work visa (levels 4–5 are tighter), and spouses get full-time work rights on SMC or Green List filings."
+  },
+  "North Macedonia": {
+    "headline": "No digital nomad or working holiday visa; Vietnamese nationals mainly use quota-bound work permits or a EUR 5,000 DOO/DOOEL company.",
+    "routeNotes": {
+      "sponsored": "Requires an employer sponsor under the annual quota and labor market test; 1-year renewable TRP counts toward the 5-year PR clock.",
+      "unsponsored": "Form a DOO/DOOEL with EUR 5,000 minimum capital and appoint yourself manager for a TRP; the EUR 40,000 property route is EU/OECD only.",
+      "postgradBridge": "Full-time students at approved programs may work up to 90 hours/month in term and full-time in summer; no post-study job-seeker visa exists."
+    },
+    "settlementNote": "PR takes 5 years continuous stay (max 6m single / 10m total absence); citizenship takes 7 years (was 8), basic Macedonian, and usually renunciation.",
+    "spouseNote": "Sponsor generally needs 1 year legal residence for family reunification; the spouse must obtain a separate work permit to work locally."
   },
   "Norway": {
     "headline": "Fast 3-year PR on a Skilled Worker permit (from 545,400 NOK/yr), though public universities now charge tuition, study/job-hunt years don’t count toward PR, and there’s no Digital Nomad visa.",
@@ -689,6 +728,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR (stalno nastanjenje) takes 3 years of continuous temporary residence with no language test. Citizenship takes 3 more years on PR (6 total) and generally requires renouncing prior citizenship.",
     "spouseNote": "Spouses on family reunification tied to a Single Permit holder receive automatic free access to the Serbian labor market without a separate work permit or labor market test."
+  },
+  "Seychelles": {
+    "headline": "Remote stays up to 1 year are simple via Workcation (€45), but long-term settlement is very selective (GOP or $1M+ investment).",
+    "routeNotes": {
+      "sponsored": "Employer secures Ministry of Employment clearance before ICS issues a GOP (1–2 yrs, renewable); SCR 1,000 processing plus SCR 700/month.",
+      "unsponsored": "Direct investment of $1M+ supports permanent residence after 5 years; self-employed GOPs still require strict Ministry of Employment approval.",
+      "remote": "Workcation Retreat Program covers 30 days to 1 year for €45 with proof of sufficient funds, no fixed income floor, and zero PR credit."
+    },
+    "settlementNote": "PR is very selective after 5 years on a qualifying permit; citizenship takes 5 years PR or 10–15 years total residence, 80% exam, dual allowed.",
+    "spouseNote": "A Dependent Permit does not grant local work rights; spouses or partners must obtain their own separate GOP to work."
   },
   "Singapore": {
     "headline": "Singapore is great for earning via S Pass and Employment Pass (COMPASS), but PR has no public formula and citizenship bans dual nationality.",
