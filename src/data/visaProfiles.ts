@@ -108,6 +108,55 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Antigua and Barbuda": {
+    "blogSlug": "antigua-and-barbuda-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "CIP ($230k+)",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed",
+        "programLabel": "NDR (ended Nov 2025)",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "programLabel": "Student Permit",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 4,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://immigration.gov.ag",
+      "https://cip.gov.ag",
+      "https://antigua-barbuda.com",
+      "https://foreignaffairs.gov.ag",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Argentina": {
     "blogSlug": "argentina-visas-for-young-people",
     "routes": {
@@ -892,6 +941,56 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Cabo Verde": {
+    "blogSlug": "cabo-verde-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Residence Permit (DGT)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Green Card (Real Estate)",
+        "savingsFloorUsd": 85600,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Remote Working Cabo Verde",
+        "savingsFloorUsd": 1605,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.ease.gov.cv",
+      "https://www.remoteworkingcaboverde.gov.cv/",
+      "https://www.gov.cv",
+      "https://www.embcv-usa.gov.cv",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.hcch.net/en/states/authorities/details3/?aid=799"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Cambodia": {
     "blogSlug": "cambodia-visas-for-young-people",
     "routes": {
@@ -1370,6 +1469,56 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Dominica": {
+    "blogSlug": "dominica-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit (Labour Division)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "CBI (EDF / Real Estate)",
+        "savingsFloorUsd": 200000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Work in Nature (WIN) Visa",
+        "incomeFloorUsd": 4167,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://windominica.gov.dm/",
+      "https://cbiu.gov.dm/",
+      "https://www.dominica.gov.dm/",
+      "https://labour.gov.dm/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Dominican Republic": {
     "blogSlug": "dominican-republic-visas-for-young-people",
     "routes": {
@@ -1513,6 +1662,60 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.gafi.gov.eg/",
       "https://www.manpower.gov.eg/",
       "https://www.nafeza.gov.eg/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "El Salvador": {
+    "blogSlug": "el-salvador-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Residencia Temporal Trabajo",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Inversionista / Freedom Visa",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Residencia Rentista",
+        "incomeFloorUsd": 1635,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prYearsFastTrack": 1,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 2,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.migracion.gob.sv/",
+      "https://rree.gob.sv/",
+      "https://adoptingelsalvador.gob.sv/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.asamblea.gob.sv/",
+      "https://www.imf.org/",
+      "https://www.vietcombank.com.vn/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -1897,6 +2100,152 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "accepted",
     "sources": [
       "https://migration.gov.gr/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Grenada": {
+    "blogSlug": "grenada-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit (Ministry of Labour)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "CBI (NTF $235k / Real Estate $270k)"
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Remote Employment Act 2021",
+        "incomeFloorUsd": 3086,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gov.gd/",
+      "https://www.mofa.gov.gd/",
+      "https://imagrenada.gd/",
+      "https://grenadaparliament.gd/",
+      "https://www.llca.gov.gd/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.puregrenada.com/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Guatemala": {
+    "blogSlug": "guatemala-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Trabajador Migrante (90/10 Quota)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Rentista (Direct PR) / Investor",
+        "incomeFloorUsd": 1250,
+        "savingsFloorUsd": 100000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Remote Worker (Acuerdo IGM-016-2025)",
+        "incomeFloorUsd": 2000,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://igm.gob.gt/",
+      "https://www.minex.gob.gt/din/26-visas-para-extranjeros",
+      "https://www.mintrabajo.gob.gt/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://agn.gt/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Honduras": {
+    "blogSlug": "honduras-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Work Permit / Permiso Especial (90/10 Quota)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Rentista / Pensionado / Inversionista",
+        "incomeFloorUsd": 2500,
+        "savingsFloorUsd": 50000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 3,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://inm.gob.hn/",
+      "https://www.sgjd.gob.hn/",
+      "https://www.trabajo.gob.hn/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -3475,6 +3824,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Nicaragua": {
+    "blogSlug": "nicaragua-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Residencia Temporal (Art. 14 90/10)",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Rentista / Pensionado / Inversionista",
+        "incomeFloorUsd": 750,
+        "savingsFloorUsd": 30000,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 4,
+      "citizenshipYearsFastTrack": 2,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.mint.gob.ni/migracion/tramites/solicitud-de-residencia-temporal",
+      "https://www.mint.gob.ni/migracion/tramites/solicitud-de-residencia-permanente",
+      "https://tramitesconsulares.mint.gob.ni/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.asamblea.gob.ni/",
+      "https://ni.usembassy.gov/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "North Macedonia": {
     "blogSlug": "north-macedonia-visas-for-young-people",
     "routes": {
@@ -4116,6 +4513,102 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.rdb.rw",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
       "https://www.visitrwanda.com"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Saint Kitts and Nevis": {
+    "blogSlug": "saint-kitts-and-nevis-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Work Permit (Ministry of Labour)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Citizenship by Investment (CBI)",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 7,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 14,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.ciu.gov.kn",
+      "https://evisa.stkittsnevisonline.com/",
+      "https://www.knatravelform.kn",
+      "https://mofa.gov.kn",
+      "https://www.gov.kn",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://lawcommission.gov.kn"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Saint Lucia": {
+    "blogSlug": "saint-lucia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit (Dept. of Labour)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "CIP ($240k NEF / $300k RE or Bond)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Live It Saint Lucia (12 mo)",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.govt.lc/",
+      "https://www.stlucia.org/en/liveit/",
+      "https://cipsaintlucia.com/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://travelslu.govt.lc/",
+      "https://externalaffairs.gov.lc/"
     ],
     "verifiedAt": "2026-12-25"
   },

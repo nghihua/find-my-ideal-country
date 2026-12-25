@@ -26,6 +26,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Renewals step through 1+2+2+3 years (5 years for Spanish, French, or Portuguese citizens) to reach a 10-year card with A1 Catalan. Citizenship takes 20 continuous years (10 if educated locally or born to 10-year resident parents), a Catalan exam, and renouncing prior nationality.",
     "spouseNote": "Spouses of active residents (usually applying after 3 months) can work if their contract fits the quota; passive-residency dependents cannot take local paid work."
   },
+  "Antigua and Barbuda": {
+    "headline": "No active digital nomad visa after NDR closed in Nov 2025; 4-year work-based PR, 7-year naturalization, or direct CIP from $230,000, dual citizenship allowed.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Work Permit via the Ministry of Labour requires a labour market test, annual renewal, and counts toward 4-year PR.",
+      "unsponsored": "CIP grants direct citizenship from $230,000 (NDF), $260,000 (UWI, family of 6+), or $300,000 (real estate held 5 years), plus government and due-diligence fees."
+    },
+    "settlementNote": "Four continuous years of lawful stay qualify for a renewable 3-year Resident Permit; naturalization follows a 7-year frame (5 of 7 years) with dual citizenship allowed.",
+    "spouseNote": "Dependents of work permit holders do not receive automatic work rights and must obtain their own employer-sponsored Work Permit to work locally."
+  },
   "Argentina": {
     "headline": "Fast settlement with 3-year PR, 2-year citizenship, and dual nationality, though DNU 366/2025 resets the 2-year clock if you leave even once.",
     "routeNotes": {
@@ -192,6 +201,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "National PR and EU long-term residence take 5 continuous years (no language test). Citizenship adds 5 years on PR, a 20-question Bulgarian/civics exam, and usually renouncing prior nationality.",
     "spouseNote": "EU Blue Card spouses apply immediately; ERPR waits 1 year with conditional work access. Digital Nomad dependents cannot work for Bulgarian employers."
   },
+  "Cabo Verde": {
+    "headline": "Vietnamese passports need a prior visa; Remote Working is limited to EU/North America/CPLP/ECOWAS, while property Green Card starts at €80,000.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Autorização de Residência requires a DGT-approved contract; temporary permits renew periodically and count toward the 5-year PR mark.",
+      "unsponsored": "Permanent residence Green Card via real estate starts at €80,000 (below-average GDP areas) or €120,000 (average/above), with no minimum stay.",
+      "remote": "6+6 months with a €1,500 solo (€2,700 family) 6-month average bank balance; restricted to Europe/North America/CPLP/ECOWAS citizens or residents, no PR credit."
+    },
+    "settlementNote": "Both PR and citizenship require 5 years of legal residence; naturalization requires Portuguese proficiency and Cabo Verde allows dual citizenship.",
+    "spouseNote": "Dependent spouses on family reunification permits don’t get automatic work rights and must obtain separate work authorization."
+  },
   "Cambodia": {
     "headline": "No standard PR card or digital nomad visa; long-term work uses the EB extension plus MLVT work permit.",
     "routeNotes": {
@@ -300,6 +319,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR takes 8 years by default (4 years if you meet continuous work, high-income, and Prøve i Dansk 2 criteria). Citizenship takes 9 lawful years, active PR, self-sufficiency, Prøve i Dansk 3 (B2), a civic test, and allows dual nationality.",
     "spouseNote": "Spouses or legal partners of Pay Limit or Positive List workers get full rights to take employment or run a business in Denmark."
   },
+  "Dominica": {
+    "headline": "Dominica grants 21-day visa-free tourist entry, offers the 18-month WIN remote visa, and runs a 200,000 USD CBI program.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored work permits through the Labour Division renew annually at 800 XCD (non-CARICOM), require local labor checks, and count toward PR.",
+      "unsponsored": "Citizenship by Investment requires a 200,000 USD EDF contribution or 200,000 USD approved real estate purchase plus mandatory government fees.",
+      "remote": "Work in Nature (WIN) permits up to 18 months of remote stay with 50,000 USD/year income, a 100 USD application fee, and 800 USD solo fee; no PR credit."
+    },
+    "settlementNote": "Permanent residence is eligible after 5 years of legal stay and naturalization after 7 years of ordinary residence (or directly via CBI); dual citizenship is allowed.",
+    "spouseNote": "Accompanying dependents receive stay rights but must obtain their own employer-sponsored work permit to work legally in Dominica."
+  },
   "Dominican Republic": {
     "headline": "No standalone digital nomad or working holiday visa; stands out for its $2,000/mo Rentista route, $200k investor direct PR, and fast-track citizenship.",
     "routeNotes": {
@@ -328,6 +357,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "No standard work-to-PR card exists; residents renew temporary permits. Citizenship opens after 10 continuous legal years with Arabic knowledge, and dual nationality needs Interior Ministry permission.",
     "spouseNote": "Dependent residency grants stay only and no automatic work rights. Spouses must secure their own employer-sponsored Ministry of Labour work permit to work locally."
+  },
+  "El Salvador": {
+    "headline": "No dedicated digital nomad or working holiday visa; most practical routes are Rentista ($1,635/mo, 90 days/yr presence) or employer-sponsored work.",
+    "routeNotes": {
+      "sponsored": "Requires a local employer within the 90/10 staff quota (max 10% foreign) and 85/15 payroll cap. Issued for 1–2 years, renewable, and counts toward PR.",
+      "unsponsored": "Investor residency or the Freedom Visa ($1M BTC/USDT contribution for direct citizenship, capped at 1,000/yr). No independent job-seeker visa.",
+      "remote": "No standalone nomad visa; remote earners use Rentista (4× minimum wage, $1,635/mo foreign income). Only 90 days/yr presence required since Mar 2026."
+    },
+    "settlementNote": "Permanent residence after 1 yr (Rentista) or 3 yrs (general); citizenship after 5 yrs total residence with basic Spanish; dual citizenship is allowed.",
+    "spouseNote": "Dependent spouses on accompaniment residency cannot automatically work locally; they need their own work permit or independent work residency."
   },
   "Estonia": {
     "headline": "Estonia welcomes tech talent and founders via the EU Blue Card and Startup Visa (plus an 18-month max Digital Nomad visa that skips PR), though it restricts dual citizenship.",
@@ -414,6 +453,35 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "EU PR takes 5 continuous years (study years count 50%), while citizenship needs 7 qualifying years (183+ days/yr), tax records, and passing the PEGP B1 Greek exam. Dual citizenship is allowed and Vietnam Apostilles work after 11/9/2026.",
     "spouseNote": "Spouses of Blue Card or qualifying work-permit holders can work or run a business right away without a separate permit, while Digital Nomad dependents can’t work for Greek employers."
+  },
+  "Grenada": {
+    "headline": "Vietnamese passports require a prior visa; employer-sponsored work permits and CBI lead, while the remote-work permit rollout stays limited.",
+    "routeNotes": {
+      "sponsored": "Employers must advertise locally for three weeks before applying to the Ministry of Labour; annual permits count toward lawful residence.",
+      "unsponsored": "Grenada’s CBI requires a $235,000 NTF donation or $270,000 approved real estate share, granting direct citizenship with US E-2 treaty eligibility.",
+      "remote": "The Remote Employment Act 2021 sets EC$100,000/yr income (about $3,086/mo) and a $1,500 fee for 12 months, though operational rollout remains limited."
+    },
+    "settlementNote": "Under Immigration Act practice, permanent residence generally needs 2 years’ lawful stay; naturalization needs 5 of 7 years and allows dual citizenship.",
+    "spouseNote": "Dependent spouses do not get automatic work rights and must obtain their own Ministry of Labour work permit sponsored by a local employer."
+  },
+  "Guatemala": {
+    "headline": "Category C tourist entry, yet workable remote-worker residency (since Oct 2025, PR-eligible) and direct-PR Rentista at $1,250/mo.",
+    "routeNotes": {
+      "sponsored": "Requires local sponsorship, a guarantor, and a MINTRAB work permit under Guatemala’s 90/10 headcount and 85/15 payroll quotas.",
+      "unsponsored": "Rentista grants direct PR at $1,250/month passive income (+$300/dependent). Investor starts as temporary residency from $100,000 USD.",
+      "remote": "No standalone DNV label, but Acuerdo IGM-016-2025 offers 1–5 year remote-worker residency at $2,000/month ($3,000 with dependents), counting toward PR."
+    },
+    "settlementNote": "Five years of continuous temporary residency leads to PR with no language exam. Naturalization takes 5 years (or 10 cumulative) with Spanish exams; dual citizenship is restricted.",
+    "spouseNote": "Dependent spouses receive temporary residency but must secure their own MINTRAB work permit before taking local employment."
+  },
+  "Honduras": {
+    "headline": "Residency via employer sponsorship (90/10 quota) or Rentista/Investor options; no standalone remote-work visa and restricted dual citizenship.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored STSS work permit and residency are capped at 10% foreign headcount and 15% of payroll under Labor Code Art. 11.",
+      "unsponsored": "Rentista requires $2,500/mo passive income, Pensionado $1,500/mo pension, or Inversionista $50,000 minimum investment."
+    },
+    "settlementNote": "PR after 5 years of temporary residence. Citizenship after over 3 years’ continuous residence requires Spanish and usually renouncing prior citizenship.",
+    "spouseNote": "Dependent residency allows spouses to live in Honduras, but working locally requires a separate STSS work permit and employer sponsorship."
   },
   "Hungary": {
     "headline": "Clear 3-year National PR path via the EU Blue Card (from 1,001,048 HUF/mo gross), while the White Card and Guest Worker permits don’t count toward settlement.",
@@ -750,6 +818,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Holding a Resident Visa for 2 years with conditions met upgrades to an indefinite PRV. Citizenship takes 5 resident years (240+ days/yr, 1,350+ days total) with no non-English exam, dual citizenship allowed, and Apostilles accepted.",
     "spouseNote": "AEWV holders in ANZSCO 1–3 jobs earning 80% of the median wage (28.00 NZD/hr) can sponsor an open partner work visa (levels 4–5 are tighter), and spouses get full-time work rights on SMC or Green List filings."
   },
+  "Nicaragua": {
+    "headline": "Vietnamese ordinary passports require prior Category C Visa Consultada; 90/10 quota, no remote visa, automatic 3-yr PR repealed, and dual citizenship banned from Jan 2026.",
+    "routeNotes": {
+      "sponsored": "One-year renewable temporary work residency requires a MITRAB-certified contract under Article 14’s 90% Nicaraguan / 10% foreign staff quota unless an exception applies.",
+      "unsponsored": "Rentista ($750 historic floor, up to $1,250 cited in practice), Pensionado (age 45+), and Inversionista ($30,000 minimum) now run as temporary residency under DGME."
+    },
+    "settlementNote": "Law 1228 ended automatic permanent residency after 3 temporary years. Since Jan 16, 2026, Law 1268 bans dual citizenship except for Central Americans by birth.",
+    "spouseNote": "Dependent residency grants stay rights only, not automatic work authorization; spouses need their own MITRAB-certified contract and work permit to work locally."
+  },
   "North Macedonia": {
     "headline": "No digital nomad or working holiday visa; Vietnamese nationals mainly use quota-bound work permits or a EUR 5,000 DOO/DOOEL company.",
     "routeNotes": {
@@ -887,6 +964,25 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Class L-1 permanent residence requires 10 years of legal stay with no language exam. Citizenship takes 15 continuous years, an official-language oath (Kinyarwanda, English, or French), and allows dual nationality.",
     "spouseNote": "Spouses receive an M2 dependent permit matching the principal’s validity, but need their own separate work permit to take paid local employment."
+  },
+  "Saint Kitts and Nevis": {
+    "headline": "No active digital nomad visa; annual Work Permits count toward ~7-year PR, with 14-year naturalization or direct CBI from $250,000 USD.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Work Permits require a local labour market test (typically 3 weeks of ads), renew annually, and count toward long-term residence.",
+      "unsponsored": "The CBI programme grants direct citizenship from $250,000 USD (SISC), $325,000 USD (approved real estate), or $600,000 USD (private home), plus fees."
+    },
+    "settlementNote": "Permanent residence typically opens after 7 years of continuous lawful stay. Citizenship under the 1984 Act takes 14 years of ordinary residence (or direct CBI) and allows dual nationality.",
+    "spouseNote": "Spouses may hold dependent residency, but employment rights are not automatic; taking local work requires their own Work Permit and labour market test."
+  },
+  "Saint Lucia": {
+    "headline": "Remote workers get Live It for 12 months (EC$190 fee), while long-term settlement relies on work permits or CIP from $240,000 USD.",
+    "routeNotes": {
+      "sponsored": "Employers apply for a work permit through the Department of Labour after proving local recruitment efforts; renewed annually.",
+      "unsponsored": "CIP grants direct citizenship from $240,000 USD (NEF donation) or $300,000 USD in approved real estate or bonds plus fees.",
+      "remote": "Live It allows up to 12 months for EC$190 with no fixed income floor, bars local employment, and does not count toward PR."
+    },
+    "settlementNote": "Permanent residence typically requires 5 years of legal stay and citizenship 7 years (or direct via CIP); dual citizenship is allowed.",
+    "spouseNote": "Dependent spouses do not get automatic work rights and must obtain their own employer-sponsored work permit."
   },
   "Saudi Arabia": {
     "headline": "Zero personal income tax on salaries, no remote-work or post-study job-seeker visa, and paid Premium Residency as the only clear permanent-stay path.",

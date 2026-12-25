@@ -26,6 +26,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Gia hạn theo nấc 1+2+2+3 năm (dân Tây Ban Nha, Pháp, Bồ Đào Nha còn 5 năm) để lên thẻ 10 năm kèm tiếng Catalan từ A1. Quốc tịch cần 20 năm ở liên tục (10 năm nếu học hoặc sinh tại đây có cha mẹ ở 10 năm), thi Catalan và phải bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng theo diện cư trú chủ động (thường nộp sau 3 tháng) được đi làm nếu đăng ký hợp đồng đúng hạn ngạch; diện thụ động bị cấm làm hưởng lương tại chỗ."
   },
+  "Antigua and Barbuda": {
+    "headline": "Visa làm từ xa NDR đã dừng từ 11/2025; xin thường trú sau 4 năm làm việc, quốc tịch 7 năm hoặc đầu tư CIP từ 230.000 USD, giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Work Permit do Bộ Lao động xét theo kiểm tra thị trường nội địa, gia hạn hàng năm và tính vào mốc 4 năm xin thường trú.",
+      "unsponsored": "Đầu tư quốc tịch (CIP) từ 230.000 USD (quỹ NDF), 260.000 USD (UWI từ 6 người) hoặc 300.000 USD (bất động sản), chưa gồm phí hồ sơ."
+    },
+    "settlementNote": "Đủ 4 năm cư trú hợp pháp liên tục được xin thường trú (cấp 3 năm/lần). Nhập tịch diện thường cần 7 năm hoặc đi qua CIP; cho phép song tịch.",
+    "spouseNote": "Vợ/chồng theo diện phụ thuộc được cư trú kèm nhưng không tự động đi làm; muốn làm việc tại chỗ phải xin Work Permit riêng."
+  },
   "Argentina": {
     "headline": "PR 3 năm, quốc tịch 2 năm và giữ song tịch, nhưng luật mới DNU 366/2025 không cho rời Argentina dù 1 ngày trong 2 năm chờ quốc tịch.",
     "routeNotes": {
@@ -192,6 +201,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR và cư trú dài hạn EU cần 5 năm liên tục (miễn thi tiếng). Quốc tịch cần thêm 5 năm trên PR, thi tiếng Bulgaria và thường phải bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo Blue Card xin đoàn tụ ngay; ERPR đợi 1 năm. Diện Digital Nomad không được làm cho chủ Bulgaria, muốn đi làm phải tự xin giấy phép."
   },
+  "Cabo Verde": {
+    "headline": "Hộ chiếu Việt Nam cần xin visa trước; Remote Working giới hạn khu vực, còn thẻ xanh mua nhà từ 80.000 EUR, 5 năm lên quốc tịch và giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Cần chủ bảo lãnh, hợp đồng được DGT phê duyệt; thẻ tạm trú gia hạn theo chu kỳ và tính vào mốc 5 năm thường trú.",
+      "unsponsored": "Thẻ xanh mua bất động sản từ 80.000 EUR (vùng GDP thấp) hoặc 120.000 EUR (vùng trung bình trở lên), không đòi lưu trú tối thiểu.",
+      "remote": "Hạn 6+6 tháng, số dư TB 1.500 EUR/người (2.700 EUR/gia đình); chỉ mở cho công dân/cư dân châu Âu, Bắc Mỹ, CPLP, ECOWAS, không tính PR."
+    },
+    "settlementNote": "Thường trú và quốc tịch đều cần 5 năm cư trú hợp pháp; nhập tịch cần tiếng Bồ Đào Nha và cho phép song tịch.",
+    "spouseNote": "Vợ/chồng theo diện đoàn tụ gia đình không tự động được đi làm tại chỗ, cần xin giấy phép lao động riêng."
+  },
   "Cambodia": {
     "headline": "Không có PR thông thường hay visa làm việc từ xa; đi làm cần gia hạn EB kèm giấy phép lao động MLVT.",
     "routeNotes": {
@@ -300,6 +319,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR mốc chuẩn 8 năm (rút còn 4 năm nếu làm việc liên tục, thu nhập cao và đỗ tiếng Đan Mạch Prøve i Dansk 2). Quốc tịch đòi 9 năm ở hợp pháp, đang giữ PR, tự chủ tài chính, đỗ Prøve i Dansk 3 (B2) kèm thi công dân và cho giữ song tịch.",
     "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp theo diện Pay Limit hay Positive List được đi làm thuê lẫn tự kinh doanh thoải mái tại Đan Mạch."
   },
+  "Dominica": {
+    "headline": "Miễn visa du lịch 21 ngày, có visa làm từ xa WIN 18 tháng (50.000 USD/năm) và đầu tư nhập tịch CBI từ 200.000 USD, giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Giấy phép lao động do chủ bảo lãnh cấp từng năm qua Bộ Lao động, phí 800 XCD cho công dân ngoài CARICOM, có kiểm tra thị trường và tính PR.",
+      "unsponsored": "Đầu tư nhập tịch (CBI) cần đóng góp tối thiểu 200.000 USD vào quỹ EDF hoặc mua bất động sản được duyệt từ 200.000 USD.",
+      "remote": "Visa làm từ xa WIN cho ở tối đa 18 tháng với thu nhập từ 50.000 USD/năm, phí đơn 100 USD cộng 800 USD cá nhân, không tính PR."
+    },
+    "settlementNote": "Đủ điều kiện xin PR sau 5 năm cư trú hợp pháp và nhập tịch sau 7 năm cư trú thường xuyên (hoặc đi thẳng qua CBI); cho phép song tịch.",
+    "spouseNote": "Người phụ thuộc đi cùng được cư trú nhưng phải tự xin giấy phép lao động riêng qua chủ sử dụng lao động nếu muốn làm việc tại Dominica."
+  },
   "Dominican Republic": {
     "headline": "Không có visa du mục số hay Lao động Kỳ nghỉ. Nổi bật nhờ diện Rentista 2.000 USD/tháng, đầu tư 200.000 USD lên thẳng thường trú và quốc tịch nhanh.",
     "routeNotes": {
@@ -328,6 +357,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Không có thẻ PR chuẩn theo diện đi làm, chỉ gia hạn tạm trú. Đủ 10 năm cư trú hợp pháp có thể xin nhập tịch kèm tiếng Ả Rập; song tịch cần Bộ Nội vụ duyệt.",
     "spouseNote": "Vợ hoặc chồng nhận thẻ tạm trú phụ thuộc để ở cùng, nhưng không tự được đi làm. Muốn làm tại chỗ phải có công ty bảo lãnh xin giấy phép lao động riêng."
+  },
+  "El Salvador": {
+    "headline": "Không có visa làm từ xa riêng hay Working Holiday; thực tế nhất là diện Rentista 1.635 USD/tháng (chỉ cần ở 90 ngày/năm), 1 năm lên PR và giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Cần chủ bảo lãnh, hạn ngạch tối đa 10% nhân sự và 15% quỹ lương nước ngoài. Cấp 1–2 năm, gia hạn được và tính xét thường trú.",
+      "unsponsored": "Có diện nhà đầu tư hoặc Freedom Visa (đóng góp 1 triệu USD BTC/USDT để nhập tịch, tối đa 1.000 suất/năm). Không có diện tự tìm việc.",
+      "remote": "Chưa có visa riêng; người làm từ xa dùng diện Rentista (4 lương tối thiểu, 1.635 USD/tháng thu nhập ngoài nước). Chỉ cần ở 90 ngày/năm từ 3/2026."
+    },
+    "settlementNote": "Thường trú sau 1 năm diện Rentista hoặc 3 năm diện chung; nhập tịch sau 5 năm cư trú (tiếng Tây Ban Nha cơ bản), cho phép song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm diện phụ thuộc không tự động đi làm tại chỗ; cần xin giấy phép lao động riêng hoặc chuyển sang diện cư trú có quyền làm việc."
   },
   "Estonia": {
     "headline": "Estonia chuộng dân tech và founder qua EU Blue Card, Startup Visa (Digital Nomad tối đa 18 tháng không tính lên PR), nhưng hạn chế giữ song tịch.",
@@ -414,6 +453,35 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Lên PR EU mất 5 năm ở liên tục (năm học tính 50%), còn quốc tịch cần 7 năm (ở ít nhất 183 ngày/năm), đóng thuế đầy đủ và đỗ thi tiếng Hy Lạp B1 (PEGP). Hy Lạp cho giữ song tịch và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
     "spouseNote": "Vợ/chồng đi theo người giữ Blue Card hoặc thẻ lao động đủ chuẩn được tự do đi làm, tự kinh doanh ngay. Riêng vợ/chồng diện Digital Nomad không được làm cho chủ tại Hy Lạp."
+  },
+  "Grenada": {
+    "headline": "Hộ chiếu Việt Nam cần xin visa trước; giấy phép lao động và CBI là hai hướng chính, visa làm từ xa còn hạn chế, cho phép song tịch.",
+    "routeNotes": {
+      "sponsored": "Doanh nghiệp phải đăng tuyển nội địa 3 tuần trước khi xin giấy phép tại Bộ Lao động; gia hạn hàng năm và tính vào thời gian cư trú.",
+      "unsponsored": "Đầu tư quốc tịch (CBI) cần đóng 235.000 USD vào quỹ NTF hoặc bất động sản duyệt sẵn từ 270.000 USD; có hiệp ước E-2 với Mỹ.",
+      "remote": "Đạo luật 2021 đặt ngưỡng thu nhập 100.000 XCD/năm (~3.086 USD/tháng), phí 1.500 USD/12 tháng, nhưng khâu cấp thực tế còn chậm."
+    },
+    "settlementNote": "Cư trú hợp pháp khoảng 2 năm có thể xét thường trú; nhập tịch thường cần 5 năm trong 7 năm trước và cho phép song tịch.",
+    "spouseNote": "Vợ/chồng theo diện phụ thuộc không tự động đi làm mà phải xin giấy phép lao động riêng qua công ty bảo lãnh tại địa phương."
+  },
+  "Guatemala": {
+    "headline": "Visa du lịch diện C, nhưng từ 10/2025 mở cư trú làm từ xa (2.000 USD/tháng, tính PR) và Rentista 1.250 USD/tháng lên thẳng thường trú.",
+    "routeNotes": {
+      "sponsored": "Cần doanh nghiệp bảo lãnh và giấy phép MINTRAB, vướng hạn ngạch tối đa 10% lao động nước ngoài và 15% quỹ lương.",
+      "unsponsored": "Diện Rentista cần 1.250 USD/tháng thu nhập thụ động và lên thẳng thường trú. Diện đầu tư cần tối thiểu 100.000 USD.",
+      "remote": "Theo Acuerdo IGM-016-2025, người làm từ xa cho công ty nước ngoài có thể xin tạm trú 1–5 năm với mức 2.000 USD/tháng, có tính thường trú."
+    },
+    "settlementNote": "Đủ 5 năm tạm trú liên tục sẽ lên thường trú (không thi tiếng). Nhập tịch cần 5 năm cư trú, thi tiếng Tây Ban Nha và hạn chế song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm được cấp tạm trú phụ thuộc nhưng phải xin giấy phép lao động MINTRAB riêng nếu muốn làm việc tại chỗ."
+  },
+  "Honduras": {
+    "headline": "Cư trú qua bảo lãnh (hạn ngạch 90/10), Rentista 2.500 USD/tháng hoặc đầu tư 50.000 USD; chưa có visa làm từ xa riêng và hạn chế song tịch.",
+    "routeNotes": {
+      "sponsored": "Doanh nghiệp bảo lãnh xin giấy phép lao động STSS, bị giới hạn tối đa 10% nhân sự và 15% quỹ lương cho người nước ngoài.",
+      "unsponsored": "Rentista cần thu nhập thụ động 2.500 USD/tháng, Pensionado 1.500 USD/tháng, Inversionista đầu tư tối thiểu 50.000 USD."
+    },
+    "settlementNote": "Thường trú sau 5 năm tạm trú hợp pháp. Nhập tịch sau hơn 3 năm cư trú liên tục, cần tiếng Tây Ban Nha và thường phải bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng được cấp cư trú phụ thuộc nhưng phải tự xin giấy phép lao động riêng tại STSS nếu muốn làm việc hưởng lương ở Honduras."
   },
   "Hungary": {
     "headline": "Lộ trình lên PR 3 năm khá rõ qua EU Blue Card (lương gộp từ 1.001.048 HUF/tháng), còn White Card và Guest Worker không tính năm định cư.",
@@ -750,6 +818,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Giữ Resident Visa đủ 2 năm đạt điều kiện sẽ lên PRV ra vào vĩnh viễn. Quốc tịch cần 5 năm giữ thẻ cư trú (ít nhất 240 ngày/năm và tổng 1.350 ngày), không thi tiếng khác ngoài tiếng Anh, giữ được song tịch và nhận tem Apostille.",
     "spouseNote": "Giữ AEWV nhóm nghề ANZSCO 1–3 lương từ 80% trung vị (28,00 NZD/giờ) thì bảo lãnh vợ/chồng sang đi làm tự do được (nhóm 4–5 siết hơn). Khi nộp SMC hay Green List thì vợ/chồng đi kèm được làm full-time."
   },
+  "Nicaragua": {
+    "headline": "VN diện Visa Consultada C; lao động theo trần 90/10, chưa có visa làm từ xa, đã bỏ PR tự động 3 năm và cấm song tịch từ 1/2026.",
+    "routeNotes": {
+      "sponsored": "Tạm trú lao động 1 năm cần hợp đồng được MITRAB duyệt và tuân thủ quy tắc 90% nhân sự bản địa (tối đa 10% ngoại quốc).",
+      "unsponsored": "Rentista (thu nhập thụ động từ 750 đến 1.250 USD/tháng tùy hồ sơ), Pensionado (từ 45 tuổi) hoặc đầu tư tối thiểu 30.000 USD đều cấp tạm trú."
+    },
+    "settlementNote": "Luật 1228 bỏ chế độ lên thường trú tự động sau 3 năm. Từ 16/1/2026, Luật 1268 cấm song tịch (trừ công dân Trung Mỹ); nhập tịch phải bỏ quốc tịch gốc.",
+    "spouseNote": "Người phụ thuộc chỉ được cư trú đi kèm, không tự động đi làm; muốn làm việc tại chỗ phải có hợp đồng và giấy phép lao động riêng."
+  },
   "North Macedonia": {
     "headline": "Không có diện làm việc từ xa hay lao động kỳ nghỉ; người Việt chủ yếu đi qua giấy phép lao động theo hạn ngạch hoặc mở công ty DOO/DOOEL vốn từ 5.000 EUR.",
     "routeNotes": {
@@ -887,6 +964,25 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thường trú Hạng L-1 cần đủ 10 năm cư trú hợp pháp (miễn thi tiếng). Quốc tịch cần 15 năm liên tục, tuyên thệ ngôn ngữ chính thức, giữ song tịch.",
     "spouseNote": "Vợ hoặc chồng nhận thẻ phụ thuộc M2 theo thời hạn người chính; muốn đi làm hưởng lương tại chỗ bắt buộc xin giấy phép lao động riêng."
+  },
+  "Saint Kitts and Nevis": {
+    "headline": "Chưa có visa làm từ xa đang mở; Work Permit xét từng năm, PR khoảng 7 năm, quốc tịch 14 năm hoặc đầu tư CBI từ 250.000 USD, giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Work Permit qua Bộ Lao động phải đăng tuyển trong nước tối thiểu 3 tuần, gia hạn từng năm và được tính vào thời gian xét thường trú.",
+      "unsponsored": "Chương trình CBI cấp quốc tịch trực tiếp: đóng góp SISC 250.000 USD, bất động sản dự án 325.000 USD hoặc nhà riêng 600.000 USD."
+    },
+    "settlementNote": "Thường trú xét sau khoảng 7 năm cư trú hợp pháp. Quốc tịch theo luật 1984 cần 14 năm cư trú, hoặc đi thẳng qua CBI, và cho phép song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm được cấp thẻ cư trú phụ thuộc nhưng không tự động đi làm; muốn làm việc tại chỗ phải xin Work Permit riêng."
+  },
+  "Saint Lucia": {
+    "headline": "Làm việc từ xa có Live It 12 tháng (phí 190 XCD); định cư dài hạn cần work permit hoặc đầu tư CIP từ 240.000 USD, cho phép song tịch.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động xin work permit qua Bộ Lao động sau khi chứng minh không tuyển được người địa phương, gia hạn hàng năm và tính PR.",
+      "unsponsored": "Chương trình CIP cấp quốc tịch trực tiếp: đóng góp NEF từ 240.000 USD hoặc bất động sản/trái phiếu từ 300.000 USD cộng phí.",
+      "remote": "Live It cho ở đến 12 tháng, phí 190 XCD, không có mức thu nhập cố định nhưng cấm làm việc nội địa và không tính PR."
+    },
+    "settlementNote": "Đủ điều kiện xin thường trú sau 5 năm cư trú hợp pháp; nhập tịch sau 7 năm hoặc trực tiếp qua CIP. Cho phép song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm không tự động đi làm mà phải xin work permit riêng qua chủ sử dụng lao động tại Saint Lucia."
   },
   "Saudi Arabia": {
     "headline": "Thuế thu nhập lương 0%, không có visa làm từ xa hay tìm việc sau tốt nghiệp; thường trú rõ nhất là Premium Residency trả phí.",
