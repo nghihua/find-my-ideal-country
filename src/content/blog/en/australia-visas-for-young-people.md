@@ -1,7 +1,7 @@
 ---
 title: "Visa Úc cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Úc cho người trẻ theo Home Affairs: Working Holiday 462, du học 500, visa tốt nghiệp 485, 482 và tay nghề 189/190."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:35:30+07:00
 ---
 
 Úc là một trong những nước hiếm hoi mở cả **Working Holiday**, du học ở lại đi làm lẫn hệ thống định cư tính điểm cho người trẻ Việt. Cộng đồng người Việt ở Sydney, Melbourne hay Brisbane cũng rất lớn nên chuyện thích nghi ban đầu thường dễ chịu hơn châu Âu.

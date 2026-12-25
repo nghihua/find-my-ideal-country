@@ -1,7 +1,7 @@
 ---
 title: "Visa Đan Mạch cho người trẻ muốn định cư"
 description: "Luật visa Đan Mạch 2026: Pay Limit Scheme DKK 552.000/năm, Positive List, du học 90 giờ/tháng và đường nhập tịch 9 năm kèm thi tiếng Đan Mạch PD3."
-pubDate: 2026-12-24
+pubDate: 2026-12-24T23:31:08+07:00
 ---
 
 Nhắc tới Đan Mạch, nhiều người nghĩ ngay tới Copenhagen xanh sạch, phúc lợi top đầu thế giới và văn hóa làm việc cân bằng. Nhưng xét riêng chuyện định cư, Đan Mạch lại là nước gắt bậc nhất khối Bắc Âu: muốn lấy quốc tịch bạn phải chờ 9 năm, thi tiếng Đan Mạch trình độ B2 và tự chủ tài chính gần như tuyệt đối.

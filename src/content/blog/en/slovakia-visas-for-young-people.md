@@ -1,7 +1,7 @@
 ---
 title: "Visa Slovakia cho người trẻ muốn định cư"
 description: "Luật visa Slovakia 2026: Single Permit từ €915/tháng, EU Blue Card €1.944, siết hạn ngạch kinh doanh 700 suất, tiếng Slovak A2 lên PR và song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:00:47+07:00
 ---
 
 Slovakia sát cạnh Séc với Áo, chi phí sống mềm và lương sàn **EU Blue Card** thấp gần nhất khối EU. Khác với Séc hay Áo đang phản đối tem Apostille của Việt Nam, Slovakia lại **chấp nhận thẳng**. Nhưng đừng đọc tin cũ: từ tháng 7/2025, nước này đã siết chặt hạn ngạch mở kinh doanh (*živnosť*) và bắt đầu đòi chứng chỉ tiếng Slovak **A2** khi xin thường trú nhân (PR).

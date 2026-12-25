@@ -1,7 +1,7 @@
 ---
 title: "Hợp pháp hóa lãnh sự và Apostille là gì"
 description: "Phân biệt hợp pháp hóa lãnh sự và chứng nhận Apostille khi làm hồ sơ visa, cập nhật Việt Nam chính thức áp dụng Apostille từ ngày 11/9/2026."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:13:21+07:00
 ---
 
 Khi làm hồ sơ đi làm, du học hay kết hôn ở nước ngoài, bạn sẽ rất hay nghe câu *"nhớ hợp pháp hóa lãnh sự bằng đại học và lý lịch tư pháp"* hoặc *"xin tem Apostille"*. Nói dễ hiểu, đây là bước xác nhận để một giấy tờ công được cấp ở Việt Nam có giá trị sử dụng hợp pháp ở một nước khác.

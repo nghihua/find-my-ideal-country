@@ -1,7 +1,7 @@
 ---
 title: "Visa Pháp cho người trẻ muốn định cư"
 description: "Luật visa Pháp 2026 cho người trẻ: Passeport Talent và EU Blue Card, du học làm 964 giờ/năm, visa tìm việc RECE và quy định nhập tịch B2 mới."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:13:17+07:00
 ---
 
 Nhắc tới Pháp, nhiều bạn nghĩ ngay tới học phí công lập rẻ, visa đi lại khắp châu Âu và đường rút ngắn nhập tịch 2 năm sau thạc sĩ. Mấy điều đó có thật, nhưng yêu cầu tiếng Pháp giờ đã gắt hơn hẳn: nhập tịch đòi **B2** cả nghe nói đọc viết chứ không còn B1 như trước.
@@ -11,7 +11,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ France
 ## 1. Hiểu nhầm phổ biến
 
 - **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt.** Pháp chỉ ký diện này với một số quốc gia đối tác, chưa có Việt Nam.
-- **Không có visa Digital Nomad riêng.** Pháp không ban hành diện Digital Nomad Visa chính thức cho người làm từ xa cho công ty nước ngoài. Diện *VLS-TS Visiteur* vốn dành cho người sống bằng tiền tiết kiệm hoặc thu nhập thụ động và không cho phép hành nghề tại Pháp; nếu muốn tự hành nghề độc lập, bạn phải xin diện *Entrepreneur / Profession libérale* và chứng minh hoạt động tạo thu nhập tối thiểu ngang mức lương cơ bản SMIC.
+- **Không có visa Digital Nomad riêng.** Pháp không ban hành diện [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) Visa chính thức cho người làm từ xa cho công ty nước ngoài. Diện *VLS-TS Visiteur* vốn dành cho người sống bằng tiền tiết kiệm hoặc thu nhập thụ động và không cho phép hành nghề tại Pháp; nếu muốn tự hành nghề độc lập, bạn phải xin diện *Entrepreneur / Profession libérale* và chứng minh hoạt động tạo thu nhập tối thiểu ngang mức lương cơ bản SMIC.
 - **Thẻ du học không được làm freelancer.** Bạn được làm thêm tối đa **964 giờ/năm** dưới dạng nhân viên hợp đồng (*salarié*), không được tự đăng ký kinh doanh cá thể (*micro-entrepreneur*) bằng thẻ sinh viên.
 - **Mức tiếng Pháp nhập tịch không còn B1 nữa.** Muốn xin quốc tịch Pháp theo diện cư trú, giờ bạn phải chứng minh trình độ **[B2](/vi/blog/cefr-a1-a2-b1-b2-explained/)** và thi đỗ thêm bài thi công dân (*examen civique*) 40 câu trắc nghiệm.
 

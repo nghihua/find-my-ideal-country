@@ -1,10 +1,10 @@
 ---
 title: "Visa Malta cho người trẻ muốn định cư"
 description: "Tổng hợp visa Malta 2026 cho người trẻ: Nomad €42.000/năm, KEI €45.000, SEI €30.000, EU Blue Card, du học ở lại 9 tháng, PR 5 năm và quốc tịch song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T01:52:27+07:00
 ---
 
-Malta nhỏ nhưng hay được nhắc tới vì nói tiếng Anh, lại nằm trong cả EU lẫn Schengen. Ngành tech, tài chính, game ở đây tuyển khá đều, cộng thêm visa Digital Nomad nghe rất hấp dẫn. Có điều sang ở thử vài năm và định cư lâu dài ở Malta là hai câu chuyện khác hẳn nhau.
+Malta nhỏ nhưng hay được nhắc tới vì nói tiếng Anh, lại nằm trong cả EU lẫn Schengen. Ngành tech, tài chính, game ở đây tuyển khá đều, cộng thêm visa [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) nghe rất hấp dẫn. Có điều sang ở thử vài năm và định cư lâu dài ở Malta là hai câu chuyện khác hẳn nhau.
 
 Mình tổng hợp quy định năm 2026 từ [Identità Malta](https://identita.gov.mt/) và [Residency Malta Agency](https://residencymalta.gov.mt/). Tỷ giá tham khảo: 1 EUR ≈ 27.790 VND.
 
@@ -58,6 +58,6 @@ Malta rất ổn để dùng tiếng Anh đi làm ở EU hoặc sống thử b�
 
 1. Làm remote thì dùng Nomad, nhớ rõ giới hạn 4 năm và không tính năm lên PR.
 2. Nhắm định cư thì ưu tiên **SEI (€30.000/năm)**, **Blue Card (~€38.100+/năm)** hoặc **KEI (€45.000/năm)**.
-3. Xác định ở lâu thì học sớm tiếng Maltese **A2**, và xác định vụ quốc tịch xét khá tùy nghi dù cho giữ song tịch.
+3. Xác định ở lâu thì học sớm tiếng Maltese **A2**, và xác định vụ quốc tịch xét khá tùy nghi dù cho giữ [song tịch](/vi/blog/how-dual-citizenship-works/).
 
 Cập nhật số liệu mới nhất tại [Identità Malta](https://identita.gov.mt/) và [Residency Malta Agency](https://residencymalta.gov.mt/).

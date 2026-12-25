@@ -1,7 +1,7 @@
 ---
 title: "Lương trước thuế (Gross) và sau thuế (Net) khác nhau thế nào"
 description: "Giải thích dễ hiểu lương Gross và lương Net khi đọc các mức sàn visa Na Uy, Phần Lan, Đức để không bị ngợp bởi con số trước thuế."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:13:21+07:00
 ---
 
 Nhiều bạn đọc bài visa thấy ghi mức lương tối thiểu ở Na Uy **545.400 NOK/năm (~1,43 tỷ đồng)** hay ở Phần Lan **3.937 EUR/tháng (~110 triệu đồng)** rồi nhẩm chia ra 12 tháng, tưởng cầm về nguyên cục tiền đó để tiêu.

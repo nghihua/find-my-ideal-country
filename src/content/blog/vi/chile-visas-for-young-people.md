@@ -1,10 +1,10 @@
 ---
 title: "Visa Chile cho người trẻ muốn định cư"
 description: "Visa Chile 2026: PR sau 2 năm, quốc tịch 5 năm giữ song tịch, nhưng không có Digital Nomad, không có WHV cho VN và phải nộp hồ sơ từ nước ngoài."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:15:11+07:00
 ---
 
-Nếu bạn muốn tìm một nước Nam Mỹ có lộ trình lên thường trú nhân (PR) nhanh, luật rõ ràng, không bắt thi tiếng và vẫn giữ được song tịch thì Chile là cái tên khá đáng cân nhắc. Có điều nước này lại khó chịu ở ngay bước đầu: không có visa Digital Nomad, cũng không cho cầm visa du lịch bay sang rồi đổi diện tại chỗ.
+Nếu bạn muốn tìm một nước Nam Mỹ có lộ trình lên thường trú nhân (PR) nhanh, luật rõ ràng, không bắt thi tiếng và vẫn giữ được [song tịch](/vi/blog/how-dual-citizenship-works/) thì Chile là cái tên khá đáng cân nhắc. Có điều nước này lại khó chịu ở ngay bước đầu: không có visa [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/), cũng không cho cầm visa du lịch bay sang rồi đổi diện tại chỗ.
 
 Thông tin dưới đây mình tra từ [serviciomigraciones.cl](https://serviciomigraciones.cl/residencia-temporal/), [startupchile.org](https://startupchile.org/) và [investchile.gob.cl](https://www.investchile.gob.cl/) (tỷ giá tháng 12/2026: 1 USD ≈ 1.012 CLP ≈ 26.000 VND, 1 CLP ≈ 25,6 VND).
 

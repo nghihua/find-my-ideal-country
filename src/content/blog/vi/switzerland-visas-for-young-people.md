@@ -1,7 +1,7 @@
 ---
 title: "Visa Thụy Sĩ cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Thụy Sĩ cho người trẻ theo SEM: hạn ngạch 8.500 thẻ lao động, du học ETH Zurich, thẻ C và quốc tịch 10 năm."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:39:53+07:00
 ---
 
 Thụy Sĩ nổi tiếng với lương cao, cảnh đẹp, an toàn và chất lượng sống top đầu châu Âu. Nhưng nói thẳng thì đây là **một trong những nước khó xin visa định cư nhất** với người ngoài châu Âu, kể cả khi bạn có bằng cấp tốt và năng lực cao.

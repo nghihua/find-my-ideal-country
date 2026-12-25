@@ -1,7 +1,7 @@
 ---
 title: "Working Holiday visa là gì và người Việt đi được những nước nào"
 description: "Giải thích dễ hiểu Working Holiday visa là gì, người Việt đi được nước nào (Úc 462, New Zealand), điều kiện và chi phí kèm quy đổi tiền Việt."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:07:38+07:00
 ---
 
 Nếu hay đọc bài về đi nước ngoài cho người trẻ, chắc bạn sẽ thấy cụm **Working Holiday visa** (thị thực du lịch kết hợp làm việc) xuất hiện liên tục. Nói gọn lại, đây là loại visa cho phép người trẻ từ 18 đến 30 tuổi (một số nước mở tới 35) sang một nước khác vừa du lịch, vừa đi làm hợp pháp trong khoảng 1 năm để tự trang trải chi phí, không cần có công ty bảo lãnh trước.

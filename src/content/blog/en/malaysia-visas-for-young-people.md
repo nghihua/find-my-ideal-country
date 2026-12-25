@@ -1,7 +1,7 @@
 ---
 title: "Visa Malaysia cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Malaysia cho người trẻ: Employment Pass tăng gấp đôi lương sàn từ 6/2026, DE Rantau, du học, MyPR và lưu ý Apostille."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:08:22+07:00
 ---
 
 Malaysia là lựa chọn khá dễ chịu ở Đông Nam Á nếu bạn muốn sống gần Việt Nam, chi phí mềm, nói tiếng Anh rộng rãi và có visa làm từ xa (DE Rantau). Có điều từ ngày **1/6/2026**, Malaysia đã tăng gấp đôi mức lương sàn cho Employment Pass, nên mấy bài review cũ trên mạng giờ đã lỗi thời khá nhiều.

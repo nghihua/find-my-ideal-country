@@ -73,7 +73,7 @@ export const vi: UIStrings = {
   'quiz.realityCheckTitle': 'Điều cần cân nhắc:',
   'quiz.realityCheckFallback':
     'Biết tiếng địa phương và kiên nhẫn khi làm thủ tục giấy tờ sẽ là lợi thế.',
-  'quiz.exploreOnMap': 'Xem {name} trên bản đồ',
+  'quiz.exploreOnMap': 'Đọc thông tin chi tiết về {name}',
   'quiz.runnerUp': 'Lựa chọn thứ hai: {name} ({percent}%)',
   'quiz.wildcard': 'Ứng viên bất ngờ: {name} ({percent}%)',
   'quiz.flaggedTitle':
@@ -204,7 +204,7 @@ export const vi: UIStrings = {
   'reason.visa.restrictedDualCitizenship':
     'Chính sách song tịch hạn chế, chỉ có một số ngoại lệ hẹp theo luật',
   'reason.visa.languageGate':
-    'Xin PR hoặc quốc tịch đòi mức thi ngoại ngữ cao hơn mức bạn chọn',
+    'Xin thường trú (PR) hoặc quốc tịch đòi mức thi ngoại ngữ cao hơn mức bạn chọn',
   'reason.visa.spouseOpen':
     'Vợ/chồng đi kèm diện tay nghề đủ điều kiện thường được đi làm tự do',
   'reason.visa.spouseConditional':

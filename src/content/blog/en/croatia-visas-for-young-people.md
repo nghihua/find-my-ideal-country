@@ -1,10 +1,10 @@
 ---
 title: "Visa Croatia cho người trẻ muốn định cư"
 description: "Đường sang Croatia 2026: Digital Nomad €3.622,50/tháng (tối đa 18 tháng), EU Blue Card từ €3.024/tháng, thẻ lao động 3 năm, PR 5 năm và quốc tịch 8 năm."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T01:52:02+07:00
 ---
 
-Croatia nổi tiếng nhờ biển đẹp, chi phí sống mềm hơn Tây Âu và visa Digital Nomad được nhắc suốt trên mạng. Nhưng ở thử 1 năm rưỡi bằng remote với chuyện định cư lâu dài là hai việc khác hẳn: thẻ Digital Nomad không tính một ngày nào vào thường trú, còn muốn nhập tịch bình thường thì thường phải bỏ hộ chiếu gốc.
+Croatia nổi tiếng nhờ biển đẹp, chi phí sống mềm hơn Tây Âu và visa [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) được nhắc suốt trên mạng. Nhưng ở thử 1 năm rưỡi bằng remote với chuyện định cư lâu dài là hai việc khác hẳn: thẻ Digital Nomad không tính một ngày nào vào thường trú, còn muốn nhập tịch bình thường thì thường phải bỏ hộ chiếu gốc.
 
 Mình tổng hợp lại theo luật mới nhất năm 2026 từ Bộ Nội vụ Croatia (MUP). Tỷ giá tham khảo: 1 EUR ≈ 27.800 VND.
 
@@ -31,7 +31,7 @@ Muốn ở lâu dài để tính đường PR thì phải đi **EU Blue Card** h
 ### EU Blue Card (dễ thở nhất)
 - **[Lương gộp](/vi/blog/gross-vs-net-salary/) tối thiểu:** Khoảng **€3.024/tháng (~84,1 triệu VND)**, tức tầm **€36.288/năm (~1,01 tỷ VND)** (số này nhích nhẹ hằng năm theo thống kê lương trung bình).
 - **Điều kiện:** Hợp đồng từ 6 tháng trở lên, bằng đại học (hoặc dân IT có 3 năm kinh nghiệm trong 7 năm gần nhất).
-- **Điểm cộng:** Không cần xét thị trường lao động HZZ, thẻ cấp tới **4 năm** và tính 100% vào PR.
+- **Điểm cộng:** Không cần [xét thị trường lao động](/vi/blog/what-is-employer-sponsorship-and-lmt/) HZZ, thẻ cấp tới **4 năm** và tính 100% vào PR.
 
 ### Thẻ lao động thường (*Dozvola za boravak i rad*)
 - Luật mới nâng thời hạn thẻ lên tối đa **3 năm**. Mất việc có **60 ngày** chuyển tiếp tìm chủ mới.

@@ -1,10 +1,10 @@
 ---
 title: "Visa Cyprus (Síp) cho người trẻ muốn định cư"
 description: "Visa Cyprus (Síp) 2026: BCS lương từ €2.500/tháng, EU Blue Card €43.632/năm, Digital Nomad €3.500 (500 suất) và đường nhập tịch nhanh 3–4 năm giữ song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:14:06+07:00
 ---
 
-Đảo Síp (Cyprus) dạo gần đây được dân IT với tài chính nhắc tới khá nhiều: nắng ấm quanh năm, tiếng Anh dùng phổ biến, thuế dễ chịu, lại có luật mới cho người đi làm tay nghề cao **xin quốc tịch nhanh trong 3 đến 4 năm** mà vẫn giữ được song tịch. Có điều trước khi tính đường bay, bạn cần phân biệt rõ chuyện làm remote ngắn hạn với đi làm chính thức tại chỗ.
+Đảo Síp (Cyprus) dạo gần đây được dân IT với tài chính nhắc tới khá nhiều: nắng ấm quanh năm, tiếng Anh dùng phổ biến, thuế dễ chịu, lại có luật mới cho người đi làm tay nghề cao **xin quốc tịch nhanh trong 3 đến 4 năm** mà vẫn giữ được [song tịch](/vi/blog/how-dual-citizenship-works/). Có điều trước khi tính đường bay, bạn cần phân biệt rõ chuyện làm remote ngắn hạn với đi làm chính thức tại chỗ.
 
 Số liệu bên dưới mình tra từ [mip.gov.cy](https://www.mip.gov.cy/), [gov.cy](https://www.gov.cy/en/migration/) và [businessincyprus.gov.cy](https://www.businessincyprus.gov.cy/) (tỷ giá tháng 12/2026: 1 EUR ≈ 27.800 VND).
 
@@ -29,7 +29,7 @@ Nếu muốn ở lâu dài và chạy đường quốc tịch nhanh, đây là h
 
 - **Công ty vốn ngoại (BCS / Business Facilitation Unit):**
   - **[Lương gộp](/vi/blog/gross-vs-net-salary/) tối thiểu:** **€2.500/tháng (~69,5 triệu VND)**, hợp đồng từ 2 năm, bằng đại học (hoặc từ 2 năm kinh nghiệm liên quan).
-  - **Lợi thế lớn:** Miễn bước xét thị trường lao động. Thủ tục đăng ký công ty tầm 2 tuần, ra thẻ nhân viên khoảng 3 đến 4 tuần.
+  - **Lợi thế lớn:** Miễn bước [xét thị trường lao động](/vi/blog/what-is-employer-sponsorship-and-lmt/). Thủ tục đăng ký công ty tầm 2 tuần, ra thẻ nhân viên khoảng 3 đến 4 tuần.
 - **[EU Blue Card](/vi/blog/what-is-eu-blue-card/) (từ 7/2025):**
   - **Lương gộp tối thiểu:** **€43.632/năm (~1,21 tỷ VND)**, tức **€3.636/tháng (~101,1 triệu VND)**.
   - Chỉ mở cho 3 ngành: **CNTT (ICT)**, **nghiên cứu dược phẩm**, và **hàng hải** (trừ thuyền trưởng/thuyền viên).
@@ -42,7 +42,7 @@ Nếu muốn ở lâu dài và chạy đường quốc tịch nhanh, đây là h
 - **Vợ/chồng đi kèm:**
   - Theo diện **BCS, EU Blue Card hoặc Startup Visa:** Đoàn tụ ngay không cần chờ, **đi làm hưởng lương tự do** miễn xét thị trường lao động.
   - Theo diện lao động thường: Phải chờ giữ thẻ đủ **2 năm** mới bảo lãnh được.
-  - Theo diện Digital Nomad: Được sang ở cùng nhưng **cấm đi làm** tại Cyprus.
+  - Theo diện [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/): Được sang ở cùng nhưng **cấm đi làm** tại Cyprus.
 
 ## 5. Thường trú (PR) và quốc tịch nhanh 3–4 năm
 

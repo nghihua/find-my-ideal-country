@@ -1,7 +1,7 @@
 ---
 title: "Visa Hàn Quốc cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Hàn Quốc cho người trẻ theo HiKorea: du học D-2, tìm việc D-10, EPS E-9, E-7, F-2-7 (80 điểm) và vĩnh trú F-5."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:07:38+07:00
 ---
 
 Hàn Quốc có cộng đồng người trẻ Việt rất lớn với nhiều đường đi tách biệt rõ: đi lao động phổ thông qua chương trình chính phủ (EPS), du học rồi ở lại tìm việc, hoặc đi theo diện chuyên môn rồi tích điểm lên F-2-7 và vĩnh trú F-5.

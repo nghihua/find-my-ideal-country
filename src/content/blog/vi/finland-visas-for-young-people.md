@@ -1,7 +1,7 @@
 ---
 title: "Visa Phần Lan cho người trẻ muốn định cư"
 description: "Các đường visa định cư Phần Lan còn mở cho người trẻ theo Migri, cập nhật luật thường trú và quốc tịch mới nhất kèm quy đổi tiền Việt."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T21:56:24+07:00
 ---
 
 Nhiều bạn trẻ thích Phần Lan vì yên bình, giáo dục tốt, hay đứng đầu mấy bảng xếp hạng hạnh phúc. Lâu nay nhiều người vẫn tưởng sang Phần Lan học hay làm vài năm là cầm chắc thẻ thường trú.

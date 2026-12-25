@@ -1,7 +1,7 @@
 ---
 title: "Trình độ ngoại ngữ A1, A2, B1, B2 là khó tới mức nào"
 description: "Giải thích dễ hiểu khung CEFR A1, A2, B1, B2: nói được tới đâu, cần khoảng bao nhiêu giờ học theo Cambridge và liên quan gì tới visa định cư."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:13:06+07:00
 ---
 
 Trong các bài visa châu Âu, cứ tới mục thường trú hay quốc tịch là lại thấy ghi **trình độ nói A2**, **đạt B1**, hay **YKI 3**. Mấy ký hiệu này thuộc **khung tham chiếu ngôn ngữ chung châu Âu (CEFR)**, chia thành 6 mức từ A1 (vỡ lòng) tới C2 (thành thạo như người bản xứ).

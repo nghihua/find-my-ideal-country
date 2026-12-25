@@ -1587,6 +1587,11 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
         </div>
       </div>
 
+      <button id="fly-best-btn" class="w-full py-3 px-6 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] active:bg-[#174ea6] text-white font-medium text-sm shadow-[0_1px_2px_rgba(60,64,67,0.3)] transition-all flex items-center justify-center gap-2">
+        <span>${t('quiz.exploreOnMap', { name: getLocalizedName(c.name, getLocale()) })}</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+
       ${relaxedNote}
 
       <!-- Partner Spotlight -->
@@ -1703,11 +1708,6 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
 
       <!-- Action Buttons -->
       <div class="space-y-2.5 pt-1">
-        <button id="fly-best-btn" class="w-full py-3 px-6 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] active:bg-[#174ea6] text-white font-medium text-sm shadow-[0_1px_2px_rgba(60,64,67,0.3)] transition-all flex items-center justify-center gap-2">
-          <span>${t('quiz.exploreOnMap', { name: getLocalizedName(c.name, getLocale()) })}</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </button>
-
         ${runner ? `
         <div class="grid grid-cols-1 ${wildcard ? 'sm:grid-cols-2' : ''} gap-2.5">
           <button id="fly-runner-btn" class="py-2.5 px-3 rounded-full bg-white hover:bg-[#f8f9fa] border border-[#dadce0] text-[#202124] font-medium text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-[0_1px_2px_rgba(60,64,67,0.06)]">

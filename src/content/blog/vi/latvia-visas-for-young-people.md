@@ -1,10 +1,10 @@
 ---
 title: "Visa Latvia cho người trẻ muốn định cư"
 description: "Visa Latvia năm 2026: EU Blue Card từ €2.178/tháng cho ngành thiếu hụt, Digital Nomad €4.538/tháng không tính vào PR, và lộ trình quốc tịch."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:13:17+07:00
 ---
 
-Nhắc tới vùng Baltic, nhiều bạn nghe tên Estonia nhiều hơn Latvia, nhưng thực ra ngưỡng lương **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)** của Latvia lại thuộc nhóm thấp nhất EU. Trong khi đó, Digital Nomad Visa ở đây lại đặt mức lương cao bất ngờ và không được tính vào định cư.
+Nhắc tới vùng Baltic, nhiều bạn nghe tên Estonia nhiều hơn Latvia, nhưng thực ra ngưỡng lương **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)** của Latvia lại thuộc nhóm thấp nhất EU. Trong khi đó, [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) Visa ở đây lại đặt mức lương cao bất ngờ và không được tính vào định cư.
 
 Bài này mình tổng hợp theo thông số mới nhất năm 2026 từ Cơ quan Công dân và Di trú Latvia (PMLP / OCMA). Tỷ giá tham khảo: 1 EUR ≈ 27.950 VND.
 
@@ -24,7 +24,7 @@ Bài này mình tổng hợp theo thông số mới nhất năm 2026 từ Cơ qu
 
 Điểm cộng lớn là EU Blue Card được miễn bước kiểm tra thị trường lao động của Cơ quan Việc làm Quốc gia, rút thời gian xét duyệt xuống khoảng **10 ngày làm việc**.
 
-- **Quyền đi làm của vợ/chồng:** Vợ hoặc chồng sang theo thẻ cư trú tạm thời (*TRP*) diện đoàn tụ của người giữ EU Blue Card (hoặc TRP đi làm) được **quyền đi làm hợp pháp tại Latvia** mà không cần qua bước xét thị trường lao động riêng.
+- **Quyền đi làm của vợ/chồng:** Vợ hoặc chồng sang theo thẻ cư trú tạm thời (*TRP*) diện đoàn tụ của người giữ EU Blue Card (hoặc TRP đi làm) được **quyền đi làm hợp pháp tại Latvia** mà không cần qua bước [xét thị trường lao động](/vi/blog/what-is-employer-sponsorship-and-lmt/) riêng.
 
 ## 3. Digital Nomad Visa (chỉ hợp ở thử)
 

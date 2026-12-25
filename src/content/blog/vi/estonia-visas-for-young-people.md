@@ -1,10 +1,10 @@
 ---
 title: "Visa Estonia cho người trẻ muốn định cư"
 description: "Đường sang Estonia 2026: Digital Nomad €3.960/tháng, EU Blue Card €37.152/năm, Startup Visa cho dân công nghệ và lộ trình quốc tịch 8 năm."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:13:17+07:00
 ---
 
-Estonia hay được nhắc tới như "quốc gia số" của châu Âu với thủ tục online gọn lẹ, e-Residency và Startup Visa nổi tiếng. Nhưng có một chỗ rất nhiều người nhầm: e-Residency không phải visa để qua ở, và Digital Nomad Visa ở đây không đếm năm để lên thường trú nhân.
+Estonia hay được nhắc tới như "quốc gia số" của châu Âu với thủ tục online gọn lẹ, e-Residency và Startup Visa nổi tiếng. Nhưng có một chỗ rất nhiều người nhầm: e-Residency không phải visa để qua ở, và [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) Visa ở đây không đếm năm để lên thường trú nhân.
 
 Bài này mình tổng hợp theo quy định mới nhất năm 2026 của Estonia. Tỷ giá tham khảo: 1 EUR ≈ 27.950 VND.
 

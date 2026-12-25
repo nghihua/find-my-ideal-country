@@ -79,7 +79,7 @@ export const en = {
   'quiz.realityCheckTitle': 'The Reality Check & Trade-offs:',
   'quiz.realityCheckFallback':
     'Local language proficiency and patience with paperwork are recommended.',
-  'quiz.exploreOnMap': 'Explore {name} on Map',
+  'quiz.exploreOnMap': 'Read full details on {name}',
   'quiz.runnerUp': 'Runner-up: {name} ({percent}%)',
   'quiz.wildcard': 'Wildcard: {name} ({percent}%)',
   'quiz.flaggedTitle': 'Also a strong match — but fails a must-have',

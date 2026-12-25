@@ -1,7 +1,7 @@
 ---
 title: "Visa Luxembourg cho người trẻ muốn định cư"
 description: "Thực tế visa Luxembourg 2026: EU Blue Card €65.652/năm, lương sàn lao động từ €2.771/tháng, du học ở lại 12 tháng, 5 năm lên PR và song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T01:52:05+07:00
 ---
 
 Luxembourg nhỏ xíu, nằm giữa Pháp, Đức, Bỉ, lương tài chính với IT cao ngất, đi xe buýt tàu điện cả nước lại miễn phí. Nghe thì thích thật, nhưng người ngoài EU xin thẳng từ ngoài vào không dễ đâu: không có visa làm remote, không có Working Holiday cho Việt Nam, mà ngay cả dân IT giờ cũng hết được giảm sàn lương EU Blue Card rồi.

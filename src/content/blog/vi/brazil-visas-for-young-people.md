@@ -1,10 +1,10 @@
 ---
 title: "Visa Brazil cho người trẻ muốn định cư"
 description: "Visa Brazil 2026: Digital Nomad VITEM XIV $1.500/tháng (không tính PR), vợ/chồng VITEM XI làm tự do, quốc tịch 4 năm (Celpe-Bras B1) và giữ song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:15:48+07:00
 ---
 
-Nếu nhắc tới diện Digital Nomad dễ chịu nhất ở Nam Mỹ, Brazil hay được gọi tên đầu tiên: chỉ cần thu nhập **$1.500/tháng** hoặc **$18.000** trong tài khoản. Cái lợi khác nữa là vợ/chồng đi kèm được đi làm tự do, lại giữ được song tịch sau khi nhập tịch (nhờ sửa đổi hiến pháp EC 131/2023). Dù vậy, vẫn phải phân biệt rõ giữa việc sang làm remote trải nghiệm tối đa 2 năm với đường đi làm chính thức để ở lâu dài.
+Nếu nhắc tới diện [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) dễ chịu nhất ở Nam Mỹ, Brazil hay được gọi tên đầu tiên: chỉ cần thu nhập **$1.500/tháng** hoặc **$18.000** trong tài khoản. Cái lợi khác nữa là vợ/chồng đi kèm được đi làm tự do, lại giữ được [song tịch](/vi/blog/how-dual-citizenship-works/) sau khi nhập tịch (nhờ sửa đổi hiến pháp EC 131/2023). Dù vậy, vẫn phải phân biệt rõ giữa việc sang làm remote trải nghiệm tối đa 2 năm với đường đi làm chính thức để ở lâu dài.
 
 Số liệu bên dưới mình tra từ [portaldeimigracao.mj.gov.br](https://portaldeimigracao.mj.gov.br/), [gov.br/mre](https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos/informacoes-gerais-sobre-vistos-para-estrangeiros-viajarem-ao-brasil) và [gov.br/pf](https://www.gov.br/pf/pt-br/assuntos/imigracao/autorizacao-de-residencia) (tỷ giá tháng 12/2026: 1 USD ≈ 5,66 BRL ≈ 26.000 VND, 1 BRL ≈ 4.615 VND).
 

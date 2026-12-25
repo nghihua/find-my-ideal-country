@@ -1,7 +1,7 @@
 ---
 title: "EU Blue Card là gì và khác gì visa lao động thường"
 description: "Giải thích dễ hiểu EU Blue Card (Thẻ Xanh EU), lợi thế chuyển nước trong EU sau 12 tháng và mức lương tham khảo ở Đức, Phần Lan quy đổi tiền Việt."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:13:06+07:00
 ---
 
 Nếu tìm hiểu chuyện đi làm tay nghề cao ở châu Âu, bạn sẽ hay gặp cái tên **EU Blue Card** (Thẻ Xanh EU). Nhiều bạn tưởng đây là thẻ thường trú vĩnh viễn giống "thẻ xanh Mỹ", nhưng thực ra hai cái hoàn toàn khác nhau.

@@ -1,7 +1,7 @@
 ---
 title: "Visa Mỹ cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Mỹ cho người trẻ theo USCIS: du học F-1 và OPT, xổ số H-1B xét theo bậc lương mới, L-1, EB-5 và vụ xổ số thẻ xanh DV."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:25:08+07:00
 ---
 
 Đi Mỹ làm việc hay định cư lâu nay vẫn là lựa chọn khó nhưng đáng mơ của nhiều bạn trẻ vì mức lương và cơ hội nghề nghiệp lớn. Có điều đường vào Mỹ rất khác châu Âu: gần như không có công thức "ở đủ số năm là tự lên thẻ xanh", mà phụ thuộc nhiều vào công ty bảo lãnh và hệ thống hạn ngạch hàng năm.

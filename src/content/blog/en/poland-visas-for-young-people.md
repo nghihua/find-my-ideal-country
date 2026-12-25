@@ -1,7 +1,7 @@
 ---
 title: "Visa Ba Lan cho người trẻ muốn định cư"
 description: "Visa Ba Lan 2026: EU Blue Card PLN 13.355/tháng, quy định mới về trường được phép nhận du học sinh đi làm, PR dài hạn EU 5 năm và tiếng Ba Lan B1."
-pubDate: 2026-12-24
+pubDate: 2026-12-24T23:31:08+07:00
 ---
 
 Ba Lan mấy năm gần đây hút rất nhiều bạn trẻ Việt nhờ chi phí sinh hoạt dễ chịu, cộng đồng người Việt đông đảo ở Warsaw và thị trường IT, kỹ thuật tăng trưởng tốt. Nhưng đừng chủ quan theo tin cũ: Ba Lan đã siết chặt quản lý trường đại học tuyển sinh quốc tế để hạn chế visa ảo.

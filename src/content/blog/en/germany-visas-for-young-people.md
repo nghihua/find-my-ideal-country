@@ -1,10 +1,10 @@
 ---
 title: "Visa Đức cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa định cư Đức cho người trẻ theo Make it in Germany: Ausbildung, Chancenkarte, EU Blue Card, du học và luật quốc tịch mới."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:06:16+07:00
 ---
 
-Trong các nước châu Âu, Đức có lẽ là điểm đến được người trẻ Việt tính tới nhiều nhất vì đường đi khá đa dạng: từ du học nghề có lương, du học đại học tới visa tìm việc và thẻ xanh. Hơn nữa, Đức hiện cho phép giữ song tịch nên nhiều bạn cũng đỡ lăn tăn chuyện thôi quốc tịch Việt Nam.
+Trong các nước châu Âu, Đức có lẽ là điểm đến được người trẻ Việt tính tới nhiều nhất vì đường đi khá đa dạng: từ du học nghề có lương, du học đại học tới visa tìm việc và thẻ xanh. Hơn nữa, Đức hiện cho phép giữ [song tịch](/vi/blog/how-dual-citizenship-works/) nên nhiều bạn cũng đỡ lăn tăn chuyện thôi quốc tịch Việt Nam.
 
 Mình gom lại các quy định hiện hành từ cổng thông tin chính thức [Make it in Germany](https://www.make-it-in-germany.com/) và Bộ Ngoại giao Đức. Mức lương, tiền phong tỏa và luật hay được điều chỉnh theo năm, nên trước khi nộp hồ sơ bạn nhớ kiểm tra lại ở trang đại sứ quán hoặc lãnh sự quán Đức. Tiền Việt bên dưới mình quy đổi tạm theo tỷ giá khoảng 27.950 đồng/EUR.
 

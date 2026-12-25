@@ -1,7 +1,7 @@
 ---
 title: "Visa Nhật Bản cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Nhật cho người trẻ theo ISA: Tokutei Ginou, lộ trình Ikusei Shuro mới năm 2027, du học, HSP và điều kiện vĩnh trú."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:20:40+07:00
 ---
 
 Nhật Bản là một trong những nước có cộng đồng người trẻ Việt đông nhất vì gần nhà, văn hóa dễ tiếp cận và nhiều diện visa khác nhau: từ lao động kỹ năng, du học cho tới visa tính điểm rút ngắn thời gian lên vĩnh trú.
@@ -11,9 +11,9 @@ Tuy nhiên hệ thống visa Nhật đang chuyển mình khá mạnh, nhất là
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Nhật Bản không ký hiệp định Working Holiday với Việt Nam.
-- **Visa Digital Nomad (tối đa 6 tháng):** Nhật có visa Digital Nomad (nhóm *Designated Activities*) cho người làm từ xa có thu nhập từ **10.000.000 JPY/năm** (~1,62 tỷ đồng) kèm bảo hiểm y tế tư nhân tối thiểu **10.000.000 JPY**. Tuy nhiên visa này hạn tối đa **6 tháng, không được gia hạn** (phải rời Nhật ít nhất 6 tháng mới xin lại được), **không tính năm lên vĩnh trú**, và **chỉ mở cho hộ chiếu thuộc nhóm nước vừa được miễn visa ngắn hạn vừa có hiệp định thuế với Nhật** nên hộ chiếu Việt Nam hiện không thuộc diện xin được (trừ trường hợp có thêm quốc tịch đủ điều kiện).
+- **Visa Digital Nomad (tối đa 6 tháng):** Nhật có visa [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) (nhóm *Designated Activities*) cho người làm từ xa có thu nhập từ **10.000.000 JPY/năm** (~1,62 tỷ đồng) kèm bảo hiểm y tế tư nhân tối thiểu **10.000.000 JPY**. Tuy nhiên visa này hạn tối đa **6 tháng, không được gia hạn** (phải rời Nhật ít nhất 6 tháng mới xin lại được), **không tính năm lên vĩnh trú**, và **chỉ mở cho hộ chiếu thuộc nhóm nước vừa được miễn visa ngắn hạn vừa có hiệp định thuế với Nhật** nên hộ chiếu Việt Nam hiện không thuộc diện xin được (trừ trường hợp có thêm quốc tịch đủ điều kiện).
 - **[Au Pair](/vi/blog/what-is-au-pair/):** Nhật Bản không có visa Au Pair chính thức.
-- **Nhập quốc tịch Nhật mà vẫn giữ quốc tịch Việt:** Nhật không công nhận song tịch. Muốn nhập tịch (thường sau 5 năm cư trú) thì bạn phải thôi quốc tịch gốc, nên nhiều người Việt chọn dừng ở **vĩnh trú (Permanent Residence)**.
+- **Nhập quốc tịch Nhật mà vẫn giữ quốc tịch Việt:** Nhật không công nhận [song tịch](/vi/blog/how-dual-citizenship-works/). Muốn nhập tịch (thường sau 5 năm cư trú) thì bạn phải thôi quốc tịch gốc, nên nhiều người Việt chọn dừng ở **vĩnh trú (Permanent Residence)**.
 - **Visa kỹ năng đặc định số 1 (*Tokutei Ginou 1*) là định cư luôn:** Không phải. Diện số 1 giới hạn tối đa **5 năm** và không được bảo lãnh vợ/chồng hay con nhỏ. Phải lên tới **số 2** mới được gia hạn không giới hạn và đưa gia đình sang.
 
 ## 2. Lao động phổ thông và kỹ năng: Thực tập sinh (sắp đổi) & Tokutei Ginou

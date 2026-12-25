@@ -1,7 +1,7 @@
 ---
 title: "Visa New Zealand cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi New Zealand cho người trẻ theo INZ: Working Holiday, du học 25 tiếng/tuần, AEWV mới, SMC 6 điểm và Green List."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:06:50+07:00
 ---
 
 New Zealand là một trong những nước hiếm hoi có cả **Working Holiday** cho Việt Nam, lộ trình ở lại sau tốt nghiệp dài tới 3 năm và hệ thống định cư tính điểm rất gọn (6 điểm). Bù lại, thị trường việc làm nhỏ hơn Úc khá nhiều nên chuyện tìm đúng job từ đầu vẫn là yếu tố quyết định.

@@ -1,7 +1,7 @@
 ---
 title: "Visa Séc cho người trẻ muốn định cư"
 description: "Visa Séc 2026 cho người Việt: Thẻ nhân viên, EU Blue Card CZK 73.823/tháng, du học tự do làm thêm, lưu ý Séc phản đối Apostille và lộ trình quốc tịch."
-pubDate: 2026-12-24
+pubDate: 2026-12-24T23:31:08+07:00
 ---
 
 Cộng đồng người Việt ở Séc là một trong những cộng đồng lâu đời và đông nhất châu Âu, chi phí sống cũng dễ chịu hơn hẳn Tây Âu hay Bắc Âu. Nhưng nếu định tự làm hồ sơ sang đây năm 2026, có một chi tiết giấy tờ rất nhiều bạn bị vướng: Séc nằm trong nhóm nước phản đối tem Apostille của Việt Nam.

@@ -1,7 +1,7 @@
 ---
 title: "Thẻ thường trú (PR) và quốc tịch khác nhau chỗ nào"
 description: "Phân biệt dễ hiểu giữa visa tạm trú, thẻ thường trú (PR / thẻ xanh) và quốc tịch (hộ chiếu), kèm chuyện song tịch khi đi nước ngoài."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:13:05+07:00
 ---
 
 Nhiều bạn đọc bài định cư hay đánh đồng chuyện "ở vài năm lấy thẻ xanh" với "lấy quốc tịch". Thực tế 3 bậc cư trú này khác nhau rất xa: **visa tạm trú**, **thẻ thường trú (PR)** và **quốc tịch**.

@@ -1,7 +1,7 @@
 ---
 title: "Visa Hungary cho người trẻ muốn định cư"
 description: "Visa Hungary 2026: White Card €3.000/tháng, Guest Worker không định cư, EU Blue Card HUF 1.001.048/tháng và lộ trình thường trú 3 năm, quốc tịch 8 năm."
-pubDate: 2026-12-24
+pubDate: 2026-12-24T23:31:08+07:00
 ---
 
 Hungary rất quen thuộc với người trẻ Việt nhờ học bổng chính phủ Stipendium Hungaricum, chi phí sinh hoạt Budapest mềm hơn Tây Âu và cộng đồng người Việt lâu đời. Nhưng luật di trú Hungary phân biệt cực rõ giữa **visa tạm thời không dẫn tới định cư** và **thẻ thực sự cộng năm lên thường trú**.

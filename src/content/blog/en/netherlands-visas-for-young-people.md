@@ -1,7 +1,7 @@
 ---
 title: "Visa Hà Lan cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Hà Lan cho người trẻ theo IND: năm tìm việc Zoekjaar (top 200), lương Kennismigrant 2026, EU Blue Card và luật song tịch."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:44:13+07:00
 ---
 
 Hà Lan là một trong những nước không nói tiếng Anh dễ sống nhất châu Âu với người trẻ: tiếng Anh dùng tốt trong phần lớn công việc văn phòng ở Amsterdam, Rotterdam hay Eindhoven, môi trường cởi mở và có chương trình năm tìm việc (*Zoekjaar*) rất thoáng cho sinh viên tốt nghiệp trường top.

@@ -1,7 +1,7 @@
 ---
 title: "Visa Anh cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Anh cho người trẻ theo gov.uk: du học, Graduate visa còn 18 tháng từ 2027, Skilled Worker 41.700 GBP và lộ trình lên ILR."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:44:13+07:00
 ---
 
 Nước Anh luôn có sức hút lớn với người trẻ Việt vì dùng tiếng Anh, nhiều trường đại học danh tiếng và văn hóa quen thuộc. Tuy vậy chi phí du học cao và các mức lương bảo lãnh lao động liên tục tăng khiến đường ở lại lâu dài không hề dễ.

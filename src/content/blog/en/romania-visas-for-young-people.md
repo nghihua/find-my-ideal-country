@@ -1,10 +1,10 @@
 ---
 title: "Visa Romania cho người trẻ muốn định cư"
 description: "Visa Romania 2026: vào Schengen trọn vẹn từ 1/2025, EU Blue Card từ 9.192 RON/tháng, Digital Nomad 27.576 RON, PR 5 năm tiếng A2 và song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:00:47+07:00
 ---
 
-Romania giờ không còn "lẻ loi ngoài rìa" nữa: từ **1/1/2025** nước này đã vào **Schengen trọn vẹn** cả đường bộ lẫn đường bay, chi phí sống mềm, mà lương sàn **EU Blue Card** lại hạ xuống chỉ còn **1 lần lương trung bình** (~47,7 triệu VND/tháng). Ngược lại, visa Digital Nomad ở đây đặt mức thu nhập khá cao và không tính năm lên thường trú.
+Romania giờ không còn "lẻ loi ngoài rìa" nữa: từ **1/1/2025** nước này đã vào **Schengen trọn vẹn** cả đường bộ lẫn đường bay, chi phí sống mềm, mà lương sàn **EU Blue Card** lại hạ xuống chỉ còn **1 lần lương trung bình** (~47,7 triệu VND/tháng). Ngược lại, visa [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) ở đây đặt mức thu nhập khá cao và không tính năm lên thường trú.
 
 Số liệu dưới đây lấy từ Di trú Romania ([IGI](https://igi.mai.gov.ro/)), cổng [workinromania.gov.ro](https://workinromania.gov.ro/) và Bộ Ngoại giao ([MAE](https://www.mae.ro/)), tỷ giá tháng 12/2026: 1 EUR ≈ 27.800 VND; 1 RON ≈ 5.190 VND.
 
@@ -22,7 +22,7 @@ Từ tháng 8/2026, Romania bỏ giấy phép giấy cũ (*aviz de angajare*) v�
 - **[EU Blue Card](/vi/blog/what-is-eu-blue-card/) (D/AM1, đường sáng nhất):**
   - **Lương sàn 2026:** Chỉ cần **1 lần lương gộp trung bình quốc gia**, tức **9.192 RON/tháng (~€1.718, ~47,7 triệu VND)** [trước thuế](/vi/blog/gross-vs-net-salary/).
   - **Điều kiện:** Hợp đồng từ 6 tháng, bằng đại học (dân IT có **3 năm kinh nghiệm trong 7 năm gần nhất** thay bằng được).
-  - **Lợi thế:** **Không bị hạn ngạch**, không phải xét thị trường lao động, thẻ cấp tới **3 năm** và tính 100% vào PR.
+  - **Lợi thế:** **Không bị hạn ngạch**, không phải [xét thị trường lao động](/vi/blog/what-is-employer-sponsorship-and-lmt/), thẻ cấp tới **3 năm** và tính 100% vào PR.
 - **Lao động thường (D/AM2):**
   - Năm 2026 hạn ngạch giảm xuống còn **90.000 suất**, chỉ mở cho ngành nằm trong danh sách thiếu nhân lực.
   - Lương tối thiểu quốc gia từ 1/7/2026 là **4.325 RON/tháng (~€809, ~22,4 triệu VND)**.

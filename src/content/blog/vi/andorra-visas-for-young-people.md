@@ -1,7 +1,7 @@
 ---
 title: "Visa Andorra cho người trẻ muốn định cư"
 description: "Sự thật về định cư Andorra năm 2026 (Luật 2/2026): không thuộc EU, phí nhà nước €50.000 không hoàn lại, đầu tư €1.000.000 và mốc 20 năm nhập tịch."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:11:48+07:00
 ---
 
 Andorra là công quốc nhỏ nằm lọt giữa Pháp và Tây Ban Nha trên dãy Pyrenees, nổi tiếng thuế thấp, núi tuyết đẹp và mức độ an toàn cao. Nhưng trước khi nghĩ tới chuyện dọn tới đây sống, có một thực tế khá lạnh: Andorra siết định cư ngày càng gắt, vốn yêu cầu cao và luật nhập tịch có thể tính bằng thập kỷ.

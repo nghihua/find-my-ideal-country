@@ -1,7 +1,7 @@
 ---
 title: "Visa Canada cho người trẻ muốn định cư"
 description: "Cập nhật các đường visa định cư Canada cho người trẻ theo IRCC: du học bỏ diện SDS, chứng minh tài chính 2026, PGWP, Express Entry và PNP."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:36:47+07:00
 ---
 
 Canada lâu nay vẫn nổi tiếng là điểm đến dễ định cư cho người trẻ Việt qua đường du học, làm việc rồi lên thẻ thường trú (PR). Tuy vậy từ cuối năm 2024 tới 2026, Bộ Di trú Canada ([IRCC](https://www.canada.ca/en/services/immigration-citizenship.html)) đã siết lại hàng loạt chính sách du học lẫn định cư để giảm áp lực nhà ở.
@@ -13,7 +13,7 @@ Nếu bạn đang đọc lại mấy bài hướng dẫn cũ thì rất dễ b�
 - **Vẫn nộp du học nhanh qua diện SDS (không chứng minh tài chính phức tạp):** Không còn nữa. Canada đã **chấm dứt chương trình SDS** (Student Direct Stream). Sinh viên Việt Nam nay nộp qua luồng du học thông thường (vẫn có thể dùng chứng chỉ đầu tư GIC để chứng minh tài chính, nhưng không còn cam kết xử lý nhanh 20 ngày như trước).
 - **Cứ học cao đẳng (college) ngành nào ở Canada xong cũng xin được PGWP ở lại đi làm:** Đã đổi rồi. Với hệ cao đẳng/phi bằng đại học, ngành học phải nằm trong danh sách thiếu hụt nhân lực dài hạn thì mới đủ điều kiện xin giấy phép làm việc sau tốt nghiệp (PGWP).
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/) (IEC):** Việt Nam chưa nằm trong danh sách các nước có hiệp định Working Holiday với Canada.
-- **Không có visa Digital Nomad riêng:** Canada cho phép người có visa du lịch làm việc từ xa cho công ty ngoài Canada tối đa 6 tháng, nhưng đây chỉ là diện thăm viếng tạm thời chứ không phải visa Digital Nomad để cư trú dài hạn hay tính vào PR.
+- **Không có visa Digital Nomad riêng:** Canada cho phép người có visa du lịch làm việc từ xa cho công ty ngoài Canada tối đa 6 tháng, nhưng đây chỉ là diện thăm viếng tạm thời chứ không phải visa [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) để cư trú dài hạn hay tính vào PR.
 
 ## 2. Du học (Study Permit) và làm việc sau tốt nghiệp (PGWP)
 

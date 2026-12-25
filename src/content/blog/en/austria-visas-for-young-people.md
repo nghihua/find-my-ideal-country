@@ -1,7 +1,7 @@
 ---
 title: "Visa Áo cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Áo cho người trẻ theo migration.gv.at: thẻ Đỏ-Trắng-Đỏ 2026, EU Blue Card 55.678 EUR, du học và lưu ý phản đối Apostille."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:47:57+07:00
 ---
 
 Áo nằm ngay cạnh Đức, dùng tiếng Đức, chất lượng sống ở Vienna rất cao và học phí đại học công lập khá thấp so với mặt bằng châu Âu. Nhưng giống Đức và Thụy Sĩ, Áo cũng kiểm soát khá chặt đầu vào lao động ngoài EU và yêu cầu tiếng Đức rõ ràng nếu muốn ở lâu dài.
@@ -19,7 +19,7 @@ Mình gom lại các quy định năm 2026 từ cổng di trú chính thức c�
 
 ### Thẻ Đỏ-Trắng-Đỏ (Red-White-Red Card)
 Đây là hệ thống thẻ lao động tính điểm đặc trưng của Áo (lệ phí nộp đơn khoảng **218 EUR**, ~6,1 triệu đồng):
-- **Lao động chủ chốt khác (*Other Key Workers*):** cần **55/90 điểm** và lương [trước thuế](/vi/blog/gross-vs-net-salary/) tối thiểu **3.465 EUR/tháng** (~96,8 triệu đồng), qua xét thị trường lao động AMS.
+- **Lao động chủ chốt khác (*Other Key Workers*):** cần **55/90 điểm** và lương [trước thuế](/vi/blog/gross-vs-net-salary/) tối thiểu **3.465 EUR/tháng** (~96,8 triệu đồng), qua [xét thị trường lao động](/vi/blog/what-is-employer-sponsorship-and-lmt/) AMS.
 - **Ngành thiếu nhân lực (*Shortage Occupations*):** cần **55/90 điểm** và lương tối thiểu đúng thỏa ước ngành, **được miễn** xét thị trường lao động AMS.
 - **Trình độ rất cao (*Very Highly Qualified*):** cần **70/100 điểm** trên thang chấm riêng cho nhóm nhân lực đặc biệt cao, có thể xin visa tìm việc 6 tháng sang Áo tìm job phù hợp.
 
@@ -55,4 +55,4 @@ Học phí trường công lập tại Áo khá dễ chịu với sinh viên ngo
 
 ## Tóm gọn cho ai lười đọc
 
-Áo hợp với bạn trẻ muốn học đại học công lập học phí thấp (~40,6 triệu đồng/năm) hoặc có tay nghề thuộc danh sách thiếu nhân lực để đi qua **thẻ Đỏ-Trắng-Đỏ** (55 điểm). Đổi lại cần chuẩn bị trước 3 chuyện: tiếng Đức gần như bắt buộc nếu muốn ở lâu dài, giấy tờ Việt Nam vẫn phải lưu ý vụ Áo phản đối Apostille, và nhập tịch Áo thường khó giữ song tịch hơn Đức. Luôn kiểm tra lại điều kiện mới nhất trên [migration.gv.at](https://www.migration.gv.at/).
+Áo hợp với bạn trẻ muốn học đại học công lập học phí thấp (~40,6 triệu đồng/năm) hoặc có tay nghề thuộc danh sách thiếu nhân lực để đi qua **thẻ Đỏ-Trắng-Đỏ** (55 điểm). Đổi lại cần chuẩn bị trước 3 chuyện: tiếng Đức gần như bắt buộc nếu muốn ở lâu dài, giấy tờ Việt Nam vẫn phải lưu ý vụ Áo phản đối Apostille, và nhập tịch Áo thường khó giữ [song tịch](/vi/blog/how-dual-citizenship-works/) hơn Đức. Luôn kiểm tra lại điều kiện mới nhất trên [migration.gv.at](https://www.migration.gv.at/).

@@ -1,7 +1,7 @@
 ---
 title: "Visa Bồ Đào Nha cho người trẻ muốn định cư"
 description: "Cập nhật mới nhất các đường visa Bồ Đào Nha cho người trẻ (D7, D8, D4), vụ bỏ visa tìm việc thường và luật quốc tịch mới 10 năm từ tháng 5/2026."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:12:59+07:00
 ---
 
 Nhắc tới Bồ Đào Nha, nhiều người vẫn nhớ hình ảnh một nước châu Âu dễ thở: nắng đẹp, học phí thấp, làm từ xa được, ở đủ 5 năm là xin quốc tịch EU.

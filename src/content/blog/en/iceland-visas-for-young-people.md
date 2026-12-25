@@ -1,7 +1,7 @@
 ---
 title: "Visa Iceland cho người trẻ muốn định cư"
 description: "Đường sang Iceland năm 2026: visa chuyên gia theo thỏa ước công đoàn, du học làm 15 giờ/tuần, ở lại 18 tháng tìm việc và quốc tịch 7 năm."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:13:17+07:00
 ---
 
 Iceland nổi tiếng với cực quang, thiên nhiên như phim và thu nhập cao. Nhưng dân số cả nước chỉ khoảng 400.000 người, thị trường việc làm nhỏ và luật di trú cho người ngoài EEA/EFTA khá kén chọn. Người chưa có chuyên môn hoặc bằng cấp rất khó đi theo diện phổ thông.

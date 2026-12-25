@@ -1,10 +1,10 @@
 ---
 title: "Visa Mexico cho người trẻ muốn định cư"
 description: "Visa Mexico 2026 cho dân remote và đi làm: Residente Temporal 79.771 MXN/tháng (4 năm lên PR), phí INM mới, visa bảo lãnh NUT và vụ từ bỏ quốc tịch cũ."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:00:20+07:00
 ---
 
-Nhiều bạn làm remote thích Mexico vì múi giờ trùng Mỹ, đồ ăn ngon, chi phí sống mềm và ở 4 năm là lên thẳng thường trú nhân (PR) không cần thi tiếng. Có điều Mexico không có visa "Digital Nomad" riêng như châu Âu đâu, mà xài **Residente Temporal** theo chứng minh tài chính. Và ai tính nhập tịch thì nhớ đọc kỹ điều khoản từ bỏ hộ chiếu cũ bên dưới.
+Nhiều bạn làm remote thích Mexico vì múi giờ trùng Mỹ, đồ ăn ngon, chi phí sống mềm và ở 4 năm là lên thẳng thường trú nhân (PR) không cần thi tiếng. Có điều Mexico không có visa "[Digital Nomad](/vi/blog/what-is-digital-nomad-visa/)" riêng như châu Âu đâu, mà xài **Residente Temporal** theo chứng minh tài chính. Và ai tính nhập tịch thì nhớ đọc kỹ điều khoản từ bỏ hộ chiếu cũ bên dưới.
 
 Thông tin dưới đây mình tra từ Viện Di trú Mexico ([INM](https://www.gob.mx/inm)), Bộ Ngoại giao ([SRE](https://www.gob.mx/sre)) và Đại sứ quán Mexico tại Hà Nội (tỷ giá tháng 12/2026: 1 USD ≈ 26.000 VND; 1 MXN ≈ 1.310 VND).
 
@@ -46,7 +46,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 
 ## Tóm gọn cho ai lười đọc
 
-Mexico cực ổn cho dân remote thu nhập tốt (~**4.017 USD/tháng**) muốn **sống hợp pháp và lên PR sau 4 năm không phải thi tiếng**. Còn ai chỉ muốn thêm cuốn hộ chiếu thứ hai để giữ song tịch thì nên cân nhắc lại vì luật nhập tịch Mexico khá gắt với người nước ngoài.
+Mexico cực ổn cho dân remote thu nhập tốt (~**4.017 USD/tháng**) muốn **sống hợp pháp và lên PR sau 4 năm không phải thi tiếng**. Còn ai chỉ muốn thêm cuốn hộ chiếu thứ hai để giữ [song tịch](/vi/blog/how-dual-citizenship-works/) thì nên cân nhắc lại vì luật nhập tịch Mexico khá gắt với người nước ngoài.
 
 1. Thu nhập remote ổn định trên **79.771 MXN/tháng (~104,5 triệu VND)** thì nộp thẳng *Residente Temporal* tại Đại sứ quán ở Hà Nội.
 2. Nhớ cộng sẵn khoản **phí thẻ INM năm 2026** khá chát vào ngân sách chuyển nhà.

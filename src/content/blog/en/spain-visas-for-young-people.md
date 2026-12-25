@@ -1,10 +1,10 @@
 ---
 title: "Visa Tây Ban Nha cho người trẻ muốn định cư"
 description: "Luật visa Tây Ban Nha mới nhất 2026: Digital Nomad €2.849/tháng, luật du học 30 giờ/tuần, Arraigo rút xuống 2 năm và quy tắc nhập tịch 10 năm."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:11:48+07:00
 ---
 
-Tây Ban Nha là điểm đến nhiều người trẻ thích vì nắng đẹp, đồ ăn ngon, văn hóa cởi mở và đặc biệt là có Digital Nomad Visa rất phổ biến. Tuy nhiên từ giữa năm 2025 sang 2026, luật di trú mới (*Reglamento de Extranjería*) đã đổi nhiều chi tiết quan trọng mà không phải bài viết cũ nào trên mạng cũng cập nhật kịp.
+Tây Ban Nha là điểm đến nhiều người trẻ thích vì nắng đẹp, đồ ăn ngon, văn hóa cởi mở và đặc biệt là có [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) Visa rất phổ biến. Tuy nhiên từ giữa năm 2025 sang 2026, luật di trú mới (*Reglamento de Extranjería*) đã đổi nhiều chi tiết quan trọng mà không phải bài viết cũ nào trên mạng cũng cập nhật kịp.
 
 Bài này mình tổng hợp theo quy định mới nhất năm 2026 (gồm Nghị định Hoàng gia 1155/2024 và mức lương tối thiểu SMI 2026). Tỷ giá tham khảo: 1 EUR ≈ 27.950 VND.
 
@@ -52,7 +52,7 @@ Luật mới hạ yêu cầu thời gian hiện diện từ 3 năm xuống **2 n
 - **Thường trú nhân (*Residencia de Larga Duración*):** Sau **5 năm** cư trú hợp pháp liên tục (không rời Tây Ban Nha quá 6 tháng liên tiếp và không quá tổng 10 tháng trong 5 năm).
 - **Quốc tịch Tây Ban Nha:** Với người Việt, mốc thời gian là **10 năm** cư trú hợp pháp liên tục (đọc thêm sự khác nhau tại [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/)).
 - **Bài thi bắt buộc:** Thi đỗ tiếng Tây Ban Nha **DELE [A2](/vi/blog/cefr-a1-a2-b1-b2-explained/)** và bài thi kiến thức văn hóa, hiến pháp **CCSE**.
-- **Lưu ý song tịch:** Khi tuyên thệ nhập tịch Tây Ban Nha, công dân Việt Nam sẽ phải ký tuyên bố từ bỏ quốc tịch cũ theo thủ tục hành chính của Tây Ban Nha. Dù phía Việt Nam có cơ chế linh hoạt hơn về song tịch, bạn nên tư vấn luật sư di trú trước khi làm thủ tục này để nắm rõ rủi ro thực tế.
+- **Lưu ý song tịch:** Khi tuyên thệ nhập tịch Tây Ban Nha, công dân Việt Nam sẽ phải ký tuyên bố từ bỏ quốc tịch cũ theo thủ tục hành chính của Tây Ban Nha. Dù phía Việt Nam có cơ chế linh hoạt hơn về [song tịch](/vi/blog/how-dual-citizenship-works/), bạn nên tư vấn luật sư di trú trước khi làm thủ tục này để nắm rõ rủi ro thực tế.
 
 Tây Ban Nha là thành viên [Schengen và EU](/vi/blog/eu-eea-schengen-difference/) và công nhận tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) cho giấy tờ từ Việt Nam sau ngày 11/9/2026.
 

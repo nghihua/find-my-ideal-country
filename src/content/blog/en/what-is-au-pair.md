@@ -1,7 +1,7 @@
 ---
 title: "Au Pair là gì và có nên đi theo diện này không"
 description: "Giải thích Au Pair là gì, quyền lợi ăn ở và tiền tiêu vặt ở Đức, Pháp, Mỹ, những nước đã bỏ diện này và rủi ro cần biết trước khi đi."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:07:38+07:00
 ---
 
 Nếu hay đọc các bài chia sẻ đi châu Âu hay Mỹ giá rẻ, bạn sẽ bắt gặp từ **Au Pair**. Hiểu đơn giản, đây là chương trình **giao lưu văn hóa**: bạn sang sống chung với một gia đình bản xứ (host family), phụ giúp trông trẻ và làm vài việc nhà nhẹ nhàng. Đổi lại, gia đình lo cho bạn chỗ ở, ăn uống, một khoản tiền tiêu vặt mỗi tháng và thời gian đi học ngoại ngữ.

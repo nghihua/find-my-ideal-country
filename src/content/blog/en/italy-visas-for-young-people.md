@@ -1,7 +1,7 @@
 ---
 title: "Visa Ý cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Ý cho người trẻ: hạn ngạch Decreto Flussi 2026, EU Blue Card, Digital Nomad, du học 20 tiếng/tuần và quốc tịch 10 năm."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T01:47:57+07:00
 ---
 
 Ý hấp dẫn nhiều bạn trẻ Việt vì học phí đại học công lập thấp, nhiều học bổng vùng và văn hóa dễ mến. Điểm cộng đáng kể là ngoài hệ thống hạn ngạch lao động hằng năm, Ý còn có visa làm từ xa (Digital Nomad) và EU Blue Card nằm ngoài hạn ngạch.
@@ -11,7 +11,7 @@ Mình gom lại các quy định hiện hành để bạn dễ hình dung. Tiề
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Việt Nam không có hiệp định Working Holiday với Ý.
-- **Xin việc ở Ý lúc nào nộp visa cũng được:** Không hẳn. Visa lao động phổ thông đi theo hạn ngạch **Decreto Flussi** mở theo từng đợt (*click day*). Riêng các diện tay nghề cao như [EU Blue Card](/vi/blog/what-is-eu-blue-card/) hay Digital Nomad thì nộp quanh năm, không bị bó trong hạn ngạch này.
+- **Xin việc ở Ý lúc nào nộp visa cũng được:** Không hẳn. Visa lao động phổ thông đi theo hạn ngạch **Decreto Flussi** mở theo từng đợt (*click day*). Riêng các diện tay nghề cao như [EU Blue Card](/vi/blog/what-is-eu-blue-card/) hay [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) thì nộp quanh năm, không bị bó trong hạn ngạch này.
 - **Ở Ý 5 năm là xin quốc tịch được:** Không phải. Mốc **5 năm** là để xin **thường trú (PR)** kèm tiếng Ý A2. Muốn xin **quốc tịch**, người ngoài EU vẫn cần **10 năm** cư trú liên tục kèm tiếng Ý B1.
 
 ## 2. Đi làm: Decreto Flussi, EU Blue Card và Digital Nomad

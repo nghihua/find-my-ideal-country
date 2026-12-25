@@ -1,10 +1,10 @@
 ---
 title: "Visa Lithuania cho người trẻ muốn định cư"
 description: "Visa Lithuania 2026: EU Blue Card từ €2.893,68/tháng, Startup Visa, du học làm 40 giờ/tuần và lộ trình PR 5 năm. Không có Digital Nomad Visa."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T01:51:53+07:00
 ---
 
-Lithuania ít khi được nhắc tới bằng Tây Âu, nhưng luật cho người trẻ đi làm lại có mấy điểm rất đáng chú ý: du học sinh được làm đủ 40 tiếng/tuần, có Startup Visa bài bản và lương sàn **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)** mềm hơn nhiều nước EU khác. Bù lại, mấy bài trên mạng bảo có Digital Nomad Visa ở đây thì không đúng đâu.
+Lithuania ít khi được nhắc tới bằng Tây Âu, nhưng luật cho người trẻ đi làm lại có mấy điểm rất đáng chú ý: du học sinh được làm đủ 40 tiếng/tuần, có Startup Visa bài bản và lương sàn **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)** mềm hơn nhiều nước EU khác. Bù lại, mấy bài trên mạng bảo có [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) Visa ở đây thì không đúng đâu.
 
 Mình gom lại quy định năm 2026 từ Cục Di trú Lithuania (`migracija.lt`) và Startup Lithuania. Tỷ giá tham khảo: 1 EUR ≈ 27.800 VND.
 
@@ -57,7 +57,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 
 ## Tóm gọn cho ai lười đọc
 
-Lithuania hợp nhất với dân IT/kỹ thuật nhắm **EU Blue Card (€2.893,68/tháng)**, founder công nghệ đi **Startup Visa**, hoặc du học sinh muốn đi làm 40 tiếng/tuần rồi tốt nghiệp lấy trọn năm tính PR. Đừng trông chờ Digital Nomad Visa hay song tịch ở đây.
+Lithuania hợp nhất với dân IT/kỹ thuật nhắm **EU Blue Card (€2.893,68/tháng)**, founder công nghệ đi **Startup Visa**, hoặc du học sinh muốn đi làm 40 tiếng/tuần rồi tốt nghiệp lấy trọn năm tính PR. Đừng trông chờ Digital Nomad Visa hay [song tịch](/vi/blog/how-dual-citizenship-works/) ở đây.
 
 1. Xin việc thì kiểm tra xem ngành có lọt nhóm thiếu người để hưởng sàn Blue Card **€2.893,68/tháng** và tránh kẹt hạn ngạch.
 2. Làm startup thì chuẩn bị sẵn **€13.836** chi phí sinh hoạt năm đầu khi qua vòng Startup Lithuania.

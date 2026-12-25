@@ -1,10 +1,10 @@
 ---
 title: "Visa Argentina cho người trẻ muốn định cư"
 description: "Sự thật định cư Argentina 2026: PR 3 năm, quốc tịch 2 năm giữ song tịch, bẫy DNU 366/2025 không được xuất cảnh, Rentista và Digital Nomad."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:00:01+07:00
 ---
 
-Trên mạng hay rỉ tai nhau Argentina lấy hộ chiếu nhanh nhất thế giới, ở đủ 2 năm là xin nhập tịch được, lại còn giữ song tịch. Thực tế đúng là vậy, nhưng từ khi có sắc lệnh **DNU 366/2025**, ai nộp qua kênh hành chính mới sẽ vướng một quy định khá khoai: suốt 2 năm chờ quốc tịch **không được ra khỏi Argentina dù chỉ một ngày**.
+Trên mạng hay rỉ tai nhau Argentina lấy hộ chiếu nhanh nhất thế giới, ở đủ 2 năm là xin nhập tịch được, lại còn giữ [song tịch](/vi/blog/how-dual-citizenship-works/). Thực tế đúng là vậy, nhưng từ khi có sắc lệnh **DNU 366/2025**, ai nộp qua kênh hành chính mới sẽ vướng một quy định khá khoai: suốt 2 năm chờ quốc tịch **không được ra khỏi Argentina dù chỉ một ngày**.
 
 Thông tin dưới đây mình tra từ [argentina.gob.ar](https://www.argentina.gob.ar/) và Bộ Ngoại giao Argentina (tỷ giá tháng 12/2026: 1 ARS ≈ 16 VND; 1 USD ≈ 26.065 VND).
 
@@ -47,7 +47,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 
 ## Tóm gọn cho ai lười đọc
 
-Argentina vẫn là một trong số ít nước có lộ trình **PR 3 năm, quốc tịch 2 năm và giữ song tịch**. Nhưng đi vào không dễ như lời đồn vì hộ chiếu Việt không dùng được Digital Nomad, lại vướng quy định cấm rời nước trong 2 năm chờ quốc tịch.
+Argentina vẫn là một trong số ít nước có lộ trình **PR 3 năm, quốc tịch 2 năm và giữ song tịch**. Nhưng đi vào không dễ như lời đồn vì hộ chiếu Việt không dùng được [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/), lại vướng quy định cấm rời nước trong 2 năm chờ quốc tịch.
 
 1. Nếu có nguồn thu thụ động ổn định tầm **1.228 USD/tháng (~32,5 triệu VND)** thì đi **Rentista** là sạch và chắc nhất.
 2. Không có visa Mỹ còn hạn thì chuẩn bị xin visa dán ở Đại sứ quán Argentina tại Hà Nội thay vì trông vào AVE.

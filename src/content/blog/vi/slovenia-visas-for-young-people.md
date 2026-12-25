@@ -1,10 +1,10 @@
 ---
 title: "Visa Slovenia cho người trẻ muốn định cư"
 description: "Visa Slovenia 2026: Digital Nomad 1 năm không tính PR, EU Blue Card hạ sàn còn 1× lương TB (~€2.711), nhận Apostille VN nhưng quốc tịch hạn chế song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:15:32+07:00
 ---
 
-Slovenia nhỏ, yên bình, nằm gọn giữa Ý, Áo và Croatia trong khối Schengen. Gần đây nước này có hai tin khá đáng chú ý cho người trẻ: vừa mở thẻ Digital Nomad hồi tháng 11/2025, lại hạ sàn lương [EU Blue Card](/vi/blog/what-is-eu-blue-card/) xuống còn đúng **1 lần lương gộp trung bình**. Có điều nếu bạn nhắm tới hộ chiếu EU, hãy đọc kỹ phần song tịch ở cuối bài trước khi chọn.
+Slovenia nhỏ, yên bình, nằm gọn giữa Ý, Áo và Croatia trong khối Schengen. Gần đây nước này có hai tin khá đáng chú ý cho người trẻ: vừa mở thẻ [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) hồi tháng 11/2025, lại hạ sàn lương [EU Blue Card](/vi/blog/what-is-eu-blue-card/) xuống còn đúng **1 lần lương gộp trung bình**. Có điều nếu bạn nhắm tới hộ chiếu EU, hãy đọc kỹ phần [song tịch](/vi/blog/how-dual-citizenship-works/) ở cuối bài trước khi chọn.
 
 Số liệu bên dưới mình tra từ [infotujci.si](https://www.infotujci.si/), [gov.si](https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/) và [ess.gov.si](https://www.ess.gov.si/) (tỷ giá tháng 12/2026: 1 EUR ≈ 27.800 VND).
 

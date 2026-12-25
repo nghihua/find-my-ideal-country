@@ -1,7 +1,7 @@
 ---
 title: "Visa Trung Quốc cho người trẻ muốn định cư"
 description: "Các đường visa sang Trung Quốc cho người trẻ theo quy định NIA, có cả visa K mới, học phí du học và thực tế xin thẻ 5 sao kèm quy đổi tiền Việt."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:01:23+07:00
 ---
 
 Trung Quốc ở ngay sát bên, chi phí sống nhiều thành phố dễ chịu hơn châu Âu, học bổng cũng nhiều. Tuy vậy, chuyện sang đó học hay đi làm vài năm hoàn toàn khác với chuyện định cư lâu dài.
@@ -13,7 +13,7 @@ Nói thẳng cho dễ hình dung: Trung Quốc không phải nước dễ xin th
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Trung Quốc không có chương trình du lịch kết hợp làm việc cho công dân Việt Nam.
 - **Visa Digital Nomad / làm việc từ xa:** Trung Quốc **không có visa Digital Nomad**. Dùng visa du lịch (L), công tác (M) hoặc diện miễn thị thực ngắn ngày để ở làm remote dài hạn đều không hợp pháp theo quy định của NIA.
 - **[Au Pair](/vi/blog/what-is-au-pair/):** Không có visa Au Pair chính thức. Ai đi theo diện trao đổi văn hóa không rõ ràng rồi giữ trẻ/dạy tiếng Anh chui rất dễ dính phạt tiền, tạm giữ hoặc trục xuất.
-- **Quốc tịch:** Trung Quốc không công nhận song tịch, và việc nhập tịch với người nước ngoài bình thường cực kỳ hiếm. Nên đa số ai muốn ở lâu dài đều nhắm tới thẻ thường trú (thẻ 5 sao), chứ ít ai tính chuyện đổi hộ chiếu.
+- **Quốc tịch:** Trung Quốc không công nhận [song tịch](/vi/blog/how-dual-citizenship-works/), và việc nhập tịch với người nước ngoài bình thường cực kỳ hiếm. Nên đa số ai muốn ở lâu dài đều nhắm tới thẻ thường trú (thẻ 5 sao), chứ ít ai tính chuyện đổi hộ chiếu.
 
 ## 2. Đường đi làm: Visa Z và giấy phép lao động (A, B, C)
 

@@ -3,7 +3,7 @@ import type { VisaSettlementLocalizedNotes } from '../../countries';
 /**
  * English display summaries for VISA_PROFILES (src/data/visaProfiles.ts).
  */
-export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes> =  {
+export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes> = {
   "Andorra": {
     "headline": "Outside the EU/Schengen with tight quotas, a €50,000 non-refundable fee for founders or passive stays, and 20 years to citizenship.",
     "routeNotes": {
@@ -72,6 +72,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Indefinite residency (Prazo Indeterminado) needs no language test (2–4 yrs on VITEM V; immediate for Brazilian spouses). Citizenship takes 4 yrs on PR (1 yr with a Brazilian spouse/child), intermediate Celpe-Bras Portuguese, and allows dual nationality; Vietnam Apostilles are accepted.",
     "spouseNote": "Spouses or registered partners under VITEM XI family reunification hold full open work rights on their CRNM to take CLT jobs, freelance, or open a business."
   },
+  "Bulgaria": {
+    "headline": "Full Schengen (Jan 2025) and euro area (Jan 2026) member offering a 2-year Digital Nomad stay (no PR credit) and 5-year EU Blue Card.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card (up to 5 years) needs 1.5× NSI average gross salary (~€2,020–€2,150/mo; IT waiver: 3 of 7 yrs’ experience); ERPR runs up to 3 years.",
+      "unsponsored": "Startup Visa (Art. 24p) waives the 10-local-hire rule if scored ≥8/14; freelance permits need Employment Agency approval and B1 Bulgarian.",
+      "remote": "Digital Nomad (non-EU/EEA clients only) needs 50× minimum wage (~€31,010/yr at 2026 MW, €27,533 at 2025 MW), max 1+1 years, no PR credit.",
+      "postgradBridge": "Students work 20 hrs/week (unrestricted during holidays), get a 9-month post-study job-seeker stay, and study years count 50% toward PR.",
+      "vocational": "Seasonal permits (agriculture, tourism): ≤90 days via 3-day AZ registration; 90 days–9 months require a Seasonal Worker Permit and Visa D."
+    },
+    "settlementNote": "National PR and EU long-term residence take 5 continuous years (no language test). Citizenship adds 5 years on PR, a 20-question Bulgarian/civics exam, and usually renouncing prior nationality.",
+    "spouseNote": "EU Blue Card spouses apply immediately; ERPR waits 1 year with conditional work access. Digital Nomad dependents cannot work for Bulgarian employers."
+  },
   "Canada": {
     "headline": "Canada ended SDS, tightened college PGWP eligibility, and keeps Express Entry scores high, though French proficiency and provincial nominations (PNP) remain solid openings.",
     "routeNotes": {
@@ -114,6 +126,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Visa R permanent residency takes 5 continuous years on eligible M visas (3 years if married to a Colombian) with no Spanish test, plus a routine 5-year traspaso. Citizenship under Law 2332/2023 takes 5 years on Visa R (2 if married to or parenting a Colombian), functional Spanish and civic exams, and allows dual nationality.",
     "spouseNote": "Dependent spouses on a Beneficiario visa under M or V holders cannot work and must qualify for their own principal visa; a Visa M Cónyuge married to a Colombian citizen gets open work rights."
+  },
+  "Costa Rica": {
+    "headline": "Digital Nomad ($3k/mo) does not count toward PR; Rentista ($2.5k) or Investor ($150k) open 3-yr PR and 7-yr dual citizenship.",
+    "routeNotes": {
+      "sponsored": "Requires employer sponsorship via DGME; Costa Rica’s Constitution favors local workers when equally qualified, with exceptions for specialists.",
+      "unsponsored": "No job-seeker visa. Rentista requires $2,500/mo passive income (2 yrs) or Investor $150,000 (Law 9996); both count toward PR.",
+      "remote": "Estancia Nómada Digital (Law 10008): $3,000/mo solo ($4,000 with family) for 1+1 yrs; non-resident stay, does not count toward PR.",
+      "workingHoliday": "Youth Mobility/Working Holiday is limited to bilateral partners (e.g. Canada); Vietnamese passport holders are ineligible."
+    },
+    "settlementNote": "3 yrs on eligible temporary residency unlocks PR with open work rights; 7 yrs total for citizenship plus MEP Spanish and civics exams, allowing dual nationality.",
+    "spouseNote": "Spouses on Digital Nomad, Rentista, or Investor permits cannot take local salaried jobs; full open work rights start upon Permanent Residency."
   },
   "Croatia": {
     "headline": "Croatia offers an 18-month Digital Nomad stay (no PR accrual), a 4-year EU Blue Card with an IT track, 3-year work permits, and restricted dual citizenship.",
@@ -192,6 +215,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "The 10-year PR card takes 5 continuous years (excluding student stays) with SMIC-level income, B1 French, and a civic exam. Citizenship takes 5 years (2 years after a 2-year French degree/master’s), a stable contract, B2 French in all 4 skills, a 40-question civic exam, and allows dual nationality.",
     "spouseNote": "Legal spouses of Passeport Talent or EU Blue Card holders get a multi-year famille permit with full rights to work or open a business."
+  },
+  "Georgia": {
+    "headline": "Vietnam is not on Georgia’s 1-year visa-free list. Since March 2026, work permits are mandatory and property residency rose to $150,000, though 1% IE tax and the IT permit remain.",
+    "routeNotes": {
+      "sponsored": "Since March 1, 2026, employers must run a 10-working-day Worknet check, obtain a Right to Work (200/400 GEL), and show 50,000 GEL/year turnover per foreign worker before a D1 visa.",
+      "unsponsored": "Individual Entrepreneurs (IE) pay 1% turnover tax up to 500,000 GEL/year (3% excess). Property residency rose to $150,000 USD in March 2026; the 5-year investment permit needs $300,000 USD.",
+      "remote": "Remotely from Georgia is discontinued. Non-visa-free nationals can apply for the C5 e-Visa ($300 USD, up to 365 days) or the 3-year IT permit ($25,000/year income and 2 years’ experience).",
+      "postgradBridge": "Study permits do not automatically include work rights, Georgia offers no standalone post-study job-seeker visa, and study years do not count toward the 10-year PR clock."
+    },
+    "settlementNote": "PR takes 10 continuous years on qualifying permits (study, medical, and diplomatic excluded). Citizenship takes 10 years (5 via marriage), passing Georgian language (~A2/B1), history, and law tests; dual citizenship is only by Presidential exception.",
+    "spouseNote": "Spouses join on a D4 family reunification visa. Under the March 2026 law, local work or self-employment still requires an independent Right to Work permit, while remote work for foreign clients is exempt."
   },
   "Germany": {
     "headline": "Germany offers the widest options for young Vietnamese, from paid Ausbildung training to Chancenkarte, EU Blue Card, and 5-year dual citizenship, though German and document legalization are required.",
@@ -378,6 +412,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR takes 3 qualifying years, self-supporting income (~341,373 NOK/yr), A2 spoken Norwegian, and a social studies test. Citizenship takes 8 of 11 years (or 6 of 10 with high income) plus Norwegian B1, and dual citizenship has been allowed since 1/1/2020.",
     "spouseNote": "Once granted family reunification linked to a Skilled Worker meeting the 3.2G income floor, a spouse can work in any industry without a separate work permit."
   },
+  "Philippines": {
+    "headline": "ASEAN 30-day visa-free stays can extend up to 36 months without work rights; EO 86’s Digital Nomad Visa is not live yet, and PR requires reciprocity.",
+    "routeNotes": {
+      "sponsored": "A 9(g) work visa requires a prior DOLE AEP, PhilJobNet/PESO labor-market posting (newspaper ad mandate dropped), and an Understudy Training Program.",
+      "unsponsored": "SIRV requires a $75,000 equity investment (age 21+); SRRV lowered its minimum age to 40 in Sep 2025 ($50k deposit, or $25k with a $1k lifetime pension).",
+      "remote": "EO 86 (signed Apr 2025) authorized a 1-year renewable DNV with reciprocity, but no application portal, IRR, or income floor is live as of late 2026."
+    },
+    "settlementNote": "Both 13(a) marriage and 13 quota (50/nationality/year) require reciprocity, often routing Vietnamese spouses to TRV. CA 473 naturalization takes 10 years (5 fast-track).",
+    "spouseNote": "9(g) dependents cannot work automatically and need their own AEP/9(g); 13(a) spouses of Filipinos are AEP-exempt, though Vietnam’s reciprocity status is restricted."
+  },
   "Poland": {
     "headline": "Attainable 2026 EU Blue Card floor (13,355.34 PLN/mo gross), 5-year EU PR, and dual citizenship allowed, though students must pick a Ministry-approved university to keep work rights.",
     "routeNotes": {
@@ -557,5 +601,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Time alone does not grant a green card; most workers need employer sponsorship (EB-1/EB-2/EB-3), and Vietnam-born applicants are barred from the DV Lottery. Citizenship opens 5 years after a green card (3 if married to a US citizen), with dual nationality allowed.",
     "spouseNote": "H-4 spouses of H-1B workers cannot work by default and only qualify for an H-4 EAD after I-140 approval (or a 6-year AC21 extension); L-2S spouses of L-1 holders can work right away."
+  },
+  "Uruguay": {
+    "headline": "Uruguay lets applicants file directly for Residencia Legal Permanente with no language test and 5-year dual citizenship (3 yrs with family), though its 6+6m Digital Nomad permit accrues no residency credit.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Legal Residency requires a Uruguayan contract, BPS registration, and proven income (medios de vida); provisional Cédula holders can work immediately.",
+      "unsponsored": "Remote workers or rentistas with sufficient foreign income can apply directly for Residencia Legal Permanente with no rigid statutory USD floor, starting the citizenship clock right away.",
+      "remote": "The Digital Nomad permit (Decree 238/022) runs 6+6 months with a self-sufficiency affidavit only, but accrues zero PR or citizenship credit.",
+      "postgradBridge": "Student temporary residency runs 1 year at a time (course length + 2 yrs max) with no post-study job-seeker visa; graduates must switch to Residencia Legal.",
+      "workingHoliday": "Uruguay runs bilateral Working Holiday deals with 9 countries (DE, AU, FR, JP, NL, NZ, PT, SE, UK), not Vietnam."
+    },
+    "settlementNote": "Residencia Permanente is applied for directly with no Spanish exam. Ciudadanía Legal takes 5 years (3 years with spouse/family in Uruguay) and allows dual nationality; verify current DNIC passport nationality/place-of-birth formatting following the 2025–2026 changes.",
+    "spouseNote": "Legally married spouses or court-registered partners (concubino) receive open work rights as soon as their residency filing and provisional Cédula are issued."
   }
 };

@@ -5,7 +5,7 @@ import type { VisaSettlementProfile } from './countries';
  * and long-term relocation (docs/plan-visa-profiles-and-quiz.md Phase 2).
  * Every entry maps 1:1 to a standardized *-visas-for-young-people.md post.
  */
-export const VISA_PROFILES: Record<string, VisaSettlementProfile> =  {
+export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
   "Andorra": {
     "blogSlug": "andorra-visas-for-young-people",
     "routes": {
@@ -298,6 +298,62 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> =  {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Bulgaria": {
+    "blogSlug": "bulgaria-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card / ERPR",
+        "incomeFloorUsd": 2161,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Startup Visa / Freelance",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Residence",
+        "incomeFloorUsd": 2765,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 9m Job-Seeker",
+        "postStudyMonths": 9,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "limited",
+        "programLabel": "Seasonal Worker Permit",
+        "incomeFloorUsd": 664,
+        "countsTowardPr": false
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "https://www.mfa.bg/embassies/vietnam",
+      "https://www.mfa.bg/en/news/bulgaria-launches-digital-nomad-visa",
+      "https://www.az.government.bg",
+      "https://postedworkers.gli.government.bg/en/66/foreigners-in-the-republic-of-bulgaria-act---additional-provisions",
+      "https://immigration-portal.ec.europa.eu/bulgaria_en"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Canada": {
     "blogSlug": "canada-visas-for-young-people",
     "routes": {
@@ -481,6 +537,57 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> =  {
       "https://www.cancilleria.gov.co/v/nomadadigital",
       "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad",
       "https://www.migracioncolombia.gov.co/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Costa Rica": {
+    "blogSlug": "costa-rica-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "DGME Work Permit (Law 8764)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Rentista / Inversionista",
+        "incomeFloorUsd": 2500,
+        "savingsFloorUsd": 150000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Estancia Nómada Digital",
+        "incomeFloorUsd": 3000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Bilateral Youth Mobility"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "no-work-or-no-dependents",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://migracion.go.cr/",
+      "https://migracion.go.cr/visas/",
+      "https://www.tse.go.cr/",
+      "https://www.mep.go.cr/",
+      "https://www.hcch.net/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -817,6 +924,58 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> =  {
     "sources": [
       "https://france-visas.gouv.fr/",
       "https://www.service-public.fr/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Georgia": {
+    "blogSlug": "georgia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Right to Work + Work RP",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "IE 1% / Property / Investment",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "C5 e-Visa / IT Permit",
+        "incomeFloorUsd": 2083
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Study RP (No PSW)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 10,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipYearsFastTrack": 5,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.geoconsul.gov.ge/",
+      "https://www.evisa.gov.ge/",
+      "https://labourmigration.moh.gov.ge/",
+      "https://www.rs.ge/",
+      "https://sda.gov.ge/",
+      "https://mfa.gov.ge/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -1622,6 +1781,57 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> =  {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Philippines": {
+    "blogSlug": "philippines-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "9(g) + DOLE AEP",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "SRRV / SIRV ($75k)",
+        "savingsFloorUsd": 75000,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "EO 86 DNV (Pending)",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipYearsFastTrack": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.immigration.gov.ph",
+      "https://www.dole.gov.ph",
+      "https://ble.dole.gov.ph",
+      "https://www.peza.gov.ph",
+      "https://boi.gov.ph",
+      "https://www.pra.gov.ph",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://lawphil.net/statutes/comacts/ca_473_1939.html"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Poland": {
     "blogSlug": "poland-visas-for-young-people",
     "routes": {
@@ -2394,6 +2604,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> =  {
     "sources": [
       "https://www.uscis.gov/",
       "https://travel.state.gov/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Uruguay": {
+    "blogSlug": "uruguay-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Residencia Legal (Medios de Vida)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Residencia Permanente / Rentista",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad (6+6m HIP)",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Temp Residency",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Vacaciones y Trabajo"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 3,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gub.uy/",
+      "https://www.uruguayxxi.gub.uy/",
+      "https://www.hcch.net/"
     ],
     "verifiedAt": "2026-12-25"
   }

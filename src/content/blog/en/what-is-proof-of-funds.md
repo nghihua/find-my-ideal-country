@@ -1,7 +1,7 @@
 ---
 title: "Chứng minh tài chính là gì và sao đóng học phí rồi vẫn cần"
 description: "Giải thích dễ hiểu chứng minh tài chính khi xin visa du học, làm việc hay Working Holiday, kèm lưu ý về tiền mặt và tài khoản phong tỏa."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:13:21+07:00
 ---
 
 Nhiều bạn khi xem điều kiện visa du học hay Working Holiday hay thắc mắc: *"Mình đã đóng xong học phí rồi, tại sao đại sứ quán vẫn đòi phải có sẵn 268 triệu hay 447 triệu trong tài khoản?"*

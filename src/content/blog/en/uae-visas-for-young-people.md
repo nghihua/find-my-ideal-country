@@ -1,7 +1,7 @@
 ---
 title: "Visa UAE (Dubai) cho người trẻ muốn đi làm"
 description: "Quy định visa UAE (Dubai) 2026: đi làm 2 năm, Green Visa 5 năm (15.000 AED), Virtual Work $3.500, Golden Visa 10 năm và thực tế không có PR."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T01:51:53+07:00
 ---
 
 Dubai hay Abu Dhabi rất dễ làm người ta mê: lương không đóng thuế thu nhập cá nhân, bay từ Việt Nam tầm 7 tiếng, môi trường quốc tế. Muốn qua làm kiếm tiền vài năm thì khá dễ. Còn ai tính đường lấy thẻ xanh (PR) hay hộ chiếu thứ hai thì nên quay xe sớm, vì UAE gần như không có chuyện đó.

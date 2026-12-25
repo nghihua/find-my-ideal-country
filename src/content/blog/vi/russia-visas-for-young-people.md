@@ -1,7 +1,7 @@
 ---
 title: "Visa Nga cho người trẻ muốn định cư"
 description: "Đường sang Nga năm 2026 cho người Việt: chuyên gia VKS, du học bằng đỏ lên thẳng VNZh, lưu ý Sắc lệnh 702 không áp dụng cho Việt Nam và mốc tăng lương 2027."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:11:48+07:00
 ---
 
 Gần đây trên mạng hay nhắc tới visa "giá trị chung" của Nga đi dễ lắm, lại nghe nói người Việt được miễn visa vào Nga 30 ngày. Nhưng thực tế giữa du lịch, đi học và định cư lâu dài ở Nga khác nhau một trời một vực.

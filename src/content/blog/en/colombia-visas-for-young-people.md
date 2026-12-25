@@ -1,10 +1,10 @@
 ---
 title: "Visa Colombia cho người trẻ muốn định cư"
 description: "Visa Colombia 2026: Visa M Trabajador lên PR 5 năm, quốc tịch 5 năm giữ song tịch; Digital Nomad 3 SMMLV không tính PR và vướng điều kiện hộ chiếu."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T12:15:11+07:00
 ---
 
-Nhiều người làm remote cứ nghe tới Colombia là nghĩ ngay tới visa Digital Nomad yêu cầu thu nhập dễ thở ở Medellín hay Bogotá. Nghe thì tiện thật, nhưng nếu bạn cầm hộ chiếu Việt Nam và thực sự muốn tính đường định cư lâu dài, ở đây có hai điểm dễ vấp: diện Digital Nomad **không tính một ngày nào vào PR**, và luật còn yêu cầu hộ chiếu được miễn visa ngắn hạn.
+Nhiều người làm remote cứ nghe tới Colombia là nghĩ ngay tới visa [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) yêu cầu thu nhập dễ thở ở Medellín hay Bogotá. Nghe thì tiện thật, nhưng nếu bạn cầm hộ chiếu Việt Nam và thực sự muốn tính đường định cư lâu dài, ở đây có hai điểm dễ vấp: diện Digital Nomad **không tính một ngày nào vào PR**, và luật còn yêu cầu hộ chiếu được miễn visa ngắn hạn.
 
 Số liệu dưới đây mình tra từ [cancilleria.gov.co](https://www.cancilleria.gov.co/tramites_servicios/visa) và [migracioncolombia.gov.co](https://www.migracioncolombia.gov.co/) (mức lương tối thiểu cơ sở 2026 là **1 SMMLV = 1.750.905 COP/tháng**; tỷ giá tháng 12/2026: 1 USD ≈ 3.400 COP ≈ 26.000 VND, 1 COP ≈ 7,65 VND).
 

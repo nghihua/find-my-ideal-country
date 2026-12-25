@@ -1,7 +1,7 @@
 ---
 title: "Visa Indonesia (Bali) cho người trẻ muốn đi làm"
 description: "Sự thật về visa Bali / Indonesia 2026: E33G Remote Worker $60.000/năm, KITAS đi làm E23, Second Home 2 tỷ IDR, KITAP 3 năm và cấm song tịch."
-pubDate: 2026-12-25
+pubDate: 2026-12-25T11:59:18+07:00
 ---
 
 Nhắc tới Bali là nghĩ ngay tới mấy quán cà phê view biển, dân remote ngồi mở laptop đầy đường và chi phí sống khá dễ chịu. Ở thử vài tháng tới một năm bằng visa remote ở Indonesia thì không khó. Nhưng đừng nhầm chuyện ở dài hạn ở Bali với định cư: visa làm từ xa E33G không tính lên thẻ thường trú, và người lớn nhập tịch Indonesia bắt buộc phải bỏ hộ chiếu gốc.
@@ -12,7 +12,7 @@ Thông tin dưới đây mình tra từ Tổng cục Di trú Indonesia ([imigras
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Indonesia chỉ ký với Úc, chưa có chương trình nào cho Việt Nam.
 - **Visa Remote Worker E33G có lên được thường trú (KITAP):** Không phải nha. E33G là thẻ tạm trú (KITAS), gia hạn được nhưng **không đổi thẳng lên KITAP** được.
-- **Nhập tịch Indonesia giữ được hai hộ chiếu:** Không được. Indonesia cấm song tịch với người lớn (chỉ con lai được giữ tạm tới 18 tuổi, trước 21 tuổi phải chọn một).
+- **Nhập tịch Indonesia giữ được hai hộ chiếu:** Không được. Indonesia cấm [song tịch](/vi/blog/how-dual-citizenship-works/) với người lớn (chỉ con lai được giữ tạm tới 18 tuổi, trước 21 tuổi phải chọn một).
 - **Dùng được tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Tin vui là có. Indonesia không phản đối Việt Nam gia nhập Công ước Apostille, nên giấy tờ Việt Nam mang qua từ sau 11/9/2026 dùng tem Apostille được luôn (kèm dịch công chứng tại chỗ).
 
 ## 2. Làm việc từ xa: Remote Worker KITAS (E33G)

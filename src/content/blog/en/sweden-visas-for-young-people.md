@@ -1,7 +1,7 @@
 ---
 title: "Visa Thụy Điển cho người trẻ muốn định cư"
 description: "Cập nhật luật Thụy Điển 2026: lương sàn work permit tăng lên 90% trung vị (SEK 34.470/tháng), siết thường trú nhân và nâng mốc nhập tịch lên 8 năm."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:13:17+07:00
 ---
 
 Trong nhiều năm, Thụy Điển từng được xem là một trong những nước Bắc Âu dễ nhập tịch nhất (5 năm, không thi tiếng). Nhưng qua năm 2026, chính sách di trú Thụy Điển đã quay xe rất rõ: tăng ngưỡng lương sàn giấy phép lao động, nâng mốc quốc tịch lên **8 năm** và bắt buộc thi tiếng lẫn kiến thức xã hội.

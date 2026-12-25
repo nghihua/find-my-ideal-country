@@ -1,7 +1,7 @@
 ---
 title: "Visa Thái Lan cho người trẻ muốn định cư"
 description: "Sự thật về định cư Thái Lan 2026: visa DTV 5 năm (500.000 THB), visa LTR 10 năm không tự lên PR, và hạn ngạch thường trú 100 người/quốc tịch/năm."
-pubDate: 2026-12-24
+pubDate: 2026-12-24T23:31:08+07:00
 ---
 
 Gần Việt Nam, bay hơn tiếng là tới, chi phí sống hợp lý và cộng đồng làm remote cực đông nên nhiều bạn trẻ hay nghĩ sang Thái Lan sống dài hạn chắc dễ như ăn kẹo. Ở dài hạn thì đúng là dễ hơn châu Âu thật, nhưng **ở lâu hợp pháp** và **định cư lấy thường trú nhân/quốc tịch** ở Thái Lan là hai câu chuyện hoàn toàn khác nhau.

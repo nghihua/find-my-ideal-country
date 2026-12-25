@@ -1,7 +1,7 @@
 ---
 title: "Visa Hy Lạp cho người trẻ muốn định cư"
 description: "Đường sang Hy Lạp thực tế cho người trẻ năm 2026: Digital Nomad €3.500/tháng sau thuế, EU Blue Card ưu đãi thuế 50%, du học và lộ trình quốc tịch 7 năm."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:11:48+07:00
 ---
 
 Nhiều bạn thích Hy Lạp vì biển đẹp, nắng ấm quanh năm và chi phí sống nghe chừng dễ thở hơn Bắc Âu hay Tây Âu. Đúng là vậy, nhưng nếu mục tiêu là đi làm và lấy thẻ lâu dài ở Hy Lạp thì lương nội địa khá thấp và thời gian du học không được cộng thẳng vào 7 năm xin quốc tịch.

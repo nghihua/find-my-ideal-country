@@ -1,7 +1,7 @@
 ---
 title: "Visa Bỉ cho người trẻ muốn định cư"
 description: "Tổng hợp thực tế các diện visa Bỉ cho người trẻ: Single Permit và EU Blue Card chia theo 3 vùng, năm tìm việc €12.744, và lệ phí nhập tịch €1.030."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:11:48+07:00
 ---
 
 Nhắc tới Bỉ, nhiều bạn nghĩ ngay tới sô cô la, bia thủ công và vị trí nằm giữa Tây Âu đi đâu cũng tiện. Nhưng tới lúc tra luật định cư thì mới thấy Bỉ hơi lạ: mỗi vùng tự đặt một mức lương sàn riêng, nên làm ở Brussels, Flanders hay Wallonia là ba bộ số khác hẳn nhau.

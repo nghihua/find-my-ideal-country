@@ -1,7 +1,7 @@
 ---
 title: "Visa Đài Loan cho người trẻ muốn định cư"
 description: "Tổng hợp các đường visa đi Đài Loan cho người trẻ: du học trừ năm xin APRC, visa tìm việc 2 năm, Thẻ Vàng 160.000 TWD và điều kiện nhập tịch."
-pubDate: 2026-12-23
+pubDate: 2026-12-23T02:01:31+07:00
 ---
 
 Đài Loan là một trong những điểm đến gần Việt Nam, chi phí sinh hoạt dễ chịu và có chính sách giữ chân sinh viên quốc tế khá thoáng. Nếu bạn học đại học hoặc thạc sĩ ở Đài Loan rồi ở lại đi làm thì lộ trình lên thẻ cư trú vĩnh viễn (APRC) ngắn hơn hẳn nhiều nước khác.
@@ -11,7 +11,7 @@ Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng q
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Đài Loan không có hiệp định Working Holiday với Việt Nam.
-- **Visa Digital Nomad (6 tháng) dùng được cho hộ chiếu Việt Nam:** Chưa được. Đài Loan có thị thực Digital Nomad cấp lần đầu **6 tháng** (gia hạn tối đa tới **2 năm**, ngưỡng thu nhập **20.000 USD/năm**, ~523 triệu đồng với người 20–29 tuổi hoặc **40.000 USD/năm**, ~1,05 tỷ đồng với người từ 30 tuổi trở lên, kèm số dư tối thiểu **10.000 USD**, ~261 triệu đồng). Tuy nhiên diện này **chỉ áp dụng cho công dân các nước được miễn visa vào Đài Loan**, nên hộ chiếu Việt Nam chưa đủ điều kiện nộp (trừ khi bạn có thêm hộ chiếu miễn thị thực) và thời gian ở diện này cũng không tính vào đường định cư.
+- **Visa Digital Nomad (6 tháng) dùng được cho hộ chiếu Việt Nam:** Chưa được. Đài Loan có thị thực [Digital Nomad](/vi/blog/what-is-digital-nomad-visa/) cấp lần đầu **6 tháng** (gia hạn tối đa tới **2 năm**, ngưỡng thu nhập **20.000 USD/năm**, ~523 triệu đồng với người 20–29 tuổi hoặc **40.000 USD/năm**, ~1,05 tỷ đồng với người từ 30 tuổi trở lên, kèm số dư tối thiểu **10.000 USD**, ~261 triệu đồng). Tuy nhiên diện này **chỉ áp dụng cho công dân các nước được miễn visa vào Đài Loan**, nên hộ chiếu Việt Nam chưa đủ điều kiện nộp (trừ khi bạn có thêm hộ chiếu miễn thị thực) và thời gian ở diện này cũng không tính vào đường định cư.
 - **Ở đủ 5 năm lấy được APRC nghĩa là tự động lấy được quốc tịch mà vẫn giữ hộ chiếu Việt:** Không hẳn. APRC là thẻ cư trú vĩnh viễn (bạn vẫn giữ quốc tịch Việt Nam). Còn nếu muốn **nhập tịch Đài Loan**, thông thường bạn phải từ bỏ quốc tịch gốc (chỉ miễn trừ cho một số chuyên gia cấp cao đặc biệt theo luật).
 
 ## 2. Du học và ở lại sau tốt nghiệp

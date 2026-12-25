@@ -1,7 +1,7 @@
 ---
 title: "EU, EEA và Schengen khác nhau ra sao"
 description: "Giải thích dễ hiểu 3 khái niệm EU, EEA và khối Schengen hay gặp trong các bài visa châu Âu, cập nhật mới nhất sau khi Bulgaria và Romania vào đủ."
-pubDate: 2026-12-22
+pubDate: 2026-12-22T22:13:06+07:00
 ---
 
 Đọc bài visa châu Âu, thế nào bạn cũng đụng cụm **ngoài EU/EEA** hoặc **khối Schengen**. Ví dụ: tại sao Na Uy không nằm trong EU nhưng người đọc vẫn thấy gộp chung "EU/EEA"? Tại sao đi một visa Schengen lại qua được cả Na Uy, Phần Lan lẫn Pháp?
