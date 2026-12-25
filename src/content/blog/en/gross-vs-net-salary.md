@@ -1,31 +1,31 @@
 ---
-title: "Lương trước thuế (Gross) và sau thuế (Net) khác nhau thế nào"
-description: "Giải thích dễ hiểu lương Gross và lương Net khi đọc các mức sàn visa Na Uy, Phần Lan, Đức để không bị ngợp bởi con số trước thuế."
+title: "Gross vs. Net Salary: How to Read Visa Pay Thresholds"
+description: "Why visa salary floors are almost always gross pay, how taxes and collective agreements affect what hits your bank account, and how to estimate net pay."
 pubDate: 2026-12-22T22:13:21+07:00
 ---
 
-Nhiều bạn đọc bài visa thấy ghi mức lương tối thiểu ở Na Uy **545.400 NOK/năm (~1,43 tỷ đồng)** hay ở Phần Lan **3.937 EUR/tháng (~110 triệu đồng)** rồi nhẩm chia ra 12 tháng, tưởng cầm về nguyên cục tiền đó để tiêu.
+When reading European visa rules, you often see minimum salaries like **545,400 NOK/year** (~$50,000 USD) in [Norway](/en/countries/norway/) or **€3,937/month** in [Finland](/en/countries/finland/). Divide that by 12 and it is tempting to assume that full amount lands in your checking account.
 
-Thực tế hầu hết mọi con số trong luật di trú và hợp đồng lao động đều là **lương trước thuế (Gross)**. Số tiền thật chảy vào tài khoản mỗi tháng là **lương sau thuế (Net)**, và ở Bắc Âu hay Tây Âu, hai con số này chênh nhau khá mạnh.
+Almost every figure written into immigration law and job contracts is **gross salary (before tax)**. What actually reaches your bank account each month is **net salary (after tax)**, and across Northern and Western Europe the gap between the two is substantial.
 
-## 1. Hiểu nhầm phổ biến
+## 1. Common misconceptions
 
-- **Thấy lương quy đổi tiền Việt cao là giàu ngay:** Chưa chắc. Bạn phải trừ thuế thu nhập, đóng góp bảo hiểm/hưu trí và tính thêm chi phí sinh hoạt (tiền thuê nhà, ăn uống, đi lại) tại thành phố đó thì mới biết thực sự dư được bao nhiêu.
-- **Lương Gross ghi trong luật đã gồm phụ cấp, thưởng:** Không hẳn. Nhiều nước (như Phần Lan) quy định rõ các khoản phụ cấp ca đêm, phúc lợi ăn trưa hay xe đi lại không được tính vào để cộng đủ mức lương sàn.
+- **A high headline figure means you will save a lot:** Not necessarily. Once you subtract income tax, social insurance, pension contributions, and local living costs (rent, groceries, transit), what is left over can look very different.
+- **Allowances and bonuses always count toward the legal floor:** Not always. Many countries (Finland included) explicitly exclude shift differentials, meal vouchers, or transport stipends when checking whether a job meets the visa salary floor.
 
-## 2. Phân biệt nhanh
+## 2. Quick definitions
 
-- **Lương Gross (trước thuế):** tổng thu nhập trên hợp đồng trước khi trừ bất kỳ khoản nào. Cơ quan di trú dùng con số này để xét điều kiện visa lao động.
-- **Lương Net (sau thuế):** số tiền thực lãnh chuyển về tài khoản ngân hàng sau khi đã khấu trừ thuế thu nhập cá nhân, bảo hiểm xã hội, bảo hiểm y tế, quỹ hưu trí (tùy hệ thống từng nước).
-- **Thỏa ước tập thể (Collective Agreement):** ở các nước Bắc Âu như Na Uy hay Phần Lan, từng ngành nghề có bảng lương sàn riêng do công đoàn và giới chủ thỏa thuận. Dù luật chung ghi một con số, nếu ngành đó có thỏa ước tập thể cao hơn thì chủ lao động vẫn phải trả đúng mức của ngành.
+- **Gross salary:** total contracted pay before any deductions. Immigration agencies use this number to check work-permit eligibility.
+- **Net salary:** actual take-home pay deposited in your bank account after income tax, social security, health insurance, and mandatory pension contributions (depending on the country).
+- **Collective agreement:** in Nordic countries like Norway and Finland, unions and employer associations set sector-specific pay floors. If your industry's collective agreement is higher than the general immigration threshold, your employer must pay the higher sector rate.
 
-## 3. Cách ước lượng thực tế trước khi nhận việc
+## 3. How to estimate real take-home pay before signing
 
-Ở các nước Bắc Âu và Tây Âu, tổng phần bị trừ từ lương Gross (thuế cộng bảo hiểm) thường rơi vào khoảng **25% đến 40% hoặc hơn** tùy bậc lương, thành phố cư trú và tình trạng hôn nhân. Trước khi gật đầu với một job offer nước ngoài:
-1. Hỏi rõ con số trên thư mời là **Gross hay Net**, tính theo tháng hay theo năm (có bao gồm lương tháng 13 hay tiền nghỉ phép không).
-2. Dùng công cụ tính thuế chính thức của cơ quan thuế nước đó (ví dụ Skatteetaten của Na Uy hoặc Vero của Phần Lan) để ra con số thực lãnh.
-3. Đem số Net đó trừ thử tiền thuê nhà thực tế ở khu vực làm việc xem còn dư bao nhiêu.
+Across Northern and Western Europe, combined deductions from gross salary (taxes plus mandatory insurance) typically fall around **25% to 40% or more**, depending on your tax bracket, city, and marital status. Before accepting a foreign offer:
+1. Confirm whether the quoted number is **gross or net**, and whether it is monthly or annual (including any 13th-month pay or holiday allowance).
+2. Run the number through the country's official tax calculator (such as Norway's Skatteetaten or Finland's Vero).
+3. Subtract realistic local rent in the city where you will work to see what is truly left over.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-Con số ghi trên luật visa hầu như luôn là **lương Gross (trước thuế)**. Muốn biết sang đó sống thoải mái hay chật vật, bạn luôn phải quy đổi sang **lương Net (sau thuế)** rồi mới trừ tiền nhà và sinh hoạt phí, đừng nhìn con số quy đổi tiền Việt rồi vội mừng.
+Visa salary floors are almost always **gross (pre-tax)** figures. To know whether an offer actually gives you a comfortable life, always convert it to **net take-home pay** and subtract local rent and living expenses before getting excited about the headline number.

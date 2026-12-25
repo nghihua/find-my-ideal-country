@@ -1,29 +1,29 @@
 ---
-title: "Trình độ ngoại ngữ A1, A2, B1, B2 là khó tới mức nào"
-description: "Giải thích dễ hiểu khung CEFR A1, A2, B1, B2: nói được tới đâu, cần khoảng bao nhiêu giờ học theo Cambridge và liên quan gì tới visa định cư."
+title: "How Hard Are Language Levels A1, A2, B1, and B2?"
+description: "What CEFR levels A1 to B2 mean in real life, how many guided study hours Cambridge estimates for each, and how they tie into residency visas."
 pubDate: 2026-12-22T22:13:06+07:00
 ---
 
-Trong các bài visa châu Âu, cứ tới mục thường trú hay quốc tịch là lại thấy ghi **trình độ nói A2**, **đạt B1**, hay **YKI 3**. Mấy ký hiệu này thuộc **khung tham chiếu ngôn ngữ chung châu Âu (CEFR)**, chia thành 6 mức từ A1 (vỡ lòng) tới C2 (thành thạo như người bản xứ).
+When reading European visa guides, the permanent residence and citizenship sections almost always mention **A2 speaking**, **B1 proficiency**, or **YKI 3**. Those codes come from the **Common European Framework of Reference for Languages (CEFR)**, a six-level scale from A1 (beginner) to C2 (near-native mastery).
 
-Nắm được từng mức tương đương khả năng thực tế tới đâu sẽ giúp bạn tính trước thời gian học thay vì bị bất ngờ khi sắp tới hạn gia hạn thẻ.
+Knowing what each level looks like in practice helps you budget study time early instead of getting caught off guard right before renewal.
 
-## 1. Hiểu nhầm phổ biến
+## 1. Common misconceptions
 
-- **B1 nghe thấp nhưng thực ra dễ lắm:** Không hẳn. Với tiếng Anh bạn học từ nhỏ thì B1 có thể nhẹ, nhưng với tiếng Na Uy, tiếng Phần Lan hay tiếng Đức học từ con số 0 trong khi đang đi làm toàn thời gian, mốc B1 là cả một quá trình tốn nhiều công sức.
-- **Chỉ cần học thuộc đề thi là xong:** Nhiều bài thi nói (như ở Na Uy) kiểm tra phản xạ hội thoại thực tế về đời sống, công việc, nhà ở và xã hội. Không quen nghe nói hàng ngày rất dễ trượt.
+- **B1 sounds low, so it must be easy:** Not really. If you grew up studying English, B1 can feel manageable. If you are learning Norwegian, Finnish, or German from scratch while working full time, B1 takes sustained effort over months or years.
+- **Memorizing test templates is enough:** Many speaking exams (such as Norway's) test live conversational reflexes about daily life, work, housing, and society. If you rarely listen or speak day to day, it is easy to fail.
 
-## 2. Từng mức thực tế làm được gì và mất bao lâu?
+## 2. What you can do at each level (and how long it takes)
 
-Số giờ dưới đây là **giờ học có hướng dẫn cộng dồn từ con số 0** (gồm giờ lên lớp và bài tập có giáo viên theo dõi) theo tham khảo của [Cambridge English](https://www.cambridgeenglish.org/), mang tính ước lượng để bạn hình dung:
+The figures below are **cumulative guided learning hours from zero** (classroom time plus teacher-directed homework), based on [Cambridge English](https://www.cambridgeenglish.org/) estimates:
 
-- **A1 (khoảng 90 đến 100 giờ):** biết chào hỏi, giới thiệu bản thân, hỏi đường, mua đồ cơ bản. Nói chậm và đơn giản.
-- **A2 (khoảng 180 đến 200 giờ):** xoay xở được tình huống quen thuộc hàng ngày như đi siêu thị, đặt lịch khám, kể ngắn gọn chuyện công việc hay gia đình. Đây là mốc **Na Uy yêu cầu thi đỗ kỹ năng nói** để xin thường trú (từ 1/9/2025).
-- **B1 (khoảng 350 đến 400 giờ):** hiểu được ý chính các câu chuyện thường gặp ở chỗ làm, trường học; tự xử lý phần lớn tình huống khi đi lại; kể được trải nghiệm và giải thích ngắn gọn ý kiến cá nhân. Đây là mốc **Na Uy yêu cầu cho quốc tịch** và **Phần Lan yêu cầu cho nhánh thường trú 6 năm** (tương đương YKI 3 cho quốc tịch).
-- **B2 (khoảng 500 đến 600 giờ):** giao tiếp khá trôi chảy với người bản xứ, đọc hiểu báo chí hoặc tài liệu công việc chuyên ngành không quá khó. Mức này thường đủ để đi làm văn phòng bằng tiếng bản địa.
+- **A1 (about 90 to 100 hours):** Greet people, introduce yourself, ask for directions, and buy basic items using slow, simple phrases.
+- **A2 (about 180 to 200 hours):** Handle familiar everyday tasks like grocery shopping, booking a doctor's visit, and briefly describing your job or family. This is the level **[Norway](/en/countries/norway/) requires for the speaking test** on permanent residence applications (since September 1, 2025).
+- **B1 (about 350 to 400 hours):** Follow the main points of everyday conversations at work or school, handle most travel situations independently, and briefly explain past experiences or opinions. This is what **Norway requires for citizenship** and what **[Finland](/en/countries/finland/) requires for the 6-year permanent residence track** (comparable to YKI 3 for Finnish citizenship).
+- **B2 (about 500 to 600 hours):** Talk fairly fluently with native speakers and read news or professional material without heavy strain. B2 is usually the threshold for working an office job in the local language.
 
-*(Còn C1 tầm 700 đến 800 giờ và C2 tầm 1.000 đến 1.200 giờ, là mức học thuật và gần như thành thạo hoàn toàn.)*
+*(C1 takes roughly 700 to 800 hours and C2 around 1,000 to 1,200 hours, representing academic and near-native command.)*
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-Với một ngoại ngữ mới hoàn toàn như tiếng Na Uy hay tiếng Phần Lan, để từ con số 0 lên tới **A2** bạn thường cần tầm **200 giờ học nghiêm túc**, còn lên **B1** là khoảng **350 đến 400 giờ** (chưa kể tự luyện thêm ngoài giờ). Nếu đã nhắm nước nào có yêu cầu A2 hoặc B1 để ở lại, học sớm từ trước lúc bay sẽ đỡ áp lực hơn rất nhiều.
+Starting a brand-new language like Norwegian or Finnish from scratch usually takes about **200 guided hours to reach A2** and **350 to 400 hours to reach B1** (before counting self-study). If your target country requires A2 or B1 to stay long term, starting before you move saves a lot of stress later.

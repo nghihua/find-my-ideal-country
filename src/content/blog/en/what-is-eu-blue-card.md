@@ -1,36 +1,36 @@
 ---
-title: "EU Blue Card là gì và khác gì visa lao động thường"
-description: "Giải thích dễ hiểu EU Blue Card (Thẻ Xanh EU), lợi thế chuyển nước trong EU sau 12 tháng và mức lương tham khảo ở Đức, Phần Lan quy đổi tiền Việt."
+title: "What Is the EU Blue Card (and How Does It Differ from a Work Visa)?"
+description: "How the EU Blue Card works, its 12-month intra-EU mobility advantage, and 2026 salary thresholds in Germany and Finland."
 pubDate: 2026-12-22T22:13:06+07:00
 ---
 
-Nếu tìm hiểu chuyện đi làm tay nghề cao ở châu Âu, bạn sẽ hay gặp cái tên **EU Blue Card** (Thẻ Xanh EU). Nhiều bạn tưởng đây là thẻ thường trú vĩnh viễn giống "thẻ xanh Mỹ", nhưng thực ra hai cái hoàn toàn khác nhau.
+If you research skilled work options in Europe, the **EU Blue Card** comes up constantly. Many applicants assume it is permanent residency like the US Green Card, but the two are completely different.
 
-Hiểu đúng thì EU Blue Card là **giấy phép cư trú và làm việc tạm thời dành riêng cho lao động trình độ cao ngoài EU**, được áp dụng theo khung chung của Liên minh châu Âu. Tiền Việt bên dưới mình quy đổi tạm theo tỷ giá khoảng 27.950 đồng/EUR.
+In plain terms, the EU Blue Card is a **temporary work and residence permit for highly skilled non-EU nationals**, built on a shared European Union framework.
 
-## 1. Hiểu nhầm phổ biến
+## 1. Common misconceptions
 
-- **EU Blue Card là thẻ thường trú (PR):** Không phải. Nó là **thẻ làm việc tạm thời**, vẫn gắn với điều kiện hợp đồng lao động và mức lương tối thiểu. Thường trú là bước sau đó.
-- **Có EU Blue Card ở một nước là tự do đi làm khắp EU ngay:** Không đúng. Bạn vẫn phải làm việc tại nước cấp thẻ trước; chỉ sau khi giữ thẻ hợp pháp **ít nhất 12 tháng** ở nước đầu tiên thì mới được hưởng cơ chế chuyển sang làm việc ở nước EU thứ hai theo thủ tục gọn hơn.
-- **Đan Mạch và Ireland cũng cấp EU Blue Card:** Không có. Hai nước này không tham gia chương trình EU Blue Card (Na Uy không thuộc EU nên cũng không có).
+- **The EU Blue Card is permanent residency (PR):** No. It is a **temporary work permit** still tied to your employment contract and a minimum salary threshold. Permanent residence comes later.
+- **One EU Blue Card lets you work anywhere in the EU right away:** No. You must work in the country that issued your card first. Only after holding it legally for **at least 12 months** do you qualify for simplified mobility to move and work in a second EU country.
+- **Denmark and Ireland also issue the EU Blue Card:** They do not. Both countries opted out of the Blue Card directive (and Norway is outside the EU, so it does not issue one either).
 
-## 2. Điều kiện chung (theo chỉ thị sửa đổi mới)
+## 2. General requirements (under the revised directive)
 
-Theo quy định mới của EU (đã được nhiều nước áp dụng từ 2024 đến 2026):
-- Có **hợp đồng lao động tối thiểu 6 tháng** (trước đây nhiều nơi đòi tới 12 tháng).
-- Có bằng đại học tối thiểu 3 năm hoặc kinh nghiệm chuyên môn cao tương đương (thường khoảng 5 năm ở một số ngành, tùy nước).
-- Lương trước thuế đạt mức sàn riêng của từng nước (nằm trong khung 1,0 đến 1,6 lần mức lương trung bình quốc gia).
+Under the updated EU rules implemented across member states from 2024 through 2026:
+- A **job contract of at least 6 months** (down from 12 months under the old directive).
+- A university degree of at least 3 years, or equivalent high-level professional experience (often around 5 years in qualifying sectors, depending on the country).
+- Gross annual pay meeting the host country's threshold (set between 1.0x and 1.6x the national average gross salary).
 
-Ví dụ thực tế ở hai nước hay được quan tâm:
-- **Đức:** mức lương sàn **50.700 EUR/năm** (~1,42 tỷ đồng); với ngành thiếu nhân lực hoặc người mới tốt nghiệp trong vòng 3 năm thì hạ xuống **45.934,20 EUR/năm** (~1,28 tỷ đồng).
-- **Phần Lan:** mức lương sàn năm 2026 là **3.937 EUR/tháng** (~110 triệu đồng), có luồng xử lý nhanh tầm 2 tuần.
+Two widely watched examples:
+- **[Germany](/en/countries/germany/):** standard salary floor of **€50,700/year**; lowered to **€45,934.20/year** for shortage occupations or graduates who finished their degree within the past 3 years.
+- **[Finland](/en/countries/finland/):** 2026 salary floor of **€3,937/month**, with a fast-track processing target of around 2 weeks.
 
-## 3. Lợi thế hơn visa lao động thường ở đâu?
+## 3. Where it beats a standard work visa
 
-- **Chuyển việc trong nội khối EU dễ hơn:** sau 12 tháng giữ thẻ ở nước đầu, bạn có thể xin chuyển sang nước EU khác làm việc theo quy trình đơn giản hơn và đi cùng gia đình thuận tiện hơn.
-- **Đi công tác ngắn hạn:** được sang các nước EU tham gia khác để công tác tối đa 90 ngày trong 180 ngày mà không cần visa riêng.
-- **Lộ trình lên thường trú nhanh hơn ở một số nước:** điển hình ở Đức, người giữ EU Blue Card có thể xin thường trú sau **21 đến 27 tháng** tùy trình độ tiếng Đức.
+- **Easier intra-EU job moves:** after 12 months in your first country, you can move to another participating EU country under a streamlined process, with smoother rules for accompanying family members.
+- **Short business trips:** travel to other participating EU countries for business for up to 90 days in any 180-day period without a separate visa.
+- **Faster path to permanent residence in some countries:** in Germany, EU Blue Card holders can apply for permanent residence after **21 to 27 months**, depending on their German language level.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-EU Blue Card không phải thẻ thường trú như thẻ xanh Mỹ, mà là phiên bản "cao cấp" của visa lao động dành cho người có bằng cấp và lương cao ở EU. Điểm đáng tiền nhất là hợp đồng chỉ cần từ 6 tháng, nhiều nước ưu tiên xét thường trú nhanh hơn và sau 12 tháng bạn có thể chuyển sang làm việc ở nước EU khác dễ dàng hơn.
+The EU Blue Card is not a European Green Card. It is an upgraded temporary work permit for qualified, higher-paid non-EU professionals. Its biggest perks are the 6-month minimum contract, faster PR tracks in countries like Germany, and smoother intra-EU mobility after 12 months.

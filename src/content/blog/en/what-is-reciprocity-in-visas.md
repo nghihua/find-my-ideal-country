@@ -1,29 +1,29 @@
 ---
-title: "Nguyên tắc đối ứng trong visa là gì"
-description: "Nguyên tắc đối ứng trong visa là gì và vì sao hộ chiếu Việt Nam hay bị loại khỏi một số diện Working Holiday, Digital Nomad hay kết hôn."
+title: "What Is Reciprocity in Visas?"
+description: "Why bilateral reciprocity rules block certain Working Holiday, Digital Nomad, and marriage PR visas regardless of your personal savings or qualifications."
 pubDate: 2026-12-25T12:36:03+07:00
 ---
 
-Có khi nào bạn đọc quy định thấy một nước có **Digital Nomad Visa**, **Working Holiday** hoặc diện **thẻ thường trú kết hôn** nghe rất dễ, đủ hết tiền và hồ sơ, nhưng tới lúc nộp lại bị chặn vì **"Việt Nam không nằm trong diện đối ứng"**? Đó chính là **nguyên tắc đối ứng (reciprocity)**.
+Have you ever read about a **Digital Nomad Visa**, **Working Holiday**, or **marriage permanent residence** program that looks completely straightforward — you meet the income floor, age limit, and paperwork — only to discover your passport is blocked because *"your country is not on the reciprocity list"*? That is **reciprocity**.
 
-## 1. Hiểu đơn giản: "có qua có lại"
+## 1. Simply put: "you open to us, we open to you"
 
-Trong luật xuất nhập cảnh, **đối ứng** nghĩa là **nước A chỉ cấp quyền lợi X cho công dân nước B nếu nước B cũng cấp quyền lợi tương đương cho công dân nước A**.
+In immigration law, **reciprocity** means **Country A only grants benefit X to citizens of Country B if Country B grants a comparable benefit to citizens of Country A**.
 
-Quyền lợi này không chỉ là miễn visa du lịch mà còn áp dụng cho nhiều loại thẻ khác:
-- **Working Holiday:** Hầu như nước nào cũng ký **song phương**. Vì vậy Úc (462) hay New Zealand mở cho Việt Nam, còn Canada, Nhật, Anh, Pháp, Đức thì chưa.
-- **Digital Nomad Visa (một số nước):** Ví dụ sắc lệnh **EO 86** của Philippines ghi rõ muốn xin diện này thì nước gốc của bạn cũng phải có diện tương tự cho công dân Philippines. **Nhật Bản** thì giới hạn Digital Nomad cho các nước được miễn visa ngắn hạn và có hiệp định tránh đánh thuế hai lần.
-- **Thẻ thường trú (PR) kết hôn hoặc hạn ngạch:** Như ở **Philippines**, cả diện kết hôn **13(a)** lẫn **13 Quota** đều đòi đối ứng. Vì Việt Nam thường bị xếp chưa đối ứng tương đương, vợ/chồng người Việt kết hôn với công dân Philippines hay phải nhận thẻ cư trú tạm **TRV** gia hạn từng năm thay vì lên thẳng PR 13(a).
+Reciprocity goes far beyond tourist visa waivers. It quietly controls several long-stay pathways:
+- **Working Holiday visas:** almost every Working Holiday scheme is signed **bilaterally**. Each government only opens slots to partner countries that offer youth-mobility access in return.
+- **Digital Nomad Visas (some countries):** the **Philippines' EO 86** executive order explicitly requires that an applicant's home country offer a comparable remote-work status to Filipino citizens. **Japan** restricts its Digital Nomad Visa to nationalities that already hold short-term visa-free entry **and** a tax treaty with Japan.
+- **Marriage or quota permanent residence (PR):** in the **Philippines**, both the **13(a)** marriage PR visa and the **13 Quota** immigrant visa require reciprocity. Spouses from countries without equivalent reciprocal status are typically routed onto a temporary **TRV** residence visa that has to be renewed annually instead of receiving 13(a) PR directly.
 
-## 2. Hồ sơ đẹp cỡ nào cũng không gỡ được
+## 2. Strong paperwork cannot override reciprocity
 
-Bị vướng **nguyên tắc đối ứng** không liên quan tới chuyện bạn thiếu tiền, thiếu bằng cấp hay hồ sơ yếu, mà do **hai nước chưa ký thỏa thuận**. Bạn không thể nộp giải trình hay xin du di để qua được bước này.
+When a visa is blocked by reciprocity, it has **nothing to do with your bank balance, university degree, or clean record**. It exists solely because **the two governments do not have a matching agreement**. No explanation letter or discretionary appeal will bypass a missing treaty.
 
-## 3. Nên làm gì khi gặp diện vướng đối ứng
+## 3. What to do when you hit a reciprocity wall
 
-- **Kiểm tra danh sách quốc tịch trước khi tính tiền:** Đừng đọc bài blog tiếng Anh (vốn hay viết cho hộ chiếu Mỹ, Anh, EU) rồi mặc định hộ chiếu Việt Nam cũng dùng được diện đó.
-- **Xem diện thay thế:** Ví dụ không xin được Digital Nomad Nhật thì chuyển sang diện lao động hoặc du học; không có Working Holiday ở Đức thì cân nhắc *Ausbildung* hoặc *Chancenkarte*; vướng *13(a)* ở Philippines thì xác nhận trước với Cục Di trú về *TRV*.
+- **Check passport eligibility before budgeting:** most English-language relocation blogs are written with US, UK, or EU passports in mind. Always check the official nationality list first before spending money on documents or trips.
+- **Look for non-reciprocal alternatives:** if your passport is excluded from Japan's Digital Nomad Visa, pivot to a work or study route. If you have no Working Holiday treaty with **[Germany](/en/countries/germany/)**, look at *Ausbildung* (vocational training) or the *Chancenkarte* job-seeker card. If the Philippines *13(a)* visa is unavailable, confirm the *TRV* pathway with the Bureau of Immigration.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-**Đối ứng (reciprocity)** là nguyên tắc "có qua có lại" giữa hai nước. Nếu một diện visa yêu cầu đối ứng mà Việt Nam chưa có thỏa thuận tương đương, bạn có đủ tài chính cũng không nộp được. Khi đọc bất kỳ bài hướng dẫn visa nước ngoài nào, nhớ kiểm tra đầu tiên xem **hộ chiếu Việt Nam có nằm trong danh sách đủ điều kiện không**.
+**Reciprocity** is the government-to-government "give and take" rule behind many visa eligibility lists. When a program requires reciprocity and your country does not have a matching agreement, no amount of personal savings gets you in. Always check whether **your exact passport** is eligible before reading the rest of any visa guide.

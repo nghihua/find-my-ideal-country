@@ -1,28 +1,28 @@
 ---
-title: "Digital Nomad Visa là gì và có lên thường trú được không"
-description: "Digital Nomad Visa khác gì visa du lịch làm remote, vì sao đa số không tính năm lên thường trú (PR), luật cấm nhận khách nội địa và lưu ý thuế."
+title: "What Is a Digital Nomad Visa (and Does It Lead to PR)?"
+description: "How Digital Nomad Visas differ from tourist stays, why most do not count toward permanent residence, local-client bans, and the 183-day tax rule."
 pubDate: 2026-12-25T12:36:03+07:00
 ---
 
-Dạo gần đây đi đâu cũng thấy cụm **Digital Nomad Visa** (thị thực du mục số). Nhiều bạn tưởng cứ có việc làm từ xa, đủ mức thu nhập là bay sang nước kia ở luôn vài năm rồi xin [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/). Thực tế phần lớn các nước thiết kế visa này để **kéo người tiêu tiền ở ngắn hạn**, không phải để mở thêm diện định cư mới.
+Digital Nomad Visas (DNVs) are everywhere right now. It is easy to assume that if you have a remote job and hit the income floor, you can move abroad for a couple of years and roll straight into [permanent residence (PR)](/en/blog/permanent-residence-vs-citizenship/). In reality, most countries created these visas to **attract remote spenders for a short stay**, not to open a new immigration lane.
 
-## 1. Hiểu nhầm phổ biến
+## 1. Common misconceptions
 
-- **Digital Nomad Visa giống visa du lịch:** Không hẳn. Visa du lịch nhiều nước cấm làm việc hưởng lương kể cả làm từ xa. Digital Nomad Visa cho phép bạn **ở dài hơn (thường 1 đến 2 năm)** và **làm việc từ xa hợp pháp** cho công ty hoặc khách hàng ở ngoài nước đó.
-- **Ở đủ số năm là tự cộng vào PR:** Rất hiếm. Đa số nước như Hy Lạp, Ý, Hungary, Malta, Croatia, Cyprus, Slovenia, Bulgaria, Brazil, Colombia, Costa Rica, Indonesia (E33G) đều **không tính thời gian giữ Digital Nomad vào PR**. Một số ít ngoại lệ (như **Tây Ban Nha** hay **Bồ Đào Nha D8**) mới có lộ trình cộng năm lên PR.
-- **Cứ đủ tiền là hộ chiếu nào cũng xin được:** Chưa chắc. Một vài nước (như **Nhật Bản**, **Hàn Quốc**, **Colombia**, **Argentina**) chỉ mở hoặc ưu tiên cho nhóm hộ chiếu vốn đã được miễn visa du lịch ngắn hạn.
+- **A Digital Nomad Visa is basically a tourist visa:** Not quite. Many countries prohibit paid work on a tourist entry, even remote work for a foreign employer. A DNV lets you **stay longer (usually 1 to 2 years)** and **legally work remotely** for employers or clients outside the host country.
+- **Years on a DNV automatically count toward PR:** Rarely. Most destinations, including Greece, Italy, Hungary, Malta, Croatia, Cyprus, Slovenia, Bulgaria, Brazil, Colombia, Costa Rica, and Indonesia (E33G), **do not count DNV time toward permanent residence**. A handful of exceptions (such as **[Spain](/en/countries/spain/)** and **[Portugal](/en/countries/portugal/)'s D8**) do offer paths that count toward PR.
+- **Anyone who meets the income floor can apply:** Not always. A few countries (such as **Japan**, **South Korea**, **Colombia**, and **Argentina**) restrict or prioritize DNVs for passports that already enjoy visa-free short stays.
 
-## 2. Mấy điều kiện hay đi kèm
+## 2. Common strings attached
 
-- **Thu nhập ròng hay gộp đều từ nước ngoài:** Mỗi nước chốt một mức sàn khác nhau (thường từ ~1.500 USD ở Nam Mỹ tới €3.000–€3.500/tháng ở châu Âu). Nhớ xem kỹ đó là [lương gộp hay lương ròng](/vi/blog/gross-vs-net-salary/).
-- **Cấm nhận việc tại chỗ:** Phần lớn Digital Nomad Visa **không cho làm thuê hoặc xuất hóa đơn cho công ty trong nước đó**, và **vợ/chồng đi kèm** cũng thường bị cấm đi làm nội địa.
-- **Lưu ý thuế cư trú (mốc 183 ngày):** Ở một nước quá **183 ngày/năm**, bạn có thể trở thành **cư dân thuế** ở đó dù đang làm việc cho công ty ở nước khác. Đừng mặc định "làm remote là khỏi đóng thuế".
+- **Foreign-source income floor:** thresholds vary widely, roughly from ~$1,500/month in parts of South America to €3,000–€3,500/month in Europe. Always verify whether the rule specifies [gross or net pay](/en/blog/gross-vs-net-salary/).
+- **Ban on local work:** most DNVs **forbid taking local employment or invoicing domestic clients**, and accompanying **spouses** are frequently barred from working locally as well.
+- **The 183-day tax rule:** spend more than **183 days a year** in a country and you may trigger **tax residency** there, even if your employer is abroad. Never assume "remote job means zero local taxes."
 
-## 3. Khi nào nên đi diện này
+## 3. When a DNV makes sense
 
-- **Nên đi** nếu bạn muốn đổi môi trường sống 1 đến 2 năm, giữ nguyên thu nhập hiện tại và chưa vội định cư ngay.
-- **Nên đổi hướng** nếu mục tiêu chính là PR hoặc quốc tịch: thay vì ở liền 2 năm trên Digital Nomad rồi hết hạn phải về, hãy ưu tiên những nước có cộng năm (như Tây Ban Nha, Bồ Đào Nha D8) hoặc đi thẳng diện lao động có công ty bảo lãnh.
+- **Go for it** if you want a 1-to-2-year change of scenery, plan to keep your current remote income, and are not rushing toward permanent residency.
+- **Pick another route** if PR or citizenship is your main goal. Instead of spending two years on a non-counting DNV and leaving when it expires, target programs that do count toward residency (such as Spain or Portugal D8) or apply directly for an employer-sponsored work permit.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-Digital Nomad Visa giúp bạn **sống và làm việc từ xa hợp pháp 1 đến 2 năm**, nhưng đa số nước **không tính thời gian này vào thẻ thường trú (PR)** và **không cho làm việc cho công ty bản địa**. Trước khi nộp, kiểm tra 3 thứ: hộ chiếu Việt Nam có thuộc diện được nộp không, tiền yêu cầu là gộp hay ròng, và năm ở đó có được tính vào định cư không.
+A Digital Nomad Visa lets you **live and work remotely for 1 to 2 years**, but most countries **exclude that time from PR** and **ban local work**. Before applying, verify three things: whether your passport is eligible, whether the income floor is gross or net, and whether the years count toward long-term residency.

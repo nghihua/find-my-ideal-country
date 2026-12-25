@@ -1,36 +1,36 @@
 ---
-title: "EU, EEA và Schengen khác nhau ra sao"
-description: "Giải thích dễ hiểu 3 khái niệm EU, EEA và khối Schengen hay gặp trong các bài visa châu Âu, cập nhật mới nhất sau khi Bulgaria và Romania vào đủ."
+title: "EU, EEA, and Schengen: What Is the Difference?"
+description: "A plain-English breakdown of the EU, EEA, and Schengen Area in European visa rules, updated for Bulgaria and Romania's full accession."
 pubDate: 2026-12-22T22:13:06+07:00
 ---
 
-Đọc bài visa châu Âu, thế nào bạn cũng đụng cụm **ngoài EU/EEA** hoặc **khối Schengen**. Ví dụ: tại sao Na Uy không nằm trong EU nhưng người đọc vẫn thấy gộp chung "EU/EEA"? Tại sao đi một visa Schengen lại qua được cả Na Uy, Phần Lan lẫn Pháp?
+Read any guide to European visas and you will quickly run into phrases like **non-EU/EEA** or **the Schengen Area**. Why is [Norway](/en/countries/norway/) grouped under "EU/EEA" even though it is not in the EU? And how does one Schengen visa let you visit Norway, [Finland](/en/countries/finland/), and France on the same trip?
 
-Nói gọn thì đây là 3 vòng tròn chồng lấn nhau, mỗi vòng có một vai trò riêng.
+Think of them as three overlapping circles. Each circle does a different job.
 
-## 1. Hiểu nhầm phổ biến
+## 1. Common misconceptions
 
-- **Cứ ở châu Âu là thuộc EU:** Không phải. Anh (đã rời đi), Thụy Sĩ, Na Uy, Iceland và phần lớn các nước Balkan đều không nằm trong EU.
-- **Có thẻ cư trú EU là tự do sang nước EU khác làm việc:** Không đúng. Thẻ cư trú hay visa du lịch chỉ cho bạn **đi lại ngắn hạn** trong khối Schengen (tối đa 90 ngày trong vòng 180 ngày), chứ không cho phép bạn tự tiện sang nước khác đi làm thuê hay định cư.
-- **Vào khối Schengen là miễn kiểm tra hộ chiếu tuyệt đối:** Đa số là không kiểm tra cố định ở biên giới nội khối, nhưng các nước vẫn có quyền kiểm tra tạm thời khi có vấn đề an ninh hoặc di cư, nên đi lại vẫn phải mang hộ chiếu và thẻ cư trú.
+- **Every country in Europe is in the EU:** No. The United Kingdom (left), Switzerland, Norway, Iceland, and most of the Balkans are outside the EU.
+- **An EU residence permit lets you move and work anywhere in the EU:** No. A residence permit or tourist visa only allows **short-term travel** inside the Schengen Area (up to 90 days in any 180-day period). It does not let you take a job or settle in a second EU country.
+- **Schengen means zero passport checks ever:** Usually there are no routine border checks between member states, but countries can reintroduce temporary checks for security or migration reasons. Always carry your passport and residence card when crossing borders.
 
-## 2. Phân biệt nhanh 3 khối
+## 2. The three blocs at a glance
 
-### EU (Liên minh châu Âu) - 27 nước
-Đây là liên minh chính trị và kinh tế. Công dân của 27 nước thành viên được tự do sinh sống, học tập và làm việc trong toàn khối. Nhiều quy định về học phí quốc tế (miễn hoặc thu phí ngoài EU) cũng lấy ranh giới từ đây.
+### EU (European Union): 27 countries
+A political and economic union. Citizens of all 27 member states have the right to live, study, and work freely across the bloc. Many international tuition rules (free or reduced tuition vs. non-EU fees) also use this boundary.
 
-### EEA (Khu vực Kinh tế châu Âu) - 30 nước
-Gồm toàn bộ **27 nước EU + 3 nước ngoài EU là Na Uy, Iceland và Liechtenstein**. Ba nước này không vào EU (không tham gia nghị viện EU hay dùng đồng euro), nhưng ký thỏa thuận tham gia thị trường chung. Vì vậy trong luật di trú và học phí, người ta hay gộp chung là **"công dân EU/EEA"** và **"người ngoài EU/EEA"**.
+### EEA (European Economic Area): 30 countries
+Includes **all 27 EU countries plus 3 non-EU countries: Norway, Iceland, and Liechtenstein**. Those three do not sit in the European Parliament or use the euro, but they signed agreements to join the single market. That is why immigration law and university fee rules routinely refer to **"EU/EEA citizens"** and **"non-EU/EEA nationals."**
 
-### Khối Schengen - 29 nước
-Đây là khu vực **di chuyển tự do không có kiểm tra biên giới nội khối thường xuyên**. Từ ngày **1/1/2025**, Bulgaria và Romania đã gia nhập đầy đủ cả đường bộ, nâng tổng số lên **29 nước**:
-- **25 nước thuộc EU** (trừ **Ireland** tự chọn đứng ngoài và **Síp** chưa hoàn tất thủ tục gia nhập).
-- **4 nước ngoài EU:** Na Uy, Iceland, Liechtenstein và **Thụy Sĩ**.
+### Schengen Area: 29 countries
+This is the zone of **free movement without routine internal border checks**. On **January 1, 2025**, Bulgaria and Romania joined in full (including land borders), bringing the total to **29 countries**:
+- **25 EU member states** (**Ireland** opts out, and Cyprus has not yet completed accession).
+- **4 non-EU countries:** Norway, Iceland, Liechtenstein, and **Switzerland**.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-- **EU (27 nước):** liên minh kinh tế, chính trị.
-- **EEA (30 nước):** EU + Na Uy, Iceland, Liechtenstein (giải thích vì sao Na Uy không thuộc EU nhưng vẫn hay ghi chung "EU/EEA").
-- **Schengen (29 nước):** vùng đi lại ngắn hạn chung visa, gồm cả Na Uy và Thụy Sĩ nhưng không có Ireland và Síp.
+- **EU (27):** political and economic union.
+- **EEA (30):** EU + Norway, Iceland, and Liechtenstein (which is why non-EU Norway still falls under "EU/EEA").
+- **Schengen (29):** shared short-stay visa and travel area, including Norway and Switzerland, excluding Ireland and Cyprus.
 
-Hiểu đúng 3 ranh giới này giúp bạn đọc mọi bài về học phí, visa du lịch hay giấy phép lao động ở châu Âu dễ dàng hơn rất nhiều.
+Once you keep those three circles separate, European tuition rules, tourist visas, and work permits become much easier to read.

@@ -1,24 +1,24 @@
 ---
-title: "Miễn visa, e-Visa, Visa on Arrival và visa dán khác nhau chỗ nào"
-description: "Phân biệt dễ hiểu 4 kiểu nhập cảnh phổ biến: miễn visa, e-Visa, Visa on Arrival và visa dán đại sứ quán, kèm lỗi hay gặp với hộ chiếu Việt Nam."
+title: "Visa-Free, e-Visa, Visa on Arrival, and Sticker Visas Explained"
+description: "The difference between visa-free entry, e-Visas, Visa on Arrival, and embassy sticker visas, plus border-check and work-ban mistakes travelers make."
 pubDate: 2026-12-25T13:08:36+07:00
 ---
 
-Mới tìm hiểu đi nước ngoài, rất nhiều bạn hay gộp chung *miễn visa*, *e-Visa* với *Visa on Arrival* làm một. Tới lúc ra sân bay mới tá hỏa vì thiếu giấy duyệt trước, hoặc tưởng sang du lịch rồi ở lại đi làm luôn được. Mình tách gọn 4 kiểu dưới đây cho dễ nhớ:
+When planning international travel, it is easy to lump *visa-free*, *e-Visa*, and *Visa on Arrival* together. That leads to nasty surprises at the airport check-in desk, or mistaken assumptions about entering as a tourist and switching to a job later. Here is how the four main entry types differ.
 
-## 1. So sánh nhanh 4 kiểu nhập cảnh
+## 1. The four entry types side by side
 
-- **Miễn visa (Visa-free):** Bạn cầm hộ chiếu bay thẳng tới là được đóng dấu nhập cảnh, không cần nộp đơn hay đóng phí visa trước. Ví dụ với hộ chiếu Việt Nam: các nước ASEAN (Thái Lan, Singapore, Malaysia, Indonesia, Philippines, Campuchia...) thường được ở tối đa **30 ngày**.
-- **e-Visa (Thị thực điện tử):** Bạn **nộp đơn và đóng phí online trước khi bay**, nhận file PDF in ra mang theo trình hải quan. Ví dụ: **Thổ Nhĩ Kỳ** (từ 9/2025), **Ấn Độ**, **Georgia**, **Albania**, **Qatar (Hayya A1)**. Thời gian xét thường vài ngày đến 1–2 tuần, nhớ nộp sớm để đỡ lỡ chuyến bay.
-- **Visa on Arrival (VOA, thị thực cấp tại cửa khẩu):** Bạn **chưa có visa lúc lên máy bay**, tới sân bay nước kia mới xếp hàng nộp phí và nhận dấu/tem visa ngay tại chỗ (một số nước bắt chuẩn bị thêm *thư chấp thuận trước*, ảnh thẻ, vé khứ hồi hoặc tiền mặt USD). Lưu ý: VOA chỉ cấp cho đúng nhóm quốc tịch được phép, không phải nước nào cũng có cho Việt Nam.
-- **Visa dán tại đại sứ quán (Sticker visa):** Bạn phải đặt lịch nộp hồ sơ giấy (thường kèm sao kê tài chính, lịch trình, bảo hiểm, hộ chiếu gốc) tại đại sứ quán hoặc lãnh sự quán nước kia **trước khi bay** để họ dán tem visa vào hộ chiếu. Ví dụ: **Schengen, Anh, Mỹ, Canada, Úc, Nhật, Hàn, Uruguay, Peru, Panama**.
+- **Visa-free:** you fly straight to the border with your passport and get stamped in with no prior application or visa fee. Examples depend on your passport: EU citizens travel visa-free across the Schengen Area and many parts of the Americas; ASEAN nationals typically get up to **30 days** visa-free in neighboring ASEAN states such as Thailand, Singapore, Malaysia, and Indonesia.
+- **e-Visa (electronic visa):** you **apply and pay online before flying**, then carry the printed PDF approval to show immigration. Common examples include **Turkey** (updated rules from September 2025), **India**, **Georgia**, **Albania**, and **Qatar (Hayya A1)**. Processing typically takes a few days to 1–2 weeks, so apply well before departure.
+- **Visa on Arrival (VOA):** you **board the flight without a visa** and queue at the destination airport to pay and receive a visa stamp or sticker on the spot (some countries still require a *pre-approval letter*, passport photos, return ticket, or cash in USD). VOA eligibility is strictly nationality-specific: a passport that qualifies at one airport may not qualify at another.
+- **Embassy sticker visa:** you book an appointment and submit physical documents (typically bank statements, itinerary, insurance, and your original passport) at an embassy or consulate **before flying** so they can place a visa sticker inside your passport. Common examples include **Schengen, the UK, the US, Canada, Australia, Japan, South Korea, Uruguay, Peru, and Panama** for passports that do not hold visa-free access.
 
-## 2. Mấy hiểu nhầm rất hay gặp
+## 2. Mistakes travelers make constantly
 
-- **Có e-Visa hay Visa on Arrival tức là chắc chắn được nhập cảnh:** Không. Cả 4 loại đều chỉ cho phép bạn đến cửa khẩu; nhân viên hải quan vẫn có quyền kiểm tra vé khứ hồi, tiền mặt, bảo hiểm y tế bắt buộc (như **Georgia** yêu cầu tối thiểu 30.000 GEL từ 1/2026) và mục đích chuyến đi.
-- **Nhập cảnh miễn visa/e-Visa rồi ở lại đi làm luôn được:** Không. Cả miễn visa, e-Visa du lịch lẫn VOA đều **cấm đi làm hưởng lương tại chỗ** (nhiều nước còn cấm đổi từ du lịch sang thẻ cư trú lao động ở trong nước như **Chile**, buộc phải nộp từ nước ngoài).
-- **Quốc tịch khác đi Visa on Arrival được thì Việt Nam cũng được:** Không đúng. Ví dụ hộ chiếu Việt Nam **không** có Visa on Arrival ở Doha (Qatar) mà phải xin trước e-Visa Hayya A1.
+- **Assuming an e-Visa or VOA guarantees entry:** It does not. All four types only let you reach the border checkpoint. Immigration officers can still ask for return tickets, proof of funds, mandatory health insurance (such as **Georgia's minimum 30,000 GEL coverage** introduced in January 2026), and your stated trip purpose.
+- **Assuming you can enter as a tourist and start working:** No. Visa-free stays, tourist e-Visas, and VOAs all **prohibit local paid employment**. Several countries also ban switching from tourist status to a work residence permit from inside the country (for example, **Chile** requires applicants to apply from abroad).
+- **Assuming your passport gets VOA because another traveler did:** VOA lists vary dramatically by citizenship. For instance, many nationalities can obtain a Visa on Arrival in Doha, Qatar, while others must apply ahead of time for the **Hayya A1 e-Visa**.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-Cứ nhớ đúng một câu: **Miễn visa** là bay thẳng; **e-Visa** là xin online trước khi bay; **Visa on Arrival** là tới sân bay nước kia mới lấy; **visa dán** là nộp hộ chiếu gốc ở đại sứ quán trước. Trước mọi chuyến đi, luôn kiểm tra lại trang chính thức của nước đến để xem hộ chiếu Việt Nam nằm ở đúng nhóm nào, và đừng dùng visa du lịch để đi làm tại chỗ.
+One line to remember: **Visa-free** means fly straight there; **e-Visa** means apply online before boarding; **Visa on Arrival** means get it at the destination airport; **sticker visa** means submit your passport at an embassy first. Always verify your exact passport's category on the destination country's official immigration site, and never use a tourist entry to work locally.

@@ -1,32 +1,32 @@
 ---
-title: "Chứng minh tài chính là gì và sao đóng học phí rồi vẫn cần"
-description: "Giải thích dễ hiểu chứng minh tài chính khi xin visa du học, làm việc hay Working Holiday, kèm lưu ý về tiền mặt và tài khoản phong tỏa."
+title: "What Is Proof of Funds (and Why Is It Required After Tuition)?"
+description: "Why student, work, and Working Holiday visas require proof of funds, how blocked accounts work, and common mistakes to avoid with bank statements."
 pubDate: 2026-12-22T22:13:21+07:00
 ---
 
-Nhiều bạn khi xem điều kiện visa du học hay Working Holiday hay thắc mắc: *"Mình đã đóng xong học phí rồi, tại sao đại sứ quán vẫn đòi phải có sẵn 268 triệu hay 447 triệu trong tài khoản?"*
+When checking student or Working Holiday visa rules, applicants often ask: *"I already paid my tuition. Why does the embassy still want to see €9,600 or 170,368 NOK sitting in a bank account?"*
 
-Đó chính là yêu cầu **chứng minh tài chính (Proof of Funds)**. Mục đích rất thực tế: nước sở tại muốn chắc chắn rằng khi bạn vừa đặt chân tới nơi, chưa kịp đi làm thêm hay gặp trục trặc đột xuất, bạn vẫn có đủ tiền trả tiền nhà, ăn uống và chi phí sinh hoạt tối thiểu mà không rơi vào cảnh hết tiền hoặc làm chui.
+That requirement is **proof of funds**. The reason is practical: the host country wants to confirm you can cover rent, groceries, and basic living costs when you first arrive, before you find a part-time job or if an unexpected expense hits.
 
-## 1. Hiểu nhầm phổ biến
+## 1. Common misconceptions
 
-- **Tiền chứng minh tài chính là tiền đóng cho nhà nước hoặc lãnh sự quán:** Không phải. Đây vẫn là **tiền của bạn** để dùng chi tiêu cho chính cuộc sống của bạn khi qua đó (lệ phí xét duyệt hồ sơ là khoản riêng, nhỏ hơn nhiều).
-- **Mượn tạm tiền người quen bỏ vào tài khoản hôm trước rồi rút ra ngay là được:** Rất rủi ro. Nhiều nước yêu cầu sao kê tài khoản lịch sử vài tháng, hoặc bắt gửi vào tài khoản ngân hàng của trường/tài khoản phong tỏa (blocked account) tại nước sở tại rồi mới được rút dần theo tháng.
+- **Proof of funds is a fee paid to the government or embassy:** No. It remains **your own money** for living expenses after you move (the visa application fee is a separate, much smaller charge).
+- **Borrowing money into your account the day before applying works:** Risky. Many countries require several months of bank history, or require you to deposit the money into a university account or a **blocked account** in the host country that releases funds monthly.
 
-## 2. Các hình thức chứng minh tài chính thường gặp
+## 2. Common ways countries accept proof of funds
 
-Tùy từng nước và từng diện visa, bạn sẽ gặp một trong các kiểu sau:
+Depending on the country and visa type, you will usually see one of these formats:
 
-- **Sổ tiết kiệm / sao kê ngân hàng cá nhân:** phổ biến ở Úc (Working Holiday cần ~5.000 AUD, tức ~84,6 triệu đồng), New Zealand (~4.200 NZD, tức ~58,9 triệu đồng) hay Phần Lan (tối thiểu 800 EUR/tháng, tức 9.600 EUR/năm, khoảng ~268 triệu đồng).
-- **Gửi tiền vào tài khoản phong tỏa hoặc tài khoản của trường:** ví dụ ở **Na Uy**, sinh viên thường phải chuyển trước **170.368 NOK** (~447 triệu đồng) vào tài khoản ký gửi do trường chỉ định hoặc tài khoản Na Uy để chứng minh sinh hoạt phí 11 tháng. Ở Đức có hình thức *Sperrkonto* (tài khoản phong tỏa) mỗi tháng chỉ cho rút một định mức cố định.
-- **Chứng minh bằng học bổng hoặc khoản vay sinh viên chính thức:** nếu có giấy xác nhận học bổng toàn phần/sinh hoạt phí từ chính phủ hoặc trường đại học, khoản này thường được trừ thẳng vào số tiền bạn cần tự chứng minh.
-- **Chứng minh thu nhập của người bảo lãnh:** hay gặp ở diện đoàn tụ gia đình (như Phần Lan, Na Uy) hoặc du học có cha mẹ bảo trợ.
+- **Personal savings or bank statements:** common for **[Australia](/en/countries/australia/)** (Working Holiday requires roughly **5,000 AUD** / ~$3,200 USD), **[New Zealand](/en/countries/new-zealand/)** (**4,200 NZD** / ~$2,500 USD), and **[Finland](/en/countries/finland/)** (at least **€800/month**, or **€9,600/year**).
+- **Blocked account or university deposit:** in **[Norway](/en/countries/norway/)**, students typically transfer **170,368 NOK** (~$15,500 USD) into a university-designated deposit account or Norwegian bank account to cover 11 months of living costs. **[Germany](/en/countries/germany/)** uses a *Sperrkonto* (blocked account) that lets you withdraw a fixed allowance each month.
+- **Official scholarship or student loan:** if you hold a full or living-stipend scholarship letter from a government or university, that amount is usually deducted directly from the cash you must show.
+- **Sponsor's income proof:** common on family reunification visas (as in Finland or Norway) or student visas backed by parents.
 
-## 3. Vài điều nên nhớ trước khi chuẩn bị tiền
+## 3. What to verify before moving money
 
-- Luôn tách bạch **3 khoản khác nhau**: học phí (nếu đi học), tiền chứng minh sinh hoạt phí, và tiền vé máy bay + lệ phí visa + bảo hiểm.
-- Đọc kỹ xem nước đó đòi tiền đứng tên **chính bạn** hay chấp nhận đứng tên **cha mẹ/người bảo lãnh**, và có bắt giữ trong tài khoản tối thiểu bao lâu trước ngày nộp hồ sơ không.
+- Separate **three distinct budgets**: tuition (if studying), living-cost proof of funds, and flights + visa fees + insurance.
+- Check whether the funds must sit in **your own name** or if **a parent or sponsor's account** is allowed, and whether there is a minimum holding period before submission.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-Chứng minh tài chính không phải tiền bạn nộp mất cho lãnh sự quán, mà là bằng chứng bạn tự lo được tiền ăn ở trong thời gian đầu ở nước ngoài. Chuẩn bị tiền sạch, đúng tên chủ tài khoản và đúng hình thức (sổ tiết kiệm hay tài khoản phong tỏa) ngay từ đầu sẽ đỡ bị trả hồ sơ oan.
+Proof of funds is not money you lose to the embassy. It is evidence that you can support yourself during your first months abroad. Prepare clean funds in the right account holder's name and the right format (bank statement or blocked account) from the start to avoid unnecessary refusals.

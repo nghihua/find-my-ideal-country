@@ -1,32 +1,32 @@
 ---
-title: "Visa ở lại tìm việc sau tốt nghiệp là gì"
-description: "Giải thích visa ở lại tìm việc sau tốt nghiệp (PSW), khác nhau giữa visa mở và đổi diện có offer, kèm cách tính năm học vào thường trú (PR)."
+title: "What Is a Post-Study Work (PSW) Visa?"
+description: "How post-study work visas differ (open vs. job-offer-only) and how countries count study years toward permanent residence: 0%, 50%, or 100%."
 pubDate: 2026-12-25T12:36:03+07:00
 ---
 
-Nếu bạn định du học đại học hoặc thạc sĩ rồi ở lại đi làm, hai thứ cần soi kỹ nhất trước khi chọn nước không phải chỉ là học phí, mà là **visa ở lại tìm việc sau tốt nghiệp** (hay gọi tắt là **PSW**, viết tắt của *Post-Study Work*) và **năm đi học có được tính vào [thẻ thường trú (PR)](/vi/blog/permanent-residence-vs-citizenship/) không**.
+If you plan to earn a bachelor's or master's degree abroad and then stay to work, tuition is not the only number to compare. Two immigration rules matter just as much: the **Post-Study Work (PSW) visa** and **whether your study years count toward [permanent residence (PR)](/en/blog/permanent-residence-vs-citizenship/)**.
 
-## 1. Phân biệt 3 kiểu sau tốt nghiệp
+## 1. Three common post-graduation setups
 
-Không phải nước nào cũng cho bạn ở lại tự do tìm việc sau khi ra trường:
+Not every country lets you stick around freely to job-hunt after finishing a degree:
 
-- **Visa mở tự do tìm việc (12–24+ tháng):** Tốt nghiệp xong bạn được ở lại **đi làm bất cứ công việc nào hoặc tìm việc đúng ngành** mà chưa cần công ty bảo lãnh trước (ví dụ: Úc 485, Canada PGWP, Anh Graduate Visa, Đức 18 tháng, Hà Lan *Zoekjaar* 12 tháng, Ireland Stamp 1G, Pháp RECE, Iceland 18 tháng).
-- **Ở lại tìm việc nhưng chưa được đi làm:** Một số nước cho bạn ở lại **tìm việc** (như **Slovenia 9 tháng**), nhưng **cấm đi làm thuê** cho tới khi ký được hợp đồng và đổi sang giấy phép lao động.
-- **Không có visa tìm việc riêng:** Học xong muốn ở lại bắt buộc phải **có công ty tuyển ngay** rồi đổi diện trực tiếp (ví dụ: Nhật Bản, Chile, Colombia, Brazil RN 50/2024, Philippines, Costa Rica, Georgia).
+- **Open post-study work visa (12–24+ months):** After graduating, you can **take any job or search in your field** without needing an employer sponsor first. Examples include **[Australia](/en/countries/australia/) Subclass 485**, Canada PGWP, the UK Graduate Visa, **[Germany](/en/countries/germany/)** (18 months), the Netherlands *Zoekjaar* (12 months), Ireland Stamp 1G, France RECE, and Iceland (18 months).
+- **Job-search stay without work rights:** Some countries let you stay **to look for a job** (such as **Slovenia for 9 months**), but **forbid paid work** until you sign a contract and switch to a work permit.
+- **No dedicated job-search visa:** To stay after graduation, you must **secure a job offer immediately** and switch directly to a work permit (for example: Japan, Chile, Colombia, Brazil RN 50/2024, the Philippines, Costa Rica, and Georgia).
 
-## 2. Năm đi học có tính vào PR không
+## 2. Do study years count toward PR?
 
-Rất nhiều bạn tính *"học 4 năm + làm 1 năm = đủ 5 năm lên PR"*, nhưng đa số nước không cộng thẳng như vậy:
+A lot of students do the math *"4 years of study + 1 year of work = 5 years to PR."* Most countries do not add them straight together:
 
-- **Tính 0% (không tính):** Anh, Ireland (không tính quốc tịch), Cyprus, Georgia, Colombia, Philippines, Costa Rica.
-- **Tính 50% (một nửa):** Nhiều nước EU (như **Đức**, **Slovenia**, **Bulgaria**, **Hy Lạp**) tính **1 năm học = 6 tháng** khi xét thẻ thường trú dài hạn 5 năm.
-- **Tính 100% hoặc có ưu đãi rút gọn:** Ví dụ **Chile** (thẻ sinh viên không bị loại khỏi mốc PR 24 tháng), **Argentina** (tính vào PR 3 năm), **Đài Loan** (trừ 1 đến 3 năm khi xin APRC sau khi ở lại làm đủ hạn), hoặc **Pháp** (học đại học/thạc sĩ ≥2 năm được rút mốc quốc tịch từ 5 năm xuống còn 2 năm).
+- **0% (not counted):** the UK, Ireland (not counted toward citizenship), Cyprus, Georgia, Colombia, the Philippines, and Costa Rica.
+- **50% (half credit):** several EU countries (including **Germany**, **Slovenia**, **Bulgaria**, and **Greece**) count **1 year of study as 6 months** toward the 5-year long-term residence clock.
+- **100% or accelerated credit:** for example, **Chile** (student permits are not excluded from the 24-month PR clock), **Argentina** (counts toward 3-year PR), **Taiwan** (deducts 1 to 3 years off the APRC timeline after qualifying work), and **France** (completing 2+ years of higher education cuts the citizenship timeline from 5 years to 2).
 
-## 3. Lưu ý trước khi xuống tiền đi học
+## 3. Check these details before paying tuition
 
-- Kiểm tra **điều kiện bậc học**: nhiều nước chỉ cho **thạc sĩ/tiến sĩ** ở lại tìm việc (ví dụ **Cyprus** chỉ mở cho thạc sĩ/tiến sĩ, **Pháp** RECE chủ yếu từ thạc sĩ trở lên), còn bậc cử nhân hoặc cao đẳng bị giới hạn hơn (**Canada** siết PGWP cao đẳng theo ngành thiếu người).
-- Nhớ xem có **giới hạn tuổi hoặc ngoại ngữ** lúc nộp visa sau tốt nghiệp không (như **Úc 485** hạ trần tuổi còn **35** và đòi IELTS 6.5).
+- **Degree level restrictions:** some countries limit job-search visas to **master's and PhD graduates** (**Cyprus** is limited to master's/PhD, and **France's** RECE mainly covers master's and above). Others tighten college/diploma access (**Canada** now restricts college PGWP eligibility to shortage fields).
+- **Age and language caps:** check whether PSW rules tighten by graduation day (for instance, **Australia's Subclass 485** lowered the standard age cap to **35** and requires IELTS 6.5).
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-Visa ở lại tìm việc sau tốt nghiệp quyết định bạn có đủ thời gian để tìm công ty [bảo lãnh lao động](/vi/blog/what-is-employer-sponsorship-and-lmt/) hay không. Trước khi chọn nước du học để định cư, luôn kiểm tra 3 câu: **được ở lại bao nhiêu tháng**, **bậc học của mình có đủ điều kiện không**, và **năm đi học được tính 0%, 50% hay 100% vào thẻ thường trú (PR)**.
+A Post-Study Work visa determines how much runway you get to land [employer sponsorship](/en/blog/what-is-employer-sponsorship-and-lmt/) after graduating. Before committing to a degree abroad, always answer three questions: **how many months can I stay**, **does my degree level qualify**, and **do study years count 0%, 50%, or 100% toward PR?**

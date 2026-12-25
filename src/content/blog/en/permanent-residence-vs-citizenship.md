@@ -1,33 +1,33 @@
 ---
-title: "Thẻ thường trú (PR) và quốc tịch khác nhau chỗ nào"
-description: "Phân biệt dễ hiểu giữa visa tạm trú, thẻ thường trú (PR / thẻ xanh) và quốc tịch (hộ chiếu), kèm chuyện song tịch khi đi nước ngoài."
+title: "Permanent Residence vs. Citizenship: What Is the Difference?"
+description: "How temporary residence, permanent residence (PR), and citizenship differ, plus what dual-nationality rules mean when choosing a country."
 pubDate: 2026-12-22T22:13:05+07:00
 ---
 
-Nhiều bạn đọc bài định cư hay đánh đồng chuyện "ở vài năm lấy thẻ xanh" với "lấy quốc tịch". Thực tế 3 bậc cư trú này khác nhau rất xa: **visa tạm trú**, **thẻ thường trú (PR)** và **quốc tịch**.
+When reading relocation guides, people often treat "getting a green card after a few years" and "getting citizenship" as the same thing. In practice, the three stages of legal stay are very different: **temporary residence**, **permanent residence (PR)**, and **citizenship**.
 
-Hiểu rõ ngay từ đầu sẽ đỡ đặt mục tiêu nhầm, nhất là với những nước như Trung Quốc hay châu Âu nơi điều kiện từng bậc chênh nhau khá lớn.
+Knowing the difference early keeps you from aiming at the wrong target, especially in countries where requirements jump sharply between PR and naturalization.
 
-## 1. Hiểu nhầm phổ biến
+## 1. Common misconceptions
 
-- **Có thẻ thường trú là có hộ chiếu nước đó:** Không đúng. Thẻ thường trú (Permanent Residence, hay gọi là PR hoặc thẻ xanh) chỉ là giấy phép cho bạn **ở lại vô thời hạn**. Bạn vẫn mang quốc tịch cũ và cầm hộ chiếu cũ.
-- **Ở đủ năm là tự động được cấp PR hoặc quốc tịch:** Không có chuyện tự động. Mỗi nước đều kèm thêm điều kiện về thu nhập, đóng thuế, lý lịch, thời gian vắng mặt và trình độ ngôn ngữ.
-- **Quốc tịch lúc nào cũng tốt hơn PR:** Tùy nước và tùy hoàn cảnh cá nhân. Có nhiều nước không cho song tịch, tức là muốn nhập tịch nước mới thì bạn phải từ bỏ quốc tịch Việt Nam.
+- **Permanent residence gives you a local passport:** No. Permanent residence (PR, green card, or indefinite leave to remain) only grants the right to **stay indefinitely**. You keep your original nationality and travel on your original passport.
+- **Staying enough years automatically earns PR or citizenship:** Nothing is automatic. Every country adds separate requirements for income, tax compliance, clean criminal record, maximum days spent abroad, and language proficiency.
+- **Citizenship is always better than PR:** It depends on your situation and the country. Several countries ban dual citizenship, meaning naturalization forces you to renounce your original passport.
 
-## 2. So sánh nhanh 3 bậc cư trú
+## 2. The three tiers side by side
 
-- **Visa tạm trú (Temporary Residence):** gắn với một mục đích cụ thể (du học, đi làm, đoàn tụ). Thường có hạn 1 đến 2 năm. Hết việc hoặc nghỉ học thì phải tìm cách gia hạn hoặc chuyển diện, nếu không sẽ phải rời đi.
-- **Thẻ thường trú (PR / Thẻ xanh):** cho phép bạn sống, học tập và làm việc lâu dài mà không phụ thuộc vào một công ty bảo lãnh nữa (một số nơi như Trung Quốc cấp thẻ 5 sao hạn 10 năm nhưng quyền lợi cư trú dài hạn). Bù lại, bạn vẫn **không có quyền bầu cử**, không dùng hộ chiếu của nước đó, và nếu ra nước ngoài ở quá lâu liên tục thì thẻ có thể bị thu hồi.
-- **Quốc tịch (Citizenship):** bạn chính thức trở thành công dân, có hộ chiếu nước đó, có quyền bầu cử và hưởng đầy đủ bảo hộ lãnh sự. Nếu là quốc tịch một nước EU thì bạn còn được tự do sinh sống và làm việc ở toàn bộ các nước EU còn lại.
+- **Temporary residence:** tied to a specific purpose (studying, working, or joining family), usually valid for 1 to 2 years. If your job ends or you leave school, you must renew, switch status, or depart.
+- **Permanent residence (PR / Green Card):** lets you live, study, and work long term without depending on an employer sponsor (a few places like China issue a 10-year card carrying long-term residency rights). The trade-offs: you **cannot vote**, you do not get a local passport, and spending too long continuously outside the country can trigger revocation.
+- **Citizenship:** you formally become a citizen with a local passport, voting rights, and full consular protection. Citizenship of an EU member state also grants the right to live and work freely across the rest of the EU.
 
-## 3. Chuyện song tịch
+## 3. Where dual citizenship fits in
 
-Mỗi nước quy định khác nhau:
-- Một số nước (như **Trung Quốc**, **Nhật Bản**) về nguyên tắc không cho song tịch; nhập tịch bên đó đồng nghĩa phải thôi quốc tịch cũ.
-- Nhiều nước châu Âu (như **Na Uy**, **Phần Lan**, **Thụy Điển**, **Đức**) hiện cho phép giữ song tịch tùy điều kiện cụ thể của từng luật quốc gia.
+Rules vary widely by country:
+- Some countries (such as **China** and **Japan**) generally prohibit dual citizenship; naturalizing there requires giving up your prior nationality.
+- Many European countries (such as **[Norway](/en/countries/norway/)**, **[Finland](/en/countries/finland/)**, **Sweden**, and **[Germany](/en/countries/germany/)**) now allow dual citizenship under national law.
 
-Vì vậy, nhiều người Việt đi làm ở nước ngoài lâu năm chọn dừng ở **thẻ thường trú (PR)** để vừa yên tâm làm ăn, vừa giữ hộ chiếu Việt Nam và đỡ rắc rối giấy tờ gia đình, nhà đất ở quê.
+Because of that, many long-term expats stop at **permanent residence (PR)**. It gives them work freedom and stability while letting them keep their original passport and avoid paperwork complications around family or property back home.
 
-## Tóm gọn cho ai lười đọc
+## Quick takeaway
 
-Visa tạm trú cho bạn qua ở tạm. Thẻ thường trú cho bạn ở lại lâu dài mà không phụ thuộc chủ lao động, vẫn giữ quốc tịch gốc. Quốc tịch mới là cầm hộ chiếu nước đó và trở thành công dân thật sự. Trước khi tính chuyện đi xa, bạn cứ xác định rõ mình cần dừng ở bậc PR hay muốn đổi hẳn quốc tịch để chọn nước cho đúng.
+Temporary residence lets you stay for a set purpose. Permanent residence lets you stay long term without an employer sponsor while keeping your home passport. Citizenship gives you a new passport and full political rights. Decide early whether your goal is PR or a second passport, and pick your destination accordingly.
