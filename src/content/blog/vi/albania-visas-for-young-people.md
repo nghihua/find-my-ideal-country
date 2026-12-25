@@ -11,7 +11,7 @@ Số liệu bên dưới mình tra từ [e-visa.al](https://e-visa.al/), [e-alba
 ## 1. Hiểu nhầm phổ biến
 
 - **Albania nằm trong EU/Schengen:** Không. Albania là nước ứng viên EU, thẻ cư trú ở đây không dùng để đi lại tự do trong Schengen.
-- **Hộ chiếu Việt Nam được miễn visa bay thẳng:** Mặc định phải xin **e-Visa** qua [e-visa.al](https://e-visa.al/). Ngoại lệ là nếu bạn có **visa nhập cảnh nhiều lần còn hạn và đã từng dùng** của Schengen, Mỹ hoặc Anh (hay thẻ cư trú EU/EEA/Schengen/Mỹ/Anh) thì được ở **90/180 ngày** không cần visa riêng.
+- **Hộ chiếu Việt Nam được miễn visa bay thẳng:** Mặc định phải xin [**e-Visa**](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) qua [e-visa.al](https://e-visa.al/). Ngoại lệ là nếu bạn có **visa nhập cảnh nhiều lần còn hạn và đã từng dùng** của Schengen, Mỹ hoặc Anh (hay thẻ cư trú EU/EEA/Schengen/Mỹ/Anh) thì được ở **90/180 ngày** không cần visa riêng.
 - **Con số €9.800/năm là lương sàn bắt buộc cho Digital Nomad:** Thực ra đó là mức tham khảo của dân tư vấn. Hướng dẫn chính thức của bộ ngành Albania chốt sàn thấp hơn nhiều (chi tiết bên dưới).
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Không có cho hộ chiếu Việt Nam.
 - **Tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Albania không phản đối Việt Nam, nên từ sau 11/9/2026 giấy tờ hai nước dùng tem Apostille trực tiếp được luôn.

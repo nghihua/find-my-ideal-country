@@ -6,7 +6,7 @@ pubDate: 2026-12-23T02:13:17+07:00
 
 Nhắc tới Pháp, nhiều bạn nghĩ ngay tới học phí công lập rẻ, visa đi lại khắp châu Âu và đường rút ngắn nhập tịch 2 năm sau thạc sĩ. Mấy điều đó có thật, nhưng yêu cầu tiếng Pháp giờ đã gắt hơn hẳn: nhập tịch đòi **B2** cả nghe nói đọc viết chứ không còn B1 như trước.
 
-Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ France-Visas và Service-Public. Tỷ giá tham khảo: 1 EUR ≈ 27.950 VND.
+Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ Franc[e-Visa](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/)s và Service-Public. Tỷ giá tham khảo: 1 EUR ≈ 27.950 VND.
 
 ## 1. Hiểu nhầm phổ biến
 

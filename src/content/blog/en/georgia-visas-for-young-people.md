@@ -10,7 +10,7 @@ Số liệu bên dưới mình tra từ [geoconsul.gov.ge](https://www.geoconsul
 
 ## 1. Hiểu nhầm phổ biến
 
-- **Cầm hộ chiếu Việt Nam bay thẳng tới Tbilisi ở miễn visa 1 năm:** Không. Việt Nam phải xin **e-Visa** ([evisa.gov.ge](https://www.evisa.gov.ge/)) hoặc visa D. Bạn chỉ được miễn visa ngắn hạn (90/180 ngày) nếu đang giữ visa hoặc thẻ cư trú còn hạn của Mỹ, EU/Schengen, Anh, Canada, Úc, UAE...
+- **Cầm hộ chiếu Việt Nam bay thẳng tới Tbilisi ở miễn visa 1 năm:** Không. Việt Nam phải xin [**e-Visa**](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) ([evisa.gov.ge](https://www.evisa.gov.ge/)) hoặc visa D. Bạn chỉ được miễn visa ngắn hạn (90/180 ngày) nếu đang giữ visa hoặc thẻ cư trú còn hạn của Mỹ, EU/Schengen, Anh, Canada, Úc, UAE...
 - **Chương trình *Remotely from Georgia* vẫn còn:** Đã dừng. Hiện người làm remote chuyển sang xin **e-Visa C5** hoặc **Thẻ cư trú IT**.
 - **Bảo hiểm du lịch bắt buộc (từ 1/1/2026):** Mọi du khách nhập cảnh phải có bảo hiểm y tế & tai nạn mức chi trả tối thiểu **30.000 GEL (~302 triệu VND)** bằng tiếng Anh hoặc tiếng Georgia; không có có thể bị từ chối nhập cảnh ngay tại sân bay.
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Georgia không có chương trình Working Holiday.

@@ -4,7 +4,7 @@ description: "Visa Thổ Nhĩ Kỳ 2026: VN được e-Visa du lịch từ 9/202
 pubDate: 2026-12-25
 ---
 
-Tin vui cho người Việt đi du lịch Thổ Nhĩ Kỳ là từ **1/9/2025**, hộ chiếu phổ thông Việt Nam đã được xin thẳng **e-Visa** mà không còn bắt có sẵn visa Mỹ/Anh/Schengen nữa. Nhưng nếu bạn định ở hẳn để làm remote hay định cư thì phải cẩn thận: **Digital Nomad Visa không mở cho Việt Nam**, còn thẻ cư trú du lịch (*ikamet*) lại bị **siết ở hơn 1.169 khu phố**.
+Tin vui cho người Việt đi du lịch Thổ Nhĩ Kỳ là từ **1/9/2025**, hộ chiếu phổ thông Việt Nam đã được xin thẳng [**e-Visa**](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) mà không còn bắt có sẵn visa Mỹ/Anh/Schengen nữa. Nhưng nếu bạn định ở hẳn để làm remote hay định cư thì phải cẩn thận: **Digital Nomad Visa không mở cho Việt Nam**, còn thẻ cư trú du lịch (*ikamet*) lại bị **siết ở hơn 1.169 khu phố**.
 
 Số liệu bên dưới mình tra từ [evisa.gov.tr](https://evisa.gov.tr/en/), [goc.gov.tr](https://www.goc.gov.tr/), [csgb.gov.tr](https://www.csgb.gov.tr/) và [digitalnomads.goturkiye.com](https://digitalnomads.goturkiye.com/) (tỷ giá tháng 12/2026: 1 USD ≈ 51,5 TRY ≈ 26.100 VND, 1 TRY ≈ 505 VND).
 

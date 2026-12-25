@@ -10,7 +10,7 @@ Số liệu bên dưới mình tra từ [moi.gov.qa](https://www.moi.gov.qa), [h
 
 ## 1. Hiểu nhầm phổ biến
 
-- **Hộ chiếu Việt Nam được miễn visa hoặc Visa on Arrival ở Doha:** Không. Phải xin trước **e-Visa du lịch (A1)** qua nền tảng **Hayya** ([hayya.qa](https://hayya.qa)), ở tối đa **30 ngày**, phí 100 QAR (~715.000 VND) kèm bảo hiểm y tế được Bộ Y tế công nhận.
+- **Hộ chiếu Việt Nam được miễn visa hoặc [Visa on Arrival](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) ở Doha:** Không. Phải xin trước **e-Visa du lịch (A1)** qua nền tảng **Hayya** ([hayya.qa](https://hayya.qa)), ở tối đa **30 ngày**, phí 100 QAR (~715.000 VND) kèm bảo hiểm y tế được Bộ Y tế công nhận.
 - **[Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/):** Không có. Cấm làm việc kể cả làm từ xa trên visa du lịch.
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Không có.
 - **Giấy tờ Việt Nam dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) được ở Qatar:** Chưa. Dù Qatar đã gia nhập *tổ chức* HCCH hôm 17/9/2026, nước này **chưa phải thành viên Công ước Apostille số 12**. Bạn vẫn phải **hợp pháp hóa lãnh sự** đầy đủ cho bằng cấp, giấy kết hôn, giấy khai sinh.

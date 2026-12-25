@@ -14,7 +14,7 @@ Số liệu bên dưới mình tra từ [indianvisaonline.gov.in](https://indian
 - **Đi làm nhiều năm là tự lên thẻ thường trú (PR):** Không. Ấn Độ **không có lộ trình PR cho lao động tay nghề**; thẻ *Permanent Residency Status (PRS)* chỉ dành cho nhà đầu tư FDI lớn.
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Không có.
 - **Thẻ OCI là song tịch cho người nước ngoài ở lâu:** Không đúng. OCI không dành cho người không có gốc Ấn Độ; chỉ vợ/chồng kết hôn hợp pháp từ **2 năm** với công dân Ấn Độ hoặc người giữ OCI mới được nộp xét duyệt.
-- **e-Visa du lịch (cho hộ chiếu Việt Nam):** Xin trực tuyến khá tiện (loại 30 ngày miễn phí thị thực cho công dân ASEAN; 1 năm phí 40 USD; 5 năm phí 200 USD), nhưng tuyệt đối cấm đi làm.
+- **[e-Visa](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) du lịch (cho hộ chiếu Việt Nam):** Xin trực tuyến khá tiện (loại 30 ngày miễn phí thị thực cho công dân ASEAN; 1 năm phí 40 USD; 5 năm phí 200 USD), nhưng tuyệt đối cấm đi làm.
 - **Tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Ấn Độ tham gia Công ước Apostille từ 2005 và không phản đối Việt Nam, nên từ sau 11/9/2026 giấy tờ hai nước dùng tem Apostille trực tiếp được luôn.
 
 ## 2. Đi làm có công ty bảo lãnh (Employment Visa `E`)

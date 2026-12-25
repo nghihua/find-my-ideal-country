@@ -10,7 +10,7 @@ Số liệu bên dưới mình tra từ [hrsd.gov.sa](https://www.hrsd.gov.sa/),
 
 ## 1. Hiểu nhầm phổ biến
 
-- **Hộ chiếu Việt Nam xin thẳng e-Visa du lịch được:** Không. Việt Nam không nằm trong nhóm xin e-Visa theo quốc tịch; phải nộp qua Đại sứ quán/Tasheer. Ngoại lệ: nếu có **visa Mỹ/Anh/Schengen còn hạn và đã từng dùng**, hoặc thẻ thường trú Mỹ/Anh/EU hay thẻ cư trú GCC còn hạn ≥3 tháng thì mới xin e-Visa / Visa on Arrival được.
+- **Hộ chiếu Việt Nam xin thẳng e-Visa du lịch được:** Không. Việt Nam không nằm trong nhóm xin [e-Visa](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) theo quốc tịch; phải nộp qua Đại sứ quán/Tasheer. Ngoại lệ: nếu có **visa Mỹ/Anh/Schengen còn hạn và đã từng dùng**, hoặc thẻ thường trú Mỹ/Anh/EU hay thẻ cư trú GCC còn hạn ≥3 tháng thì mới xin e-Visa / Visa on Arrival được.
 - **[Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/):** Không có.
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Không có.
 - **Tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Ả Rập Xê Út tham gia Công ước Apostille từ 2022 và không phản đối Việt Nam, nên từ sau 11/9/2026 giấy tờ hai nước dùng tem Apostille trực tiếp được luôn.
