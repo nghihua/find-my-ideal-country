@@ -60,6 +60,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Algeria": {
+    "blogSlug": "algeria-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Permis de Travail (Law 81-10)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor / Company (Law 22-18)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 7,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.amb-algerie.vn/",
+      "https://www.mfa.gov.dz/",
+      "https://www.interieur.gov.dz/",
+      "https://aapi.dz/",
+      "https://www.joradp.dz/FTP/jo-francais/2008/F2008036.pdf",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Andorra": {
     "blogSlug": "andorra-visas-for-young-people",
     "routes": {
@@ -347,6 +393,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "objected",
     "sources": [
       "https://www.migration.gv.at/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Azerbaijan": {
+    "blogSlug": "azerbaijan-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit + TRP",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor / Deposit / Property TRP",
+        "savingsFloorUsd": 58824,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://evisa.gov.az/",
+      "https://www.migration.gov.az/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://mfa.gov.az/",
+      "https://asan.gov.az/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -3007,6 +3099,53 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Kyrgyzstan": {
+    "blogSlug": "kyrgyzstan-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Single/Uniform Permit (ex-W1/W2)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investment Visa Type I (10M KGS)",
+        "savingsFloorUsd": 114350,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 3,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://evisa.e-gov.kg/",
+      "https://mfa.gov.kg/",
+      "https://dnomad.e-gov.kg/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.nbkr.kg/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Laos": {
     "blogSlug": "laos-visas-for-young-people",
     "routes": {
@@ -3280,6 +3419,50 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://guichet.public.lu/",
       "https://mae.gouvernement.lu/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Madagascar": {
+    "blogSlug": "madagascar-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Transformable + Work Permit",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "EDBM Investor Visa",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://evisamada-mg.com/",
+      "https://edbm.mg/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://citizenshiprightsafrica.org/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -4250,6 +4433,50 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Palau": {
+    "blogSlug": "palau-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Foreign Worker Permit",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "FIAC Investor Visa (FIB)",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "none",
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.palaugov.pw/",
+      "https://palautravel.pw/",
+      "https://www.bcbp.pw/",
+      "https://www.ministryofhrctd.pw/",
+      "https://rns.id/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Panama": {
     "blogSlug": "panama-visas-for-young-people",
     "routes": {
@@ -4300,6 +4527,53 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.embassyofpanama.org/",
       "https://www.panamadigital.gob.pa/",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Papua New Guinea": {
+    "blogSlug": "papua-new-guinea-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit + Working Resident Visa",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor / Business (IPA Cert.)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://evisa.ica.gov.pg/",
+      "https://ica.gov.pg/",
+      "https://icsa.gov.pg/",
+      "https://www.ipa.gov.pg/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.xe.com/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -4892,6 +5166,51 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://legal.gov.vc/",
       "https://www.svgconsulate.vc/",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Samoa": {
+    "blogSlug": "samoa-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Employment TRP",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Business & Investment TRP",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.immigration.gov.ws/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.mygov.gov.ws/",
+      "https://www.mcil.gov.ws/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -5775,6 +6094,51 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Tonga": {
+    "blogSlug": "tonga-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employment Visa",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Business Visa",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.revenue.gov.to/immigration-and-general-services",
+      "https://www.investtonga.gov.to/",
+      "https://www.tongaembassycn.gov.to/",
+      "https://www.ago.gov.to/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Trinidad and Tobago": {
     "blogSlug": "trinidad-and-tobago-visas-for-young-people",
     "routes": {
@@ -6259,6 +6623,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Vanuatu": {
+    "blogSlug": "vanuatu-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Work Permit + Employee Visa",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "DSP / CIIP / Self-Funded Resident",
+        "incomeFloorUsd": 2025,
+        "savingsFloorUsd": 130000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://immigration.gov.vu/",
+      "https://vancitizenship.gov.vu/",
+      "https://dol.gov.vu/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.consilium.europa.eu/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Zambia": {
     "blogSlug": "zambia-visas-for-young-people",
     "routes": {
@@ -6304,6 +6714,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://eservices.zambiaimmigration.gov.zm/",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
       "https://www.parliament.gov.zm/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Zimbabwe": {
+    "blogSlug": "zimbabwe-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Temporary Employment Permit (TEP)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor Residence Permit (ZIDA)",
+        "savingsFloorUsd": 100000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://www.evisa.gov.zw/",
+      "https://www.zimimmigration.gov.zw/",
+      "https://www.epermits.zimimmigration.gov.zw/",
+      "https://zidainvest.com/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://zimparis.gov.zw/"
     ],
     "verifiedAt": "2026-12-25"
   }

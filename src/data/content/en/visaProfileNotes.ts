@@ -15,6 +15,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Permanent residence (Type C) opens after 5 consecutive years of lawful stay with no language test under Law No. 79/2021. Naturalization requires 7 years of continuous stay, a basic Albanian language test, and allows dual citizenship.",
     "spouseNote": "Sponsors holding a ≥1-year permit can reunite spouses without a multi-year wait, but spouses generally need separate work authorization or a Unique Permit to take local employment."
   },
+  "Algeria": {
+    "headline": "No Digital Nomad or Working Holiday visa. Work requires employer sponsorship; both the 10-year resident card and citizenship require 7 years of residence.",
+    "routeNotes": {
+      "sponsored": "Permis de travail (Law 81-10) requires a labor-market test proving no qualified Algerian is available. Valid up to 2 years, renewable, and counts toward PR.",
+      "unsponsored": "Investment Law 22-18 removed the 51/49 cap in non-strategic sectors, allowing 100% foreign company ownership. No standalone remote-work or job-seeker visa exists."
+    },
+    "settlementNote": "After 7 years of continuous legal residence, foreigners may apply for a 10-year resident card (Law 08-11) or naturalization (Art. 10, decree and assimilation check); dual citizenship is allowed.",
+    "spouseNote": "A family residence card authorizes stay only. To take salaried local employment, a spouse must obtain their own employer-sponsored work permit."
+  },
   "Andorra": {
     "headline": "Outside the EU/Schengen with tight quotas, a €50,000 non-refundable fee for founders or passive stays, and 20 years to citizenship.",
     "routeNotes": {
@@ -78,6 +87,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "EU permanent residency takes 5 continuous years with steady income and B1 German. Citizenship takes 10 years (6 with strong integration and B2 German) and generally bans dual nationality.",
     "spouseNote": "Spouses of Red-White-Red Card or EU Blue Card holders get a Red-White-Red Card Plus, allowing free employment or self-employment without a separate work permit."
+  },
+  "Azerbaijan": {
+    "headline": "ASAN e-Visa for Vietnam ($29); 2-year PR option on qualifying grounds, Apostille accepted, no remote-work visa or dual citizenship.",
+    "routeNotes": {
+      "sponsored": "Employers apply for a Work Permit and TRP via the State Migration Service after a local labor-market check. Typically issued for 1 year and renewable; qualifying roles count toward PR.",
+      "unsponsored": "Capital-based TRP requires 100,000 AZN in real estate, bank deposit, or securities (~$58,824), or 500,000 AZN invested in the economy; PR raises the property/deposit floor to 200,000 AZN."
+    },
+    "settlementNote": "Two years of qualifying TRP leads to a 5-year renewable PR permit with an Azerbaijani language and law exam. Citizenship requires 5 years of PR; dual citizenship is not allowed.",
+    "spouseNote": "Spouses may hold a dependent Family TRP (Art. 45.1.5) for residence only; working locally requires a separate employer-sponsored Work Permit."
   },
   "Bahamas": {
     "headline": "BEATS allows 1-year remote stays (up to 3 years) with no PR credit; work permits face >20 years to PR and naturalization bars dual citizenship.",
@@ -644,6 +662,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "No standard PR from work; citizenship is highly discretionary after 20 years (15 for Arab nationals), requiring Arabic, Islam, and no dual citizenship.",
     "spouseNote": "Article 22 family sponsorship requires a KWD 800/month salary (approx. $2,570 USD); spouses cannot work automatically and need a separate permit."
   },
+  "Kyrgyzstan": {
+    "headline": "No remote-work route for Vietnamese passports; sponsored work runs through Kyrgyzstan’s quota-capped Single Permit.",
+    "routeNotes": {
+      "sponsored": "The Single/Uniform Permit replaced separate W1/W2 work visas in 2025, issued for 1 year under annual national quotas via evisa.e-gov.kg.",
+      "unsponsored": "No job-seeker visa. The 5-year Type I Investment Visa needs 10M KGS (~$114,350) in priority sectors; residential property alone does not qualify."
+    },
+    "settlementNote": "PR and standard citizenship require 5 years of continuous residence (3 years fast-track by marriage/investment), Kyrgyz or Russian, and no dual citizenship.",
+    "spouseNote": "Dependent FF family visas grant residence only; non-EAEU spouses need their own employer-sponsored Single Permit to work locally."
+  },
   "Laos": {
     "headline": "Laos offers no digital nomad or Working Holiday visa; formal employment requires an LA-B2 labor visa, MoLSW work permit, and foreign labor quota.",
     "routeNotes": {
@@ -702,6 +729,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "EU long-term PR takes 5 years (study counts 50%) with an €80 fee and no language exam. Citizenship takes 5 years (study counts 100%) with €0 filing fee, Sproochentest (A2 speaking/B1 listening), the free Vivre ensemble course, and allows dual nationality.",
     "spouseNote": "Spouses or registered partners joining an EU Blue Card or salaried permit holder get direct labor-market access to work or be self-employed without a separate work permit."
+  },
+  "Madagascar": {
+    "headline": "No standalone nomad or working holiday visa; long stays rely on employer-sponsored work permits or EDBM investor residency.",
+    "routeNotes": {
+      "sponsored": "Requires a transformable visa, labor-approved contract, and work permit via EDBM; renewable 1–2 year residence cards count toward long-term stay.",
+      "unsponsored": "Investor residency via EDBM company setup (SARL/SARLU) has no fixed statutory capital minimum, but authorities review viability and local job creation."
+    },
+    "settlementNote": "Resident cards scale up to 5–10 years; naturalization requires 5 years’ continuous residence, Malagasy proficiency, and restricts dual citizenship.",
+    "spouseNote": "Family-reunification spouses receive residency only and must obtain their own labor-approved work permit to take local employment."
   },
   "Malaysia": {
     "headline": "Easy near-home base for remote workers via DE Rantau ($24,000/yr tech) or Employment Pass work, though Malaysia doubled EP salary floors from 1/6/2026 and PR is tough.",
@@ -902,6 +938,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "No standard PR from work. Naturalization under the 1951 Act needs 5 years’ residence (12 mo + 4 of 7 yrs), is discretionary, and bars dual citizenship with Vietnam.",
     "spouseNote": "Dependent or family visas grant stay only and do not authorize local work; a spouse must qualify for an independent sponsored Work Visa."
   },
+  "Palau": {
+    "headline": "No work-based PR or naturalization for non-Palauans; RNS.id Digital Residency is a digital ID only, not a visa or physical residency permit.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Foreign Worker Permit via the Ministry of Human Resources requires a local labor check, annual renewal, and earns no PR credit.",
+      "unsponsored": "No standalone digital nomad visa; investors may pursue a Foreign Investment Approval Certificate (FIAC) via the FIB for an Investor Visa, with no PR credit."
+    },
+    "settlementNote": "Palau has no standard work-based PR, and Article III restricts citizenship to Palauan ancestry; dual citizenship has been allowed for Palauans since 2008.",
+    "spouseNote": "Dependents on a dependent permit cannot automatically work locally and must obtain their own work permit under Palau’s labor and foreign investment laws."
+  },
   "Panama": {
     "headline": "Vietnam is excluded from Friendly Nations and Working Holiday; Remote Worker visa needs $36k/year (9+9 mo, no PR credit), and naturalization bans dual citizenship.",
     "routeNotes": {
@@ -912,6 +957,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR takes 2 years under Self-Economic Solvency or is direct for Qualified Investors. Citizenship requires 5 years of PR (3 via marriage), Spanish, civics, and renouncing origin nationality.",
     "spouseNote": "Dependents must obtain a separate MITRADEL work permit. Spouses of Panamanian citizens receive local-labor treatment; others face standard quota rules."
+  },
+  "Papua New Guinea": {
+    "headline": "PNG offers employer-sponsored work and IPA-certified investor visas, with no digital nomad or working holiday route and dual citizenship closed to Vietnam.",
+    "routeNotes": {
+      "sponsored": "Employers obtain a DLIR Work Permit (1–3 yrs, renewable) with a Training and Localisation Plan, plus an ICA Working Resident Visa; time counts toward PR eligibility.",
+      "unsponsored": "Requires IPA company registration and Foreign Enterprise Certification before ICA investor entry; no standalone freelancer or digital nomad visa exists."
+    },
+    "settlementNote": "PR needs 5 yrs lawful residence in qualifying executive or investor classes; citizenship takes 8 yrs (s.67) with Tok Pisin/Hiri Motu, and Vietnam isn’t on the dual list.",
+    "spouseNote": "Spouses on a Dependent Visa don’t receive automatic work rights; they need an independent job offer and their own DLIR Work Permit to work locally."
   },
   "Paraguay": {
     "headline": "No standalone digital nomad visa, but 2-year Temporary Residency gives full work rights and leads to PR with no language exam.",
@@ -1037,6 +1091,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PMO guidance sets 7 consecutive years of Temporary Residence (or an Alien’s Land-Holding Licence) for PR; citizenship also tracks 7 years, and dual nationality is allowed.",
     "spouseNote": "Dependents declared on the permit must hold matching Temporary Residence and have no automatic work rights; working locally requires a separate Work Permit."
+  },
+  "Samoa": {
+    "headline": "Free 90-day visitor visa on arrival, no digital nomad or working holiday visa; long-term stay relies on employer sponsorship or investment.",
+    "routeNotes": {
+      "sponsored": "Samoan employer sponsors Form MPMC101 with MCIL labor-market checks; fee is SAT 900 offshore or SAT 1,800 onshore, renewable and counts toward residency.",
+      "unsponsored": "Business and Investment TRP requires an MCIL Investment Certificate, company registration, and business license; capital is reviewed case-by-case outside restricted sectors."
+    },
+    "settlementNote": "Cabinet governs permanent residence quotas; 5 years of continuous PR qualifies for citizenship with no statutory language test, and dual citizenship is allowed.",
+    "spouseNote": "Accompanying spouses receive dependent permits (SAT 200 to SAT 450) but need their own sponsored Employment Permit to work locally in Samoa."
   },
   "San Marino": {
     "headline": "San Marino offers no standalone digital-nomad visa or working-holiday access for Vietnam, leaving quota-based work permits or high-capital elective residency.",
@@ -1229,6 +1292,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Law No. 11/2017 sets PR after 6 yrs of temporary residence (or 10 yrs legal stay). Citizenship takes 10 yrs, Tetum or Portuguese; dual citizenship allowed.",
     "spouseNote": "Dependent spouses receive temporary stay tied to the principal holder without automatic work rights; local employment needs an independent Work Visa."
   },
+  "Tonga": {
+    "headline": "No tourist visa-free entry; annual sponsored work or business investment routes; citizenship eligible after 5 years with dual nationality.",
+    "routeNotes": {
+      "sponsored": "Employment Visa requires a local employer sponsor, MLCI support letter, and a repatriation clause or TOP 1,000 bond; renewed annually.",
+      "unsponsored": "Business Visa targets genuine company formation or investment with a business plan, MLCI support letter, bank proof, and inspections."
+    },
+    "settlementNote": "Nationality Act Cap. 59 allows naturalization after 5 years’ lawful residence with Tongan language knowledge; dual citizenship is allowed since 2007.",
+    "spouseNote": "Dependent spouses do not get automatic work rights; they must qualify independently for a separate employer-sponsored Employment Visa."
+  },
   "Trinidad and Tobago": {
     "headline": "Employer-sponsored work permit is the main route; no digital nomad, working holiday, or post-study job-seeker visa. Apostille accepted for Vietnam.",
     "routeNotes": {
@@ -1329,6 +1401,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "5-year PR card via continuous legal stay or new-build property; citizenship takes 5 years on PR, everyday Uzbek test, and renouncing prior citizenship.",
     "spouseNote": "Dependents of IT Visa or work visa holders get residence, not automatic work rights; spouses need their own work permit or an IT Park resident employer."
   },
+  "Vanuatu": {
+    "headline": "Vietnamese passports require a visitor visa in advance; no standalone digital nomad visa, 10-year standard naturalization or DSP from $130,000, dual citizenship allowed.",
+    "routeNotes": {
+      "sponsored": "Annual Work Permit (Dept. of Labour, 4-year cap) plus Employee Residence Visa requires a labour market test, reserved-job check, and local training plan; counts toward 10-year citizenship.",
+      "unsponsored": "DSP starts at $130,000 single ($150,000 couple, $180,000 family of 4) and CIIP at $165,000; EU revoked Schengen visa-free access from Feb 2025. Self-Funded Resident needs 250,000 VUV/mo (~$2,025 USD) certified via a Vanuatu bank."
+    },
+    "settlementNote": "Residence visas scale up to 10 years (511,200 VUV adult fee). Standard naturalization takes 10 years’ continuous legal stay under Citizenship Act Cap. 112 (or direct via DSP/CIIP); dual citizenship is allowed.",
+    "spouseNote": "Dependent spouses receive matching residence permission but no automatic work rights; working locally requires their own separate Work Permit and employment authorization."
+  },
   "Zambia": {
     "headline": "Vietnamese nationals need an e-Visa before travel. Zambia has no digital nomad or working holiday visa, leaving employer sponsorship or capital-heavy investment.",
     "routeNotes": {
@@ -1337,5 +1418,14 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Residence Permit eligibility starts after 10 continuous years on an Employment Permit or over 3 years as an investor. Citizenship needs 10 years’ residence (5 by marriage) and allows dual citizenship.",
     "spouseNote": "A Spouse Permit grants residence rights only. Working locally requires a separate Employment Permit or official variation."
+  },
+  "Zimbabwe": {
+    "headline": "No remote-work or Working Holiday visa. Employment needs a TEP (max 5 years), investors need ~$100,000 via ZIDA; 5-year PR, 10-year citizenship.",
+    "routeNotes": {
+      "sponsored": "TEP runs 1 to 3 years (5-year cap) with a local job ad, understudy plan, and $500 main plus $300 dependent fees.",
+      "unsponsored": "Investor Residence Permit requires ZIDA licensing and roughly $100,000 minimum capital, issued for 12 months renewable and counting toward 5-year PR."
+    },
+    "settlementNote": "5 continuous years qualify for PR on eligible permits (TEP is generally excluded). Citizenship takes 10 years, with dual citizenship barred on naturalization.",
+    "spouseNote": "Dependent spouses do not get automatic work rights; working locally requires separate authorization or their own TEP."
   }
 };
