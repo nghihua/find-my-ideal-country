@@ -80,6 +80,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Không có thẻ thường trú tiêu chuẩn ngoài Golden Residency 10 năm. Nhập tịch cần 25 năm cư trú liên tục, giỏi tiếng Ả Rập, không đa quốc tịch.",
     "spouseNote": "Bảo lãnh vợ/chồng cần lương đăng ký SIO tối thiểu 400 BHD/tháng; vợ/chồng muốn đi làm phải xin giấy phép LMRA riêng (kể cả diện Golden Residency)."
   },
+  "Barbados": {
+    "headline": "Miễn thuế thu nhập với Welcome Stamp nhưng không tính thường trú; định cư cần thẻ lao động dài hạn 5 năm, quốc tịch 5/7 năm và được giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Chủ bảo lãnh qua đơn C-1/C-2 (dài hạn tới 3 năm) hoặc C-3 (11 tháng), phí nộp 300 BBD, phải chứng minh thiếu nhân lực nội địa/CARICOM; có tính PR.",
+      "unsponsored": "Không có visa tìm việc. Diện Special Entry Permit dành cho nhà đầu tư (tài sản 5 triệu USD, đầu tư 2 triệu USD) hoặc chủ nhà từ 300.000 USD.",
+      "remote": "Welcome Stamp ở 12 tháng, gia hạn được, cần thu nhập 50.000 USD/năm, phí 2.000 USD (cá nhân) hoặc 3.000 USD (gia đình), miễn thuế nhưng không tính PR."
+    },
+    "settlementNote": "Immigrant Status cần 5 năm cư trú hợp pháp liên tục (trừ Welcome Stamp). Quốc tịch cần 5/7 năm, 12 tháng gần nhất liên tục, miễn thi tiếng, giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo Welcome Stamp được ở và học nhưng cấm làm tại chỗ; theo Work Permit phải tự xin giấy phép lao động riêng qua công ty bảo lãnh."
+  },
   "Belgium": {
     "headline": "Bỉ chia lương Single Permit theo 3 vùng (ưu đãi dưới 30 tuổi ở Flanders và Wallonia), mốc 5 năm lên PR và quốc tịch rõ ràng, cho giữ song tịch.",
     "routeNotes": {
@@ -90,6 +100,26 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Sau 5 năm ở liên tục (năm học và Search Year không tính đủ 100% vào PR EU) xin được thẻ B/K/L không cần thi quốc tịch. Quốc tịch cũng 5 năm kèm 468 ngày làm việc, tiếng Hà Lan/Pháp/Đức B1, phí €1.030 và giữ được song tịch.",
     "spouseNote": "Vợ/chồng theo Single Permit hoặc Blue Card sau khi nhận thẻ A được đi làm thuê hay tự doanh thoải mái."
+  },
+  "Belize": {
+    "headline": "Thường trú chỉ cần 1 năm ở liên tục (ra ngoài tối đa 14 ngày), quốc tịch sau 5 năm giữ thẻ và cho giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Temporary Employment Permit do công ty bảo lãnh, chứng minh không có lao động bản địa, gia hạn hằng năm và tích lũy 1 năm lên thường trú.",
+      "unsponsored": "QRP dành cho người từ 40 tuổi có thu nhập nước ngoài 2.000 USD/tháng, cấm làm việc tại chỗ và không tính vào thường trú.",
+      "remote": "Work Where You Vacation cấp 6 tháng (500 BZD), cần thu nhập 75.000 USD/năm (gia đình 100.000 USD), không tính vào thường trú."
+    },
+    "settlementNote": "Ở hợp pháp liên tục 1 năm (kể cả gia hạn du lịch, không rời nước quá 14 ngày) để xin thường trú; giữ thẻ 5 năm thì được nhập tịch và giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo diện Temporary Employment Permit hoặc QRP không được làm việc hưởng lương tại chỗ nếu chưa có giấy phép lao động riêng."
+  },
+  "Bosnia and Herzegovina": {
+    "headline": "Không có Digital Nomad hay Working Holiday; đi làm theo hạn ngạch vùng 7.427 suất/năm, PR 5 năm và quốc tịch 8 năm bắt bỏ tịch cũ.",
+    "routeNotes": {
+      "sponsored": "Chủ doanh nghiệp xin giấy phép lao động theo hạn ngạch 7.427 suất (FBiH, RS, Brčko), gia hạn hằng năm và tính đủ 5 năm xét thường trú.",
+      "unsponsored": "Mở công ty d.o.o. vốn tối thiểu 1.000 BAM (FBiH) hoặc 1 BAM (RS) để xin cư trú. Mua nhà cá nhân cần hiệp định có đi có lại.",
+      "postgradBridge": "Thẻ cư trú du học không kèm quyền làm thêm tự do và không có diện ở lại tìm việc. Thời gian học chỉ tính 50% khi xét thường trú."
+    },
+    "settlementNote": "Thường trú sau 5 năm cư trú liên tục (vắng tối đa 10 tháng, mỗi chuyến 6 tháng). Quốc tịch sau 8 năm và phải bỏ quốc tịch cũ.",
+    "spouseNote": "Người bảo lãnh cần thẻ cư trú từ 1 năm trở lên. Vợ hoặc chồng muốn đi làm vẫn phải xin giấy phép lao động riêng trừ khi đã có thường trú."
   },
   "Brazil": {
     "headline": "Brazil có Digital Nomad VITEM XIV dễ tiếp cận ($1.500/tháng hoặc $18.000), VITEM XI cho vợ/chồng làm tự do, quốc tịch 4 năm giữ song tịch.",
@@ -102,6 +132,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR vô thời hạn miễn thi tiếng (2–4 năm VITEM V); quốc tịch 4 năm giữ PR (1 năm nếu cưới người Brazil hoặc có con Brazil), thi Celpe-Bras B1, giữ song tịch.",
     "spouseNote": "Vợ/chồng hoặc bạn đời theo VITEM XI (đoàn tụ gia đình) khi có thẻ CRNM được đi làm CLT, tự doanh hoặc mở công ty tự do như công dân Brazil."
+  },
+  "Brunei": {
+    "headline": "Không thuế thu nhập cá nhân nhưng rất khắt khe: cần bảo lãnh LPA/Employment Pass, không có visa làm việc từ xa hay Working Holiday.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động xin giấy phép LPA (Bộ Lao động) sau khi đăng tuyển JobCentre Brunei rồi mới cấp Employment Pass; thuế TNCN 0%.",
+      "unsponsored": "Không có diện tự do hay tìm việc; lập công ty Sdn Bhd cần ít nhất 1 giám đốc thường trú tại Brunei và hạn ngạch lao động."
+    },
+    "settlementNote": "Thẻ đỏ PR xét duyệt rất chặt (thường 10–15+ năm). Quốc tịch cần 20 năm cư trú trong 25 năm, thi tiếng Malay và cấm song tịch.",
+    "spouseNote": "Thẻ phụ thuộc (Dependent Pass) không tự động được đi làm; vợ/chồng cần chủ lao động riêng bảo lãnh LPA và Employment Pass."
   },
   "Bulgaria": {
     "headline": "Bulgaria đã vào Schengen (01/01/2025) và dùng euro (01/01/2026), có Digital Nomad (~€31.010/năm, không tính PR) và EU Blue Card tới 5 năm.",
@@ -481,6 +520,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR sau 5 năm tạm trú hợp lệ (nghỉ tối đa 10 tháng) và thi tiếng cơ bản. Quốc tịch sau 10 năm, thi tiếng Montenegro và bắt buộc bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng được đoàn tụ theo thẻ chính (trừ lao động thời vụ); quyền đi làm bị ràng buộc và phải xin giấy phép lao động phù hợp."
+  },
+  "Morocco": {
+    "headline": "Hộ chiếu Việt xin e-Visa Morocco trực tiếp qua acces-maroc.ma; làm dài hạn qua hợp đồng CTE có ANAPEC, mở SARL hoặc thẻ cư trú không làm việc.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động nộp hợp đồng CTE qua Taechir sau kiểm tra ANAPEC 30 ngày; quản lý, cổ đông và doanh nghiệp CFC được miễn ANAPEC.",
+      "unsponsored": "Không có visa tìm việc; bạn có thể lập SARL 100% vốn ngoại hoặc xin thẻ Visiteur chứng minh thu nhập, nhưng tùy địa phương xét duyệt."
+    },
+    "settlementNote": "Đủ 4 năm cư trú hợp pháp liên tục xét thẻ 10 năm theo Luật 02-03; 5 năm và biết tiếng Ả Rập xin quốc tịch, được phép song tịch.",
+    "spouseNote": "Vợ chồng người lao động nước ngoài phải tự xin CTE qua ANAPEC để đi làm; vợ chồng công dân Morocco được miễn ANAPEC và làm việc tự do."
   },
   "Netherlands": {
     "headline": "Môi trường nói tiếng Anh tốt, có thẻ Zoekjaar 12 tháng (trường Hà Lan/top 200) và PR 5 năm, nhưng năm học và Zoekjaar không tính vào PR, hạn chế song tịch.",

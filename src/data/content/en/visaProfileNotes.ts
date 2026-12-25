@@ -80,6 +80,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "No standard PR card beyond the 10-year renewable Golden Residency. Citizenship requires 25 years continuous stay, fluent Arabic, Royal decree, no dual status.",
     "spouseNote": "Family sponsorship needs BHD 400/mo SIO-registered salary; spouses need a separate LMRA work permit to work locally (including Golden Residency dependents)."
   },
+  "Barbados": {
+    "headline": "Tax-free 12-month Welcome Stamp with zero PR credit; long-term settlement requires 5-year work-permit residency, citizenship takes 5/7 years, and dual nationality is allowed.",
+    "routeNotes": {
+      "sponsored": "Employer files Form C-1/C-2 (long-term, up to 3 years) or C-3 (short-term, up to 11 months); BDS $300 filing fee plus category grant fee. Long-term requires proving no qualified Barbadian/CARICOM candidate is available.",
+      "unsponsored": "No general job-seeker visa. Special Entry Permit (SERP) targets high-net-worth investors ($5M net worth plus $2M local investment) or unencumbered property owners ($300,000+).",
+      "remote": "Barbados Welcome Stamp grants 12 months (renewable) for remote workers earning $50,000 USD/yr (~$4,167/mo); $2,000 solo / $3,000 family fee, 0% Barbadian income tax, barred from local work, zero PR credit."
+    },
+    "settlementNote": "Immigrant Status (PR) requires 5 years of continuous legal residence (Welcome Stamp excluded). Naturalization requires 5 years out of the preceding 7 plus 12 months continuous stay prior, no formal language test, and allows dual citizenship.",
+    "spouseNote": "Welcome Stamp dependents may reside and study locally but cannot work in Barbados. Work Permit dependents have no open work rights and must secure their own employer-sponsored work permit."
+  },
   "Belgium": {
     "headline": "Belgium splits Single Permit pay floors across 3 regions (discounted under 30 in Flanders and Wallonia), with a clear 5-year path to PR, citizenship, and dual nationality.",
     "routeNotes": {
@@ -90,6 +100,26 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "After 5 continuous years (study and Search Year do not count 100% toward EU long-term PR), you can apply for a B/K/L card without a civic test. Citizenship also takes 5 years with 468 workdays, B1 Dutch/French/German, a €1,030 fee, and allows dual nationality.",
     "spouseNote": "Once issued an A card, spouses of Single Permit or EU Blue Card holders can work or run a business freely without limits."
+  },
+  "Belize": {
+    "headline": "Permanent residence takes just 1 continuous year (max 14 days outside), followed by citizenship after 5 years with dual nationality allowed.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Temporary Employment Permit filed via the Labour Department; employer proves no qualified Belizean is available, renewed annually, and supports the 1-year PR clock.",
+      "unsponsored": "Qualified Retired Persons (QRP) program for ages 40+ with $2,000 USD/month foreign income; prohibits local employment and does not count toward PR or citizenship.",
+      "remote": "Work Where You Vacation grants up to 6 months (500 BZD fee) with $75,000 USD/year solo ($100,000 family) foreign remote income; no PR or citizenship credit."
+    },
+    "settlementNote": "One continuous year of legal stay (including renewed visitor extensions, with no more than 14 days absent total) qualifies for PR with no language exam. Citizenship opens after 5 years as a PR with strict presence rules and dual citizenship allowed.",
+    "spouseNote": "Dependents of Temporary Employment Permit or QRP holders cannot take local salaried jobs without their own work permit, and local work can jeopardize QRP status."
+  },
+  "Bosnia and Herzegovina": {
+    "headline": "No standalone digital nomad or working holiday visa. Employer-sponsored work permits under regional quotas are the main route.",
+    "routeNotes": {
+      "sponsored": "Employers apply under the 7,427 annual quota (FBiH, RS, Brčko). Renewable 1-year TRP counts fully toward 5-year PR.",
+      "unsponsored": "Forming a d.o.o. requires 1,000 BAM (FBiH) or 1 BAM (RS) share capital. Individual property buying requires reciprocity.",
+      "postgradBridge": "Student TRP grants no automatic work rights and no post-study job-seeker visa. Study years count at 50% toward 5-year PR."
+    },
+    "settlementNote": "PR after 5 continuous years (max 10 months absent total, 6 months single trip). Citizenship after 8 years requires renouncing prior nationality.",
+    "spouseNote": "Sponsors need a TRP of 1 year or longer with PR prospects. Spouses need their own work permit unless holding PR or married to a citizen."
   },
   "Brazil": {
     "headline": "Brazil offers an accessible $1,500/mo Digital Nomad visa (VITEM XIV, no direct PR track), open spouse work rights on VITEM XI, and 4-year dual citizenship.",
@@ -102,6 +132,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Indefinite residency (Prazo Indeterminado) needs no language test (2–4 yrs on VITEM V; immediate for Brazilian spouses). Citizenship takes 4 yrs on PR (1 yr with a Brazilian spouse/child), intermediate Celpe-Bras Portuguese, and allows dual nationality; Vietnam Apostilles are accepted.",
     "spouseNote": "Spouses or registered partners under VITEM XI family reunification hold full open work rights on their CRNM to take CLT jobs, freelance, or open a business."
+  },
+  "Brunei": {
+    "headline": "0% personal income tax but tightly controlled: requires LPA and Employment Pass sponsorship, with no remote or Working Holiday visa.",
+    "routeNotes": {
+      "sponsored": "Employers secure a Foreign Worker License (LPA) after JobCentre Brunei clearance before sponsoring an Employment Pass; 0% personal income tax.",
+      "unsponsored": "No job-seeker or freelance visa; registering a Sdn Bhd company requires at least one local resident director and labor quotas."
+    },
+    "settlementNote": "Red IC PR is strictly discretionary (typically 10–15+ years). Citizenship requires 20 years in 25, a Malay language exam, and no dual citizenship.",
+    "spouseNote": "Dependent Pass holders cannot work automatically; a spouse must secure an independent employer-sponsored LPA and Employment Pass."
   },
   "Bulgaria": {
     "headline": "Full Schengen (Jan 2025) and euro area (Jan 2026) member offering a 2-year Digital Nomad stay (no PR credit) and 5-year EU Blue Card.",
@@ -481,6 +520,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR after 5 yrs qualifying TRP (max 10 mo total absence) and basic language test; citizenship after 10 yrs requires renouncing prior citizenship.",
     "spouseNote": "Spouses can join via family reunification (except seasonal workers), but work access depends on the sponsor’s status and labor authorization."
+  },
+  "Morocco": {
+    "headline": "Vietnamese passports qualify for direct e-Visa on acces-maroc.ma; long-term stay runs via ANAPEC/CTE work contracts, SARL setup, or visitor cards.",
+    "routeNotes": {
+      "sponsored": "Employers file a CTE contract on Taechir after a 30-day ANAPEC labor test; managers, shareholders, and CFC firms are exempt from ANAPEC.",
+      "unsponsored": "No job-seeker visa exists; you can open a 100% foreign-owned SARL or seek a non-working visitor card with proof of means, subject to local review."
+    },
+    "settlementNote": "4 continuous legal years qualify for a 10-year residence card under Law 02-03; 5 years plus Arabic allow discretionary citizenship with dual status.",
+    "spouseNote": "Spouses of foreign workers need their own ANAPEC-approved CTE contract to work locally; spouses of Moroccan citizens are exempt and work freely."
   },
   "Netherlands": {
     "headline": "English-friendly job market with a 12-month Zoekjaar permit (Dutch or top-200 grads) and 5-year PR, though study/Zoekjaar years don’t count toward PR and dual citizenship is restricted.",

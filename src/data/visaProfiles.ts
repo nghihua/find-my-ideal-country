@@ -350,6 +350,55 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Barbados": {
+    "blogSlug": "barbados-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit (Short/Long-term)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Special Entry Permit (SERP)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Barbados Welcome Stamp",
+        "incomeFloorUsd": 4167,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://barbadoswelcomestamp.bb/",
+      "https://immigration.gov.bb/",
+      "https://www.gov.bb/",
+      "https://travelform.gov.bb/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.centralbank.org.bb/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Belgium": {
     "blogSlug": "belgium-visas-for-young-people",
     "routes": {
@@ -393,6 +442,105 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://dofi.ibz.be/",
       "https://www.belgium.be/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Belize": {
+    "blogSlug": "belize-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Temporary Employment Permit",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "QRP (40+, Foreign Income)",
+        "incomeFloorUsd": 2000,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Work Where You Vacation",
+        "incomeFloorUsd": 6250,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 1,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://immigration.gov.bz/",
+      "https://www.labour.gov.bz/",
+      "https://tep.mlgrd.gov.bz/",
+      "https://www.belizetourismboard.org/",
+      "https://www.travelbelize.org/",
+      "https://mfa.gov.bz/",
+      "https://ideclare.gov.bz/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Bosnia and Herzegovina": {
+    "blogSlug": "bosnia-and-herzegovina-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit + TRP",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "d.o.o. / Real Estate",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student TRP (50% PR)",
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://sps.gov.ba/",
+      "https://www.mvp.gov.ba/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.cbbh.ba/",
+      "https://bihembassy.org/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -447,6 +595,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.gov.br/pf/pt-br/assuntos/imigracao/autorizacao-de-residencia",
       "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/naturalizacao/o-que-e/naturalizacao-ordinaria",
       "https://portaldeimigracao.mj.gov.br/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Brunei": {
+    "blogSlug": "brunei-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employment Pass + LPA",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Sdn Bhd (Local Director)",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 15,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 20,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.immigration.gov.bn/",
+      "https://www.mfa.gov.bn/",
+      "https://www.labour.gov.bn/",
+      "https://www.mofe.gov.bn/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://taxsummaries.pwc.com/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -2140,6 +2334,50 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "accepted",
     "sources": [
       "https://www.gov.me/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Morocco": {
+    "blogSlug": "morocco-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "ANAPEC / CTE",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "SARL / Visiteur",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 4,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.acces-maroc.ma",
+      "https://www.diplomatie.ma",
+      "https://taechir.travail.gov.ma",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
     ],
     "verifiedAt": "2026-12-25"
