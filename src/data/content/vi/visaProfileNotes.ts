@@ -95,6 +95,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR và cư trú dài hạn EU cần 5 năm liên tục (miễn thi tiếng). Quốc tịch cần thêm 5 năm trên PR, thi tiếng Bulgaria và thường phải bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo Blue Card xin đoàn tụ ngay; ERPR đợi 1 năm. Diện Digital Nomad không được làm cho chủ Bulgaria, muốn đi làm phải tự xin giấy phép."
   },
+  "Cambodia": {
+    "headline": "Không có PR thông thường hay visa làm việc từ xa; đi làm cần gia hạn EB kèm giấy phép lao động MLVT.",
+    "routeNotes": {
+      "sponsored": "Visa EB (6 hoặc 12 tháng, nhập cảnh nhiều lần) kèm giấy phép lao động MLVT; hạn ngạch 10% nhân sự nước ngoài.",
+      "unsponsored": "Tự lập công ty xin EB, hưu trí ER từ 55 tuổi, hoặc gói đầu tư CM2H từ 100.000 USD cho thẻ 10 năm."
+    },
+    "settlementNote": "Không có thẻ PR chuẩn; nhập tịch sau 7 năm cư trú hợp pháp kèm thi tiếng Khmer, cho giữ song tịch.",
+    "spouseNote": "Vợ/chồng được gia hạn EB diện phụ thuộc nhưng không tự động làm việc nếu chưa có giấy phép MLVT riêng."
+  },
   "Canada": {
     "headline": "Canada đã đóng SDS, siết PGWP bậc cao đẳng và điểm Express Entry vẫn cao ngất, nhưng biết tiếng Pháp hoặc đi tỉnh bang (PNP) vẫn dễ hơn.",
     "routeNotes": {
@@ -283,6 +292,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Muốn lên PR phải giữ thẻ đủ chuẩn liên tục (năm học chỉ tính tối đa ~2 năm) và tự lo được tài chính. Quốc tịch cần 7 năm liên tục (vắng không quá 90 ngày/năm) kèm thi tiếng Iceland tầm A2. Cho giữ song tịch từ 2003 và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
     "spouseNote": "Vợ/chồng theo diện chuyên gia có thẻ cư trú là đi làm thoải mái không cần giấy phép riêng. Nhưng nếu theo diện lao động thiếu hụt hay phổ thông, vợ/chồng phải có hợp đồng và tự xin giấy phép lao động."
   },
+  "India": {
+    "headline": "Chỉ có visa lao động lương trên 25.000 USD/năm, không có định cư tay nghề hay visa làm từ xa.",
+    "routeNotes": {
+      "sponsored": "Visa E cần công ty Ấn Độ bảo lãnh, lương từ 25.000 USD/năm (miễn cho đầu bếp, giáo viên ngoại ngữ). Đăng ký FRRO trong 14 ngày, không tính thời gian PR.",
+      "unsponsored": "Không có visa tìm việc hay tự doanh. Thường trú PRS 10 năm chỉ dành cho nhà đầu tư FDI từ 10 crore INR (18 tháng) hoặc 25 crore INR (36 tháng) tạo 20 việc."
+    },
+    "settlementNote": "Không có thường trú PR cho diện đi làm, chỉ dành cho nhà đầu tư lớn. Nhập tịch cần ở 11/14 năm (7 năm nếu kết hôn). Cấm song tịch; OCI chỉ cho vợ chồng 2+ năm.",
+    "spouseNote": "Vợ chồng đi theo visa X-1/E-X không được phép làm việc, kể cả từ xa; muốn đi làm phải tự chuyển sang visa E đạt chuẩn lương 25.000 USD/năm."
+  },
   "Indonesia": {
     "headline": "Hợp ở Bali làm remote qua E33G (60.000 USD/năm) hoặc đi làm E23, nhưng E33G không lên được KITAP, cấm song tịch và không có Working Holiday.",
     "routeNotes": {
@@ -444,6 +462,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Lên PR sau 2 năm với diện tự túc tài chính hoặc cấp thẳng cho nhà đầu tư. Nhập tịch cần 5 năm giữ PR (3 năm kết hôn), thi tiếng Tây Ban Nha và bỏ tịch cũ.",
     "spouseNote": "Người phụ thuộc không tự động được đi làm mà phải xin phép MITRADEL riêng. Vợ/chồng công dân Panama được hưởng quyền lao động rộng hơn."
   },
+  "Peru": {
+    "headline": "Peru yêu cầu visa du lịch với hộ chiếu Việt, nhưng diện lao động, thu nhập thụ động và đầu tư đều mở hướng thường trú 3 năm.",
+    "routeNotes": {
+      "sponsored": "Diện Trabajador Residente cần hợp đồng duyệt bởi MTPE (trần 20% nhân sự, 30% quỹ lương nước ngoài), cấp 1 năm và tính vào 3 năm thường trú.",
+      "unsponsored": "Rentista cần thu nhập thụ động 1.000 USD/tháng (+500 USD/người phụ thuộc). Inversionista cần góp 500.000 PEN (143.184 USD) và thuê 5 lao động nội.",
+      "remote": "Nómada Digital đã duyệt luật từ tháng 11/2023 (DL 1582, lưu trú 365 ngày) nhưng chưa có quy định chi tiết và thủ tục TUPA để nộp hồ sơ thực tế.",
+      "postgradBridge": "Formación Residente hạn chế đi làm ngoài thực tập học thuật, không có visa tìm việc sau tốt nghiệp và thường không tính thẳng vào thường trú."
+    },
+    "settlementNote": "3 năm cư trú hợp pháp xin thường trú (không thi tiếng). Quốc tịch hiện 2 năm (Luật 26574), sắp tăng lên 5 năm theo Luật 32421, cho giữ song tịch.",
+    "spouseNote": "Vợ hoặc chồng giữ diện Familiar de Residente được phép đi làm thuê hoặc tự doanh tại Peru sau khi đăng ký mã số thuế RUC với cơ quan SUNAT."
+  },
   "Philippines": {
     "headline": "Miễn visa 30 ngày và gia hạn du lịch đến 36 tháng nhưng không được làm tại chỗ; Digital Nomad (EO 86) chưa mở, xin định cư rất gắt và đòi đối ứng.",
     "routeNotes": {
@@ -476,6 +505,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thẻ thường trú vẫn xét sau 5 năm ở hợp pháp kèm tiếng Bồ Đào Nha A2 và thu nhập ổn. Từ 19/5/2026, quốc tịch tăng lên 10 năm tính từ ngày cấp thẻ cư trú, vẫn cho giữ song tịch.",
     "spouseNote": "Vợ/chồng theo diện D8, D7, D1, D3 hay Blue Card được tự do đi làm hoặc tự kinh doanh sau khi có thẻ AIMA, nhưng chờ lịch hẹn đoàn tụ khá lâu."
   },
+  "Qatar": {
+    "headline": "Không thuế TNCN và đã bỏ yêu cầu NOC khi đổi việc, nhưng không có visa làm việc từ xa hay job-seeker và thẻ thường trú chỉ cấp 100 suất mỗi năm.",
+    "routeNotes": {
+      "sponsored": "Cần chủ bảo lãnh cấp QID. Lương tối thiểu 1.000 QAR cộng 500 nhà ở và 300 ăn uống. Đã bỏ NOC khi đổi việc và không thu thuế TNCN từ lương.",
+      "unsponsored": "Không có visa tìm việc hay tự do. Chỉ có cư trú qua bất động sản từ 200.000 USD (tạm trú gia hạn) hoặc 1 triệu USD (đặc quyền thường trú).",
+      "postgradBridge": "Trường đại học bảo lãnh thẻ sinh viên, không có quyền làm ngoài tự do và không có visa ở lại tìm việc. Phải có chủ nhận trước khi tốt nghiệp."
+    },
+    "settlementNote": "Thẻ thường trú cần 20 năm liên tục (10 năm nếu sinh tại Qatar), biết tiếng Ả Rập, giới hạn 100 suất/năm. Quốc tịch cần 25 năm, cấm hai quốc tịch.",
+    "spouseNote": "Người bảo lãnh cần lương từ 10.000 QAR/tháng (6.000 nếu công ty cấp nhà) và nghề chuyên môn. Vợ/chồng cần giấy phép lao động riêng khi đi làm."
+  },
   "Romania": {
     "headline": "Vào Schengen trọn vẹn từ 1/2025, EU Blue Card chỉ cần 9.192 RON/tháng, nhưng Digital Nomad đòi 27.576 RON/tháng và không tính PR.",
     "routeNotes": {
@@ -498,6 +537,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Đường thường phải giữ RVP ít nhất 8 tháng mới lên VNZh (VKS và bằng đỏ được bỏ qua bước này), rồi ở đủ 5 năm VNZh (ra nước ngoài tối đa 90 ngày/năm) và thi tiếng Nga, sử, luật để nhập tịch; Nga cho giữ song tịch.",
     "spouseNote": "Vợ/chồng theo chuyên gia VKS được xin giấy phép lao động diện đơn giản không áp quota hay sàn lương VKS, còn người giữ RVP chỉ đi làm tự do trong vùng cấp thẻ."
+  },
+  "Saudi Arabia": {
+    "headline": "Thuế thu nhập lương 0%, không có visa làm từ xa hay tìm việc sau tốt nghiệp; thường trú rõ nhất là Premium Residency trả phí.",
+    "routeNotes": {
+      "sponsored": "Iqama do công ty bảo lãnh qua Qiwa, thuế lương 0%. Có thể chuyển việc sau 12 tháng, nhưng bị giới hạn bởi hạn ngạch tuyển người bản địa Nitaqat.",
+      "unsponsored": "Premium Residency gồm 7 diện: Đặc biệt (14k-80k SAR/tháng), Khởi nghiệp 400k SAR, Đầu tư 7M SAR, BĐS 4M SAR, có hạn 100k SAR/năm, vĩnh viễn 800k SAR.",
+      "postgradBridge": "Thẻ sinh viên chỉ cho làm hỗ trợ nghiên cứu trong trường, không được làm ngoài. Không có visa tìm việc sau tốt nghiệp và không tính năm thường trú."
+    },
+    "settlementNote": "Không có thường trú tự động từ Iqama; chỉ có Premium Residency vĩnh viễn 800k SAR. Quốc tịch cần 10+ năm, giỏi tiếng Ả Rập, duyệt Hoàng gia, cấm song tịch.",
+    "spouseNote": "Vợ/chồng đi kèm Iqama tốn phí 400 SAR/tháng và phải xin phép riêng qua Ajeer để đi làm. Diện Premium Residency được miễn phí và đi làm tư nhân tự do."
   },
   "Serbia": {
     "headline": "Serbia chưa có Digital Nomad hay Working Holiday, nhưng giấy phép đơn nhất 3 năm giúp rút PR xuống còn 3 năm miễn thi tiếng và vợ/chồng đi làm tự do.",

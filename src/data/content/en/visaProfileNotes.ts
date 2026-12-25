@@ -95,6 +95,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "National PR and EU long-term residence take 5 continuous years (no language test). Citizenship adds 5 years on PR, a 20-question Bulgarian/civics exam, and usually renouncing prior nationality.",
     "spouseNote": "EU Blue Card spouses apply immediately; ERPR waits 1 year with conditional work access. Digital Nomad dependents cannot work for Bulgarian employers."
   },
+  "Cambodia": {
+    "headline": "No standard PR card or digital nomad visa; long-term work uses the EB extension plus MLVT work permit.",
+    "routeNotes": {
+      "sponsored": "6- or 12-month multiple-entry EB extension paired with an annual MLVT work permit under a 10% foreign-staff quota.",
+      "unsponsored": "Register a local company for an EB extension, apply for ER retirement at 55+, or invest USD 100,000 via the 10-year CM2H program."
+    },
+    "settlementNote": "No standard PR card for ordinary workers; naturalization takes 7 years with Khmer language/history tests, and dual citizenship is allowed.",
+    "spouseNote": "Dependent spouses can obtain an EB stay extension but need their own MLVT work permit to work formally."
+  },
   "Canada": {
     "headline": "Canada ended SDS, tightened college PGWP eligibility, and keeps Express Entry scores high, though French proficiency and provincial nominations (PNP) remain solid openings.",
     "routeNotes": {
@@ -283,6 +292,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR requires continuous qualifying residence (study time capped at ~2 years) and financial self-sufficiency. Citizenship takes 7 continuous years (max 90 days/yr abroad) plus an Icelandic test around A2. Dual citizenship has been allowed since 2003 and Vietnam Apostilles work after 11/9/2026.",
     "spouseNote": "Spouses of expert-knowledge permit holders can work freely once they get their residence card, while spouses on shortage or general permits need a job offer and a separate work permit."
   },
+  "India": {
+    "headline": "Work sponsorship above $25,000/yr is the main route; no remote visa and no standard work-to-PR path.",
+    "routeNotes": {
+      "sponsored": "E visa requires an Indian sponsor and $25,000+/yr gross (exempt: ethnic cooks, language teachers, embassy staff). FRRO within 14 days; no PR clock.",
+      "unsponsored": "No job-seeker or freelance visa. 10-yr PRS requires FDI of INR 10 crore (18 mo) or INR 25 crore (36 mo) creating 20 Indian jobs annually."
+    },
+    "settlementNote": "No work-to-PR path; PRS is investor-only. Citizenship needs 11 of 14 yrs plus 12 mo stay (7 yrs if married). No dual citizenship; OCI excludes non-PIO.",
+    "spouseNote": "Dependents on X-1/E-X entry visas cannot work locally or remotely without converting to their own E visa meeting the $25,000/yr floor."
+  },
   "Indonesia": {
     "headline": "Great for Bali remote stays via E33G ($60,000/yr) or sponsored E23 jobs, but E33G never leads to KITAP, dual citizenship is banned, and there is no WHV.",
     "routeNotes": {
@@ -444,6 +462,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR takes 2 years under Self-Economic Solvency or is direct for Qualified Investors. Citizenship requires 5 years of PR (3 via marriage), Spanish, civics, and renouncing origin nationality.",
     "spouseNote": "Dependents must obtain a separate MITRADEL work permit. Spouses of Panamanian citizens receive local-labor treatment; others face standard quota rules."
   },
+  "Peru": {
+    "headline": "Peru requires tourist visas for Vietnamese passports, but work, passive-income, and investor routes lead to 3-year permanent residency.",
+    "routeNotes": {
+      "sponsored": "Trabajador Residente requires an MTPE-approved contract under 20% headcount and 30% payroll caps; issued for 1 year and counts toward PR.",
+      "unsponsored": "Rentista requires USD 1,000/month passive income (+USD 500/dependent). Inversionista requires PEN 500,000 (~USD 143,184) and hiring 5 locals.",
+      "remote": "Nómada Digital was legislated in Nov 2023 (DL 1582, 365 days) but still lacks implementing regulations and TUPA filing procedures in 2026.",
+      "postgradBridge": "Formación Residente bars regular work outside academic internships, offers no post-study job-seeker visa, and generally excludes PR credit."
+    },
+    "settlementNote": "3 years legal residence for PR (no language test). Citizenship is 2 years under Ley 26574 (rising to 5 under Ley 32421 once enacted); dual allowed.",
+    "spouseNote": "Spouses on Familiar de Residente may work for local employers or self-employ once registered for a Peruvian RUC tax ID with SUNAT."
+  },
   "Philippines": {
     "headline": "ASEAN 30-day visa-free stays can extend up to 36 months without work rights; EO 86’s Digital Nomad Visa is not live yet, and PR requires reciprocity.",
     "routeNotes": {
@@ -476,6 +505,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Permanent residence stays at 5 legal years with A2 Portuguese and steady income. Since May 19, 2026, citizenship takes 10 years from residence-card issuance, with dual nationality allowed.",
     "spouseNote": "Spouses joining D8, D7, D1, D3, or EU Blue Card holders can work or self-employ freely once they get an AIMA card, though AIMA reunion waits can be long."
   },
+  "Qatar": {
+    "headline": "Zero income tax and no-NOC job switching, but no digital nomad or job-seeker visa and permanent residency is capped at 100 approvals per year.",
+    "routeNotes": {
+      "sponsored": "Employer sponsor required for QID. Minimum wage is QAR 1,000 plus 500 housing and 300 food; no NOC is needed to switch jobs and salary PIT is 0%.",
+      "unsponsored": "No general job-seeker or freelance visa. Property residency starts at USD 200,000 (renewable temporary) or USD 1M (permanent residency privileges).",
+      "postgradBridge": "Universities sponsor student residency without open off-campus work rights or a post-study job-seeker visa. You must secure an employer before graduating."
+    },
+    "settlementNote": "Permanent Residency Card requires 20 consecutive years (10 if born in Qatar), Arabic proficiency, and a 100/year quota. Citizenship takes 25 years; dual banned.",
+    "spouseNote": "Family sponsors need QAR 10,000/month (or 6,000 with employer housing) in a specialized role. Spouses need a separate work permit to work legally."
+  },
   "Romania": {
     "headline": "Full Schengen since Jan 2025 with EU Blue Card from 9,192 RON/mo, while Digital Nomad demands 27,576 RON/mo and skips PR.",
     "routeNotes": {
@@ -498,6 +537,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Standard applicants hold quota RVP for at least 8 months before VNZh (VKS and red-diploma grads skip this step), then stay 5 continuous years on VNZh (under 90 days abroad/year) and pass Russian, history, and law exams for citizenship; dual nationality is allowed.",
     "spouseNote": "VKS spouses get simplified work permits exempt from quotas and VKS salary floors, while RVP holders may work freely only inside their issuing region."
+  },
+  "Saudi Arabia": {
+    "headline": "Zero personal income tax on salaries, no remote-work or post-study job-seeker visa, and paid Premium Residency as the only clear permanent-stay path.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Iqama managed via Qiwa with 0% salary income tax. Job transfers open after 12 months with notice, though Nitaqat Saudization quotas limit hiring.",
+      "unsponsored": "Premium Residency offers 7 tracks: Special Talent (SAR 14k-80k/mo), Gifted, Entrepreneur (SAR 400k-15M), Investor (SAR 7M), Real Estate (SAR 4M), Limited (SAR 100k/yr), and Unlimited (SAR 800k one-off).",
+      "postgradBridge": "Student Iqama bars open off-campus work, allowing only on-campus roles such as RA/TA. There is no post-study job-seeker visa and no PR credit."
+    },
+    "settlementNote": "Standard Iqama earns no automatic PR; permanent stay is via Unlimited Premium Residency (SAR 800,000 one-off, no language exam). Citizenship requires 10+ years, fluent Arabic, points review, Royal approval, and bans dual nationality.",
+    "spouseNote": "Dependent Iqama spouses incur a SAR 400/month levy and need separate employer sponsorship or an Ajeer work permit. Premium Residency spouses are levy-exempt and can work freely in the private sector."
   },
   "Serbia": {
     "headline": "Serbia lacks a standalone Digital Nomad or Working Holiday visa, but the 3-year Single Permit cuts PR to 3 years with no language test and open spouse work rights.",

@@ -408,6 +408,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Cambodia": {
+    "blogSlug": "cambodia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EB Extension + MLVT Work Permit",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "EB Self-Employed / CM2H ($100k)",
+        "savingsFloorUsd": 100000,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://immigration.gov.kh/",
+      "https://fwcms.mlvt.gov.kh/",
+      "https://www.evisa.gov.kh/",
+      "https://www.cm2h.com/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.nbc.gov.kh/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Canada": {
     "blogSlug": "canada-visas-for-young-people",
     "routes": {
@@ -1219,6 +1265,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "India": {
+    "blogSlug": "india-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employment Visa (E)",
+        "incomeFloorUsd": 2083,
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "PRS Investor (FDI)",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 12,
+      "citizenshipYearsFastTrack": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "https://www.indembassyhanoi.gov.in/",
+      "https://www.mha.gov.in/",
+      "https://indianfrro.gov.in/",
+      "https://indiancitizenshiponline.nic.in/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.investindia.gov.in/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Indonesia": {
     "blogSlug": "indonesia-visas-for-young-people",
     "routes": {
@@ -1934,6 +2028,56 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Peru": {
+    "blogSlug": "peru-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Trabajador Residente",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Rentista / Inversionista",
+        "incomeFloorUsd": 1000,
+        "savingsFloorUsd": 143184,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Nómada Digital (DL 1582)"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Formación Residente",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 2,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gob.pe/migraciones",
+      "https://www.migraciones.gob.pe/",
+      "https://www.consulado.pe/",
+      "https://www.elperuano.pe/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Philippines": {
     "blogSlug": "philippines-visas-for-young-people",
     "routes": {
@@ -2076,6 +2220,60 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Qatar": {
+    "blogSlug": "qatar-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Visa / QID",
+        "incomeFloorUsd": 495,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Property Residency",
+        "savingsFloorUsd": 200000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student RP (No Job-Seeker)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 20,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 25,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://www.moi.gov.qa",
+      "https://hukoomi.gov.qa",
+      "https://hayya.qa",
+      "https://www.aqarat.gov.qa",
+      "https://www.gta.gov.qa",
+      "https://taxsummaries.pwc.com",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=12",
+      "https://www.almeezan.qa",
+      "https://www.ilo.org",
+      "https://www.vietcombank.com.vn"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Romania": {
     "blogSlug": "romania-visas-for-young-people",
     "routes": {
@@ -2174,6 +2372,59 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://мвд.рф/",
       "https://vietnam.mid.ru/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Saudi Arabia": {
+    "blogSlug": "saudi-arabia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Visa (Iqama via Qiwa)",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Premium Residency (7 tracks)",
+        "savingsFloorUsd": 26667,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Iqama (No Job-Seeker)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.hrsd.gov.sa/",
+      "https://www.qiwa.sa/",
+      "https://saprc.gov.sa/",
+      "https://www.my.gov.sa/",
+      "https://www.mcit.gov.sa/",
+      "https://studyinsaudi.moe.gov.sa/",
+      "https://www.visitsaudi.com/",
+      "https://ksavisa.sa/",
+      "https://www.ajeer.com.sa/",
+      "https://taxsummaries.pwc.com/saudi-arabia/individual/taxes-on-personal-income",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
     ],
     "verifiedAt": "2026-12-25"
   },
