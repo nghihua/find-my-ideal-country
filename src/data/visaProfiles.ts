@@ -6,6 +6,60 @@ import type { VisaSettlementProfile } from './countries';
  * Every entry maps 1:1 to a standardized *-visas-for-young-people.md post.
  */
 export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
+  "Albania": {
+    "blogSlug": "albania-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Unique Permit (Leje Unike)",
+        "incomeFloorUsd": 597,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Person Fizik / Property (≥50%)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Mobile Worker (Art. 68)",
+        "incomeFloorUsd": 382,
+        "savingsFloorUsd": 3581,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student (Art. 46) → Job-Seeker",
+        "postStudyMonths": 9,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://e-visa.al/",
+      "https://punetejashtme.gov.al/",
+      "https://e-albania.al/",
+      "https://mb.gov.al/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.bankofalbania.org/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Andorra": {
     "blogSlug": "andorra-visas-for-young-people",
     "routes": {
@@ -1644,6 +1698,52 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Montenegro": {
+    "blogSlug": "montenegro-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Work Permit / d.o.o. Director",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Property TRP (€150k)",
+        "savingsFloorUsd": 160500,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad (2+2 yrs)",
+        "incomeFloorUsd": 1926,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A1",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gov.me/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Netherlands": {
     "blogSlug": "netherlands-visas-for-young-people",
     "routes": {
@@ -1778,6 +1878,59 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "unknown",
     "sources": [
       "https://www.udi.no/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Panama": {
+    "blogSlug": "panama-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "MITRADEL Work Permit (Decree 6/2023)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Qualified Investor / Self-Economic Solvency",
+        "savingsFloorUsd": 100000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Short-Stay Visa for Remote Workers",
+        "incomeFloorUsd": 3000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Residence (6+ yrs PR route)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 3,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.migracion.gob.pa/",
+      "https://www.mici.gob.pa/",
+      "https://www.mitradel.gob.pa/",
+      "https://www.embassyofpanama.org/",
+      "https://www.panamadigital.gob.pa/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -2021,6 +2174,57 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://мвд.рф/",
       "https://vietnam.mid.ru/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Serbia": {
+    "blogSlug": "serbia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Single Permit (Jedinstvena dozvola)",
+        "incomeFloorUsd": 802,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Preduzetnik / d.o.o. / Talent (1y)",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Preduzetnik Paušal (no DNV)",
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student TRP (50% PR credit)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 6,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+      "https://welcometoserbia.gov.rs/",
+      "https://www.mup.gov.rs/",
+      "https://www.nsz.gov.rs/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.paragraf.rs/propisi/zakon_o_strancima.html"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -2464,6 +2668,60 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://www.thaievisa.go.th/",
       "https://ltr.boi.go.th/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Turkey": {
+    "blogSlug": "turkey-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Çalışma İzni (Work Permit)",
+        "incomeFloorUsd": 641,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Property Ikamet / CBI",
+        "savingsFloorUsd": 200000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed",
+        "programLabel": "Digital Nomad (36 Countries Only)",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Graduate Short-Term Permit (1 yr)",
+        "postStudyMonths": 12,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 8,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 3,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://evisa.gov.tr/en/",
+      "https://www.goc.gov.tr/",
+      "https://e-ikamet.goc.gov.tr/",
+      "https://www.csgb.gov.tr/",
+      "https://digitalnomads.goturkiye.com/",
+      "https://www.hcch.net/"
     ],
     "verifiedAt": "2026-12-25"
   },

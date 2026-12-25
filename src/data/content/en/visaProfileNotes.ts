@@ -4,6 +4,17 @@ import type { VisaSettlementLocalizedNotes } from '../../countries';
  * English display summaries for VISA_PROFILES (src/data/visaProfiles.ts).
  */
 export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes> = {
+  "Albania": {
+    "headline": "Outside the EU and Schengen, with remote worker permits counting toward 5-year PR (no language test), 7-year citizenship, and dual nationality.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Unique Permit (Leje Unike) filed via e-Albania; 2026 gross minimum wage is 50,000 ALL/month (~$597 USD) and counts toward 5-year PR.",
+      "unsponsored": "Foreigners can register a Person Fizik sole proprietorship (0% income tax up to 14M ALL/year through 2029) or hold ≥50% real estate ownership for a renewable 1-year permit.",
+      "remote": "Digital Mobile Worker Unique Permit (Art. 68) grants an initial 1-year renewable stay for remote workers with foreign contracts; official baseline is 32,000 ALL/month or 300,000 ALL/year deposit and counts toward PR.",
+      "postgradBridge": "Students may work part-time after year one, with an EU-aligned post-study stay (typically 9 months) to seek work and switch to a Unique Permit."
+    },
+    "settlementNote": "Permanent residence (Type C) opens after 5 consecutive years of lawful stay with no language test under Law No. 79/2021. Naturalization requires 7 years of continuous stay, a basic Albanian language test, and allows dual citizenship.",
+    "spouseNote": "Sponsors holding a ≥1-year permit can reunite spouses without a multi-year wait, but spouses generally need separate work authorization or a Unique Permit to take local employment."
+  },
   "Andorra": {
     "headline": "Outside the EU/Schengen with tight quotas, a €50,000 non-refundable fee for founders or passive stays, and 20 years to citizenship.",
     "routeNotes": {
@@ -381,6 +392,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Four consecutive years on non-student Residente Temporal lead straight to PR with no language exam. Citizenship takes 5 years (2 via a Mexican spouse or child) plus ~A2 Spanish and history exams; naturalized citizens must renounce their prior citizenship.",
     "spouseNote": "Spouses under Unidad Familiar get 50% off INM card fees but must apply separately to INM for permission to work or run a business locally."
   },
+  "Montenegro": {
+    "headline": "Outside EU and Schengen with strict single-citizenship rules; Digital Nomad (2+2 yrs) and €150k property permits exist but exclude PR.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored work permit or d.o.o. director (>51% owners must show €5,000/yr in taxes and contributions since Jan 2026); counts toward PR.",
+      "unsponsored": "Property TRP requires €150,000 municipal tax-base value (since Jan 17, 2026), grants no work rights, and is excluded from PR.",
+      "remote": "Digital Nomad permit requires 3× minimum wage (€1,800–€2,400/mo net), 0% tax on foreign income, 2+2 yrs max, and zero PR credit."
+    },
+    "settlementNote": "PR after 5 yrs qualifying TRP (max 10 mo total absence) and basic language test; citizenship after 10 yrs requires renouncing prior citizenship.",
+    "spouseNote": "Spouses can join via family reunification (except seasonal workers), but work access depends on the sponsor’s status and labor authorization."
+  },
   "Netherlands": {
     "headline": "English-friendly job market with a 12-month Zoekjaar permit (Dutch or top-200 grads) and 5-year PR, though study/Zoekjaar years don’t count toward PR and dual citizenship is restricted.",
     "routeNotes": {
@@ -411,6 +432,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR takes 3 qualifying years, self-supporting income (~341,373 NOK/yr), A2 spoken Norwegian, and a social studies test. Citizenship takes 8 of 11 years (or 6 of 10 with high income) plus Norwegian B1, and dual citizenship has been allowed since 1/1/2020.",
     "spouseNote": "Once granted family reunification linked to a Skilled Worker meeting the 3.2G income floor, a spouse can work in any industry without a separate work permit."
+  },
+  "Panama": {
+    "headline": "Vietnam is excluded from Friendly Nations and Working Holiday; Remote Worker visa needs $36k/year (9+9 mo, no PR credit), and naturalization bans dual citizenship.",
+    "routeNotes": {
+      "sponsored": "Requires a separate MITRADEL work permit under Decree 6/2023. Firms face 10% ordinary and 15% specialist quotas, and many professions are reserved for citizens.",
+      "unsponsored": "Qualified Investor grants direct PR: $300k new-build property, $500k resale or securities, or $750k private-bank CD. Forestry starts at $100k.",
+      "remote": "Short-Stay Visa for Remote Workers requires $36,000/year foreign income, lasts 9+9 months, forbids local work, and does not count toward residency.",
+      "postgradBridge": "No standalone post-study job-seeker visa exists, and students cannot hold general jobs. Only 6+ consecutive years of study unlocks a long-term PR path."
+    },
+    "settlementNote": "PR takes 2 years under Self-Economic Solvency or is direct for Qualified Investors. Citizenship requires 5 years of PR (3 via marriage), Spanish, civics, and renouncing origin nationality.",
+    "spouseNote": "Dependents must obtain a separate MITRADEL work permit. Spouses of Panamanian citizens receive local-labor treatment; others face standard quota rules."
   },
   "Philippines": {
     "headline": "ASEAN 30-day visa-free stays can extend up to 36 months without work rights; EO 86’s Digital Nomad Visa is not live yet, and PR requires reciprocity.",
@@ -466,6 +498,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Standard applicants hold quota RVP for at least 8 months before VNZh (VKS and red-diploma grads skip this step), then stay 5 continuous years on VNZh (under 90 days abroad/year) and pass Russian, history, and law exams for citizenship; dual nationality is allowed.",
     "spouseNote": "VKS spouses get simplified work permits exempt from quotas and VKS salary floors, while RVP holders may work freely only inside their issuing region."
+  },
+  "Serbia": {
+    "headline": "Serbia lacks a standalone Digital Nomad or Working Holiday visa, but the 3-year Single Permit cuts PR to 3 years with no language test and open spouse work rights.",
+    "routeNotes": {
+      "sponsored": "The unified Single Permit combines work and residence for up to 3 years via welcometoserbia.gov.rs after a 10-day NES test, paying at least 88,265 RSD gross/month (176 hrs, 2026).",
+      "unsponsored": "Register a sole proprietorship (Preduzetnik) or LLC (d.o.o.) for a self-employed Single Permit; university graduates may also use the 1-year non-renewable Talent permit.",
+      "remote": "No dedicated Digital Nomad visa is implemented in 2026; remote workers commonly register a flat-tax Preduzetnik (paušal) capped at 6M RSD/year for a Single Permit.",
+      "postgradBridge": "Students may work part-time (~20 hrs/week) without a separate work permit, but there is no standalone post-study job-seeker visa; study time counts at 50% toward PR after switching status."
+    },
+    "settlementNote": "PR (stalno nastanjenje) takes 3 years of continuous temporary residence with no language test. Citizenship takes 3 more years on PR (6 total) and generally requires renouncing prior citizenship.",
+    "spouseNote": "Spouses on family reunification tied to a Single Permit holder receive automatic free access to the Serbian labor market without a separate work permit or labor market test."
   },
   "Singapore": {
     "headline": "Singapore is great for earning via S Pass and Employment Pass (COMPASS), but PR has no public formula and citizenship bans dual nationality.",
@@ -569,6 +612,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR requires 3+ continuous taxed years on Non-B work or Non-O marriage, a Thai interview, and a tight 100/nationality/year quota. Citizenship usually takes 5 more years on PR, fluent Thai reading/writing, and a declaration of intent to renounce prior nationality.",
     "spouseNote": "Spouses on Non-O under a Non-B worker cannot work automatically and need their own Non-B and Work Permit; DTV dependents are also barred from Thai employers or local clients."
+  },
+  "Turkey": {
+    "headline": "Ordinary Vietnamese passports got direct e-Visa access in Sept 2025, but Digital Nomad excludes Vietnam; work permits offer a 5-year citizenship track.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Çalışma İzni uses a 5:1 Turkish-to-foreign staff ratio (exempt up to 5 staff if TRY 50M net sales) and 1×–5× of TRY 33,030 gross minimum wage.",
+      "unsponsored": "Property ikamet requires a USD 200,000 residential home in an open neighborhood; Citizenship by Investment requires USD 400,000 real estate held 3 years.",
+      "postgradBridge": "Postgrads can seek a work permit immediately while undergrads wait 1 year; graduates can apply within 6 months for a 1-year non-working job-seeker permit."
+    },
+    "settlementNote": "Long-term PR requires 8 continuous years (study counts 50%, no social aid 3 years); citizenship requires 5 years (3 via marriage), basic Turkish, dual allowed.",
+    "spouseNote": "A family residence permit (aile ikamet) does not grant automatic work rights; the spouse must obtain a separate employer-sponsored Çalışma İzni to work."
   },
   "United Arab Emirates": {
     "headline": "The UAE offers 0% personal income tax via employer sponsorship, 5-year Green Visas, or 1-year Virtual Work, but has no standard PR or citizenship path.",

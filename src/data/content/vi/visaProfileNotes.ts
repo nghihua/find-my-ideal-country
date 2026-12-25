@@ -4,6 +4,17 @@ import type { VisaSettlementLocalizedNotes } from '../../countries';
  * Vietnamese display summaries for VISA_PROFILES (src/data/visaProfiles.ts).
  */
 export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes> = {
+  "Albania": {
+    "headline": "Ngoài EU và Schengen, nhưng Digital Nomad vẫn tính vào PR 5 năm (miễn thi tiếng), quốc tịch 7 năm và giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Leje Unike do công ty bảo lãnh qua e-Albania; lương sàn 2026 là 50.000 ALL/tháng (~597 USD) và được tính vào mốc 5 năm thường trú.",
+      "unsponsored": "Mở hộ Person Fizik được miễn thuế thu nhập đến 14 triệu ALL/năm (hết 2029), hoặc sở hữu tối thiểu 50% nhà đất để xin thẻ 1 năm.",
+      "remote": "Thẻ làm việc từ xa cấp lần đầu 1 năm (Điều 68), cần hợp đồng nước ngoài và tối thiểu 32.000 ALL/tháng hoặc gửi 300.000 ALL/năm, có tính thường trú.",
+      "postgradBridge": "Sinh viên được làm thêm sau năm đầu và có thể ở lại tìm việc khoảng 9 tháng sau tốt nghiệp trước khi chuyển sang Leje Unike."
+    },
+    "settlementNote": "Đủ 5 năm cư trú hợp pháp liên tục được xin thường trú (không cần thi tiếng). Quốc tịch cần 7 năm, thi tiếng Albania và được giữ song tịch.",
+    "spouseNote": "Người bảo lãnh có thẻ từ 1 năm được đón vợ/chồng; tuy nhiên vợ/chồng muốn làm việc hưởng lương tại chỗ cần xin giấy phép hoặc Leje Unike riêng."
+  },
   "Andorra": {
     "headline": "Ngoài EU/Schengen, hạn ngạch rất gắt, mở công ty hoặc diện thụ động mất €50.000 phí không hoàn lại, quốc tịch 20 năm.",
     "routeNotes": {
@@ -381,6 +392,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Giữ Residente Temporal đủ 4 năm liên tục (trừ diện sinh viên) là lên PR không cần thi tiếng. Nhập tịch sau 5 năm (2 năm nếu cưới người Mexico hoặc có con sinh tại đây), thi tiếng Tây Ban Nha tầm A2 và lịch sử văn hóa; người nhập tịch phải ký bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng đi kèm diện Unidad Familiar được giảm 50% phí thẻ INM nhưng phải xin thêm giấy phép làm việc tại INM nếu muốn nhận việc hay kinh doanh tại chỗ."
   },
+  "Montenegro": {
+    "headline": "Chưa vào EU/Schengen, bắt bỏ quốc tịch cũ khi nhập tịch; có Digital Nomad 2+2 năm và mua nhà €150.000 nhưng đều không tính PR.",
+    "routeNotes": {
+      "sponsored": "Cần công ty bảo lãnh hoặc mở d.o.o. (chủ nắm trên 51% phải đóng tối thiểu €5.000 thuế/năm từ 1/2026); cộng đủ 5 năm tính PR.",
+      "unsponsored": "Mua bất động sản từ €150.000 (theo giá tính thuế từ 17/01/2026) để xin thẻ cư trú tạm thời, không được đi làm và không tính PR.",
+      "remote": "Digital Nomad yêu cầu 3× lương tối thiểu (€1.800–€2.400/tháng ròng), miễn thuế thu nhập ngoài nước, tối đa 2+2 năm, không tính PR."
+    },
+    "settlementNote": "PR sau 5 năm tạm trú hợp lệ (nghỉ tối đa 10 tháng) và thi tiếng cơ bản. Quốc tịch sau 10 năm, thi tiếng Montenegro và bắt buộc bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ/chồng được đoàn tụ theo thẻ chính (trừ lao động thời vụ); quyền đi làm bị ràng buộc và phải xin giấy phép lao động phù hợp."
+  },
   "Netherlands": {
     "headline": "Môi trường nói tiếng Anh tốt, có thẻ Zoekjaar 12 tháng (trường Hà Lan/top 200) và PR 5 năm, nhưng năm học và Zoekjaar không tính vào PR, hạn chế song tịch.",
     "routeNotes": {
@@ -411,6 +432,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR cần 3 năm giữ thẻ đủ chuẩn, thu nhập tự trang trải (~341.373 NOK/năm), đỗ nói tiếng Na Uy A2 và bài thi xã hội. Quốc tịch cần ở 8 trong 11 năm (hoặc 6 trong 10 năm nếu lương cao) kèm tiếng Na Uy B1; từ 1/1/2020 cho phép giữ song tịch.",
     "spouseNote": "Vợ/chồng sang đoàn tụ theo người giữ Skilled Worker (đạt chuẩn thu nhập 3,2G) được đi làm thoải mái mọi ngành mà không cần giấy phép lao động riêng."
+  },
+  "Panama": {
+    "headline": "Việt Nam không có diện Friendly Nations hay Working Holiday; Digital Nomad cần 36.000 USD/năm (9+9 tháng, không tính PR) và nhập tịch bắt bỏ quốc tịch cũ.",
+    "routeNotes": {
+      "sponsored": "Cần giấy phép lao động MITRADEL riêng. Doanh nghiệp bị giới hạn 10% lao động ngoại (15% chuyên gia) và nhiều nghề chỉ dành cho công dân.",
+      "unsponsored": "Nhà đầu tư đủ chuẩn lên thẳng PR: 300.000 USD nhà mới, 500.000 USD nhà cũ/chứng khoán hoặc 750.000 USD tiền gửi; trồng rừng từ 100.000 USD.",
+      "remote": "Visa làm việc từ xa yêu cầu thu nhập ngoài Panama 36.000 USD/năm, cấp 9+9 tháng, miễn thuế thu nhập ngoài nước nhưng không tính PR.",
+      "postgradBridge": "Không có visa tìm việc sau tốt nghiệp và sinh viên không được đi làm tự do. Chỉ học liên tục từ 6 năm trở lên mới mở diện xét PR."
+    },
+    "settlementNote": "Lên PR sau 2 năm với diện tự túc tài chính hoặc cấp thẳng cho nhà đầu tư. Nhập tịch cần 5 năm giữ PR (3 năm kết hôn), thi tiếng Tây Ban Nha và bỏ tịch cũ.",
+    "spouseNote": "Người phụ thuộc không tự động được đi làm mà phải xin phép MITRADEL riêng. Vợ/chồng công dân Panama được hưởng quyền lao động rộng hơn."
   },
   "Philippines": {
     "headline": "Miễn visa 30 ngày và gia hạn du lịch đến 36 tháng nhưng không được làm tại chỗ; Digital Nomad (EO 86) chưa mở, xin định cư rất gắt và đòi đối ứng.",
@@ -466,6 +498,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Đường thường phải giữ RVP ít nhất 8 tháng mới lên VNZh (VKS và bằng đỏ được bỏ qua bước này), rồi ở đủ 5 năm VNZh (ra nước ngoài tối đa 90 ngày/năm) và thi tiếng Nga, sử, luật để nhập tịch; Nga cho giữ song tịch.",
     "spouseNote": "Vợ/chồng theo chuyên gia VKS được xin giấy phép lao động diện đơn giản không áp quota hay sàn lương VKS, còn người giữ RVP chỉ đi làm tự do trong vùng cấp thẻ."
+  },
+  "Serbia": {
+    "headline": "Serbia chưa có Digital Nomad hay Working Holiday, nhưng giấy phép đơn nhất 3 năm giúp rút PR xuống còn 3 năm miễn thi tiếng và vợ/chồng đi làm tự do.",
+    "routeNotes": {
+      "sponsored": "Giấy phép đơn nhất gộp cư trú và lao động tới 3 năm qua welcometoserbia.gov.rs; xét thị trường lao động 10 ngày, lương sàn 2026 từ 88.265 RSD gộp.",
+      "unsponsored": "Hộ kinh doanh Preduzetnik hoặc d.o.o. xin giấy phép đơn nhất tự doanh; bằng đại học có thể xin cư trú tài năng 1 năm không cần bảo lãnh.",
+      "remote": "Chưa có visa Digital Nomad riêng; người làm từ xa thường mở hộ kinh doanh thuế khoán (paušal) trần 6 triệu RSD/năm để xin cư trú.",
+      "postgradBridge": "Sinh viên làm thêm khoảng 20 giờ/tuần, không có visa tìm việc riêng sau tốt nghiệp; năm học tính 50% vào mốc 3 năm PR sau khi đổi diện."
+    },
+    "settlementNote": "PR sau 3 năm cư trú tạm thời liên tục, không thi tiếng. Nhập tịch sau thêm 3 năm PR (tổng 6 năm), không thi tiếng nhưng thường phải bỏ quốc tịch cũ.",
+    "spouseNote": "Vợ hoặc chồng đi diện đoàn tụ gia đình theo người có giấy phép đơn nhất được đi làm tự do tại Serbia, không cần xin giấy phép lao động riêng."
   },
   "Singapore": {
     "headline": "Singapore dễ cày tiền qua S Pass và Employment Pass (COMPASS), nhưng xét PR hoàn toàn không công khai công thức và quốc tịch cấm song tịch.",
@@ -569,6 +612,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Xin PR phải đi qua Non-B hoặc kết hôn Non-O đóng thuế đủ ít nhất 3 năm, cạnh tranh quota 100 suất/quốc tịch/năm và phỏng vấn tiếng Thái. Nhập tịch cần thêm 5 năm giữ PR, đọc viết tiếng Thái trôi chảy và ký tuyên bố ý định bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo diện Non-B không tự được đi làm mà phải tự xin Non-B và Work Permit riêng; người đi kèm DTV cũng bị cấm nhận khách hay công ty Thái."
+  },
+  "Turkey": {
+    "headline": "Việt Nam được e-Visa du lịch từ 9/2025, nhưng không nằm trong diện Digital Nomad; đi làm cần Çalışma İzni, 5 năm lên quốc tịch và 8 năm thường trú.",
+    "routeNotes": {
+      "sponsored": "Cần công ty bảo lãnh (quy tắc 5 người Thổ/1 người nước ngoài, miễn tới 5 người nếu doanh thu 50 triệu TRY). Lương tối thiểu 1–5× mức 33.030 TRY.",
+      "unsponsored": "Định cư mua nhà tối thiểu 200.000 USD; quốc tịch đầu tư 400.000 USD giữ 3 năm. Ikamet du lịch bị khóa tại 1.169 khu phố đông người nước ngoài.",
+      "postgradBridge": "Học thạc sĩ/tiến sĩ xin giấy phép làm việc ngay; đại học sau năm nhất. Tốt nghiệp được ở 1 năm tìm việc (chưa kèm quyền đi làm)."
+    },
+    "settlementNote": "Thường trú dài hạn cần 8 năm (du học tính 50%, không nhận trợ cấp 3 năm); nhập tịch thường cần 5 năm cư trú (kết hôn 3 năm), cho giữ song tịch.",
+    "spouseNote": "Giấy phép cư trú gia đình (aile ikamet) không kèm quyền đi làm tự động; vợ hoặc chồng muốn làm việc hợp pháp phải xin giấy phép lao động riêng."
   },
   "United Arab Emirates": {
     "headline": "UAE miễn thuế thu nhập cá nhân và dễ sang làm qua công ty, Green Visa 5 năm hay Virtual Work 1 năm, nhưng hoàn toàn không có lộ trình lên PR hay quốc tịch.",
