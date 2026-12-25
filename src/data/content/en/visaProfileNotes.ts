@@ -3,7 +3,7 @@ import type { VisaSettlementLocalizedNotes } from '../../countries';
 /**
  * English display summaries for VISA_PROFILES (src/data/visaProfiles.ts).
  */
-export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes> = {
+export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes> =  {
   "Andorra": {
     "headline": "Outside the EU/Schengen with tight quotas, a €50,000 non-refundable fee for founders or passive stays, and 20 years to citizenship.",
     "routeNotes": {
@@ -60,6 +60,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "After 5 continuous years (study and Search Year do not count 100% toward EU long-term PR), you can apply for a B/K/L card without a civic test. Citizenship also takes 5 years with 468 workdays, B1 Dutch/French/German, a €1,030 fee, and allows dual nationality.",
     "spouseNote": "Once issued an A card, spouses of Single Permit or EU Blue Card holders can work or run a business freely without limits."
   },
+  "Brazil": {
+    "headline": "Brazil offers an accessible $1,500/mo Digital Nomad visa (VITEM XIV, no direct PR track), open spouse work rights on VITEM XI, and 4-year dual citizenship.",
+    "routeNotes": {
+      "sponsored": "VITEM V (RN 02/2017) requires a local Brazilian CLT sponsor and prior MigranteWeb approval, granting up to 2 years renewable or convertible under RN 30/2018.",
+      "unsponsored": "No general job-seeker visa exists; RN 13 investor residency requires R$500,000 (~$88,500) in a business or R$150,000 (~$26,550) in an approved innovation startup.",
+      "remote": "VITEM XIV (RN 45/2021) requires $1,500/mo foreign income or $18,000 savings for 1+1 years of remote work for non-Brazilian payers, with no direct PR track.",
+      "postgradBridge": "VITEM IV postgrad students may work hours compatible with study; under RN 50/2024, graduates with a local job offer switch inside Brazil to a 2-year work permit.",
+      "workingHoliday": "Brazil operates VITEM VI Working Holiday agreements with 6 partner countries (DE, AU, KR, FR, NZ, JP), excluding Vietnamese passport holders."
+    },
+    "settlementNote": "Indefinite residency (Prazo Indeterminado) needs no language test (2–4 yrs on VITEM V; immediate for Brazilian spouses). Citizenship takes 4 yrs on PR (1 yr with a Brazilian spouse/child), intermediate Celpe-Bras Portuguese, and allows dual nationality; Vietnam Apostilles are accepted.",
+    "spouseNote": "Spouses or registered partners under VITEM XI family reunification hold full open work rights on their CRNM to take CLT jobs, freelance, or open a business."
+  },
   "Canada": {
     "headline": "Canada ended SDS, tightened college PGWP eligibility, and keeps Express Entry scores high, though French proficiency and provincial nominations (PNP) remain solid openings.",
     "routeNotes": {
@@ -71,6 +83,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR depends on Express Entry draws or PNP quotas. Once a permanent resident, spend 1,095 days (3 years) inside 5 years in Canada, pass basic language and citizenship tests to naturalize, and keep dual citizenship.",
     "spouseNote": "Spouses of Closed Work Permit or PGWP holders qualify for an open work permit only if the principal works in TEER 0/1 or shortage TEER 2/3 with 16+ months left; for students, only 16+ month master’s or PhDs."
   },
+  "Chile": {
+    "headline": "Fast 2-year PR, 5-year citizenship, and dual nationality, but no Digital Nomad visa, no WHV for Vietnam, and almost all permits require applying abroad.",
+    "routeNotes": {
+      "sponsored": "Actividades Lícitas Remuneradas requires a Chilean contract (≥3 months, notarized in Chile and signed at a consulate) paying at least 553,553 CLP/mo (~$547 USD).",
+      "unsponsored": "No job-seeker visa; Rentista requires steady passive income, Start-Up Chile offers 15M–75M CLP equity-free grants, and Investor starts at $500,000 USD via InvestChile.",
+      "postgradBridge": "Student residency allows 30 hrs/week of work automatically and counts toward 2-year PR, with no separate post-study visa (must switch subcategory in-country).",
+      "workingHoliday": "Chile runs Working Holiday agreements with 21 partner countries (Australia, Canada, New Zealand, Japan, South Korea, etc.), but Vietnam isn’t eligible."
+    },
+    "settlementNote": "Permanent residency (Residencia Definitiva) takes 24 months with ≤2 months’ absence (scaling to 30, 36, or 48 months for longer absences). Citizenship takes 5 years from first temporary residency (2 years via Chilean spouse/family), with no formal Spanish exam and full dual citizenship; Chile accepts Vietnamese Apostilles.",
+    "spouseNote": "Spouses on Dependiente (with temporary residents) or Reunificación Familiar (with Chileans/PR holders) hold open work rights without a separate work permit."
+  },
   "China": {
     "headline": "China is accessible for study or multi-year work via the Z visa and new STEM K visa, but its 5-star permanent residency is strictly vetted and dual citizenship is banned.",
     "routeNotes": {
@@ -79,6 +102,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "The 10-year 5-star PR card has two strict paths: senior roles or high pay/tax for 4 straight years (3+ years physical stay), or 5 years of marriage (9+ months/year in China plus funds). Naturalization is exceedingly rare and bans dual citizenship.",
     "spouseNote": "Spouses on Q1 or S1 dependent permits cannot automatically work and must qualify for their own separate work permit."
+  },
+  "Colombia": {
+    "headline": "Colombia offers a 5-year Visa M-to-PR path and dual citizenship, though its 3-SMMLV Digital Nomad visa skips PR and carries a Vietnamese passport catch.",
+    "routeNotes": {
+      "sponsored": "Visa M Trabajador (up to 3 years) sets no fixed worker pay floor, but the Colombian employer must prove 100 SMMLV/month average revenue (175,090,500 COP).",
+      "unsponsored": "M Socio/Propietario requires 100 SMMLV (~$51,500 USD) in company capital and counts toward PR; STEM M Fomento also counts, while 10-SMMLV V Rentista does not.",
+      "remote": "Visa V Nómadas Digitales (up to 2 years, 5,252,715 COP/month or 3 SMMLV, ~$1,545 USD) gives zero PR credit and requires short-stay visa-exempt status (conditional for Vietnam via US/Schengen visas).",
+      "postgradBridge": "Visa V Estudiante (10 SMMLV/month proof) lets postgrad students work 20 hrs/week once reported to Migración/MinTrabajo, accrues no PR, and offers no post-study job-seeker visa.",
+      "workingHoliday": "Colombia runs Vacaciones y Trabajo with Pacific Alliance partners (Chile, Mexico, Peru), France, and Hungary, not Vietnam."
+    },
+    "settlementNote": "Visa R permanent residency takes 5 continuous years on eligible M visas (3 years if married to a Colombian) with no Spanish test, plus a routine 5-year traspaso. Citizenship under Law 2332/2023 takes 5 years on Visa R (2 if married to or parenting a Colombian), functional Spanish and civic exams, and allows dual nationality.",
+    "spouseNote": "Dependent spouses on a Beneficiario visa under M or V holders cannot work and must qualify for their own principal visa; a Visa M Cónyuge married to a Colombian citizen gets open work rights."
   },
   "Croatia": {
     "headline": "Croatia offers an 18-month Digital Nomad stay (no PR accrual), a 4-year EU Blue Card with an IT track, 3-year work permits, and restricted dual citizenship.",
@@ -92,6 +127,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Long-term PR takes 5 continuous years (study counts 50%, Digital Nomad 0%) plus B1 Croatian. Citizenship takes 8 years, B1 Croatian, a civic exam, and usually renouncing prior nationality.",
     "spouseNote": "EU Blue Card spouses join immediately with open work rights; standard work-permit holders usually wait 1–2 years; Digital Nomad dependents cannot work for Croatian employers."
+  },
+  "Cyprus": {
+    "headline": "Outside Schengen for now (EU Commission green light Dec 2026); BCS jobs from €2,500/mo offer 3–4 yr citizenship and dual nationality.",
+    "routeNotes": {
+      "sponsored": "Foreign Interest Firms (BCS) require €2,500/mo gross and skip labor tests; EU Blue Card requires €43,632/yr.",
+      "unsponsored": "No job-seeker visa; Startup Visa (150 cap) needs €10,000 capital, 25%+ equity, and 10%+ R&D spend.",
+      "remote": "Digital Nomad (500 cap) requires €3,500/mo net (+20% spouse, +15% child); 3 yrs max, no PR accrual.",
+      "postgradBridge": "Students work 20 hrs/wk in designated sectors; only Master’s/PhD grads (EQF 7+) get a 12-mo job-seeker stay.",
+      "workingHoliday": "Cyprus only runs a Working Holiday deal with Australia, not Vietnam."
+    },
+    "settlementNote": "Long-term PR takes 5 continuous years plus A2 Greek. Citizenship takes 7 years (B1 Greek), or 4 yrs (A2) and 3 yrs (B1) for highly skilled staff, allowing dual citizenship.",
+    "spouseNote": "BCS and Blue Card spouses get immediate paid-work access; standard permits wait 2 years, and Digital Nomad spouses cannot work locally."
   },
   "Czech Republic": {
     "headline": "Czechia offers an accessible Employee Card pay floor, Živnostenský list freelancing, and dual citizenship, but study years count 50% toward PR and Vietnamese Apostilles are rejected.",
@@ -396,6 +443,19 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "EU long-term PR takes 5 continuous years (study counts 50%) plus an A2 Slovak certificate (since July 2025). Citizenship takes 8 years of PR (or 10 total years while holding PR), a Slovak reading/summary exam, and does not force renouncing your old passport.",
     "spouseNote": "EU Blue Card spouses get immediate open work rights; spouses of standard work or business TRP holders must wait 9 months."
+  },
+  "Slovenia": {
+    "headline": "Slovenia pairs a 1-year Digital Nomad permit (no PR credit) and a lowered 1× average-wage EU Blue Card with Vietnam Apostille acceptance, though citizenship restricts dual nationality.",
+    "routeNotes": {
+      "sponsored": "Standard Single Permits start at €1,481.88/month gross; the reformed EU Blue Card now needs 1× average gross salary (~€2,711+/month), a 6+ month contract, and accepts 3+ years’ IT experience.",
+      "unsponsored": "Standard sole-trader (s.p.) self-employment normally requires 1 year of prior legal stay; new d.o.o. companies under 6 months old must invest €50,000 or hire an EU worker.",
+      "remote": "Effective Nov 21, 2025, the Digital Nomad permit requires ≥2× average net salary (~€3,398/month), runs 1 year non-renewable with a 6-month cool-off, and accrues 0% PR credit.",
+      "postgradBridge": "Students show €507.43/month (€6,089.16/year) and work via študentski servis (€8.98/hr floor); graduates get a 9-month job-seeker stay (no work allowed), with study counting 50% toward PR.",
+      "vocational": "19 official shortage trades (including software developers, welders, cooks, truck drivers, nurses) skip the ZRSZ labor-market test (capped at 100 hires/employer/year) from €1,481.88/month.",
+      "workingHoliday": "Slovenia only runs Working Holiday schemes with Australia, Canada, New Zealand, and Argentina, not Vietnam."
+    },
+    "settlementNote": "Permanent residency (dovoljenje za stalno prebivanje) takes 5 continuous years (study counts 50%, Digital Nomad 0%) plus A2 Slovenian. Citizenship takes 10 total years (5 continuous), basic Slovenian (A2–B1), and usually renouncing prior citizenship.",
+    "spouseNote": "EU Blue Card and Digital Nomad holders can reunify immediately, whereas regular permit holders wait 1 year (shortened from 2 years under ZTuj-2H). Dependent spouses work via a ZRSZ informativni list; Digital Nomad dependents cannot work locally."
   },
   "South Korea": {
     "headline": "South Korea splits blue-collar EPS E-9 to E-7-4 from the D-2/D-10/E-7-1 study-to-pro ladder, both feeding into F-2-7 and F-5 PR.",

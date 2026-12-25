@@ -3,7 +3,7 @@ import type { VisaSettlementLocalizedNotes } from '../../countries';
 /**
  * Vietnamese display summaries for VISA_PROFILES (src/data/visaProfiles.ts).
  */
-export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes> = {
+export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes> =  {
   "Andorra": {
     "headline": "Ngoài EU/Schengen, hạn ngạch rất gắt, mở công ty hoặc diện thụ động mất €50.000 phí không hoàn lại, quốc tịch 20 năm.",
     "routeNotes": {
@@ -60,6 +60,18 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Sau 5 năm ở liên tục (năm học và Search Year không tính đủ 100% vào PR EU) xin được thẻ B/K/L không cần thi quốc tịch. Quốc tịch cũng 5 năm kèm 468 ngày làm việc, tiếng Hà Lan/Pháp/Đức B1, phí €1.030 và giữ được song tịch.",
     "spouseNote": "Vợ/chồng theo Single Permit hoặc Blue Card sau khi nhận thẻ A được đi làm thuê hay tự doanh thoải mái."
   },
+  "Brazil": {
+    "headline": "Brazil có Digital Nomad VITEM XIV dễ tiếp cận ($1.500/tháng hoặc $18.000), VITEM XI cho vợ/chồng làm tự do, quốc tịch 4 năm giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "VITEM V (RN 02/2017) cần công ty tại Brazil ký hợp đồng CLT, xin MigranteWeb trước, cấp tới 2 năm và đổi sang vô thời hạn theo RN 30/2018.",
+      "unsponsored": "Không có visa tìm việc tự do; diện đầu tư/startup RN 13 cần 150.000 BRL (~692 triệu VND) cho dự án đổi mới sáng tạo hoặc 500.000 BRL.",
+      "remote": "VITEM XIV (RN 45/2021) cần thu nhập $1.500/tháng (~39 triệu VND) hoặc $18.000 tiết kiệm, hạn 1+1 năm, làm remote ngoài Brazil, không tính lên PR.",
+      "postgradBridge": "VITEM IV học thạc sĩ/tiến sĩ được làm thêm khớp lịch học; tốt nghiệp theo RN 50/2024 được chuyển sang thẻ lao động 2 năm tại chỗ nếu có offer.",
+      "workingHoliday": "Brazil có Working Holiday VITEM VI với 6 nước (Đức, Úc, Hàn, Pháp, New Zealand, Nhật), chưa áp dụng cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "PR vô thời hạn miễn thi tiếng (2–4 năm VITEM V); quốc tịch 4 năm giữ PR (1 năm nếu cưới người Brazil hoặc có con Brazil), thi Celpe-Bras B1, giữ song tịch.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời theo VITEM XI (đoàn tụ gia đình) khi có thẻ CRNM được đi làm CLT, tự doanh hoặc mở công ty tự do như công dân Brazil."
+  },
   "Canada": {
     "headline": "Canada đã đóng SDS, siết PGWP bậc cao đẳng và điểm Express Entry vẫn cao ngất, nhưng biết tiếng Pháp hoặc đi tỉnh bang (PNP) vẫn dễ hơn.",
     "routeNotes": {
@@ -71,6 +83,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Lên PR qua đợt rút Express Entry hoặc chỉ tiêu tỉnh bang PNP. Có PR rồi thì ở thực tế đủ 1.095 ngày (3 năm) trong 5 năm gần nhất, đạt ngôn ngữ cơ bản, qua bài thi công dân là xin quốc tịch và giữ được song tịch.",
     "spouseNote": "Vợ/chồng người giữ Closed Work Permit hoặc PGWP chỉ xin được giấy phép mở nếu người chính làm nghề TEER 0/1 hoặc TEER 2/3 thiếu nhân lực còn hạn từ 16 tháng; du học sinh chỉ mở cho thạc sĩ từ 16 tháng hoặc tiến sĩ."
   },
+  "Chile": {
+    "headline": "PR sau 2 năm, quốc tịch 5 năm và cho giữ song tịch, nhưng không có visa Digital Nomad, không có WHV cho Việt Nam và phải xin từ nước ngoài.",
+    "routeNotes": {
+      "sponsored": "Actividades Lícitas Remuneradas nộp online từ nước ngoài, lương từ 553.553 CLP/tháng (~14,2 triệu VND), hợp đồng ≥3 tháng ký công chứng và lãnh sự.",
+      "unsponsored": "Không có visa tìm việc. Diện Rentista cần thu nhập thụ động; Start-Up Chile cấp 15–75 triệu CLP; Investor từ 500.000 USD (~13 tỷ VND) qua InvestChile.",
+      "postgradBridge": "Thẻ sinh viên được làm 30 giờ/tuần không cần phép riêng và tính vào PR 2 năm, nhưng không có visa tìm việc sau tốt nghiệp, phải đổi diện tại chỗ.",
+      "workingHoliday": "Chile có Working Holiday với 21 nước đối tác (Úc, Canada, New Zealand, Nhật, Hàn), nhưng chưa mở cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "Lên PR sau 24 tháng (vắng ≤2 tháng; tăng 30–48 tháng nếu vắng nhiều). Quốc tịch 5 năm từ thẻ tạm trú đầu, không thi tiếng, giữ song tịch, nhận Apostille.",
+    "spouseNote": "Vợ/chồng theo diện Dependiente hoặc Reunificación Familiar đều được đi làm tự do tại Chile không cần xin giấy phép lao động riêng."
+  },
   "China": {
     "headline": "Trung Quốc dễ sang học hoặc đi làm vài năm qua visa Z và visa K ngành STEM, nhưng thẻ xanh 5 sao xét cực gắt và không cho giữ song tịch.",
     "routeNotes": {
@@ -79,6 +102,18 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thẻ thường trú 5 sao (hạn 10 năm) có hai hướng rất chặt: giữ chức cấp cao hoặc lương, thuế cao 4 năm liền (ở thực tế ≥3 năm), hoặc kết hôn 5 năm (ở ≥9 tháng/năm kèm tài chính). Nhập tịch cực hiếm và cấm song tịch.",
     "spouseNote": "Vợ/chồng đi theo thẻ Q1 hay S1 không được tự động đi làm, phải tự đủ điều kiện xin giấy phép lao động riêng."
+  },
+  "Colombia": {
+    "headline": "Visa M Trabajador lên PR 5 năm, quốc tịch 5 năm giữ song tịch, nhưng Digital Nomad (3 SMMLV) không tính PR và khó với hộ chiếu VN.",
+    "routeNotes": {
+      "sponsored": "Visa M Trabajador tới 3 năm, không ép lương sàn cá nhân nhưng công ty phải chứng minh doanh thu 100 SMMLV/tháng (175,09 triệu COP).",
+      "unsponsored": "M Socio góp vốn 100 SMMLV (~51.500 USD) tính PR; M Fomento cho thạc sĩ/tiến sĩ STEM; V Rentista cần 10 SMMLV/tháng nhưng không tính PR.",
+      "remote": "Visa V Nómadas Digitales tới 2 năm cần 5.252.715 COP/tháng (3 SMMLV, ~1.545 USD), không tính PR và đòi miễn visa ngắn hạn (VN miễn có điều kiện).",
+      "postgradBridge": "Visa V Estudiante (10 SMMLV/tháng) cho học viên sau đại học làm 20 giờ/tuần sau khi báo cáo, không tính PR và chưa có visa ở lại tìm việc.",
+      "workingHoliday": "Colombia có Vacaciones y Trabajo với Alianza del Pacífico (Chile, Mexico, Peru), Pháp và Hungary, chưa ký với Việt Nam."
+    },
+    "settlementNote": "Visa R xét sau 5 năm Visa M liên tục (3 năm nếu kết hôn người Colombia), không thi tiếng. Quốc tịch cần 5 năm Visa R, thi tiếng + công dân, giữ song tịch.",
+    "spouseNote": "Vợ/chồng diện Beneficiario theo Visa M/V không được đi làm mà phải xin visa riêng; Visa M Cónyuge kết hôn người Colombia được làm tự do."
   },
   "Croatia": {
     "headline": "Croatia có Digital Nomad tới 18 tháng (không tính PR), EU Blue Card 4 năm cho dân IT, thẻ lao động 3 năm và hạn chế song tịch.",
@@ -92,6 +127,18 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thường trú dài hạn sau 5 năm ở liên tục (học tính 50%, Digital Nomad không tính) kèm tiếng Croatia B1. Quốc tịch cần 8 năm, tiếng B1, thi văn hóa và thường phải bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo EU Blue Card sang ngay và đi làm tự do; diện thẻ lao động thường chờ 1–2 năm; diện Digital Nomad không được làm cho chủ tại Croatia."
+  },
+  "Cyprus": {
+    "headline": "Chưa vào Schengen (Ủy ban EU đã xác nhận đạt chuẩn 12/2026); lương BCS từ €2.500/tháng có gói quốc tịch nhanh 3–4 năm, giữ song tịch.",
+    "routeNotes": {
+      "sponsored": "Công ty vốn ngoại (BCS) cần lương gộp €2.500/tháng, miễn xét thị trường lao động; EU Blue Card cần €43.632/năm.",
+      "unsponsored": "Không có visa tự sang tìm việc; Startup Visa (150 suất) cần vốn từ €10.000, giữ ≥25% cổ phần và chi ≥10% R&D.",
+      "remote": "Digital Nomad (trần 500 suất) cần thu nhập ròng €3.500/tháng (+20% vợ/chồng, +15% con); tối đa 3 năm, không tính PR.",
+      "postgradBridge": "Sinh viên làm thêm 20 giờ/tuần ở ngành quy định; chỉ thạc sĩ và tiến sĩ (EQF 7+) mới được ở lại 12 tháng tìm việc.",
+      "workingHoliday": "Cyprus chỉ ký Working Holiday với Úc, chưa có cho hộ chiếu Việt Nam."
+    },
+    "settlementNote": "PR dài hạn sau 5 năm liên tục cần tiếng Hy Lạp A2. Quốc tịch cần 7 năm (tiếng B1), hoặc 4 năm (A2) và 3 năm (B1) cho diện chuyên môn cao, được giữ song tịch.",
+    "spouseNote": "Vợ/chồng theo BCS và Blue Card được đi làm hưởng lương ngay, miễn xét thị trường; diện lao động thường đợi 2 năm, còn Digital Nomad cấm đi làm."
   },
   "Czech Republic": {
     "headline": "Séc có Employee Card lương sàn vừa tầm, diện tự doanh Živnostenský list và giữ được song tịch, nhưng năm học tính nửa vào PR và không nhận Apostille Việt Nam.",
@@ -396,6 +443,19 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Đủ 5 năm ở hợp pháp (học tính 50%) xin PR dài hạn EU kèm chứng chỉ tiếng Slovak A2 (từ 7/2025). Quốc tịch cần 8 năm thường trú (hoặc 10 năm tổng cộng đang giữ PR), thi đọc báo và viết tóm tắt tiếng Slovak; luật không bắt bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng theo EU Blue Card được đi làm ngay không cần giấy phép riêng; diện Single Permit hay kinh doanh thường phải đợi đủ 9 tháng cư trú."
+  },
+  "Slovenia": {
+    "headline": "Slovenia mở thẻ Digital Nomad 1 năm (không tính PR), hạ sàn Blue Card còn 1 lần lương gộp, nhận Apostille Việt Nam từ 9/2026 nhưng quốc tịch đòi bỏ tịch cũ.",
+    "routeNotes": {
+      "sponsored": "Single Permit từ €1.481,88/tháng gộp; Blue Card hạ sàn còn 1× lương gộp (~€2.711/tháng), hợp đồng ≥6 tháng, dân IT có ≥3 năm kinh nghiệm được miễn bằng.",
+      "unsponsored": "Tự doanh s.p. thường đòi đã ở hợp pháp 1 năm; mở công ty d.o.o. mới dưới 6 tháng cần đầu tư €50.000 hoặc thuê 1 lao động EU.",
+      "remote": "Thẻ Digital Nomad (từ 21/11/2025) cần thu nhập ròng ≥2× lương TB (~€3.398/tháng, ~94 triệu VND), hạn 1 năm không gia hạn, nghỉ 6 tháng mới xin lại, 0% PR.",
+      "postgradBridge": "Chứng minh €507,43/tháng, làm qua študentski servis (sàn €8,98/giờ); tốt nghiệp xin ở thêm 9 tháng tìm việc (không được đi làm), năm học tính 50% PR.",
+      "vocational": "19 nghề thiếu hụt (IT, cơ khí, đầu bếp, lái xe tải, y tế) được miễn xét thị trường lao động ZRSZ (tối đa 100 người/công ty/năm), lương từ €1.481,88/tháng.",
+      "workingHoliday": "Slovenia chỉ mở Working Holiday cho Úc, Canada, New Zealand và Argentina, hiện đóng với hộ chiếu Việt Nam."
+    },
+    "settlementNote": "PR sau 5 năm ở liên tục (học tính 50%, Digital Nomad 0%) và đỗ tiếng A2. Quốc tịch cần 10 năm (5 năm cuối liên tục), thi A2-B1 và thường phải bỏ tịch cũ.",
+    "spouseNote": "Blue Card hoặc Digital Nomad được đoàn tụ ngay (thẻ thường chờ 1 năm). Vợ/chồng đi làm qua giấy ZRSZ informativni list; đi kèm Digital Nomad cấm làm tại chỗ."
   },
   "South Korea": {
     "headline": "Hàn Quốc tách rõ đường thợ EPS E-9 lên E-7-4 và đường học D-2 sang D-10 rồi E-7-1, cùng hướng về F-2-7 và vĩnh trú F-5.",

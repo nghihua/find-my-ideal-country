@@ -5,7 +5,7 @@ import type { VisaSettlementProfile } from './countries';
  * and long-term relocation (docs/plan-visa-profiles-and-quiz.md Phase 2).
  * Every entry maps 1:1 to a standardized *-visas-for-young-people.md post.
  */
-export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
+export const VISA_PROFILES: Record<string, VisaSettlementProfile> =  {
   "Andorra": {
     "blogSlug": "andorra-visas-for-young-people",
     "routes": {
@@ -244,6 +244,60 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Brazil": {
+    "blogSlug": "brazil-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "VITEM V (RN 02/2017)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Startup / Investor (RN 13)",
+        "savingsFloorUsd": 26550,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "VITEM XIV Digital Nomad",
+        "incomeFloorUsd": 1500,
+        "savingsFloorUsd": 18000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "VITEM IV + RN 50/2024",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "VITEM VI Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 4,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 4,
+      "citizenshipYearsFastTrack": 1,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gov.br/mre/pt-br/embaixada-hanoi",
+      "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos/informacoes-gerais-sobre-vistos-para-estrangeiros-viajarem-ao-brasil",
+      "https://www.gov.br/pf/pt-br/assuntos/imigracao/autorizacao-de-residencia",
+      "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/naturalizacao/o-que-e/naturalizacao-ordinaria",
+      "https://portaldeimigracao.mj.gov.br/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Canada": {
     "blogSlug": "canada-visas-for-young-people",
     "routes": {
@@ -286,6 +340,58 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Chile": {
+    "blogSlug": "chile-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Actividades Lícitas Remuneradas",
+        "incomeFloorUsd": 547,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Rentista / Start-Up Chile / Investor",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Estudiantes (30h Work → Switch)",
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 2,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://serviciomigraciones.cl/residencia-temporal/",
+      "https://serviciomigraciones.cl/residencia-temporal/subcategorias-de-residencia-temporal/",
+      "https://serviciomigraciones.cl/residencia-temporal/subcategorias/actividades-remuneradas/",
+      "https://serviciomigraciones.cl/residencia-temporal/subcategorias/acuerdos-internacionales/",
+      "https://www.investchile.gob.cl/",
+      "https://startupchile.org/",
+      "https://www.chile.gob.cl/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "China": {
     "blogSlug": "china-visas-for-young-people",
     "routes": {
@@ -321,6 +427,60 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "accepted",
     "sources": [
       "https://www.nia.gov.cn/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Colombia": {
+    "blogSlug": "colombia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Visa M Trabajador",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "M Socio / Fomento / V Rentista",
+        "savingsFloorUsd": 51497,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Visa V Nómadas Digitales",
+        "incomeFloorUsd": 1545,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Visa V Estudiante",
+        "incomeFloorUsd": 5150,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Vacaciones y Trabajo"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prYearsFastTrack": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 2,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.cancilleria.gov.co/tramites_servicios/visa",
+      "https://www.cancilleria.gov.co/v/nomadadigital",
+      "https://www.cancilleria.gov.co/tramites_servicios/nacionalidad",
+      "https://www.migracioncolombia.gov.co/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -376,6 +536,60 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "sources": [
       "https://mup.gov.hr/aliens-281621/281621",
       "https://mup.gov.hr/aliens-281621/stay-and-work/digital-nomads/286833"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Cyprus": {
+    "blogSlug": "cyprus-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "BCS / EU Blue Card",
+        "incomeFloorUsd": 2675,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Startup Visa (150 Cap)",
+        "savingsFloorUsd": 10700,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Visa (500 Cap)",
+        "incomeFloorUsd": 3745,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "EQF 7+ 12m Job-Seeker",
+        "postStudyMonths": 12,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 7,
+      "citizenshipYearsFastTrack": 3,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.mip.gov.cy/",
+      "https://www.gov.cy/en/migration/",
+      "https://www.businessincyprus.gov.cy/",
+      "https://www.moi.gov.cy/"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -1694,6 +1908,62 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.upsvr.gov.sk/",
       "https://www.mzv.sk/en/web/en/visa-and-services/residence-of-foreign-nationals-in-slovakia",
       "https://www.hcch.net/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Slovenia": {
+    "blogSlug": "slovenia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Single Permit / Blue Card",
+        "incomeFloorUsd": 1590,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Business / Self-Employed",
+        "savingsFloorUsd": 53650,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad (1yr)",
+        "incomeFloorUsd": 3646,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 9m Job-Seeker",
+        "savingsFloorUsd": 6534,
+        "postStudyMonths": 9,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "limited",
+        "programLabel": "Shortage Trades (ZRSZ)",
+        "incomeFloorUsd": 1590,
+        "countsTowardPr": true
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.infotujci.si/",
+      "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+      "https://www.ess.gov.si/"
     ],
     "verifiedAt": "2026-12-25"
   },
