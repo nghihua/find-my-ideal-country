@@ -38,6 +38,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Non-Mercosur nationals qualify for PR after 3 years of temporary residency (over 50% presence) with no Spanish exam. Citizenship takes 2 continuous legal years and allows dual nationality, though under DNU 366/2025 leaving Argentina resets the administrative clock.",
     "spouseNote": "Legally married spouses or registered partners get family residency and can work freely starting from the initial precaria certificate."
   },
+  "Armenia": {
+    "headline": "No standalone digital nomad or working holiday visa; since Nov 2026 Armenia abolished new 10-year special residency and moved filings to mcs-permits.am.",
+    "routeNotes": {
+      "sponsored": "Employers file on mcs-permits.am (replacing workpermit.am from Nov 2026). Annual quotas may apply; the 1-year temporary residence fee is 150,000 AMD.",
+      "unsponsored": "Business TRP via LLC (AMD 2M charter capital) or Individual Entrepreneur (AMD 1M threshold). New 10-year special residency permits ended Nov 2026.",
+      "remote": "No standalone digital nomad visa. Remote IT contractors register an Individual Entrepreneur under the 1% turnover tax (up to AMD 115M) and apply for TRP."
+    },
+    "settlementNote": "5-year PR (250,000 AMD) after 3 years of legal stay, no PR language test; citizenship at 3 years with Constitution test and basic Armenian, dual allowed.",
+    "spouseNote": "Spouses get a 1-year family TRP. Work-permit exempt if sponsoring a PR holder; spouses of standard temporary workers need their own work permit."
+  },
   "Australia": {
     "headline": "Australia still offers the 462 Working Holiday, post-study 485, and points-tested PR for young applicants, though 2026–2027 raised age, English, and pay floors.",
     "routeNotes": {
@@ -203,6 +213,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR takes 8 years by default (4 years if you meet continuous work, high-income, and Prøve i Dansk 2 criteria). Citizenship takes 9 lawful years, active PR, self-sufficiency, Prøve i Dansk 3 (B2), a civic test, and allows dual nationality.",
     "spouseNote": "Spouses or legal partners of Pay Limit or Positive List workers get full rights to take employment or run a business in Denmark."
   },
+  "Ecuador": {
+    "headline": "Uses USD with multiple temporary routes counting toward 21-month PR (no language test) and dual citizenship, but ordinary Vietnamese passports need a tourist visa.",
+    "routeNotes": {
+      "sponsored": "Residencia Temporal por Trabajo requires a local contract and IESS registration; issued for 2 years and counts toward 21-month PR.",
+      "unsponsored": "Includes Profesional (SENESCYT-registered degree), Rentista (3× SBU, $1,446/mo passive income), or Inversionista (100× SBU, $48,200); all count toward PR.",
+      "remote": "Rentista para Trabajo Remoto grants 2 years for remote workers earning 3× SBU ($1,446/mo) from abroad and counts toward 21-month PR.",
+      "postgradBridge": "Student residency (up to 2 years) limits work to required internships with no post-study job-seeker visa, though study residency counts toward PR."
+    },
+    "settlementNote": "PR opens after 21 continuous months of temporary stay (≤90 days/yr absent), no language test. Citizenship takes 3 years on PR with Spanish/civics exams; dual nationality is allowed.",
+    "spouseNote": "Legally married spouses or registered partners receive an Amparo residency visa granting full local employment and self-employment rights after getting a cédula."
+  },
   "Estonia": {
     "headline": "Estonia welcomes tech talent and founders via the EU Blue Card and Startup Visa (plus an 18-month max Digital Nomad visa that skips PR), though it restricts dual citizenship.",
     "routeNotes": {
@@ -345,6 +366,15 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Standard PR takes 10 years (5+ taxpaying years), or 3 years / 1 year via 70/80 HSP points with clean on-time tax, insurance, and Nenkin records. Citizenship takes 5 years with everyday Japanese, requires renouncing original nationality, and Japan accepts Apostille documents.",
     "spouseNote": "Spouses on Gijinkoku or HSP dependent visas can get permission to work up to 28 hrs/wk year-round (or switch to a work visa for full-time). SSW 1 holders can’t bring dependents at all, unlike SSW 2."
   },
+  "Laos": {
+    "headline": "Laos offers no digital nomad or Working Holiday visa; formal employment requires an LA-B2 labor visa, MoLSW work permit, and foreign labor quota.",
+    "routeNotes": {
+      "sponsored": "Multiple-entry LA-B2 visa (3, 6, or 12 months) with an MoLSW work permit and stay permit; quotas cap foreign staff at 15-20% unskilled and 25% skilled of Lao staff.",
+      "unsponsored": "NI-B2/IB-B2 investor visa (1-5 yr renewals); registered capital varies by sector (1.2B LAK ~ USD 53k incentive benchmark). No job-seeker or freelance visa."
+    },
+    "settlementNote": "Permanent residence is rare (8-10 yrs). Naturalization under the Law on Lao Nationality requires 10 continuous yrs, Lao literacy, and renouncing prior citizenship.",
+    "spouseNote": "Dependent spouses (family stay/SP-B3) cannot work automatically; legal employment requires an employer sponsor and separate MoLSW work permit."
+  },
   "Latvia": {
     "headline": "One of the EU’s lowest Blue Card floors (€2,178/mo shortage, €2,723/mo standard) with 10-day processing, while the OECD-only Digital Nomad visa doesn’t count toward PR.",
     "routeNotes": {
@@ -461,6 +491,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR takes 2 years under Self-Economic Solvency or is direct for Qualified Investors. Citizenship requires 5 years of PR (3 via marriage), Spanish, civics, and renouncing origin nationality.",
     "spouseNote": "Dependents must obtain a separate MITRADEL work permit. Spouses of Panamanian citizens receive local-labor treatment; others face standard quota rules."
+  },
+  "Paraguay": {
+    "headline": "No standalone digital nomad visa, but 2-year Temporary Residency gives full work rights and leads to PR with no language exam.",
+    "routeNotes": {
+      "sponsored": "Under Law 6984/2022, in-country Temporary Residency lasts 2 years with no large bank deposit required, issuing a Paraguayan Cédula with full work rights.",
+      "unsponsored": "The SUACE investor track (minimum USD 70,000 investment plan over 10 years) grants direct Permanent Residency without waiting 2 years.",
+      "remote": "There is no standalone remote-worker visa; remote earners obtain Temporary Residency, register an RUC tax ID, and pay 0% IRP on foreign-source income.",
+      "postgradBridge": "Students hold 2-year Temporary Residency under Law 6984/2022; no separate job-seeker visa exists, though this time counts toward Permanent Residency."
+    },
+    "settlementNote": "After 2 years of Temporary Residency, PR requires no language test (visit once every 3 years to keep it). Citizenship takes 3 years of PR; dual nationality is treaty-restricted.",
+    "spouseNote": "Accompanying spouses obtain full, open work rights once their own residency and Paraguayan Cédula are issued."
   },
   "Peru": {
     "headline": "Peru requires tourist visas for Vietnamese passports, but work, passive-income, and investor routes lead to 3-year permanent residency.",
@@ -592,6 +633,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Permanent residency (dovoljenje za stalno prebivanje) takes 5 continuous years (study counts 50%, Digital Nomad 0%) plus A2 Slovenian. Citizenship takes 10 total years (5 continuous), basic Slovenian (A2–B1), and usually renouncing prior citizenship.",
     "spouseNote": "EU Blue Card and Digital Nomad holders can reunify immediately, whereas regular permit holders wait 1 year (shortened from 2 years under ZTuj-2H). Dependent spouses work via a ZRSZ informativni list; Digital Nomad dependents cannot work locally."
+  },
+  "South Africa": {
+    "headline": "South Africa offers a 3-year remote work visa and a 100-point skilled work system, with no Working Holiday scheme for Vietnam.",
+    "routeNotes": {
+      "sponsored": "General Work uses a 100-point grid (R650,976/yr gives 20 salary points; >R976,194 gives 50). Critical Skills grants 100 points and counts toward PR.",
+      "unsponsored": "Business Visa requires R5M (~USD 282k) capital and 60% local staff. The offer-free 12-month Critical Skills job-seeker option is heavily restricted.",
+      "remote": "Remote Work Visitor runs up to 36 months at R650,976/yr gross (~USD 3,060/mo), with no PR credit. Vietnam has no DTA, so SARS registration applies.",
+      "postgradBridge": "Higher-education Study Visa allows 20 hrs/wk part-time work, but there is no open post-study job-seeker visa; grads must qualify for a work visa."
+    },
+    "settlementNote": "Five years on a work visa (or direct via Critical Skills plus 5 yrs experience) opens PR with no language test; 5 yrs on PR opens citizenship with dual nationality.",
+    "spouseNote": "Spouses and permanent life partners (s11(6)) do not get automatic open work rights; a separate work endorsement tied to a job offer is required."
   },
   "South Korea": {
     "headline": "South Korea splits blue-collar EPS E-9 to E-7-4 from the D-2/D-10/E-7-1 study-to-pro ladder, both feeding into F-2-7 and F-5 PR.",

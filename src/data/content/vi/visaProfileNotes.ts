@@ -38,6 +38,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Người ngoài Mercosur xin PR sau 3 năm tạm trú (ở trên 50% thời gian), không cần thi tiếng Tây Ban Nha. Quốc tịch xét sau 2 năm cư trú liên tục và giữ được song tịch, nhưng theo DNU 366/2025 nộp qua Di trú sẽ bị đếm lại nếu rời nước dù chỉ 1 ngày.",
     "spouseNote": "Vợ/chồng hoặc bạn đời đăng ký hợp pháp đi kèm được cấp thẻ đoàn tụ và đi làm tự do ngay từ giấy tạm precaria."
   },
+  "Armenia": {
+    "headline": "Không có visa làm từ xa hay Working Holiday; từ 11/2026 Armenia bỏ cư trú đặc biệt 10 năm và nộp hồ sơ qua mcs-permits.am.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động nộp qua mcs-permits.am (thay workpermit.am từ 11/2026). Có thể áp hạn ngạch năm; lệ phí thẻ tạm trú 1 năm là 150.000 AMD.",
+      "unsponsored": "Thành lập công ty hoặc hộ kinh doanh (vốn từ 2 triệu AMD hoặc doanh thu IE từ 1 triệu AMD). Cư trú đặc biệt 10 năm đã dừng cấp mới từ 11/2026.",
+      "remote": "Không có visa làm từ xa riêng. Dân IT từ xa thường đăng ký hộ kinh doanh, chịu thuế doanh thu 1% dưới 115 triệu AMD rồi xin thẻ tạm trú."
+    },
+    "settlementNote": "Thường trú 5 năm (250.000 AMD) sau 3 năm cư trú hợp pháp; nhập tịch sau 3 năm, thi Hiến pháp và tiếng Armenia cơ bản, cho giữ song tịch.",
+    "spouseNote": "Vợ hoặc chồng nhận thẻ tạm trú gia đình 1 năm. Miễn giấy phép lao động nếu người bảo lãnh có PR; còn lại phải xin giấy phép riêng."
+  },
   "Australia": {
     "headline": "Úc vẫn có Working Holiday 462, du học lên 485 và tay nghề tính điểm cho người trẻ, nhưng 2026–2027 đã siết tuổi, tiếng Anh và lương sàn.",
     "routeNotes": {
@@ -203,6 +213,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR mốc chuẩn 8 năm (rút còn 4 năm nếu làm việc liên tục, thu nhập cao và đỗ tiếng Đan Mạch Prøve i Dansk 2). Quốc tịch đòi 9 năm ở hợp pháp, đang giữ PR, tự chủ tài chính, đỗ Prøve i Dansk 3 (B2) kèm thi công dân và cho giữ song tịch.",
     "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp theo diện Pay Limit hay Positive List được đi làm thuê lẫn tự kinh doanh thoải mái tại Đan Mạch."
   },
+  "Ecuador": {
+    "headline": "Dùng USD, nhiều diện tạm trú tính vào thường trú sau 21 tháng, không thi tiếng khi lên PR và giữ song tịch, nhưng hộ chiếu Việt Nam phải xin visa du lịch.",
+    "routeNotes": {
+      "sponsored": "Residencia Temporal por Trabajo do công ty bảo lãnh, đóng IESS, cấp 2 năm và tính vào mốc 21 tháng thường trú.",
+      "unsponsored": "Diện Profesional (bằng đại học đăng ký SENESCYT), Rentista (3× SBU, 1.446 USD/tháng) hoặc Inversionista (100× SBU, 48.200 USD), đều tính PR.",
+      "remote": "Rentista para Trabajo Remoto cấp 2 năm cho người làm việc từ xa, cần 3× SBU (1.446 USD/tháng) từ nước ngoài và có tính vào 21 tháng PR.",
+      "postgradBridge": "Visa sinh viên cấp tối đa 2 năm, chỉ được thực tập theo chương trình, không có visa ở lại tìm việc riêng nhưng thời gian học vẫn tính PR."
+    },
+    "settlementNote": "Đủ 21 tháng tạm trú liên tục (vắng ≤90 ngày/năm) được xin PR, không thi tiếng; sau 3 năm giữ PR được thi quốc tịch tiếng Tây Ban Nha và giữ song tịch.",
+    "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp được cấp visa Amparo và có quyền làm việc tại chỗ hoặc tự kinh doanh sau khi nhận cédula."
+  },
   "Estonia": {
     "headline": "Estonia chuộng dân tech và founder qua EU Blue Card, Startup Visa (Digital Nomad tối đa 18 tháng không tính lên PR), nhưng hạn chế giữ song tịch.",
     "routeNotes": {
@@ -345,6 +366,15 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Xin vĩnh trú thường mất 10 năm ở Nhật (ít nhất 5 năm đi làm đóng thuế), hoặc 3 năm / 1 năm nếu đủ 70/80 điểm HSP, kèm điều kiện đóng đúng hạn thuế, bảo hiểm và Nenkin. Quốc tịch chỉ cần 5 năm và tiếng Nhật giao tiếp được, nhưng phải bỏ quốc tịch Việt; Nhật chấp nhận tem Apostille.",
     "spouseNote": "Vợ/chồng theo diện Gijinkoku/HSP được xin phép làm thêm tối đa 28 giờ/tuần (muốn làm full-time phải tự đổi sang visa lao động). Diện Tokutei Ginou loại 1 không bảo lãnh gia đình được, chỉ loại 2 mới được."
   },
+  "Laos": {
+    "headline": "Lào không có visa làm việc từ xa hay Working Holiday; đi làm hợp pháp cần visa lao động LA-B2 kèm giấy phép MoLSW và hạn ngạch.",
+    "routeNotes": {
+      "sponsored": "Visa LA-B2 (gia hạn 3, 6 hoặc 12 tháng nhiều lần) kèm giấy phép lao động MoLSW và thẻ tạm trú; hạn ngạch 15-20% phổ thông, 25% kỹ thuật.",
+      "unsponsored": "Visa nhà đầu tư NI-B2/IB-B2 (gia hạn 1-5 năm); vốn tối thiểu tùy ngành, mốc ưu đãi 1,2 tỷ LAK (~53.000 USD). Không có visa tìm việc."
+    },
+    "settlementNote": "Thường trú rất hạn chế (8-10 năm). Nhập tịch theo Luật Quốc tịch cần 10 năm cư trú liên tục, đọc viết tiếng Lào và không cho song tịch.",
+    "spouseNote": "Vợ/chồng diện phụ thuộc không được tự động đi làm; muốn làm việc hợp pháp cần công ty bảo lãnh và giấy phép lao động MoLSW riêng."
+  },
   "Latvia": {
     "headline": "Blue Card rẻ thuộc top EU (€2.178/tháng ngành thiếu hụt, €2.723/tháng chuẩn), xét trong 10 ngày. Digital Nomad chỉ nhận hợp đồng khối OECD và không tính năm PR.",
     "routeNotes": {
@@ -461,6 +491,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Lên PR sau 2 năm với diện tự túc tài chính hoặc cấp thẳng cho nhà đầu tư. Nhập tịch cần 5 năm giữ PR (3 năm kết hôn), thi tiếng Tây Ban Nha và bỏ tịch cũ.",
     "spouseNote": "Người phụ thuộc không tự động được đi làm mà phải xin phép MITRADEL riêng. Vợ/chồng công dân Panama được hưởng quyền lao động rộng hơn."
+  },
+  "Paraguay": {
+    "headline": "Không có visa làm từ xa riêng, nhưng cư trú tạm thời 2 năm cho đi làm tự do và lên thường trú không thi tiếng.",
+    "routeNotes": {
+      "sponsored": "Cư trú tạm thời theo Luật 6984/2022 cấp hạn 2 năm, không cần ký quỹ lớn, cấp thẻ căn cước địa phương và toàn quyền làm việc.",
+      "unsponsored": "Nhà đầu tư SUACE cam kết tối thiểu 70.000 USD trong 10 năm có thể xin thẳng thường trú mà không cần chờ 2 năm tạm trú.",
+      "remote": "Chưa có diện làm từ xa riêng; người làm remote xin cư trú tạm thời, đăng ký mã thuế RUC và hưởng thuế 0% với thu nhập ngoài nước.",
+      "postgradBridge": "Du học sinh xin cư trú tạm thời 2 năm để học, không có visa tìm việc riêng nhưng thời gian này vẫn tính để đổi sang thường trú."
+    },
+    "settlementNote": "Giữ tạm trú 2 năm rồi lên thường trú không thi tiếng; cần về ít nhất 1 lần mỗi 3 năm. Quốc tịch cần 3 năm thường trú và song tịch hạn chế.",
+    "spouseNote": "Vợ hoặc chồng đi kèm khi hoàn tất cư trú và nhận thẻ căn cước Paraguay sẽ có toàn quyền làm việc tại địa phương."
   },
   "Peru": {
     "headline": "Peru yêu cầu visa du lịch với hộ chiếu Việt, nhưng diện lao động, thu nhập thụ động và đầu tư đều mở hướng thường trú 3 năm.",
@@ -592,6 +633,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR sau 5 năm ở liên tục (học tính 50%, Digital Nomad 0%) và đỗ tiếng A2. Quốc tịch cần 10 năm (5 năm cuối liên tục), thi A2-B1 và thường phải bỏ tịch cũ.",
     "spouseNote": "Blue Card hoặc Digital Nomad được đoàn tụ ngay (thẻ thường chờ 1 năm). Vợ/chồng đi làm qua giấy ZRSZ informativni list; đi kèm Digital Nomad cấm làm tại chỗ."
+  },
+  "South Africa": {
+    "headline": "Nam Phi mở visa làm việc từ xa (3 năm) và thang 100 điểm cho lao động tay nghề cao, nhưng không có Working Holiday.",
+    "routeNotes": {
+      "sponsored": "General Work xét theo thang 100 điểm (tối thiểu từ R650.976/năm để có 20 điểm lương); Critical Skills tự đạt 100 điểm và tính thẳng vào PR.",
+      "unsponsored": "Visa kinh doanh đòi vốn tối thiểu R5 triệu (~282.000 USD) và tuyển 60% nhân sự bản địa; diện tìm việc Critical Skills không thư mời bị siết chặt.",
+      "remote": "Remote Work Visitor tối đa 36 tháng, thu nhập R650.976/năm (~3.060 USD/tháng); không tính PR và do VN chưa có DTA nên phải đăng ký thuế SARS.",
+      "postgradBridge": "Visa du học đại học cho làm thêm 20 giờ/tuần nhưng không có visa tìm việc sau tốt nghiệp; phải chuyển sang diện tay nghề hoặc tính điểm."
+    },
+    "settlementNote": "Đủ 5 năm visa lao động (hoặc trực tiếp với Critical Skills + 5 năm kinh nghiệm) được xin PR; thêm 5 năm PR xin quốc tịch, được giữ song tịch.",
+    "spouseNote": "Vợ chồng hoặc bạn đời lâu năm (diện 11(6)) không tự động có quyền đi làm mở; phải xin xác nhận đi làm gắn với hợp đồng lao động cụ thể."
   },
   "South Korea": {
     "headline": "Hàn Quốc tách rõ đường thợ EPS E-9 lên E-7-4 và đường học D-2 sang D-10 rồi E-7-1, cùng hướng về F-2-7 và vĩnh trú F-5.",

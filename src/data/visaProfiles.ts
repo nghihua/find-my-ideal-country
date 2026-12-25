@@ -161,6 +161,55 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Armenia": {
+    "blogSlug": "armenia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Work Permit / TRP",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "IE / Business TRP",
+        "savingsFloorUsd": 2800,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "IE (1% IT Tax)",
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 3,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://evisa.mfa.am/",
+      "https://www.mfa.am/",
+      "https://mcs-permits.am/",
+      "https://mcs-citizenship.am/",
+      "https://migration-e.gov.am/",
+      "https://www.hcch.net/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Australia": {
     "blogSlug": "australia-visas-for-young-people",
     "routes": {
@@ -886,6 +935,58 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Ecuador": {
+    "blogSlug": "ecuador-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Residencia Temporal por Trabajo",
+        "incomeFloorUsd": 482,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Profesional (SENESCYT) / Rentista / Inversionista",
+        "incomeFloorUsd": 1446,
+        "savingsFloorUsd": 48200,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Rentista para Trabajo Remoto",
+        "incomeFloorUsd": 1446,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Residency (no job-seeker visa)",
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.cancilleria.gob.ec/",
+      "https://www.gob.ec/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.vietcombank.com.vn/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Estonia": {
     "blogSlug": "estonia-visas-for-young-people",
     "routes": {
@@ -1503,6 +1604,53 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Laos": {
+    "blogSlug": "laos-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "LA-B2 + MoLSW Work Permit",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "NI-B2 / IB-B2 Investor Visa",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 10,
+      "prLanguageCefr": "unknown",
+      "citizenshipYearsStandard": 10,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://laoevisa.gov.la/",
+      "https://immigration.gov.la/",
+      "https://www.molsw.gov.la/",
+      "https://investlaos.gov.la/",
+      "https://laotradeportal.gov.la/",
+      "https://www.bol.gov.la/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Latvia": {
     "blogSlug": "latvia-visas-for-young-people",
     "routes": {
@@ -2024,6 +2172,59 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.mitradel.gob.pa/",
       "https://www.embassyofpanama.org/",
       "https://www.panamadigital.gob.pa/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Paraguay": {
+    "blogSlug": "paraguay-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Residencia Temporal (Ley 6984/2022)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "SUACE Investor (USD 70,000)",
+        "savingsFloorUsd": 70000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Residencia Temporal + RUC",
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Residencia Temporal (Estudiantes)",
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 2,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.migraciones.gov.py/",
+      "https://www.mre.gov.py/",
+      "https://www.embapar.jp/",
+      "https://www.dnit.gov.py/",
+      "https://www.suace.gov.py/",
+      "https://www.mic.gov.py/",
+      "https://www.pj.gov.py/",
       "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
     ],
     "verifiedAt": "2026-12-25"
@@ -2629,6 +2830,57 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://www.infotujci.si/",
       "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
       "https://www.ess.gov.si/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "South Africa": {
+    "blogSlug": "south-africa-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Critical Skills / General Work",
+        "incomeFloorUsd": 3060,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Business / CSWV",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Remote Work Visitor",
+        "incomeFloorUsd": 3060,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Study (no open PSW)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gov.za",
+      "https://www.dha.gov.za",
+      "https://www.saflii.org",
+      "https://www.hcch.net",
+      "https://www.sars.gov.za"
     ],
     "verifiedAt": "2026-12-25"
   },
