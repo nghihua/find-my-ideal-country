@@ -17,7 +17,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 của Ba La
 
 ## 2. Đường đi làm: EU Blue Card và Work Permit
 
-Nếu có offer từ công ty tại Ba Lan, cửa sáng nhất cho chuyên gia là **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)**:
+Nếu có offer từ công ty tại Ba Lan, diện khả thi nhất cho chuyên gia là **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)**:
 
 - **Lương gộp tối thiểu năm 2026 (150% lương trung bình năm):** **13.355,34 PLN/tháng (~84 triệu VND)**, tương đương khoảng **160.264 PLN/năm (~1,01 tỷ VND)**.
 - **Hợp đồng tối thiểu:** Đã rút xuống còn **6 tháng** (trước đây là 12 tháng).

@@ -15,6 +15,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Renewals step through 1+2+2+3 years (5 years for Spanish, French, or Portuguese citizens) to reach a 10-year card with A1 Catalan. Citizenship takes 20 continuous years (10 if educated locally or born to 10-year resident parents), a Catalan exam, and renouncing prior nationality.",
     "spouseNote": "Spouses of active residents (usually applying after 3 months) can work if their contract fits the quota; passive-residency dependents cannot take local paid work."
   },
+  "Argentina": {
+    "headline": "Fast settlement with 3-year PR, 2-year citizenship, and dual nationality, though DNU 366/2025 resets the 2-year clock if you leave even once.",
+    "routeNotes": {
+      "sponsored": "Trabajador Migrante requires a contract with an ARCA- and RENURE-registered sponsor; renewable 1-year permit counting toward 3-year PR.",
+      "unsponsored": "Rentista needs foreign passive income of ~2,032,000 ARS/month (~$1,228 USD) remitted via banks and counts toward PR.",
+      "remote": "Digital Nomad stay is capped at 180+180 days, issues no DNI or PR credit, and only covers visa-exempt tourist nationalities.",
+      "postgradBridge": "Student residency allows legal work (Art. 51) and counts toward 3-year PR, though there is no separate post-study job-seeker visa.",
+      "workingHoliday": "Argentina runs Working Holiday deals with Australia, New Zealand, France, Germany, South Korea, and others, not Vietnam."
+    },
+    "settlementNote": "Non-Mercosur nationals qualify for PR after 3 years of temporary residency (over 50% presence) with no Spanish exam. Citizenship takes 2 continuous legal years and allows dual nationality, though under DNU 366/2025 leaving Argentina resets the administrative clock.",
+    "spouseNote": "Legally married spouses or registered partners get family residency and can work freely starting from the initial precaria certificate."
+  },
   "Australia": {
     "headline": "Australia still offers the 462 Working Holiday, post-study 485, and points-tested PR for young applicants, though 2026–2027 raised age, English, and pay floors.",
     "routeNotes": {
@@ -179,6 +191,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "PR requires continuous qualifying residence (study time capped at ~2 years) and financial self-sufficiency. Citizenship takes 7 continuous years (max 90 days/yr abroad) plus an Icelandic test around A2. Dual citizenship has been allowed since 2003 and Vietnam Apostilles work after 11/9/2026.",
     "spouseNote": "Spouses of expert-knowledge permit holders can work freely once they get their residence card, while spouses on shortage or general permits need a job offer and a separate work permit."
   },
+  "Indonesia": {
+    "headline": "Great for Bali remote stays via E33G ($60,000/yr) or sponsored E23 jobs, but E33G never leads to KITAP, dual citizenship is banned, and there is no WHV.",
+    "routeNotes": {
+      "sponsored": "E23 needs an employer to secure RPTKA approval and pay $100/month DKP-TKA; roles usually expect a bachelor’s degree and 5 years’ experience.",
+      "unsponsored": "Second Home E33 grants 5–10 years for a 2B IDR or $130,000 bank deposit (or $1M property), with no local work rights or KITAP path.",
+      "remote": "E33G (1 year, renewable online) needs $60,000/year foreign income and $2,000 savings; no local work and no KITAP credit."
+    },
+    "settlementNote": "Converting to a KITAP permanent permit takes 3 consecutive years on E23 with the same sponsor (or 2 years married to an Indonesian citizen) and requires immigration approval. Citizenship needs 5 continuous or 10 cumulative years, Indonesian language ability, and renouncing your old passport; Vietnamese Apostilles apply from 11/9/2026.",
+    "spouseNote": "Spouses on an E31B dependent KITAS cannot work locally without getting their own E23 + RPTKA permit (even E31A spouses of Indonesian citizens need RPTKA for corporate jobs)."
+  },
   "Ireland": {
     "headline": "English-speaking EU hub where Critical Skills (CSEP) reaches Stamp 4 in 21 months and citizenship in 5 years, though it sits outside Schengen and has no Digital Nomad visa.",
     "routeNotes": {
@@ -266,6 +288,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "EU Long-Term Residence takes 5 continuous years on qualifying work permits (excluding study and Nomad), the I Belong course, and MQF Level 2 (A2) Maltese. Statutory naturalization is 5 years in 7 (English or Maltese) with dual citizenship allowed, though ministerial discretion makes approval uncertain and often slower.",
     "spouseNote": "Standard Single Permit holders usually wait 1 year and need ~€22,728/yr net (€50,000+ gross for KEI/SEI fast-track) to sponsor a spouse, who still needs a separate work permit. Nomad dependents cannot work locally."
   },
+  "Mexico": {
+    "headline": "No standalone Digital Nomad visa; remote workers use Residente Temporal (4-year PR, no exam), though naturalizing requires renouncing your old passport.",
+    "routeNotes": {
+      "sponsored": "A registered Mexican employer secures an INM NUT authorization, then you interview in Hanoi and exchange for your card within 30 days of arrival.",
+      "unsponsored": "No job-seeker visa exists; MXN 1,344,373 in savings qualifies for residency, though local Mexican employment still requires INM permission.",
+      "remote": "Remote earners use Residente Temporal with MXN 79,771/month net over 6 months (or MXN 1,344,373 saved); 4 straight years lead to PR.",
+      "postgradBridge": "No open post-study job-seeker visa and study years don’t count toward PR, though graduates with a job offer can switch inside Mexico.",
+      "workingHoliday": "Mexico only runs Vacaciones y Trabajo with New Zealand, France, Chile, Colombia, and Peru, not Vietnam."
+    },
+    "settlementNote": "Four consecutive years on non-student Residente Temporal lead straight to PR with no language exam. Citizenship takes 5 years (2 via a Mexican spouse or child) plus ~A2 Spanish and history exams; naturalized citizens must renounce their prior citizenship.",
+    "spouseNote": "Spouses under Unidad Familiar get 50% off INM card fees but must apply separately to INM for permission to work or run a business locally."
+  },
   "Netherlands": {
     "headline": "English-friendly job market with a 12-month Zoekjaar permit (Dutch or top-200 grads) and 5-year PR, though study/Zoekjaar years don’t count toward PR and dual citizenship is restricted.",
     "routeNotes": {
@@ -319,6 +353,19 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Permanent residence stays at 5 legal years with A2 Portuguese and steady income. Since May 19, 2026, citizenship takes 10 years from residence-card issuance, with dual nationality allowed.",
     "spouseNote": "Spouses joining D8, D7, D1, D3, or EU Blue Card holders can work or self-employ freely once they get an AIMA card, though AIMA reunion waits can be long."
   },
+  "Romania": {
+    "headline": "Full Schengen since Jan 2025 with EU Blue Card from 9,192 RON/mo, while Digital Nomad demands 27,576 RON/mo and skips PR.",
+    "routeNotes": {
+      "sponsored": "EU Blue Card (D/AM1, up to 3 yrs) needs 9,192 RON/mo gross (IT accepts 3/7 yrs’ experience) and sits outside annual quotas.",
+      "unsponsored": "No job-seeker visa; Commercial Activity (D/AC) needs €50,000 capital and 10 jobs (€70,000 and 15 jobs for SA shareholders).",
+      "remote": "Digital Nomad (D/AS) requires 27,576 RON/mo gross over 6 months (3× avg wage), a 3+ yr foreign firm, and skips PR.",
+      "postgradBridge": "Prove 4,325 RON/mo (6+ mos) and work up to 6 hrs/day; graduates get 9 months to job-hunt, with study counting 50% toward PR.",
+      "vocational": "D/AM2 permits (via workinromania.gov.ro) share a 90,000/yr quota, Shortage List only, from 4,325 RON/mo gross.",
+      "workingHoliday": "Romania has Working Holiday agreements with select partners such as South Korea, not Vietnam."
+    },
+    "settlementNote": "Long-term PR takes 5 continuous years (study 50%, Digital Nomad 0%) plus A2 Romanian from Jan 1, 2027. Citizenship takes 8 years (5 married to a Romanian), B1 Romanian, and allows dual nationality.",
+    "spouseNote": "Blue Card spouses join immediately and work freely; standard work-permit holders wait 1 year to sponsor, while Digital Nomad dependents lack automatic work rights."
+  },
   "Russia": {
     "headline": "Russia’s cleanest paths are HQS/VKS employer sponsorship (facing a sharp March 2027 salary hike) or graduating with a red diploma straight to VNZh.",
     "routeNotes": {
@@ -337,6 +384,18 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "EP and S Pass holders usually apply for PR after 1–2 years of steady work, but ICA assesses holistically with no published score. Citizenship typically opens 2 years after PR and requires renouncing Vietnamese nationality.",
     "spouseNote": "You need SGD 6,000/month to sponsor a Dependant’s Pass, which carries no automatic work rights; spouses need their own employer-sponsored EP, S Pass, or Work Permit (LOC applies only to qualifying business owners or ONE Pass)."
+  },
+  "Slovakia": {
+    "headline": "Single Permits from €915, Blue Cards at €1,944 (€1,620 for recent grads), and VN Apostilles accepted, though 2025 capped business TRPs and added A2 for PR.",
+    "routeNotes": {
+      "sponsored": "Single Permits run up to 5 years from €915/mo; 2026 EU Blue Cards need €1,944/mo gross (€1,620 for grads within 3 years).",
+      "unsponsored": "Since July 2025, živnosť business TRPs require embassy filing abroad (700/yr quota) and €3,543 personal + €5,904 business funds.",
+      "postgradBridge": "Students prove €3,543/yr, work 20 hrs/wk, and get 9 months to job-hunt (no labor-market test); study counts 50% toward PR.",
+      "vocational": "Shortage jobs (drivers, factories) skip the 20-day wait or use 1-year National D visas via embassy quotas.",
+      "workingHoliday": "Slovakia runs Working Holiday deals with Australia, Canada, Japan, New Zealand, Taiwan, and Argentina, not Vietnam."
+    },
+    "settlementNote": "EU long-term PR takes 5 continuous years (study counts 50%) plus an A2 Slovak certificate (since July 2025). Citizenship takes 8 years of PR (or 10 total years while holding PR), a Slovak reading/summary exam, and does not force renouncing your old passport.",
+    "spouseNote": "EU Blue Card spouses get immediate open work rights; spouses of standard work or business TRP holders must wait 9 months."
   },
   "South Korea": {
     "headline": "South Korea splits blue-collar EPS E-9 to E-7-4 from the D-2/D-10/E-7-1 study-to-pro ladder, both feeding into F-2-7 and F-5 PR.",

@@ -34,7 +34,7 @@ Mình gom lại các quy định hiện hành từ trang chính phủ Anh ([gov.
 
 ## 4. Diện không cần bảo lãnh: High Potential Individual (HPI) và Global Talent
 
-Ngoài Skilled Worker, Anh có hai cửa riêng cho ứng viên xuất sắc mà không cần công ty bảo lãnh trước:
+Ngoài Skilled Worker, Anh có hai diện riêng cho ứng viên xuất sắc mà không cần công ty bảo lãnh trước:
 
 - **High Potential Individual (HPI):** dành cho người tốt nghiệp cử nhân, thạc sĩ hoặc tiến sĩ trong vòng 5 năm gần nhất tại các trường đại học nằm trong danh sách top 50 toàn cầu do Bộ Nội vụ Anh công bố (trừ các trường tại Anh). Thời hạn ở lại là **2 năm** cho cử nhân/thạc sĩ (**3 năm** cho tiến sĩ) để làm việc tự do không cần chủ lao động bảo lãnh (lệ phí visa **880 GBP** ~29,4 triệu đồng, cộng phí thẩm định bằng Ecctis **252 GBP** ~8,4 triệu đồng, phí y tế IHS **1.035 GBP/năm** ~34,6 triệu đồng/năm và chứng minh tiết kiệm tối thiểu **1.270 GBP** ~42,4 triệu đồng), nhưng diện này **không gia hạn được** và **không tính thẳng vào mốc 5 năm xin ILR**.
 - **Global Talent:** dành cho nhân sự xuất sắc được tổ chức chuyên môn công nhận (hoặc đạt giải thưởng quốc tế danh giá) trong các lĩnh vực công nghệ số, học thuật/nghiên cứu, nghệ thuật và văn hóa. Không cần job offer hay mức lương sàn cố định, và các nhánh đủ điều kiện (như học thuật/nghiên cứu hoặc nhóm *Exceptional Talent*) được xét lên thẳng thường trú **ILR chỉ sau 3 năm** thay vì 5 năm.

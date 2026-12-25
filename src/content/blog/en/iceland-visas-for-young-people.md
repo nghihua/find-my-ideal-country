@@ -4,7 +4,7 @@ description: "Đường sang Iceland năm 2026: visa chuyên gia theo thỏa ư�
 pubDate: 2026-12-23
 ---
 
-Iceland nổi tiếng với cực quang, thiên nhiên như phim và thu nhập cao. Nhưng dân số cả nước chỉ khoảng 400.000 người, thị trường việc làm nhỏ và luật di trú cho người ngoài EEA/EFTA khá kén chọn. Không có cửa đi đại trà cho người chưa có chuyên môn hoặc bằng cấp.
+Iceland nổi tiếng với cực quang, thiên nhiên như phim và thu nhập cao. Nhưng dân số cả nước chỉ khoảng 400.000 người, thị trường việc làm nhỏ và luật di trú cho người ngoài EEA/EFTA khá kén chọn. Người chưa có chuyên môn hoặc bằng cấp rất khó đi theo diện phổ thông.
 
 Bài này mình tổng hợp theo hướng dẫn từ Island.is (Cục Di trú Iceland). Tỷ giá tham khảo tháng 12/2026: 1 ISK ≈ 206 VND.
 
@@ -17,7 +17,7 @@ Bài này mình tổng hợp theo hướng dẫn từ Island.is (Cục Di trú I
 
 ## 2. Giấy phép lao động diện chuyên gia (Specialist)
 
-Đây là cửa chính cho người đã có kinh nghiệm chuyên sâu (công nghệ, kỹ thuật, y tế chuyên khoa, nghiên cứu).
+Đây là diện chính cho người đã có kinh nghiệm chuyên sâu (công nghệ, kỹ thuật, y tế chuyên khoa, nghiên cứu).
 
 - **Yêu cầu cốt lõi:** Công việc phải đòi hỏi kiến thức chuyên môn cao và doanh nghiệp phải chứng minh đang thiếu nhân lực tại chỗ.
 - **Mức lương:** Không có một con số cố định duy nhất do chính phủ ấn định kiểu EU Blue Card; lương ở Iceland phải tuân theo **thỏa ước lao động tập thể (*collective agreements*)** của từng công đoàn ngành.
@@ -49,7 +49,7 @@ Giấy tờ dân sự Việt Nam có thể dùng tem [Apostille](/vi/blog/aposti
 
 ## Tóm gọn cho ai lười đọc
 
-**Iceland trả lương rất cao nhưng thị trường nhỏ và cửa vào gắt. Hai đường thực tế nhất là đi theo diện chuyên gia (IT/kỹ thuật/y tế) hoặc du học đại học/thạc sĩ rồi tận dụng 18 tháng tìm việc.**
+**Iceland trả lương rất cao nhưng thị trường nhỏ và xét duyệt khá gắt. Hai đường thực tế nhất là đi theo diện chuyên gia (IT/kỹ thuật/y tế) hoặc du học đại học/thạc sĩ rồi tận dụng 18 tháng tìm việc.**
 
 1. Nhắm công ty có thể bảo lãnh diện *specialist* và so đúng mức lương theo công đoàn ngành.
 2. Nếu đi học, tranh thủ học tiếng Iceland và kết nối công việc sớm vì 18 tháng sau tốt nghiệp trôi rất nhanh.

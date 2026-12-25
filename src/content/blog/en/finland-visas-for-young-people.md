@@ -25,7 +25,7 @@ Cả hai nhóm này thường được cấp thẻ loại A (liên tục), là n
 
 ## 3. Đường phổ biến nhất với người trẻ: Du học
 
-Chưa có công ty bảo lãnh thì du học vẫn là cửa dễ vào nhất.
+Chưa có công ty bảo lãnh thì du học vẫn là cách dễ đi nhất.
 
 - **Học phí:** sinh viên ngoài [EU/EEA](/vi/blog/eu-eea-schengen-difference/) học chương trình cử nhân hoặc thạc sĩ bằng tiếng Anh phải đóng học phí, thường tầm **8.000 đến 20.000 EUR/năm** (~224 triệu đến 559 triệu đồng), tùy trường và ngành. Nhiều trường có học bổng giảm một phần học phí. Điểm sáng là các chương trình dạy bằng tiếng Phần Lan, tiếng Thụy Điển và bậc tiến sĩ (PhD) vẫn miễn học phí cho mọi quốc tịch.
 - **[Chứng minh tài chính](/vi/blog/what-is-proof-of-funds/):** tối thiểu **800 EUR/tháng** (~22,4 triệu đồng), tức **9.600 EUR/năm** (~268 triệu đồng) để sẵn trong tài khoản cá nhân.
@@ -66,7 +66,7 @@ Ngoài ra từ ngày **17/12/2025**, Phần Lan siết thêm vụ tự chủ tà
 
 ## Tóm gọn cho ai lười đọc
 
-Cửa vào Phần Lan qua đường du học còn rộng (giờ làm thêm 30 tiếng/tuần, visa tìm việc 2 năm), nhưng cửa ở lại lâu dài giờ khó hơn xưa khá nhiều.
+Đường sang Phần Lan đi học còn rộng (giờ làm thêm 30 tiếng/tuần, visa tìm việc 2 năm), nhưng ở lại lâu dài giờ khó hơn xưa khá nhiều.
 
 Nếu xác định theo Phần Lan, bạn cứ chuẩn bị kỹ mấy thứ căn bản: học sớm tiếng Phần Lan (mốc A2 hay B1 giờ ảnh hưởng thẳng tới thẻ thường trú và quốc tịch), giữ lịch sử làm việc sạch sẽ không lệ thuộc trợ cấp, và tính kỹ chi phí nếu không có học bổng. Luật ở đây đổi liên tục, có thể xem lại thông tin mới nhất trên [migri.fi](https://migri.fi/) trước khi chốt hồ sơ.
 

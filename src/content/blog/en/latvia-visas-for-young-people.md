@@ -15,7 +15,7 @@ Bài này mình tổng hợp theo thông số mới nhất năm 2026 từ Cơ qu
 - **Digital Nomad Visa chỉ nhận người làm cho công ty ở khối OECD.** Nếu công ty hoặc khách hàng của bạn không đăng ký tại nước thành viên OECD thì không nộp được diện này.
 - **Latvia hạn chế song tịch** với công dân ngoài EU/EEA khi nhập tịch thông thường.
 
-## 2. EU Blue Card (cửa thực tế nhất để định cư)
+## 2. EU Blue Card (cách khả thi nhất để định cư)
 
 Áp dụng từ mốc điều chỉnh **1/4/2026**, mức [lương gộp](/vi/blog/gross-vs-net-salary/) tối thiểu tại Latvia khá dễ thở nếu bạn có chuyên môn và nhận được offer tại chỗ:
 

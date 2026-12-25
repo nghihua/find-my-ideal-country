@@ -41,4 +41,4 @@ Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng q
 
 ## Tóm gọn cho ai lười đọc
 
-Với người trẻ Việt, Đài Loan khá dễ chịu về khoảng cách, chi phí và lộ trình **du học -> ở lại làm 2 năm -> trừ 1 đến 3 năm khi xin thẻ vĩnh viễn APRC**. Còn nếu bạn đã có thu nhập tốt (từ **160.000 TWD/tháng**, ~127 triệu đồng trở lên), **Thẻ Vàng** là cửa rất thoáng vì không phụ thuộc công ty bảo lãnh và rút đường lên APRC xuống còn 3 năm. Nhớ kiểm tra lại yêu cầu mới nhất trên [goldcard.nat.gov.tw](https://goldcard.nat.gov.tw/) và trang cơ quan di trú Đài Loan trước khi chuẩn bị hồ sơ.
+Với người trẻ Việt, Đài Loan khá dễ chịu về khoảng cách, chi phí và lộ trình **du học -> ở lại làm 2 năm -> trừ 1 đến 3 năm khi xin thẻ vĩnh viễn APRC**. Còn nếu bạn đã có thu nhập tốt (từ **160.000 TWD/tháng**, ~127 triệu đồng trở lên), **Thẻ Vàng** rất đáng nhắm vì không phụ thuộc công ty bảo lãnh và rút đường lên APRC xuống còn 3 năm. Nhớ kiểm tra lại yêu cầu mới nhất trên [goldcard.nat.gov.tw](https://goldcard.nat.gov.tw/) và trang cơ quan di trú Đài Loan trước khi chuẩn bị hồ sơ.

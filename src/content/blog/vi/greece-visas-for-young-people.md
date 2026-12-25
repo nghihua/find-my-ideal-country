@@ -17,7 +17,7 @@ Bài này mình tổng hợp theo luật di trú mới nhất năm 2026 của Hy
 
 ## 2. Digital Nomad Visa cho người làm từ xa
 
-Nếu bạn đã có thu nhập ổn định từ công ty hoặc khách hàng **bên ngoài Hy Lạp**, đây là một trong những cửa dễ thở nhất để chuyển sang sống hợp pháp tại châu Âu (Hy Lạp nằm trong khối [Schengen và EU](/vi/blog/eu-eea-schengen-difference/)).
+Nếu bạn đã có thu nhập ổn định từ công ty hoặc khách hàng **bên ngoài Hy Lạp**, đây là một trong những cách dễ thở nhất để sang sống hợp pháp tại châu Âu (Hy Lạp nằm trong khối [Schengen và EU](/vi/blog/eu-eea-schengen-difference/)).
 
 - **Thu nhập tối thiểu (tiền thực nhận [sau thuế](/vi/blog/gross-vs-net-salary/)):**
   - Người nộp đơn chính: **€3.500/tháng (~97,8 triệu VND)**.

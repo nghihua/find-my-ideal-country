@@ -67,6 +67,6 @@ Lưu ý thêm: từ 11/9/2026 Việt Nam đã tham gia Công ước Apostille, B
 
 1. Nhắm trước công ty ở vùng nào để so đúng mức lương sàn của vùng đó (Brussels tính theo tháng, Flanders và Wallonia tính theo năm).
 2. Nếu đi học hoặc xin Search Year, dự trù sẵn **€12.744/năm (~356 triệu VND)** tiền sinh hoạt phí.
-3. Chịu khó học tiếng Hà Lan hoặc tiếng Pháp lên **B1** sớm để sau 5 năm không bị kẹt ở cửa nhập tịch.
+3. Chịu khó học tiếng Hà Lan hoặc tiếng Pháp lên **B1** sớm để sau 5 năm không bị kẹt lúc xin nhập tịch.
 
 Tham khảo trực tiếp tại trang chủ [IBZ Bỉ](https://dofi.ibz.be/) và cổng [Belgium.be](https://www.belgium.be/) trước khi nộp hồ sơ. Bạn đang nghiêng về Brussels nói tiếng Pháp hay Flanders nói tiếng Hà Lan hơn?

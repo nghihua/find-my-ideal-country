@@ -4,7 +4,7 @@ description: "Thực tế visa Luxembourg 2026: EU Blue Card €65.652/năm, lư
 pubDate: 2026-12-25
 ---
 
-Luxembourg nhỏ xíu, nằm giữa Pháp, Đức, Bỉ, lương tài chính với IT cao ngất, đi xe buýt tàu điện cả nước lại miễn phí. Nghe thì thích thật, nhưng cửa vào thẳng cho người ngoài EU không dễ đâu: không có visa làm remote, không có Working Holiday cho Việt Nam, mà ngay cả dân IT giờ cũng hết được giảm sàn lương EU Blue Card rồi.
+Luxembourg nhỏ xíu, nằm giữa Pháp, Đức, Bỉ, lương tài chính với IT cao ngất, đi xe buýt tàu điện cả nước lại miễn phí. Nghe thì thích thật, nhưng người ngoài EU xin thẳng từ ngoài vào không dễ đâu: không có visa làm remote, không có Working Holiday cho Việt Nam, mà ngay cả dân IT giờ cũng hết được giảm sàn lương EU Blue Card rồi.
 
 Mình gom lại quy định năm 2026 từ cổng [Guichet.lu](https://guichet.public.lu/) và Bộ Ngoại giao Luxembourg. Tỷ giá tham khảo: 1 EUR ≈ 27.790 VND.
 
@@ -32,7 +32,7 @@ Lương chưa tới mốc Blue Card thì đi diện thường, nhưng công ty p
 - Phải đợi duyệt xong giấy phép tạm thời và xin visa D rồi mới được bay sang, chứ không tự sang du lịch rồi đổi thẻ tại chỗ.
 
 ### Tự mở công ty (*Travailleur indépendant*)
-Luxembourg không có visa tìm việc đại trà từ nước ngoài. Muốn tự mở công ty thì phải nộp kế hoạch kinh doanh, kế hoạch tài chính, xin giấy phép kinh doanh (*autorisation d'établissement*) từ Bộ Kinh tế và chứng minh dự án có lợi thật cho Luxembourg. Cửa này soi hồ sơ khá kỹ.
+Luxembourg không có visa tìm việc đại trà từ nước ngoài. Muốn tự mở công ty thì phải nộp kế hoạch kinh doanh, kế hoạch tài chính, xin giấy phép kinh doanh (*autorisation d'établissement*) từ Bộ Kinh tế và chứng minh dự án có lợi thật cho Luxembourg. Diện này soi hồ sơ khá kỹ.
 
 ### Vợ/chồng đi kèm được đi làm không?
 Được nha. Vợ/chồng của người giữ **EU Blue Card** hoặc **giấy phép lao động** sang theo diện đoàn tụ đều được **đi làm thuê hoặc tự kinh doanh thoải mái**, không cần xin giấy phép lao động riêng hay qua bước ADEM.

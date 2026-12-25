@@ -56,7 +56,7 @@ Ngoài ra lưu ý: Thái Lan **không phải thành viên Công ước Apostille
 
 ## Tóm gọn cho ai lười đọc
 
-**Thái Lan là chỗ quá tuyệt để sống thử vài năm bằng DTV nếu có sẵn 500.000 THB (~383 triệu VND) và thu nhập remote. Nhưng nếu mục tiêu cuối cùng là quốc tịch hoặc hộ chiếu thứ hai thì nên chọn nước khác vì cửa PR 100 suất/năm ở đây cực hẹp.**
+**Thái Lan là chỗ quá tuyệt để sống thử vài năm bằng DTV nếu có sẵn 500.000 THB (~383 triệu VND) và thu nhập remote. Nhưng nếu mục tiêu cuối cùng là quốc tịch hoặc hộ chiếu thứ hai thì nên chọn nước khác vì hạn ngạch PR ở đây chỉ có 100 suất/năm.**
 
 1. Nếu đi theo DTV, gom đủ **500.000 THB** tiền mặt vào một tài khoản cá nhân sạch sẽ suốt 3 tháng trước khi nộp trên `thaievisa.go.th`.
 2. Không nhận khách hàng nội địa Thái khi đang giữ DTV để tránh rắc rối pháp lý.

@@ -40,4 +40,4 @@ Cái khó nằm ở chỗ visa này **chỉ áp dụng theo hiệp định song 
 
 ## Tóm gọn cho ai lười đọc
 
-Working Holiday visa giống một năm đi thử: bạn tự lo chi phí bằng sức lao động, không cần học phí hay công ty bảo lãnh, nhưng hộ chiếu Việt Nam hiện chủ yếu chỉ có 2 cửa sáng là **Úc (462)** và **New Zealand**. Nếu có ý định đi, cứ chuẩn bị sẵn bằng cấp, chứng chỉ tiếng Anh và khoản tiền ban đầu rồi canh lịch mở cổng trên trang chính thức của nước đó.
+Working Holiday visa giống một năm đi thử: bạn tự lo chi phí bằng sức lao động, không cần học phí hay công ty bảo lãnh, nhưng hộ chiếu Việt Nam hiện chủ yếu chỉ có 2 lựa chọn là **Úc (462)** và **New Zealand**. Nếu có ý định đi, cứ chuẩn bị sẵn bằng cấp, chứng chỉ tiếng Anh và khoản tiền ban đầu rồi canh lịch mở cổng trên trang chính thức của nước đó.

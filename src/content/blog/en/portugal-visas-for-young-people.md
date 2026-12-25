@@ -60,4 +60,4 @@ Nếu có công ty tại Bồ Đào Nha tuyển dụng trực tiếp (bắt bu�
 
 ## Tóm gọn cho ai lười đọc
 
-Bồ Đào Nha không còn là "cửa dễ vào, 5 năm lấy hộ chiếu EU" như giai đoạn trước 2024. Nhưng xét riêng chi phí học tập (visa D4) hay làm remote khi đã có thu nhập tốt (visa D8 ~103 triệu đồng/tháng), đây vẫn là nước đáng cân nhắc ở châu Âu nếu bạn xác định ở dài hạn để đi tới thẻ thường trú 5 năm hoặc đủ kiên nhẫn theo mốc quốc tịch 10 năm. Trước khi chuẩn bị hồ sơ, nhớ đối chiếu lại yêu cầu mới nhất của AIMA và lãnh sự quán Bồ Đào Nha.
+Bồ Đào Nha không còn dễ đi và 5 năm lấy hộ chiếu EU như giai đoạn trước 2024. Nhưng xét riêng chi phí học tập (visa D4) hay làm remote khi đã có thu nhập tốt (visa D8 ~103 triệu đồng/tháng), đây vẫn là nước đáng cân nhắc ở châu Âu nếu bạn xác định ở dài hạn để đi tới thẻ thường trú 5 năm hoặc đủ kiên nhẫn theo mốc quốc tịch 10 năm. Trước khi chuẩn bị hồ sơ, nhớ đối chiếu lại yêu cầu mới nhất của AIMA và lãnh sự quán Bồ Đào Nha.

@@ -4,7 +4,7 @@ description: "Sự thật về định cư Andorra năm 2026 (Luật 2/2026): kh
 pubDate: 2026-12-23
 ---
 
-Andorra là công quốc nhỏ nằm lọt giữa Pháp và Tây Ban Nha trên dãy Pyrenees, nổi tiếng thuế thấp, núi tuyết đẹp và mức độ an toàn cao. Nhưng trước khi nghĩ tới chuyện dọn tới đây sống, có một thực tế khá lạnh: Andorra siết định cư ngày càng gắt, vốn vào cửa cao và luật nhập tịch có thể tính bằng thập kỷ.
+Andorra là công quốc nhỏ nằm lọt giữa Pháp và Tây Ban Nha trên dãy Pyrenees, nổi tiếng thuế thấp, núi tuyết đẹp và mức độ an toàn cao. Nhưng trước khi nghĩ tới chuyện dọn tới đây sống, có một thực tế khá lạnh: Andorra siết định cư ngày càng gắt, vốn yêu cầu cao và luật nhập tịch có thể tính bằng thập kỷ.
 
 Bài này mình tổng hợp theo khung pháp lý mới nhất năm 2026 (gồm **Luật 2/2026** hay còn gọi là Omnibus Law). Tỷ giá tham khảo: 1 EUR ≈ 27.950 VND.
 

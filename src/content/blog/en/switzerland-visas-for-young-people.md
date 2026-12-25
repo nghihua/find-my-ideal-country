@@ -13,7 +13,7 @@ Mình gom lại các quy định hiện hành từ Cơ quan Di trú Liên bang T
 - **Thụy Sĩ thuộc EU hoặc EEA:** Không phải. Thụy Sĩ đứng ngoài cả EU lẫn EEA, nhưng **nằm trong [khối Schengen](/vi/blog/eu-eea-schengen-difference/)** nên visa du lịch vẫn đi lại chung vùng Schengen.
 - **Thụy Sĩ có cấp [EU Blue Card](/vi/blog/what-is-eu-blue-card/):** Không có. Thụy Sĩ dùng hệ thống thẻ L, B, C và hạn ngạch riêng cho người ngoài EU/EFTA.
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Việt Nam không có hiệp định Working Holiday với Thụy Sĩ.
-- **Không có visa Digital Nomad:** Thụy Sĩ không cấp thị thực cho người làm việc từ xa hưởng lương nước ngoài. Việc làm trực tiếp tại Thụy Sĩ cho công ty nước ngoài khi chỉ cầm visa du lịch Schengen là sai quy định; muốn tự doanh với tư cách người ngoài EU/EFTA thì phải chứng minh doanh nghiệp mang lại lợi ích kinh tế bền vững rõ rệt cho bang sở tại, nên cửa này rất hẹp.
+- **Không có visa Digital Nomad:** Thụy Sĩ không cấp thị thực cho người làm việc từ xa hưởng lương nước ngoài. Việc làm trực tiếp tại Thụy Sĩ cho công ty nước ngoài khi chỉ cầm visa du lịch Schengen là sai quy định; muốn tự doanh với tư cách người ngoài EU/EFTA thì phải chứng minh doanh nghiệp mang lại lợi ích kinh tế bền vững rõ rệt cho bang sở tại, nên diện này rất khó xin.
 - **Tìm được việc ở Thụy Sĩ là chắc chắn có visa lao động:** Chưa chắc. Chủ lao động phải chứng minh không tìm được ai phù hợp trong cả Thụy Sĩ lẫn toàn bộ EU/EFTA, rồi còn phải chen vào hạn ngạch năm.
 
 ## 2. Đi làm (thẻ L và B): cạnh tranh trong hạn ngạch 8.500 suất

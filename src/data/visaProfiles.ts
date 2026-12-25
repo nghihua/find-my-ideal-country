@@ -54,6 +54,59 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Argentina": {
+    "blogSlug": "argentina-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Trabajador Migrante",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Rentista (5× SMVM)",
+        "incomeFloorUsd": 1228,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "limited",
+        "programLabel": "Digital Nomad (180+180d)",
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student TRP (Art. 51 Work)",
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 2,
+      "citizenshipLanguageCefr": "none",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "open",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-trabajador-migrante",
+      "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-rentista",
+      "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+      "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-estudiante",
+      "https://www.argentina.gob.ar/servicio/obtener-una-residencia-permanente",
+      "https://www.argentina.gob.ar/servicio/obtener-la-ciudadania-argentina",
+      "https://cancilleria.gob.ar/en/service/services/work-holiday-programme"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Australia": {
     "blogSlug": "australia-visas-for-young-people",
     "routes": {
@@ -739,6 +792,54 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Indonesia": {
+    "blogSlug": "indonesia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Working KITAS (E23 / RPTKA)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Second Home (E33)",
+        "savingsFloorUsd": 130000,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Remote Worker (E33G)",
+        "incomeFloorUsd": 5000,
+        "savingsFloorUsd": 2000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 3,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.imigrasi.go.id/",
+      "https://evisa.imigrasi.go.id/",
+      "https://kemlu.go.id/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Ireland": {
     "blogSlug": "ireland-visas-for-young-people",
     "routes": {
@@ -1117,6 +1218,59 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Mexico": {
+    "blogSlug": "mexico-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Residente Temporal (NUT)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Residente Temporal (Savings)",
+        "savingsFloorUsd": 67692,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Residente Temporal (Income)",
+        "incomeFloorUsd": 4017,
+        "savingsFloorUsd": 67692,
+        "countsTowardPr": true
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Estudiante → Work Switch",
+        "savingsFloorUsd": 13527,
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "closed"
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Vacaciones y Trabajo"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 4,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 2,
+      "citizenshipLanguageCefr": "A2",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.gob.mx/inm",
+      "https://www.gob.mx/sre",
+      "https://embamex.sre.gob.mx/vietnam"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Netherlands": {
     "blogSlug": "netherlands-visas-for-young-people",
     "routes": {
@@ -1345,6 +1499,64 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Romania": {
+    "blogSlug": "romania-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "EU Blue Card (D/AM1)",
+        "incomeFloorUsd": 1836,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Commercial Activity (D/AC)",
+        "savingsFloorUsd": 53425,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad (D/AS)",
+        "incomeFloorUsd": 5508,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 9m Job-Seeker",
+        "savingsFloorUsd": 5184,
+        "postStudyMonths": 9,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "limited",
+        "programLabel": "D/AM2 Shortage Worker",
+        "incomeFloorUsd": 864,
+        "countsTowardPr": true
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 8,
+      "citizenshipYearsFastTrack": 5,
+      "citizenshipLanguageCefr": "B1",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://igi.mai.gov.ro/",
+      "https://workinromania.gov.ro/",
+      "https://www.mae.ro/",
+      "https://evisa.mae.ro/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Russia": {
     "blogSlug": "russia-visas-for-young-people",
     "routes": {
@@ -1426,6 +1638,62 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "unknown",
     "sources": [
       "https://www.mom.gov.sg/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Slovakia": {
+    "blogSlug": "slovakia-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Single Permit / EU Blue Card",
+        "incomeFloorUsd": 980,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Živnosť / Business TRP (Quota)",
+        "savingsFloorUsd": 10118,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Study + 9m Job-Seeker",
+        "savingsFloorUsd": 3794,
+        "postStudyMonths": 9,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "limited",
+        "programLabel": "Shortage Permit / Visa D",
+        "incomeFloorUsd": 980,
+        "countsTowardPr": true
+      },
+      "workingHoliday": {
+        "status": "limited",
+        "programLabel": "Working Holiday"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "A2",
+      "citizenshipYearsStandard": 8,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.mic.iom.sk/en/",
+      "https://www.minv.sk/",
+      "https://www.employment.gov.sk/",
+      "https://www.upsvr.gov.sk/",
+      "https://www.mzv.sk/en/web/en/visa-and-services/residence-of-foreign-nationals-in-slovakia",
+      "https://www.hcch.net/"
     ],
     "verifiedAt": "2026-12-25"
   },

@@ -4,7 +4,7 @@ description: "Cập nhật các đường visa định cư Canada cho người t
 pubDate: 2026-12-23
 ---
 
-Canada lâu nay vẫn nổi tiếng là điểm đến rộng cửa định cư cho người trẻ Việt qua đường du học, làm việc rồi lên thẻ thường trú (PR). Tuy vậy từ cuối năm 2024 tới 2026, Bộ Di trú Canada ([IRCC](https://www.canada.ca/en/services/immigration-citizenship.html)) đã siết lại hàng loạt chính sách du học lẫn định cư để giảm áp lực nhà ở.
+Canada lâu nay vẫn nổi tiếng là điểm đến dễ định cư cho người trẻ Việt qua đường du học, làm việc rồi lên thẻ thường trú (PR). Tuy vậy từ cuối năm 2024 tới 2026, Bộ Di trú Canada ([IRCC](https://www.canada.ca/en/services/immigration-citizenship.html)) đã siết lại hàng loạt chính sách du học lẫn định cư để giảm áp lực nhà ở.
 
 Nếu bạn đang đọc lại mấy bài hướng dẫn cũ thì rất dễ bị lệch thông tin. Mình gom lại các quy định hiện hành kèm quy đổi tiền Việt theo tỷ giá tham khảo khoảng 18.170 đồng/CAD.
 
@@ -62,4 +62,4 @@ Thông thường bạn đủ điều kiện nộp đơn xin quốc tịch Canada
 
 ## Tóm gọn cho ai lười đọc
 
-Canada không còn dễ như vài năm trước: diện SDS đã đóng, sinh hoạt phí chứng minh du học lên tới **23.448 CAD/năm** (~426 triệu đồng), ngành học cao đẳng bị giới hạn điều kiện PGWP, còn điểm Express Entry cạnh tranh rất gắt. Nếu vẫn muốn đi, bạn nên tính kỹ 3 hướng: chọn bậc **đại học** hoặc ngành **ưu tiên thiếu nhân lực** để giữ cửa PGWP, cân nhắc học thêm **tiếng Pháp** để mở đường Express Entry, và tìm hiểu trước chương trình **PNP** của từng tỉnh bang. Mọi quy định cập nhật nhất nhớ xem thẳng trên [canada.ca](https://www.canada.ca/en/services/immigration-citizenship.html).
+Canada không còn dễ như vài năm trước: diện SDS đã đóng, sinh hoạt phí chứng minh du học lên tới **23.448 CAD/năm** (~426 triệu đồng), ngành học cao đẳng bị giới hạn điều kiện PGWP, còn điểm Express Entry cạnh tranh rất gắt. Nếu vẫn muốn đi, bạn nên tính kỹ 3 hướng: chọn bậc **đại học** hoặc ngành **ưu tiên thiếu nhân lực** để còn đủ điều kiện xin PGWP, cân nhắc học thêm **tiếng Pháp** để mở đường Express Entry, và tìm hiểu trước chương trình **PNP** của từng tỉnh bang. Mọi quy định cập nhật nhất nhớ xem thẳng trên [canada.ca](https://www.canada.ca/en/services/immigration-citizenship.html).

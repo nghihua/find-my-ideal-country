@@ -18,7 +18,7 @@ Mình tổng hợp các quy định mới nhất từ Bộ Doanh nghiệp Irelan
 
 ## 2. Du học (Stamp 2) và ở lại sau tốt nghiệp (Stamp 1G)
 
-Với đa số bạn trẻ chưa có sẵn job offer từ nước ngoài, du học vẫn là cửa dễ vào nhất.
+Với đa số bạn trẻ chưa có sẵn job offer từ nước ngoài, du học vẫn là cách dễ đi nhất.
 
 ### Visa du học (Stamp 2)
 - **[Chứng minh tài chính](/vi/blog/what-is-proof-of-funds/):** với khóa học toàn thời gian kéo dài trên 8 tháng, bạn phải chứng minh có sẵn tối thiểu **10.000 EUR** (~280 triệu đồng) tiền sinh hoạt phí năm đầu, ngoài học phí đã phải đóng đủ.

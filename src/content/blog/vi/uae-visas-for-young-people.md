@@ -4,7 +4,7 @@ description: "Quy định visa UAE (Dubai) 2026: đi làm 2 năm, Green Visa 5 n
 pubDate: 2026-12-25
 ---
 
-Dubai hay Abu Dhabi rất dễ làm người ta mê: lương không đóng thuế thu nhập cá nhân, bay từ Việt Nam tầm 7 tiếng, môi trường quốc tế. Muốn qua làm kiếm tiền vài năm thì cửa khá rộng. Còn ai tính đường lấy thẻ xanh (PR) hay hộ chiếu thứ hai thì nên quay xe sớm, vì UAE gần như không có chuyện đó.
+Dubai hay Abu Dhabi rất dễ làm người ta mê: lương không đóng thuế thu nhập cá nhân, bay từ Việt Nam tầm 7 tiếng, môi trường quốc tế. Muốn qua làm kiếm tiền vài năm thì khá dễ. Còn ai tính đường lấy thẻ xanh (PR) hay hộ chiếu thứ hai thì nên quay xe sớm, vì UAE gần như không có chuyện đó.
 
 Mình gom lại thông tin hiện hành từ cổng chính phủ UAE ([u.ae](https://u.ae/en/information-and-services/visa-and-emirates-id)), Cục Nhập cư Liên bang ([ICP](https://icp.gov.ae/)) và Bộ Nhân lực ([MOHRE](https://www.mohre.gov.ae/)). Tỷ giá tham khảo tháng 12/2026: 1 AED ≈ 7.050 VND; 1 USD ≈ 26.050 VND.
 
@@ -26,7 +26,7 @@ Mình gom lại thông tin hiện hành từ cổng chính phủ UAE ([u.ae](htt
 
 ## 3. Làm việc từ xa: Virtual Work Visa
 
-Nếu bạn đang làm remote cho công ty hoặc khách ở ngoài UAE thì cửa này khá gọn. Ở Dubai nộp qua GDRFA, còn Abu Dhabi và các nơi khác nộp qua ICP:
+Nếu bạn đang làm remote cho công ty hoặc khách ở ngoài UAE thì diện này khá gọn. Ở Dubai nộp qua GDRFA, còn Abu Dhabi và các nơi khác nộp qua ICP:
 
 - **Thời hạn:** 1 năm, tự đứng tên, gia hạn tiếp được nếu vẫn đủ điều kiện.
 - **Thu nhập:** Tối thiểu **3.500 USD/tháng (~91,2 triệu VND)**. Một số trang cũ hoặc diện chủ doanh nghiệp ở Dubai có thể nhắc mốc **5.000 USD/tháng (~130,3 triệu VND)**, nên lúc nộp bạn nhớ chọn đúng nhóm nhân viên hay chủ công ty.

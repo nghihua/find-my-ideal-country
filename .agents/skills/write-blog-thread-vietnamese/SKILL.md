@@ -67,8 +67,10 @@ Vietnamese Threads, grounded in fresh official sources, for
 - **No English-calque / stiff translationese:** read every Vietnamese sentence
   aloud to make sure it sounds like something a Vietnamese person actually
   writes (e.g., avoid awkward phrases like *"tính tiền tỉnh táo và kiểm tra
-  mọi điều kiện mới nhất trực tiếp"* or *"qua bài thi"* instead of *"thi đỗ bài
-  thi"*).
+  mọi điều kiện mới nhất trực tiếp"*, *"qua bài thi"* instead of *"thi đỗ bài
+  thi"*, *"chuyện đó có thật"*, *"một cái bẫy rất gắt"*, or overusing *"cửa"*
+  like *"cửa thực tế nhất"*, *"cửa mở"* to translate *"route/pathway/door"* —
+  use plain words like *cách*, *hướng*, *diện*, *đường*).
 - **No AI cliché contrasts:** avoid *"không chỉ X, mà còn Y"* or excessive
   *"X không phải là Y, mà là Z"* framing.
 - **No stock AI filler / buzzwords:** avoid *hành trình*, *bức tranh toàn cảnh*,

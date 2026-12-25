@@ -21,7 +21,7 @@ Nếu bạn chỉ muốn sang Budapest trải nghiệm sống và làm việc ch
 - **Thu nhập ròng ([net](/vi/blog/gross-vs-net-salary/)) tối thiểu:** **€3.000/tháng (~83,9 triệu VND)** liên tục trong 6 tháng trước khi nộp và phải duy trì trong suốt thời gian ở.
 - **Thời hạn:** 1 năm, gia hạn tối đa thêm 1 năm (không lên PR được).
 
-## 3. EU Blue Card (cửa đi làm để định cư)
+## 3. EU Blue Card (diện đi làm để định cư)
 
 Muốn tính đường dài bằng lao động ở Hungary, bạn cần hướng tới **[EU Blue Card](/vi/blog/what-is-eu-blue-card/)** hoặc thẻ chuyên gia phù hợp:
 

@@ -4,7 +4,7 @@ description: "Luật visa Pháp 2026 cho người trẻ: Passeport Talent và EU
 pubDate: 2026-12-23
 ---
 
-Nhắc tới Pháp, nhiều bạn nghĩ ngay tới học phí công lập rẻ, visa đi lại khắp châu Âu và đường rút ngắn nhập tịch 2 năm sau thạc sĩ. Mấy điều đó có thật, nhưng cửa ải tiếng Pháp giờ đã gắt hơn hẳn: nhập tịch đòi **B2** cả nghe nói đọc viết chứ không còn B1 như trước.
+Nhắc tới Pháp, nhiều bạn nghĩ ngay tới học phí công lập rẻ, visa đi lại khắp châu Âu và đường rút ngắn nhập tịch 2 năm sau thạc sĩ. Mấy điều đó có thật, nhưng yêu cầu tiếng Pháp giờ đã gắt hơn hẳn: nhập tịch đòi **B2** cả nghe nói đọc viết chứ không còn B1 như trước.
 
 Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ France-Visas và Service-Public. Tỷ giá tham khảo: 1 EUR ≈ 27.950 VND.
 
@@ -51,7 +51,7 @@ Giấy tờ dân sự Việt Nam nộp tại Pháp có thể dùng tem [Apostill
 
 ## Tóm gọn cho ai lười đọc
 
-**Pháp vẫn rất đáng cân nhắc nếu bạn chịu học tiếng Pháp nghiêm túc và đi theo hướng thạc sĩ 2 năm để lấy lợi thế rút gọn thời gian chờ quốc tịch. Còn nếu chỉ định nói tiếng Anh thôi thì cửa nhập tịch B2 mới sẽ rất khó qua.**
+**Pháp vẫn rất đáng cân nhắc nếu bạn chịu học tiếng Pháp nghiêm túc và đi theo hướng thạc sĩ 2 năm để lấy lợi thế rút gọn thời gian chờ quốc tịch. Còn nếu chỉ định nói tiếng Anh thôi thì khó qua nổi mức B2 mới khi xin nhập tịch.**
 
 1. Nhắm chương trình thạc sĩ 2 năm nếu muốn hưởng diện rút gọn từ 5 năm xuống **2 năm** cư trú.
 2. Khi đang đi học, bám đúng trần **964 giờ/năm** và tránh làm tự do ngoài hợp đồng lao động.

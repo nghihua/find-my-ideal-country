@@ -32,7 +32,7 @@ Nếu chưa có offer từ Việt Nam nhưng đã tốt nghiệp trình độ sa
 
 ## 3. Du học và bước đệm sau tốt nghiệp
 
-Với người trẻ chưa có offer sẵn từ Thụy Điển, du học đại học/thạc sĩ vẫn là cửa vào quen thuộc nhờ nhiều chương trình giảng dạy bằng tiếng Anh.
+Với người trẻ chưa có offer sẵn từ Thụy Điển, du học đại học/thạc sĩ vẫn là cách đi quen thuộc nhờ nhiều chương trình giảng dạy bằng tiếng Anh.
 
 - **Đi làm thêm khi học:** Sinh viên có thẻ cư trú hợp pháp được đi làm thêm không bị bó cứng một mức giờ/tuần kiểu 20 giờ, nhưng vẫn phải đảm bảo tiến độ học tập chính khóa để gia hạn thẻ.
 - **Sau khi tốt nghiệp:** Có thể xin gia hạn thời gian ở lại tìm việc hoặc khởi nghiệp trước khi chuyển sang work permit đạt đúng ngưỡng lương mới.

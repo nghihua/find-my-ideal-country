@@ -17,7 +17,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ Cơ qu
 
 ## 2. Đường đi làm: Pay Limit Scheme và Positive List
 
-Nếu bạn nhận được offer từ công ty Đan Mạch, hai cửa phổ biến nhất năm 2026 là:
+Nếu bạn nhận được offer từ công ty Đan Mạch, hai diện phổ biến nhất năm 2026 là:
 
 - **Pay Limit Scheme (diện chuẩn):** Mức lương tối thiểu **552.000 DKK/năm (~2,07 tỷ VND)**, tức khoảng **46.000 DKK/tháng (~172,3 triệu VND)**. Điểm hay là không cần bằng cấp đặc thù hay nằm trong danh sách thiếu hụt, miễn làm tối thiểu 30 giờ/tuần.
 - **Supplementary Pay Limit Scheme (diện bổ sung):** Ngưỡng lương hạ xuống **446.000 DKK/năm (~1,67 tỷ VND)**, nhưng công ty phải đăng tuyển trước trên Jobnet và EURES tối thiểu 2 tuần và tùy thuộc tình hình thất nghiệp quốc gia.
@@ -54,7 +54,7 @@ Giấy tờ dân sự từ Việt Nam làm hồ sơ ở Đan Mạch có thể d�
 
 ## Tóm gọn cho ai lười đọc
 
-**Đan Mạch trả lương cao và môi trường sống rất tốt, nhưng cửa nhập tịch 9 năm kèm tiếng B2 khá nặng. Hợp nhất với người có chuyên môn nhắm Positive List hoặc đạt ngưỡng Pay Limit Scheme 552.000 DKK/năm.**
+**Đan Mạch trả lương cao và môi trường sống rất tốt, nhưng mốc nhập tịch 9 năm kèm tiếng B2 khá nặng. Hợp nhất với người có chuyên môn nhắm Positive List hoặc đạt ngưỡng Pay Limit Scheme 552.000 DKK/năm.**
 
 1. Tra xem nghề của bạn có nằm trong **Positive List** mới nhất của SIRI hay không trước khi tính chuyện xin việc.
 2. Nếu đi học, canh chặt đồng hồ **90 giờ/tháng** từ tháng 9 đến tháng 5 để không gặp rắc rối gia hạn.

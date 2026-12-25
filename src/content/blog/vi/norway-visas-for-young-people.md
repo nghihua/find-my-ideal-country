@@ -31,7 +31,7 @@ Còn ai tính tự mở doanh nghiệp riêng ở Na Uy (thường là hộ cá 
 
 ## 3. Đường vòng nhưng dễ tiếp cận hơn: Du học
 
-Chưa có job offer thì du học vẫn là cửa dễ vào nhất, có điều giờ hết miễn phí rồi.
+Chưa có job offer thì du học vẫn là cách dễ đi nhất, có điều giờ hết miễn phí rồi.
 
 - Từ mùa thu 2023, sinh viên ngoài EU/EEA phải đóng học phí ở trường công lập, tùy trường và ngành tầm **50.000 đến hơn 300.000 NOK/năm** (~131 triệu đến hơn 788 triệu đồng; một số ngành đặc thù còn cao hơn).
 - Cộng thêm tiền [chứng minh sinh hoạt phí](/vi/blog/what-is-proof-of-funds/): **170.368 NOK/năm học** (~447 triệu đồng, khoảng **15.488 NOK/tháng**, tức ~40,7 triệu đồng cho 11 tháng). Phí nộp visa du học là **5.400 NOK** (~14,2 triệu đồng).
