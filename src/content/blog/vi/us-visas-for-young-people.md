@@ -18,7 +18,7 @@ Mình gom lại thông tin hiện hành từ Sở Di trú Mỹ ([USCIS](https://
 
 ## 2. Đường du học (F-1) và OPT / STEM OPT
 
-Với đa số người trẻ Việt không có người thân bảo lãnh, du học vẫn là lối đi phổ biến nhất để chạm tới thị trường việc làm Mỹ:
+Với đa số người trẻ Việt không có người thân bảo lãnh, du học vẫn là hướng phổ biến nhất để vào thị trường việc làm Mỹ:
 
 - **Đi làm sau tốt nghiệp (OPT):** sinh viên tốt nghiệp chương trình F-1 được làm tối đa **12 tháng** đúng chuyên ngành.
 - **Gia hạn STEM OPT:** nếu học các ngành Khoa học, Công nghệ, Kỹ thuật hoặc Toán (STEM) và làm cho công ty có đăng ký hệ thống E-Verify, bạn được gia hạn thêm **24 tháng**, tức tổng cộng tối đa **36 tháng** đi làm hợp pháp trước khi buộc phải chuyển sang visa lao động khác.

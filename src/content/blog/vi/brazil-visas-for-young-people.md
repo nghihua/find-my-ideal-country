@@ -58,7 +58,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 Brazil dễ chịu cho dân làm remote thử sống 1 đến 2 năm (**$1.500/tháng hoặc $18.000 tiết kiệm**), nhưng muốn lấy **quốc tịch giữ song tịch** thì phải đi bằng **VITEM V**, kết hôn/có con hoặc đầu tư startup **150.000 BRL**.
 
 1. Nếu đi diện Digital Nomad *VITEM XIV*, coi đó là thời gian trải nghiệm và tìm kết nối địa phương chứ đừng tính sẵn vào mốc PR.
-2. Muốn ở lâu dài bằng đi làm, nhắm hợp đồng **CLT** qua công ty bảo lãnh trên *MigranteWeb* để có đường lên *Prazo Indeterminado*.
+2. Muốn ở lâu dài bằng đi làm, nhắm hợp đồng **CLT** qua công ty bảo lãnh trên *MigranteWeb* để có lộ trình lên *Prazo Indeterminado*.
 3. Nếu nhắm hộ chiếu Brazil, học tiếng Bồ Đào Nha từ sớm để lấy **Celpe-Bras (~B1)**.
 
 Tra cứu quy định mới nhất tại [portaldeimigracao.mj.gov.br](https://portaldeimigracao.mj.gov.br/) và [gov.br/mre](https://www.gov.br/mre/pt-br/embaixada-hanoi).

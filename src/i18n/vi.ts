@@ -198,7 +198,7 @@ export const vi: UIStrings = {
   'reason.visa.prClear':
     'Có lộ trình thường trú (PR) rõ ràng theo số năm hoặc hệ thống điểm',
   'reason.visa.prSelective':
-    'Đường lên thường trú (PR) xét duyệt gắt, có hạn ngạch hoặc không công khai công thức',
+    'Lộ trình thường trú (PR) xét duyệt gắt, có hạn ngạch hoặc không công khai công thức',
   'reason.visa.noDualCitizenship':
     'Nhập tịch tại đây yêu cầu từ bỏ quốc tịch gốc theo luật sở tại',
   'reason.visa.restrictedDualCitizenship':
@@ -370,7 +370,7 @@ export const vi: UIStrings = {
   'visa.years': '{n} năm',
   'visa.fastTrack': 'nhanh {n} năm',
   'visa.prSelective': 'Xét chọn gắt / có chỉ tiêu',
-  'visa.prClosed': 'Không có đường lên',
+  'visa.prClosed': 'Không có lộ trình',
   'visa.prUnknown': 'Chưa có thông tin',
   'visa.dual.allowed': 'Được giữ hộ chiếu cũ',
   'visa.dual.restricted': 'Hạn chế, ít ngoại lệ',

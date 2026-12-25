@@ -29,7 +29,7 @@ Ví dụ thực tế ở hai nước hay được quan tâm:
 
 - **Chuyển việc trong nội khối EU dễ hơn:** sau 12 tháng giữ thẻ ở nước đầu, bạn có thể xin chuyển sang nước EU khác làm việc theo quy trình đơn giản hơn và đi cùng gia đình thuận tiện hơn.
 - **Đi công tác ngắn hạn:** được sang các nước EU tham gia khác để công tác tối đa 90 ngày trong 180 ngày mà không cần visa riêng.
-- **Đường lên thường trú nhanh hơn ở một số nước:** điển hình ở Đức, người giữ EU Blue Card có thể xin thường trú sau **21 đến 27 tháng** tùy trình độ tiếng Đức.
+- **Lộ trình lên thường trú nhanh hơn ở một số nước:** điển hình ở Đức, người giữ EU Blue Card có thể xin thường trú sau **21 đến 27 tháng** tùy trình độ tiếng Đức.
 
 ## Tóm gọn cho ai lười đọc
 

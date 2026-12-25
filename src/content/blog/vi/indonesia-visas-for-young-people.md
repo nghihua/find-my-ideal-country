@@ -11,7 +11,7 @@ Thông tin dưới đây mình tra từ Tổng cục Di trú Indonesia ([imigras
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Indonesia chỉ ký với Úc, chưa có chương trình nào cho Việt Nam.
-- **Visa Remote Worker E33G là đường lên thường trú (KITAP):** Không phải nha. E33G là thẻ tạm trú (KITAS), gia hạn được nhưng **không đổi thẳng lên KITAP** được.
+- **Visa Remote Worker E33G có lên được thường trú (KITAP):** Không phải nha. E33G là thẻ tạm trú (KITAS), gia hạn được nhưng **không đổi thẳng lên KITAP** được.
 - **Nhập tịch Indonesia giữ được hai hộ chiếu:** Không được. Indonesia cấm song tịch với người lớn (chỉ con lai được giữ tạm tới 18 tuổi, trước 21 tuổi phải chọn một).
 - **Dùng được tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Tin vui là có. Indonesia không phản đối Việt Nam gia nhập Công ước Apostille, nên giấy tờ Việt Nam mang qua từ sau 11/9/2026 dùng tem Apostille được luôn (kèm dịch công chứng tại chỗ).
 

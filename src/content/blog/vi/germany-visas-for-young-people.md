@@ -15,7 +15,7 @@ Mình gom lại các quy định hiện hành từ cổng thông tin chính th�
 - **Có thể dùng [Apostille](/vi/blog/apostille-vs-consular-legalization/) để làm giấy tờ đi Đức:** Chưa được nha. Dù Việt Nam đã gia nhập Công ước Apostille từ 11/9/2026, Đức nằm trong số 3 nước (cùng Áo và Séc) đưa ra phản đối chính thức. Giấy tờ Việt Nam nộp đi Đức vẫn phải kiểm tra quy trình hợp pháp hóa lãnh sự riêng trên trang đại sứ quán.
 - **Quốc tịch 3 năm (turbo citizenship):** Ai đọc tin cũ năm 2024 có thể vẫn nhớ diện nhập tịch nhanh 3 năm cho người hòa nhập xuất sắc. Đức đã chính thức **bãi bỏ diện này từ ngày 30/10/2025**.
 
-## 2. Du học nghề kép (Ausbildung): lối đi quen thuộc với người trẻ Việt
+## 2. Du học nghề kép (Ausbildung): hướng đi quen thuộc với người trẻ Việt
 
 Nếu chưa có bằng đại học hoặc muốn học nghề thực tế rồi đi làm luôn, **Ausbildung** (đào tạo nghề kép vừa học vừa làm) là đường được rất nhiều bạn trẻ Việt chọn.
 

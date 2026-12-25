@@ -18,7 +18,7 @@ Trước khi tính gì tiếp, gạch trước 2 diện hay bị hiểu nhầm n
 
 ## 2. Đường chắc ăn nhất: Lao động có tay nghề (Skilled Worker)
 
-Nếu mục tiêu là định cư lâu dài, đây là lối đi thẳng và bền nhất:
+Nếu mục tiêu là định cư lâu dài, đây là hướng thẳng và chắc nhất:
 
 - Có bằng đại học hoặc bằng đào tạo nghề 3 năm được công nhận, kèm job offer đúng chuyên môn ở Na Uy.
 - Lương tối thiểu [trước thuế](/vi/blog/gross-vs-net-salary/) theo mốc UDI (nếu ngành không có thỏa ước tập thể riêng): vị trí cần bằng cử nhân từ **545.400 NOK/năm** (~1,43 tỷ đồng), bằng thạc sĩ từ **624.700 NOK/năm** (~1,64 tỷ đồng).

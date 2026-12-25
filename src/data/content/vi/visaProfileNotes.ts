@@ -80,7 +80,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "postgradBridge": "Từ 1/9/2026 chứng minh 23.448 CAD/năm ngoài Quebec (hết SDS), làm thêm 24 giờ/tuần; PGWP mở cho đại học (CLB/NCLC 7) và cao đẳng thiếu nhân lực (CLB/NCLC 5).",
       "workingHoliday": "Canada có Working Holiday (IEC) nhưng hộ chiếu Việt Nam chưa có trong danh sách."
     },
-    "settlementNote": "Lên PR qua đợt rút Express Entry hoặc chỉ tiêu tỉnh bang PNP. Có PR rồi thì ở thực tế đủ 1.095 ngày (3 năm) trong 5 năm gần nhất, đạt ngôn ngữ cơ bản, qua bài thi công dân là xin quốc tịch và giữ được song tịch.",
+    "settlementNote": "Lên PR qua đợt rút Express Entry hoặc chỉ tiêu tỉnh bang PNP. Có PR rồi thì ở thực tế đủ 1.095 ngày (3 năm) trong 5 năm gần nhất, đạt ngôn ngữ cơ bản, đỗ bài thi công dân là xin quốc tịch và giữ được song tịch.",
     "spouseNote": "Vợ/chồng người giữ Closed Work Permit hoặc PGWP chỉ xin được giấy phép mở nếu người chính làm nghề TEER 0/1 hoặc TEER 2/3 thiếu nhân lực còn hạn từ 16 tháng; du học sinh chỉ mở cho thạc sĩ từ 16 tháng hoặc tiến sĩ."
   },
   "Chile": {
@@ -190,7 +190,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "postgradBridge": "Sinh viên làm thêm tối đa 964 giờ/năm (cấm mở micro-entrepreneur); xong thạc sĩ được xin thẻ RECE ở lại tìm việc hoặc khởi nghiệp.",
       "workingHoliday": "Pháp có Working Holiday với một số nước đối tác nhưng chưa áp dụng cho Việt Nam."
     },
-    "settlementNote": "Thẻ PR 10 năm xét sau 5 năm ở liên tục (trừ thẻ sinh viên) với thu nhập ngang SMIC, tiếng Pháp B1 và thi công dân. Quốc tịch cần 5 năm (còn 2 năm nếu học ≥2 năm lấy bằng đại học/thạc sĩ tại Pháp), có hợp đồng ổn định, tiếng Pháp B2 đủ 4 kỹ năng, qua bài thi 40 câu và giữ được song tịch.",
+    "settlementNote": "Thẻ PR 10 năm xét sau 5 năm ở liên tục (trừ thẻ sinh viên) với thu nhập ngang SMIC, tiếng Pháp B1 và thi công dân. Quốc tịch cần 5 năm (còn 2 năm nếu học ≥2 năm lấy bằng đại học/thạc sĩ tại Pháp), có hợp đồng ổn định, tiếng Pháp B2 đủ 4 kỹ năng, đỗ bài thi 40 câu và giữ được song tịch.",
     "spouseNote": "Vợ/chồng kết hôn hợp pháp của người giữ Passeport Talent hoặc Blue Card được cấp thẻ famille nhiều năm, đi làm hay mở công ty thoải mái."
   },
   "Germany": {
@@ -217,7 +217,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng đi theo người giữ Blue Card hoặc thẻ lao động đủ chuẩn được tự do đi làm, tự kinh doanh ngay. Riêng vợ/chồng diện Digital Nomad không được làm cho chủ tại Hy Lạp."
   },
   "Hungary": {
-    "headline": "Đường lên PR 3 năm khá rõ qua EU Blue Card (lương gộp từ 1.001.048 HUF/tháng), còn White Card và Guest Worker không tính năm định cư.",
+    "headline": "Lộ trình lên PR 3 năm khá rõ qua EU Blue Card (lương gộp từ 1.001.048 HUF/tháng), còn White Card và Guest Worker không tính năm định cư.",
     "routeNotes": {
       "sponsored": "EU Blue Card cần hợp đồng 6+ tháng, bằng đại học 3+ năm (hoặc 5+ năm kinh nghiệm), lương 1.001.048 HUF/tháng (~76,1 triệu VND; y tế/thiếu hụt 800.838 HUF).",
       "remote": "White Card cần thu nhập ròng €3.000/tháng (~83,9 triệu VND) đều 6 tháng trước khi nộp. Ở tối đa 2 năm (1+1), không bảo lãnh gia đình, không tính vào PR.",
@@ -228,7 +228,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng đi cùng người giữ EU Blue Card được nộp gộp trên Enter Hungary để đi làm luôn, không cần xét duyệt thị trường lao động. Còn diện White Card và Guest Worker không bảo lãnh gia đình diện thường được."
   },
   "Iceland": {
-    "headline": "Lương chuyên gia rất cao (900.000 đến 1,4 triệu+ ISK/tháng), nhưng tuyển thẳng ngoài EEA khá hiếm. Đường dễ đi nhất là du học rồi ở lại 18 tháng tìm việc.",
+    "headline": "Lương chuyên gia rất cao (900.000 đến 1,4 triệu+ ISK/tháng), nhưng tuyển thẳng ngoài EEA khá hiếm. Cách dễ nhất là du học rồi ở lại 18 tháng tìm việc.",
     "routeNotes": {
       "sponsored": "Diện chuyên gia trả lương công đoàn 900.000–1.200.000+ ISK/tháng (~185–247 triệu VND; IT/y tế 1,1–1,4 triệu+), số ít chỉ tính thuế 75% thu nhập lúc đầu.",
       "remote": "Iceland có visa remote dài ngày nhưng thực chất chỉ để ở ngắn hạn, không tính năm lên PR hay định cư.",
@@ -270,7 +270,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng sang diện đoàn tụ gia đình được đi làm thuê hay tự kinh doanh luôn ngay khi cầm biên nhận nộp hồ sơ bưu điện, không cần giấy phép lao động riêng."
   },
   "Japan": {
-    "headline": "Đường đi rõ từ Ikusei Shuro/Tokutei Ginou hay Kỹ sư Gijinkoku lên vĩnh trú nhanh 1–3 năm qua điểm HSP, nhưng Nhật không cho giữ song tịch.",
+    "headline": "Lộ trình rõ từ Ikusei Shuro/Tokutei Ginou hay Kỹ sư Gijinkoku lên vĩnh trú nhanh 1–3 năm qua điểm HSP, nhưng Nhật không cho giữ song tịch.",
     "routeNotes": {
       "sponsored": "Diện Gijinkoku cho người bằng đại học/senmon có offer Nhật; đạt HSP (lương từ ~3 triệu JPY/năm) rút vĩnh trú còn 3 năm (70 điểm) hoặc 1 năm (80+ điểm).",
       "unsponsored": "J-Find cho người tốt nghiệp trong 5 năm từ trường top 100 (2+ bảng xếp hạng) sang Nhật 2 năm tìm việc hay khởi nghiệp, cần 200.000 JPY (~32,3 triệu VND).",
@@ -527,14 +527,14 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng theo diện Non-B không tự được đi làm mà phải tự xin Non-B và Work Permit riêng; người đi kèm DTV cũng bị cấm nhận khách hay công ty Thái."
   },
   "United Arab Emirates": {
-    "headline": "UAE miễn thuế thu nhập cá nhân và dễ sang làm qua công ty, Green Visa 5 năm hay Virtual Work 1 năm, nhưng hoàn toàn không có đường lên PR hay quốc tịch.",
+    "headline": "UAE miễn thuế thu nhập cá nhân và dễ sang làm qua công ty, Green Visa 5 năm hay Virtual Work 1 năm, nhưng hoàn toàn không có lộ trình lên PR hay quốc tịch.",
     "routeNotes": {
       "sponsored": "Visa lao động chuẩn 2 năm do công ty bảo lãnh qua MOHRE; đủ bằng Cử nhân và lương từ 15.000 AED/tháng sẽ tự đứng tên Green Visa 5 năm.",
       "unsponsored": "Golden Visa 10 năm đòi lương cơ bản 30.000 AED/tháng hoặc bất động sản 2 triệu AED; Job-Seeker 60–120 ngày cho bậc kỹ năng 1–3 hoặc top 500 đại học.",
       "remote": "Virtual Work Visa 1 năm (ICP hoặc GDRFA Dubai) cần việc ngoài UAE, lương từ 3.500 USD/tháng, bảo hiểm y tế UAE và không tính vào định cư.",
       "postgradBridge": "Không có visa tìm việc tự động sau tốt nghiệp; ra trường cần chủ bảo lãnh, xin Job-Seeker 60–120 ngày hoặc Golden Visa nếu GPA đạt chuẩn."
     },
-    "settlementNote": "UAE không có hệ thống thường trú nhân (PR) truyền thống; kể cả Golden Visa 10 năm vẫn là visa có thời hạn phải gia hạn. Quốc tịch chỉ cấp rất hiếm qua đề cử đặc biệt (cho giữ song tịch), còn đường nhập tịch thông thường gần như đóng.",
+    "settlementNote": "UAE không có hệ thống thường trú nhân (PR) truyền thống; kể cả Golden Visa 10 năm vẫn là visa có thời hạn phải gia hạn. Quốc tịch chỉ cấp rất hiếm qua đề cử đặc biệt (cho giữ song tịch), còn nhập tịch diện thường gần như không mở.",
     "spouseNote": "Lương từ 4.000 AED/tháng (hoặc 3.000 AED kèm chỗ ở) được bảo lãnh vợ/chồng, nhưng người đi kèm phải có Relative Work Permit của MOHRE và NOC mới được đi làm."
   },
   "United Kingdom": {

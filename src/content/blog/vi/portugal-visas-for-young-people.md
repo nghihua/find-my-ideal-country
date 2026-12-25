@@ -17,7 +17,7 @@ Nhưng nếu đọc lại các bài hướng dẫn từ năm 2023 trở về tr�
 
 ## 2. Diện làm việc từ xa: Visa D8 (Digital Nomad)
 
-Nếu bạn đang làm remote hoặc freelance cho công ty/khách hàng ở ngoài Bồ Đào Nha với thu nhập ổn định, **D8** là đường rõ ràng nhất. Ngưỡng thu nhập gắn trực tiếp với lương tối thiểu quốc gia năm 2026 là **920 EUR/tháng** (~25,7 triệu đồng), cụ thể D8 đòi gấp **4 lần**:
+Nếu bạn đang làm remote hoặc freelance cho công ty/khách hàng ở ngoài Bồ Đào Nha với thu nhập ổn định, **D8** là lựa chọn rõ ràng nhất. Ngưỡng thu nhập gắn trực tiếp với lương tối thiểu quốc gia năm 2026 là **920 EUR/tháng** (~25,7 triệu đồng), cụ thể D8 đòi gấp **4 lần**:
 
 - **Người nộp chính:** thu nhập [trước thuế](/vi/blog/gross-vs-net-salary/) tối thiểu **3.680 EUR/tháng** (~103 triệu đồng), chứng minh qua thu nhập trung bình 3 tháng gần nhất.
 - **Người phụ thuộc đi kèm:** vợ/chồng cộng thêm 50% (**1.840 EUR/tháng**, tức ~51,4 triệu đồng); mỗi con nhỏ cộng thêm 30% (**1.104 EUR/tháng**, tức ~30,9 triệu đồng).

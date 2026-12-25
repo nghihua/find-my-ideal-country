@@ -41,6 +41,6 @@ Mỗi nước quy định rất rõ số giờ làm và tiền tiêu vặt để
 
 ## Tóm gọn cho ai lười đọc
 
-Au Pair hợp nhất với các bạn trẻ từ 18 đến 26 tuổi (hoặc tới 30 tùy nước), thích trẻ con, ngân sách chưa nhiều nhưng muốn qua nước ngoài sống thật 1 năm để học tiếng và tự mở đường tiếp (như học nghề hoặc du học tại chỗ). Ngược lại, nếu mục tiêu chính là kiếm tiền hoặc định cư nhanh thì đây không phải lối đi phù hợp.
+Au Pair hợp nhất với các bạn trẻ từ 18 đến 26 tuổi (hoặc tới 30 tùy nước), thích trẻ con, ngân sách chưa nhiều nhưng muốn qua nước ngoài sống thật 1 năm để học tiếng và tự mở đường tiếp (như học nghề hoặc du học tại chỗ). Ngược lại, nếu mục tiêu chính là kiếm tiền hoặc định cư nhanh thì đây không phải lựa chọn phù hợp.
 
 Nhớ kiểm tra kỹ quy định visa Au Pair mới nhất trên trang đại sứ quán hoặc cơ quan di trú của nước bạn định đi trước khi đóng bất kỳ khoản phí nào cho trung gian.

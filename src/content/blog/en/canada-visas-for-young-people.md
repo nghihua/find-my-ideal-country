@@ -17,7 +17,7 @@ Nếu bạn đang đọc lại mấy bài hướng dẫn cũ thì rất dễ b�
 
 ## 2. Du học (Study Permit) và làm việc sau tốt nghiệp (PGWP)
 
-Dù siết hơn xưa, du học rồi chuyển tiếp đi làm vẫn là lối đi phổ biến nhất với người trẻ Việt.
+Dù siết hơn xưa, du học rồi chuyển tiếp đi làm vẫn là hướng phổ biến nhất với người trẻ Việt.
 
 ### Visa du học (Study Permit)
 - **[Chứng minh tài chính](/vi/blog/what-is-proof-of-funds/) (ngoài tỉnh bang Quebec):** từ ngày **1/9/2026**, mức sinh hoạt phí tối thiểu cho 1 người nộp đơn là **23.448 CAD/năm** (~426 triệu đồng), chưa tính học phí năm đầu và vé máy bay. *(Con số này tăng theo từng năm, ví dụ mốc áp dụng từ 1/9/2025 là 22.895 CAD.)*
@@ -56,7 +56,7 @@ Mỗi tỉnh bang có danh sách ngành nghề và điều kiện riêng. Nếu 
 
 ## 5. Quốc tịch
 
-Thông thường bạn đủ điều kiện nộp đơn xin quốc tịch Canada khi đã là **thường trú nhân (PR)** và ở thực tế tại Canada ít nhất **1.095 ngày (3 năm)** trong vòng 5 năm gần nhất, khai thuế đầy đủ, đạt ngôn ngữ cơ bản và qua bài thi quốc tịch. Canada **cho phép giữ song tịch**.
+Thông thường bạn đủ điều kiện nộp đơn xin quốc tịch Canada khi đã là **thường trú nhân (PR)** và ở thực tế tại Canada ít nhất **1.095 ngày (3 năm)** trong vòng 5 năm gần nhất, khai thuế đầy đủ, đạt ngôn ngữ cơ bản và đỗ bài thi quốc tịch. Canada **cho phép giữ song tịch**.
 
 *(Về thủ tục giấy tờ: cả Canada lẫn Việt Nam đều đã tham gia Công ước [Apostille](/vi/blog/apostille-vs-consular-legalization/), giúp việc xác nhận giấy tờ công thuận tiện hơn trước.)*
 

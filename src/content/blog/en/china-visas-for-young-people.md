@@ -25,7 +25,7 @@ Nói thẳng cho dễ hình dung: Trung Quốc không phải nước dễ xin th
 
 Quy trình làm việc khá chặt: công ty xin thư thông báo trước, bạn nộp **visa Z** ở đại sứ quán/lãnh sự quán tại Việt Nam, sang Trung Quốc thì khám sức khỏe và xin thẻ giấy phép lao động trong vòng 15 ngày, rồi đổi sang giấy phép cư trú diện lao động ở công an xuất nhập cảnh trong vòng 30 ngày. Giấy tờ như bằng cấp và lý lịch tư pháp đều phải [hợp pháp hóa lãnh sự](/vi/blog/apostille-vs-consular-legalization/) (hoặc xin chứng nhận Apostille).
 
-## 3. Lối đi mới: Visa K cho người trẻ ngành STEM
+## 3. Diện mới: Visa K cho người trẻ ngành STEM
 
 Từ ngày **1/10/2025**, Trung Quốc mở thêm **visa K** dành riêng cho người trẻ trong lĩnh vực khoa học, công nghệ, kỹ thuật và toán học (STEM).
 

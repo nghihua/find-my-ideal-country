@@ -47,7 +47,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 
 ## Tóm gọn cho ai lười đọc
 
-Argentina vẫn là một trong số ít nước cho đường lên **PR 3 năm, quốc tịch 2 năm và giữ song tịch**. Nhưng đi vào không dễ như lời đồn vì hộ chiếu Việt không dùng được Digital Nomad, lại vướng quy định cấm rời nước trong 2 năm chờ quốc tịch.
+Argentina vẫn là một trong số ít nước có lộ trình **PR 3 năm, quốc tịch 2 năm và giữ song tịch**. Nhưng đi vào không dễ như lời đồn vì hộ chiếu Việt không dùng được Digital Nomad, lại vướng quy định cấm rời nước trong 2 năm chờ quốc tịch.
 
 1. Nếu có nguồn thu thụ động ổn định tầm **1.228 USD/tháng (~32,5 triệu VND)** thì đi **Rentista** là sạch và chắc nhất.
 2. Không có visa Mỹ còn hạn thì chuẩn bị xin visa dán ở Đại sứ quán Argentina tại Hà Nội thay vì trông vào AVE.

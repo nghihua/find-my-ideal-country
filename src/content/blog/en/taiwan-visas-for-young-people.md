@@ -4,7 +4,7 @@ description: "Tổng hợp các đường visa đi Đài Loan cho người trẻ
 pubDate: 2026-12-23
 ---
 
-Đài Loan là một trong những điểm đến gần Việt Nam, chi phí sinh hoạt dễ chịu và có chính sách giữ chân sinh viên quốc tế khá thoáng. Nếu bạn học đại học hoặc thạc sĩ ở Đài Loan rồi ở lại đi làm thì đường lên thẻ cư trú vĩnh viễn (APRC) ngắn hơn hẳn nhiều nước khác.
+Đài Loan là một trong những điểm đến gần Việt Nam, chi phí sinh hoạt dễ chịu và có chính sách giữ chân sinh viên quốc tế khá thoáng. Nếu bạn học đại học hoặc thạc sĩ ở Đài Loan rồi ở lại đi làm thì lộ trình lên thẻ cư trú vĩnh viễn (APRC) ngắn hơn hẳn nhiều nước khác.
 
 Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng quốc gia ([goldcard.nat.gov.tw](https://goldcard.nat.gov.tw/)) và chính sách cư trú mới của Đài Loan. Tiền Việt bên dưới mình quy đổi tạm theo tỷ giá khoảng 791 đồng/TWD (đài tệ) và 26.130 đồng/USD.
 
@@ -41,4 +41,4 @@ Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng q
 
 ## Tóm gọn cho ai lười đọc
 
-Với người trẻ Việt, Đài Loan khá dễ chịu về khoảng cách, chi phí và lộ trình **du học -> ở lại làm 2 năm -> trừ 1 đến 3 năm khi xin thẻ vĩnh viễn APRC**. Còn nếu bạn đã có thu nhập tốt (từ **160.000 TWD/tháng**, ~127 triệu đồng trở lên), **Thẻ Vàng** rất đáng nhắm vì không phụ thuộc công ty bảo lãnh và rút đường lên APRC xuống còn 3 năm. Nhớ kiểm tra lại yêu cầu mới nhất trên [goldcard.nat.gov.tw](https://goldcard.nat.gov.tw/) và trang cơ quan di trú Đài Loan trước khi chuẩn bị hồ sơ.
+Với người trẻ Việt, Đài Loan khá dễ chịu về khoảng cách, chi phí và lộ trình **du học -> ở lại làm 2 năm -> trừ 1 đến 3 năm khi xin thẻ vĩnh viễn APRC**. Còn nếu bạn đã có thu nhập tốt (từ **160.000 TWD/tháng**, ~127 triệu đồng trở lên), **Thẻ Vàng** rất đáng nhắm vì không phụ thuộc công ty bảo lãnh và rút thời gian lên APRC xuống còn 3 năm. Nhớ kiểm tra lại yêu cầu mới nhất trên [goldcard.nat.gov.tw](https://goldcard.nat.gov.tw/) và trang cơ quan di trú Đài Loan trước khi chuẩn bị hồ sơ.

@@ -13,11 +13,11 @@ Tuy vậy, vài năm gần đây Úc siết khá mạnh các yêu cầu về tu�
 - **Cứ nộp hồ sơ là được đi Working Holiday Úc (462):** Không còn kiểu ai nhanh tay thì được. Úc đã áp dụng **bốc thăm (ballot)** trước khi nộp đơn; phải trúng thăm và nhận thư mời thì mới được nộp hồ sơ chính thức.
 - **Tốt nghiệp xong ở Úc chắc chắn ở lại được tới 40–50 tuổi bằng visa 485:** Đã đổi rồi. Giới hạn tuổi của visa tốt nghiệp (Subclass 485) nay là **35 tuổi trở xuống** với phần lớn bằng cấp (chỉ thạc sĩ nghiên cứu và tiến sĩ mới giữ mốc dưới 50).
 - **Đạt 65 điểm là cầm chắc thẻ thường trú (PR):** 65 chỉ là điểm sàn để nộp bày tỏ nguyện vọng (EOI). Nhiều ngành phổ biến trên thực tế đòi điểm cạnh tranh cao hơn rất nhiều mới nhận được thư mời.
-- **Không có visa Digital Nomad:** Úc không cấp visa riêng cho dân làm việc từ xa (Digital Nomad). Nếu dùng visa du lịch thông thường, bạn không có quyền làm việc từ xa dài hạn hay mở đường lên thường trú.
+- **Không có visa Digital Nomad:** Úc không cấp visa riêng cho dân làm việc từ xa (Digital Nomad). Nếu dùng visa du lịch thông thường, bạn không có quyền làm việc từ xa dài hạn hay lên được thường trú.
 
 ## 2. Working Holiday (Subclass 462)
 
-Đây là lối đi nhẹ vốn nhất cho người trẻ muốn trải nghiệm trước khi tính đường dài:
+Đây là diện nhẹ vốn nhất cho người trẻ muốn trải nghiệm trước khi tính đường dài:
 
 - **Chỉ tiêu:** **1.500 suất/năm** cho người Việt xin lần đầu.
 - **Điều kiện chính:** 18 đến 30 tuổi; có bằng đại học/cao đẳng hoặc hoàn thành tối thiểu 2 năm đại học; tiếng Anh cơ bản (như **IELTS 4.5** hoặc **PTE 30**); chứng minh tài chính khoảng **5.000 AUD** (~84,6 triệu đồng) cộng tiền vé máy bay.
@@ -62,7 +62,7 @@ Với đa số bạn trẻ muốn tìm đường ở lại lâu dài, du học r
 
 ## 5. Quốc tịch
 
-Thông thường bạn có thể nộp đơn xin quốc tịch Úc sau **4 năm** cư trú hợp pháp (trong đó ít nhất 12 tháng cuối giữ thẻ thường trú PR), lý lịch sạch và qua bài thi công dân. Úc **cho phép giữ song tịch**.
+Thông thường bạn có thể nộp đơn xin quốc tịch Úc sau **4 năm** cư trú hợp pháp (trong đó ít nhất 12 tháng cuối giữ thẻ thường trú PR), lý lịch sạch và đỗ bài thi công dân. Úc **cho phép giữ song tịch**.
 
 *(Về giấy tờ: cả Úc lẫn Việt Nam đều đã tham gia Công ước [Apostille](/vi/blog/apostille-vs-consular-legalization/), giúp thủ tục công nhận giấy tờ công gọn hơn trước.)*
 
