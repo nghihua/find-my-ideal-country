@@ -25,7 +25,11 @@ Vietnamese Threads, grounded in fresh official sources, for
 2. **Draft in Vietnamese only** using the Threads Việt Nam voice rules below.
    If the user asks to preview the tone, share a draft in chat before writing
    files.
-3. **Save the Vietnamese post** to `src/content/blog/vi/<slug>.md`.
+3. **Save the Vietnamese post** to `src/content/blog/vi/<slug>.md` with a full
+   ISO 8601 `pubDate` timestamp including local time and offset
+   (`YYYY-MM-DDTHH:MM:SS+07:00`, e.g., `date "+%Y-%m-%dT%H:%M:%S+07:00"`) so
+   multiple posts published on the same day sort newest-first by creation time
+   instead of falling back to alphabetical slug order.
 4. **Mirror verbatim to `en`:** copy the exact Vietnamese file to
    `src/content/blog/en/<slug>.md` without translating it. Keeping the post
    Vietnamese-only avoids English phrasing bleeding into the Vietnamese prose.
@@ -88,7 +92,7 @@ Vietnamese Threads, grounded in fresh official sources, for
 ---
 title: "<Clean, punchy title, no 'nha'/'nhé'/'nè' and no em dash>"
 description: "<Concise summary, strictly <= 160 characters>"
-pubDate: YYYY-MM-DD
+pubDate: YYYY-MM-DDTHH:MM:SS+07:00
 ---
 
 <1–2 short hook lines: daydream vs. reality check + source disclaimer>
@@ -141,6 +145,8 @@ Every country visa blog post for young professionals & long-term settlement feed
       parentheses using a live exchange rate stated once near the top
 - [ ] Read aloud in Vietnamese to catch stiff/translationese phrasing
 - [ ] Frontmatter `description` is ≤ 160 characters
+- [ ] Frontmatter `pubDate` includes full time and `+07:00` offset
+      (`YYYY-MM-DDTHH:MM:SS+07:00`)
 - [ ] `src/content/blog/en/<slug>.md` is an exact verbatim copy of
       `src/content/blog/vi/<slug>.md`
 - [ ] `npm run build` exits 0
