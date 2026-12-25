@@ -70,6 +70,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Lên PR EU sau 5 năm ở liên tục kèm thu nhập ổn định và tiếng Đức B1. Quốc tịch cần 10 năm (rút còn 6 năm nếu hòa nhập tốt và có Đức B2), hầu như không cho giữ song tịch.",
     "spouseNote": "Vợ/chồng theo thẻ Đỏ-Trắng-Đỏ hoặc Blue Card được cấp thẻ Red-White-Red Plus, đi làm hay tự kinh doanh thoải mái không cần giấy phép riêng."
   },
+  "Bahrain": {
+    "headline": "Làm việc bảo lãnh qua LMRA, thuế TNCN 0%; chưa có visa làm việc từ xa hay Working Holiday. Định cư dài hạn chủ yếu qua Golden Residency 10 năm.",
+    "routeNotes": {
+      "sponsored": "Công ty bảo lãnh qua LMRA, thuế TNCN 0%, chịu hạn ngạch Bahrainization; được chuyển việc sau 12 tháng nếu báo trước đúng quy định.",
+      "unsponsored": "Golden Residency 10 năm: lương cơ bản TB 2.000 BHD/tháng đủ 5 năm, mua BĐS từ 130.000 BHD (đã giảm) hoặc lương hưu từ 4.000 BHD/tháng.",
+      "postgradBridge": "Visa du học không cho làm thêm, không có visa tìm việc sau tốt nghiệp và không cộng năm định cư; ở lại làm phải có công ty bảo lãnh LMRA."
+    },
+    "settlementNote": "Không có thẻ thường trú tiêu chuẩn ngoài Golden Residency 10 năm. Nhập tịch cần 25 năm cư trú liên tục, giỏi tiếng Ả Rập, không đa quốc tịch.",
+    "spouseNote": "Bảo lãnh vợ/chồng cần lương đăng ký SIO tối thiểu 400 BHD/tháng; vợ/chồng muốn đi làm phải xin giấy phép LMRA riêng (kể cả diện Golden Residency)."
+  },
   "Belgium": {
     "headline": "Bỉ chia lương Single Permit theo 3 vùng (ưu đãi dưới 30 tuổi ở Flanders và Wallonia), mốc 5 năm lên PR và quốc tịch rõ ràng, cho giữ song tịch.",
     "routeNotes": {
@@ -366,6 +376,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Xin vĩnh trú thường mất 10 năm ở Nhật (ít nhất 5 năm đi làm đóng thuế), hoặc 3 năm / 1 năm nếu đủ 70/80 điểm HSP, kèm điều kiện đóng đúng hạn thuế, bảo hiểm và Nenkin. Quốc tịch chỉ cần 5 năm và tiếng Nhật giao tiếp được, nhưng phải bỏ quốc tịch Việt; Nhật chấp nhận tem Apostille.",
     "spouseNote": "Vợ/chồng theo diện Gijinkoku/HSP được xin phép làm thêm tối đa 28 giờ/tuần (muốn làm full-time phải tự đổi sang visa lao động). Diện Tokutei Ginou loại 1 không bảo lãnh gia đình được, chỉ loại 2 mới được."
   },
+  "Kazakhstan": {
+    "headline": "Người Việt được miễn thị thực 30 ngày, có Neo Nomad 3.000 USD/tháng (không tính thường trú) và diện IT Astana Hub lên thẻ 10 năm.",
+    "routeNotes": {
+      "sponsored": "C3 kèm giấy phép lao động theo 4 nhóm hạn ngạch; nhân sự AIFC và Astana Hub được miễn hạn ngạch, thời hạn tối đa 5 năm.",
+      "unsponsored": "Chuyên gia IT qua Astana Hub (B9-1) hoặc nghề khan hiếm (B9) xét thường trú trực tiếp; nhà đầu tư A6 cần 300.000 USD.",
+      "remote": "Neo Nomad B12-1 yêu cầu thu nhập nước ngoài 3.000 USD/tháng, hạn 1+1 năm, cấm làm việc nội địa và không tính thường trú.",
+      "postgradBridge": "Visa học C9 hạn chế làm thêm; không có visa tìm việc sau tốt nghiệp và thời gian học không tính vào thường trú."
+    },
+    "settlementNote": "Thường trú cần 5 năm hợp pháp và ~5,71 triệu KZT (1.320 MCI) hoặc miễn nếu qua IT/nghề hiếm; quốc tịch cấm song tịch và phải thi tiếng Kazakh.",
+    "spouseNote": "Vợ/chồng đi kèm diện C3 không được tự động đi làm; muốn làm việc hợp pháp phải tự xin giấy phép lao động hoặc visa diện miễn trừ riêng."
+  },
   "Laos": {
     "headline": "Lào không có visa làm việc từ xa hay Working Holiday; đi làm hợp pháp cần visa lao động LA-B2 kèm giấy phép MoLSW và hạn ngạch.",
     "routeNotes": {
@@ -428,6 +449,17 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Thường trú dài hạn EU mất 5 năm liên tục trên thẻ đi làm (trừ sinh viên và Nomad), học khóa I Belong và thi tiếng Maltese MQF Level 2 (A2). Quốc tịch theo luật là 5 năm trong 7 năm (tiếng Anh hoặc Maltese), cho giữ song tịch, nhưng xét duyệt tùy nghi nên thực tế thường lâu hơn.",
     "spouseNote": "Single Permit thường đợi 1 năm và đạt lương ròng ~€22.728/năm (hoặc luồng nhanh KEI/SEI từ €50.000/năm gộp) để bảo lãnh vợ/chồng, nhưng vợ/chồng vẫn phải xin giấy phép lao động riêng. Thẻ phụ thuộc Nomad không được làm cho chủ Malta."
   },
+  "Mauritius": {
+    "headline": "Lương tối thiểu 50.000 MUR/tháng mở diện lao động chuyên môn; Premium Visa miễn phí 1 năm cho làm từ xa nhưng không tính vào định cư.",
+    "routeNotes": {
+      "sponsored": "Chủ lao động bảo lãnh Occupation Permit (Professional), lương cơ bản tối thiểu 50.000 MUR/tháng (1.069 USD), tính vào mốc 5 năm xin thường trú 20 năm.",
+      "unsponsored": "Tự kinh doanh (Self-Employed OP) cần chuyển vốn ban đầu 50.000 USD, doanh thu năm 3 từ 2 triệu MUR; diện Investor cần 100.000 USD, đều tính thường trú.",
+      "remote": "Premium Visa miễn phí, hạn 1 năm gia hạn được, cần thu nhập nước ngoài 1.500 USD/tháng; cấm làm cho công ty nội địa và không tính ngày định cư.",
+      "postgradBridge": "Sinh viên tốt nghiệp đại học tại Mauritius nộp YPOP trong 6 tháng, lương tối thiểu 25.000 MUR/tháng (535 USD), hạn tối đa 3 năm và chuyển tiếp OP."
+    },
+    "settlementNote": "Từ cải cách 2025/2026 cần 5 năm giữ OP để xin thường trú 20 năm (không thi ngoại ngữ); nhập tịch cần 5 đến 7 năm, biết tiếng Anh/Pháp, cho hai quốc tịch.",
+    "spouseNote": "Vợ hoặc chồng giữ thẻ phụ thuộc không được tự động đi làm; cần tự xin Occupation Permit riêng hoặc để chủ lao động bảo lãnh Work Permit."
+  },
   "Mexico": {
     "headline": "Không có visa Digital Nomad riêng; dân remote dùng Residente Temporal (4 năm lên PR không thi tiếng), nhưng nhập tịch phải bỏ quốc tịch cũ.",
     "routeNotes": {
@@ -480,6 +512,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR cần 3 năm giữ thẻ đủ chuẩn, thu nhập tự trang trải (~341.373 NOK/năm), đỗ nói tiếng Na Uy A2 và bài thi xã hội. Quốc tịch cần ở 8 trong 11 năm (hoặc 6 trong 10 năm nếu lương cao) kèm tiếng Na Uy B1; từ 1/1/2020 cho phép giữ song tịch.",
     "spouseNote": "Vợ/chồng sang đoàn tụ theo người giữ Skilled Worker (đạt chuẩn thu nhập 3,2G) được đi làm thoải mái mọi ngành mà không cần giấy phép lao động riêng."
+  },
+  "Oman": {
+    "headline": "Chưa thu thuế TNCN đến hết 2027 (từ 2028 áp 5% trên phần vượt 42.000 OMR/năm), nhưng không có visa làm từ xa, không PR và quốc tịch cần 15 năm.",
+    "routeNotes": {
+      "sponsored": "Cần chủ bảo lãnh cấp Employment Visa và thẻ cư trú; bị siết hạn ngạch Omanisation (hơn 200 nghề cấm người ngoại, gồm cả CNTT từ 2025 đến 2027).",
+      "unsponsored": "Không có visa tìm việc hay tự do. Golden Residency 10 năm cần đầu tư từ 200.000 OMR (~520.000 USD) vào BĐS ITC, cổ phiếu, trái phiếu hoặc gửi 5 năm.",
+      "postgradBridge": "Trường bảo lãnh Student Visa 1 đến 2 năm, không cho làm thêm tự do, không có visa ở lại tìm việc sau tốt nghiệp và không tính năm định cư."
+    },
+    "settlementNote": "Không có PR từ đi làm. Luật Quốc tịch mới (Sắc lệnh 17/2025) giảm còn 15 năm cư trú liên tục (trước là 20 năm), thạo tiếng Ả Rập, cấm hai quốc tịch.",
+    "spouseNote": "Cổng ROP ghi lương bảo lãnh 600 OMR/tháng (thực tế có đợt hạ còn 300 OMR theo ngành) kèm hợp đồng nhà. Vợ/chồng cần giấy phép lao động riêng để đi làm."
   },
   "Panama": {
     "headline": "Việt Nam không có diện Friendly Nations hay Working Holiday; Digital Nomad cần 36.000 USD/năm (9+9 tháng, không tính PR) và nhập tịch bắt bỏ quốc tịch cũ.",
@@ -670,6 +712,16 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Thường trú mở sau 5 năm ở liên tục. Quốc tịch với người Việt cần 10 năm liên tục, thi tiếng DELE A2 và văn hóa CCSE, đồng thời phải ký cam kết bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo diện Digital Nomad hay EU Blue Card được cấp thẻ cho phép đi làm thuê, tự doanh hoặc làm remote thoải mái mà không cần giấy phép riêng."
+  },
+  "Sri Lanka": {
+    "headline": "Khó ở lại lâu dài: visa làm việc từ xa đã mở nhưng không tính thâm niên định cư, đi làm thuê cần bảo lãnh và không có lộ trình thường trú chuẩn.",
+    "routeNotes": {
+      "sponsored": "Doanh nghiệp xin thư giới thiệu từ bộ chủ quản hoặc BOI, cấp từng năm và gia hạn được, nhưng không mở quyền thường trú chuẩn.",
+      "unsponsored": "Visa nhà đầu tư mới cần 100.000 USD cho 5 năm hoặc 200.000 USD cho 10 năm; gói nghỉ hưu từ 55 tuổi yêu cầu gửi 15.000 USD và 1.500 USD mỗi tháng.",
+      "remote": "Thị thực làm việc từ xa đã vận hành, yêu cầu thu nhập nước ngoài 2.000 USD mỗi tháng, phí 500 USD mỗi năm, cấm làm việc nội địa và không tính định cư."
+    },
+    "settlementNote": "Không có lộ trình làm việc lên thường trú chuẩn. Quốc tịch rất hạn chế theo xét duyệt, hai quốc tịch chỉ dành cho người gốc Sri Lanka.",
+    "spouseNote": "Người phụ thuộc theo diện lao động hoặc du học không được phép làm việc nếu chưa tự xin thị thực lao động riêng do công ty bảo lãnh."
   },
   "Sweden": {
     "headline": "Thụy Điển đã nâng sàn lương work permit lên 34.470 SEK/tháng (90% trung vị) và đẩy mốc quốc tịch lên 8 năm kèm thi tiếng, kiến thức xã hội.",

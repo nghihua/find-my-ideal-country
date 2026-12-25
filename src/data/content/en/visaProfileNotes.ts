@@ -70,6 +70,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "EU permanent residency takes 5 continuous years with steady income and B1 German. Citizenship takes 10 years (6 with strong integration and B2 German) and generally bans dual nationality.",
     "spouseNote": "Spouses of Red-White-Red Card or EU Blue Card holders get a Red-White-Red Card Plus, allowing free employment or self-employment without a separate work permit."
   },
+  "Bahrain": {
+    "headline": "LMRA employer sponsorship offers 0% personal income tax; no digital nomad or working holiday visa. Long-term stay centers on the 10-year Golden Residency.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored via LMRA with 0% personal income tax and Bahrainization quotas; workers may transfer employers after 12 months with proper notice.",
+      "unsponsored": "10-year renewable Golden Residency: BHD 2,000/mo avg basic salary (5 yrs), BHD 130,000 property (reduced from 200k), or BHD 4,000/mo retiree pension.",
+      "postgradBridge": "Student residence prohibits work, with no post-study job-seeker visa or PR credit; graduates need an LMRA employer sponsor to transition to work."
+    },
+    "settlementNote": "No standard PR card beyond the 10-year renewable Golden Residency. Citizenship requires 25 years continuous stay, fluent Arabic, Royal decree, no dual status.",
+    "spouseNote": "Family sponsorship needs BHD 400/mo SIO-registered salary; spouses need a separate LMRA work permit to work locally (including Golden Residency dependents)."
+  },
   "Belgium": {
     "headline": "Belgium splits Single Permit pay floors across 3 regions (discounted under 30 in Flanders and Wallonia), with a clear 5-year path to PR, citizenship, and dual nationality.",
     "routeNotes": {
@@ -366,6 +376,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "Standard PR takes 10 years (5+ taxpaying years), or 3 years / 1 year via 70/80 HSP points with clean on-time tax, insurance, and Nenkin records. Citizenship takes 5 years with everyday Japanese, requires renouncing original nationality, and Japan accepts Apostille documents.",
     "spouseNote": "Spouses on Gijinkoku or HSP dependent visas can get permission to work up to 28 hrs/wk year-round (or switch to a work visa for full-time). SSW 1 holders can’t bring dependents at all, unlike SSW 2."
   },
+  "Kazakhstan": {
+    "headline": "Vietnamese passports get 30-day visa-free entry, a $3,000/mo Neo Nomad visa (no PR credit), and a 10-year IT PR track via Astana Hub.",
+    "routeNotes": {
+      "sponsored": "C3 work visa uses a 4-category quota and permit; AIFC and Astana Hub employers are quota-exempt with visas up to 5 years.",
+      "unsponsored": "Astana Hub IT specialists (B9-1) and scarce-skill professionals (B9) get direct PR tracks; the A6 Golden Visa requires $300,000 USD.",
+      "remote": "Neo Nomad B12-1 requires $3,000/mo foreign income for 1+1 years, prohibits local work, and accrues zero PR credit.",
+      "postgradBridge": "C9 student visas restrict work; there is no post-study job-seeker visa and study time does not count toward PR."
+    },
+    "settlementNote": "PR takes 5 years plus 1,320 MCI (~5.71M KZT) or direct entry via IT/scarce skills; citizenship bans dual nationality and requires a Kazakh exam.",
+    "spouseNote": "Dependent C3 spouses cannot work automatically and must obtain their own employer-sponsored work permit or exempt status."
+  },
   "Laos": {
     "headline": "Laos offers no digital nomad or Working Holiday visa; formal employment requires an LA-B2 labor visa, MoLSW work permit, and foreign labor quota.",
     "routeNotes": {
@@ -428,6 +449,17 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     "settlementNote": "EU Long-Term Residence takes 5 continuous years on qualifying work permits (excluding study and Nomad), the I Belong course, and MQF Level 2 (A2) Maltese. Statutory naturalization is 5 years in 7 (English or Maltese) with dual citizenship allowed, though ministerial discretion makes approval uncertain and often slower.",
     "spouseNote": "Standard Single Permit holders usually wait 1 year and need ~€22,728/yr net (€50,000+ gross for KEI/SEI fast-track) to sponsor a spouse, who still needs a separate work permit. Nomad dependents cannot work locally."
   },
+  "Mauritius": {
+    "headline": "MUR 50,000/month unlocks the Professional Occupation Permit; the free 1-year Premium Visa covers remote work but gives zero PR credit.",
+    "routeNotes": {
+      "sponsored": "Employer-sponsored Occupation Permit (Professional) requires MUR 50,000/month (~$1,069) basic salary after 2025/2026 reforms and counts toward the 20-year PRP.",
+      "unsponsored": "Self-Employed OP requires $50,000 initial transfer (MUR 2M turnover by yr 3); Investor OP requires $100,000 (MUR 5M by yr 3). Both count toward PR.",
+      "remote": "Premium Travel Visa is free for 1 year (renewable) with $1,500/month foreign income; no local labor-market work and zero credit toward Permanent Residence.",
+      "postgradBridge": "Local graduates apply for YPOP within 6 months of results with MUR 25,000/month (~$535) salary; up to 3 years validity and transitions to standard OP."
+    },
+    "settlementNote": "2025/2026 reforms extended the 20-year PRP wait from 3 to 5 years (no language test). Naturalisation takes 5 to 7 years, English or French, dual allowed.",
+    "spouseNote": "Dependent spouses do not get automatic work rights; they must obtain their own Occupation Permit or an employer-sponsored Work Permit before working."
+  },
   "Mexico": {
     "headline": "No standalone Digital Nomad visa; remote workers use Residente Temporal (4-year PR, no exam), though naturalizing requires renouncing your old passport.",
     "routeNotes": {
@@ -480,6 +512,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "PR takes 3 qualifying years, self-supporting income (~341,373 NOK/yr), A2 spoken Norwegian, and a social studies test. Citizenship takes 8 of 11 years (or 6 of 10 with high income) plus Norwegian B1, and dual citizenship has been allowed since 1/1/2020.",
     "spouseNote": "Once granted family reunification linked to a Skilled Worker meeting the 3.2G income floor, a spouse can work in any industry without a separate work permit."
+  },
+  "Oman": {
+    "headline": "0% personal income tax until 2028 (then 5% above OMR 42,000/year), but no digital nomad visa, no standard PR, and 15 years to citizenship.",
+    "routeNotes": {
+      "sponsored": "Requires employer sponsorship for an Employment Visa and Resident Card; tight Omanisation quotas reserve 200+ job titles for citizens, expanding into IT through 2027.",
+      "unsponsored": "No job-seeker or freelance visa. The 10-year Golden Residency (updated Sept 2025) requires at least OMR 200,000 (~USD 520,000) in ITC property, equity, bonds, or a 5-year deposit.",
+      "postgradBridge": "Licensed institutions sponsor 1–2 year Student Visas with no automatic work rights, no post-study job-seeker permit, and no credit toward settlement."
+    },
+    "settlementNote": "No standard work-to-PR path exists. Royal Decree 17/2025 cut naturalization from 20 to 15 years of continuous residence, requiring Arabic fluency and no dual citizenship.",
+    "spouseNote": "ROP’s English portal lists an OMR 600/month salary floor (reportedly lowered to OMR 300 in some categories) plus a lease; spouses need a separate work permit to work."
   },
   "Panama": {
     "headline": "Vietnam is excluded from Friendly Nations and Working Holiday; Remote Worker visa needs $36k/year (9+9 mo, no PR credit), and naturalization bans dual citizenship.",
@@ -670,6 +712,16 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "Long-term PR comes after 5 continuous years. Vietnamese citizens need 10 continuous years for citizenship, DELE A2 and CCSE exams, and must sign a renunciation of prior nationality.",
     "spouseNote": "Spouses joining Digital Nomad or EU Blue Card holders get residence cards with full rights to work, self-employ, or work remotely without a separate permit."
+  },
+  "Sri Lanka": {
+    "headline": "No standard work-to-PR path: the Digital Nomad Visa is live at $2,000/month but gives no PR credit, and sponsored work renews annually.",
+    "routeNotes": {
+      "sponsored": "Employer secures a line-ministry or BOI recommendation; renewed annually with no direct PR clock.",
+      "unsponsored": "Investor Visa requires $100,000 (5 yrs) or $200,000 (10 yrs); My Dream Home (55+) needs a $15,000 deposit plus $1,500/month.",
+      "remote": "Digital Nomad Visa is live: $2,000/month foreign remittance, ~$500/year fee, renewable annually, no local work, and zero PR credit."
+    },
+    "settlementNote": "No standard work-to-PR route; PR targets descent, spouses of citizens, or legacy investors. Citizenship is discretionary and dual status is for former Sri Lankans only.",
+    "spouseNote": "Dependents of foreign workers or students cannot work unless they obtain their own employer-sponsored employment residence visa."
   },
   "Sweden": {
     "headline": "Sweden raised its work-permit salary floor to SEK 34,470/month (90% of median) and extended citizenship to 8 years with language and civics tests.",

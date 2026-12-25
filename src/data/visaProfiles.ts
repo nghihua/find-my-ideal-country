@@ -301,6 +301,55 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Bahrain": {
+    "blogSlug": "bahrain-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "LMRA Work Permit",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Golden Residency (10-yr)",
+        "incomeFloorUsd": 5319,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Residence → Employer LMRA",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "selective-or-quota",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 25,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.evisa.gov.bh/",
+      "https://www.lmra.gov.bh/",
+      "https://www.goldenresidency.gov.bh/",
+      "https://www.npra.gov.bh/",
+      "https://www.bahrain.bh/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Belgium": {
     "blogSlug": "belgium-visas-for-young-people",
     "routes": {
@@ -1604,6 +1653,60 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Kazakhstan": {
+    "blogSlug": "kazakhstan-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "C3 Work Visa (Quota / AIFC / Astana Hub)",
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "B9-1 Astana Hub IT / B9 Scarce Skill / A6 Investor",
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Neo Nomad Visa (B12-1)",
+        "incomeFloorUsd": 3000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "C9 Student → Employer C3 Switch",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 5,
+      "citizenshipYearsFastTrack": 3,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://egov.kz/",
+      "https://www.gov.kz/",
+      "https://vmp.gov.kz/",
+      "https://invest.gov.kz/",
+      "https://astanahub.com/",
+      "https://aifc.kz/",
+      "https://oq.gov.kz/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Laos": {
     "blogSlug": "laos-visas-for-young-people",
     "routes": {
@@ -1887,6 +1990,61 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     ],
     "verifiedAt": "2026-12-25"
   },
+  "Mauritius": {
+    "blogSlug": "mauritius-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Occupation Permit (Professional)",
+        "incomeFloorUsd": 1069,
+        "countsTowardPr": true
+      },
+      "unsponsored": {
+        "status": "available",
+        "programLabel": "Self-Employed / Investor OP",
+        "savingsFloorUsd": 50000,
+        "countsTowardPr": true
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Premium Travel Visa",
+        "incomeFloorUsd": 1500,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "available",
+        "programLabel": "Young Professional OP (YPOP)",
+        "postStudyMonths": 36,
+        "incomeFloorUsd": 535,
+        "countsTowardPr": true
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "clear",
+      "prYearsStandard": 5,
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 7,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://www.edbmauritius.org/",
+      "https://passport.govmu.org/",
+      "https://workpermit.mu/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.bom.mu/",
+      "https://www.mra.mu/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
   "Mexico": {
     "blogSlug": "mexico-visas-for-young-people",
     "routes": {
@@ -2120,6 +2278,55 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "unknown",
     "sources": [
       "https://www.udi.no/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Oman": {
+    "blogSlug": "oman-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "available",
+        "programLabel": "Employment Visa / Resident Card",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Golden Residency (10-yr)",
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "closed"
+      },
+      "postgradBridge": {
+        "status": "limited",
+        "programLabel": "Student Visa (No Job-Seeker)",
+        "countsTowardPr": false
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "none",
+      "citizenshipYearsStandard": 15,
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "not-allowed"
+    },
+    "spouseWorkRights": "conditional",
+    "apostilleForVietnam": "accepted",
+    "sources": [
+      "https://evisa.rop.gov.om",
+      "https://www.rop.gov.om",
+      "https://www.gov.om",
+      "https://experienceoman.om",
+      "https://www.taxoman.gov.om",
+      "https://decree.om",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.pwc.com"
     ],
     "verifiedAt": "2026-12-25"
   },
@@ -2981,6 +3188,53 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     "apostilleForVietnam": "accepted",
     "sources": [
       "https://www.inclusion.gob.es/"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  "Sri Lanka": {
+    "blogSlug": "sri-lanka-visas-for-young-people",
+    "routes": {
+      "sponsored": {
+        "status": "limited",
+        "programLabel": "Employment Residence Visa (BOI / Line Ministry)",
+        "countsTowardPr": false
+      },
+      "unsponsored": {
+        "status": "limited",
+        "programLabel": "Investor Residence Visa / My Dream Home (55+)",
+        "savingsFloorUsd": 100000,
+        "countsTowardPr": false
+      },
+      "remote": {
+        "status": "available",
+        "programLabel": "Digital Nomad Visa",
+        "incomeFloorUsd": 2000,
+        "countsTowardPr": false
+      },
+      "postgradBridge": {
+        "status": "closed"
+      },
+      "vocational": {
+        "status": "unknown"
+      },
+      "workingHoliday": {
+        "status": "closed"
+      }
+    },
+    "settlement": {
+      "prFeasibility": "closed",
+      "prLanguageCefr": "unknown",
+      "citizenshipLanguageCefr": "unknown",
+      "dualCitizenship": "restricted"
+    },
+    "spouseWorkRights": "no-work-or-no-dependents",
+    "apostilleForVietnam": "non-member",
+    "sources": [
+      "https://www.immigration.gov.lk/",
+      "https://eta.gov.lk/",
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "https://www.cbsl.gov.lk/",
+      "https://www.vietcombank.com.vn/"
     ],
     "verifiedAt": "2026-12-25"
   },
