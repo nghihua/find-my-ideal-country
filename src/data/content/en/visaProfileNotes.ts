@@ -1607,4 +1607,94 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Five consecutive years of lawful stay qualify for discretionary Long-Term Resident PR ($1,500 USD plus $50 online fee, local sponsor required, no language exam). Under the Citizenship (Amendment) Act 2023, naturalization requires 10 years’ ordinary residence (up from 5-in-10), conversational English, Pijin, or a local vernacular, and permits dual citizenship (though dual citizens cannot sit in Parliament).",
     spouseNote: "Accompanying spouses on a Foreign National Dependant Visa (Form 9) hold residence rights only and must independently secure an employer-sponsored Work Permit from the Commissioner of Labour to work locally.",
   },
+  Comoros: {
+    headline: "Vietnamese passports get a 30 EUR Visa on Arrival (up to 45 days) and need consular legalisation; no remote, post-study, or working holiday route exists, and Law 26-012/AU was promulgated on 22 December 2026.",
+    routeNotes: {
+      sponsored: "Under Article 150 of the Labour Code (Law 12-012/AU), employers cannot hire or keep a foreign national without a carte spéciale de travailleur étranger, paired with a 1-year renewable carte de séjour via DGPSN (long-stay visa conversion ~240 EUR; medical certificate and residence proof required).",
+      unsponsored: "No job-seeker, points, or passive-income visa exists; founders can incorporate a 100%-foreign OHADA SARL through ANPI Comores (100,000 KMF / ~203 EUR / ~$217 USD minimum capital) to apply for an entrepreneur carte de séjour, while Comoros’s 2008 economic-citizenship scheme was halted after 2018.",
+    },
+    settlementNote: "DGPSN issues a 10-year renewable carte de résident with no published CEFR exam, historically decided case-by-case in the Council of Ministers under Law 88-025 (replaced on 22 December 2026 by Law 26-012/AU, implementing decrees pending). Law 79-12 requires 10 years’ habitual residence for naturalization (5 years if born locally, married to a Comorian with 10 years’ marital cohabitation per the 2017 amendment, or for major service) plus community assimilation; Article 51 restricts voluntary dual citizenship.",
+    spouseNote: "Dependent family residence status covers stay only; because Labour Code Article 150 bars employing any foreigner without a carte spéciale de travailleur étranger, a spouse needs a separate employer-sponsored work permit to work locally.",
+  },
+  'Sao Tome and Principe': {
+    headline: "Ordinary Vietnamese passports need an e-Visa (€20) unless holding a valid US/Schengen/Canadian visa (15 days visa-free). No DN visa, but 5-year PR, 5-year citizenship, CBI ($90k), and Vietnamese Apostilles apply.",
+    routeNotes: {
+      sponsored: "Employer-sponsored work residence (Law No. 5/2008 Art. 35) requires a written contract (initial max 3 years), prior Labour Ministry approval, and a work visa (1,470 STN / €60; 5,000 STN residence card); tourist and student visas cannot convert locally.",
+      unsponsored: "Independent professional or business residence (Law No. 5/2008 Art. 36) counts toward PR upon company, tax, and social-security setup; Decree-Law No. 07/2025 also grants direct CBI citizenship from a $90,000 FNT donation ($95,000 family up to 4) without residency.",
+    },
+    settlementNote: "Permanent residence (Art. 53) and naturalization (Law No. 7/2022 Art. 10) both require 5 years of lawful residence and sufficient Portuguese (no CEFR tier set). Recognized de facto partners qualify in 3 years (spouses in 5); dual citizenship is allowed up to 2 foreign nationalities.",
+    spouseNote: "Family reunification (Law No. 5/2008 Art. 39) normally requires the sponsor to hold 1+ year of legal residence, adequate housing, and income. Dependent status allows stay only; spouses need separate Labour Ministry authorization and an employer-sponsored permit to work locally.",
+  },
+  'Guinea-Bissau': {
+    headline: "Ordinary Vietnamese passports need a pre-approved e-Visa or embassy visa plus Yellow Fever vaccination, and Guinea-Bissau is outside the Apostille Convention; no nomad, post-study, or Working Holiday visa exists, while citizenship opens after 6 years with dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Under the 2022 Labour Code (Law 7/2022), employers must justify hiring non-ECOWAS staff and get the written contract pre-approved by the Labour Inspectorate (IGT) before work starts, paired with a work visa and renewable DGMF Cartão de Residência.",
+      unsponsored: "No job-seeker or passive visa exists; foreign founders can incorporate a 100%-owned OHADA SARL or SUARL at the CFE one-stop shop (no statutory minimum capital for standard SARLs) to apply for a renewable DGMF residence card.",
+    },
+    settlementNote: "Ordinary immigration law issues renewable temporary Cartão de Residência cards with no published statutory PR timeline in primary texts. Under Law 6/2010 and Decree-Law 6/2011, naturalisation requires 6 years’ legal residence (or 3 years’ marriage plus 1 year of residence), minimal Portuguese or Creole, and allows dual citizenship.",
+    spouseNote: "Dependent spouses under family reunification receive a residence-only Cartão de Residência with no automatic open work rights; local employment requires their own employer-sponsored contract approved by IGT (or an independent business registration).",
+  },
+  'Equatorial Guinea': {
+    headline: "Vietnamese tourists apply online via e-Visa ($75 subtotal, Yellow Fever proof mandatory), while long-term settlement is steep: 20-year PR, 40-year citizenship, and no dual nationality.",
+    routeNotes: {
+      sponsored: "Foreign employees need a registered contract and Ministry of Labor work permit (Type A short-term, Type B 1–2 years, or Type C 3 years) under Law 4/2021 (amended by Law 6/2026) and Ley Orgánica 3/2010, subject to local-hire priority and sector quotas.",
+      unsponsored: "No job-seeker visa exists; self-employed professionals (cuenta propia) and foreign investors must obtain Ministry of Labor work authorization and residence approval alongside local commercial registration.",
+    },
+    settlementNote: "Permanent residence under Ley Orgánica 3/2010 (Art. 29) requires 20 years of uninterrupted habitual residence (or 30 years of continuous temporary residence) with no language test. Under Law No. 3/2011, citizenship takes 40 years of continuous residence (10 years for spouses married and cohabiting, or locally born children at age 18), knowledge of Spanish and a national language, and renunciation of prior nationality.",
+    spouseNote: "Legal residents may sponsor spouses for family reunification with proof of housing and income, but under Ley Orgánica 3/2010 (Art. 32) spouses must still obtain their own separate Ministry of Labor work permit to take paid employment.",
+  },
+  'Sierra Leone': {
+    headline: "No digital nomad, post-study work, or Working Holiday visa; Vietnamese citizens enter via evisa.sl (~$80–$85), work permits cost SLE 15,000/year, and ordinary naturalization takes 15 years.",
+    routeNotes: {
+      sponsored: "Employer-sponsored Work and Residence Permits run via the Unified Permit Portal and require NCRA non-national ID registration; the 2024 Regulations set formal non-ECOWAS work permits at SLE 15,000 (~$636 USD/year), renewable annually with no time-based PR track.",
+      unsponsored: "Approved business founders can seek a renewable Investor Permit (up to 5 years) through NIB and SLID, while Go-for-Gold (rebranded Go-for-Growth) investment PR/citizenship tracks lack published fee schedules on official .gov.sl portals.",
+    },
+    settlementNote: "Sierra Leone’s 1965 Non-Citizens Act offers only annual temporary permits rather than a standard time-accrued PR card. Under the 1973 Citizenship Act, ordinary naturalization takes 15 years for non-African-descent applicants (8 years if of Negro African descent) with knowledge of a local language in current use; dual citizenship is allowed under the 2006 Amendment Act, though Sierra Leone is outside the Hague Apostille Convention.",
+    spouseNote: "Dependent spouses can hold a family residence permit after NCRA registration, but residency does not grant automatic work rights; spouses need their own employer-sponsored Work Permit via MOELSS.",
+  },
+  Liberia: {
+    headline: "Vietnamese travelers use Liberia’s $102.50 e-VOA with mandatory yellow fever proof; formal work permits jumped to $3,000/yr, with no general PR and citizenship barred to non-Negro applicants.",
+    routeNotes: {
+      sponsored: "Employers must pass a local labor-market test for a Ministry of Labour Work Permit (formal-sector Category A fees rose to $3,000/year in Sept 2025; NGO/charity Category D stays $200) plus an LIS Resident Permit ($750 first issue).",
+      unsponsored: "No job-seeker visa exists. Under Liberia’s Investment Act of 2010, 100% foreign enterprises face a $500,000 capital floor ($300,000 for joint ventures with ≥25% Liberian equity), while small retail trades are reserved for citizens.",
+    },
+    settlementNote: "Foreign residents remain on annual renewable Resident Permits under Chapter 6 of the Aliens and Nationality Law with no standard work-based PR card. Article 27(b) of the Constitution bars non-Negro nationals from naturalizing; the 2022 amendment allows dual citizenship for natural-born Liberians, and Liberia accepts Vietnam’s Apostille.",
+    spouseNote: "Dependent Resident Permits grant stay only; spouses must secure an employer sponsor and their own Ministry of Labour Work Permit to work locally (spouses of Liberian citizens qualify for a reduced $200 Category D fee).",
+  },
+  Mauritania: {
+    headline: "Vietnamese passports need a pre-approved ANRPTS e-Visa (55 EUR / 60 USD cash on arrival) and consular legalization; no remote-work, post-study, or standard PR card exists, though citizenship opens after 10 years with dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Employers file via Rokhsa under Decree No. 2022-022 after a Mauritanisation labor-market check; Permis A runs up to 1 year (renewable once), paired with a 1–5 year biometric Carte de Résident (Decree 2024-042), while Permis B (4 years) and Permis C require 5+ years of legal stay or reciprocity.",
+      unsponsored: "No job-seeker, points, or passive-income visa exists; foreign founders can register a 100%-owned SARL or SUARL via the Guichet Unique under Investment Code Law No. 2025-006 (or Nouadhibou Free Zone) and apply for work clearance plus a renewable Carte de Résident.",
+    },
+    settlementNote: "Mauritania has no statutory permanent residence card; Decree No. 2024-042 caps the renewable biometric Carte de Résident at 1–5 years without indefinite PR status. Naturalization under Law No. 61-112 (as amended by Law 2010-023) requires 10 years of habitual residence (5 years if born locally, married under Sharia to a citizen, or for exceptional service) plus fluency in Arabic, Pulaar, Soninke, or Wolof; Law No. 2021-016 allows dual citizenship outside top sovereign offices.",
+    spouseNote: "Accompanying spouses qualify for a family Carte de Résident for residence only; local salaried employment requires an independent employer-sponsored work permit via Rokhsa under Decree No. 2022-022.",
+  },
+  'Marshall Islands': {
+    headline: "Vietnamese passports are listed for fee-exempt Visa on Arrival (up to 90 days) and Apostille is accepted; no remote-work, post-study, Working Holiday, or general PR track exists, with 10-year capped naturalization barring dual nationality.",
+    routeNotes: {
+      sponsored: "Employers must first secure a Labor Division Work Permit (via Local First recruitment or the Occupational Shortages List) and pay the $250/quarter ($1,000/yr) Non-Resident Worker Fee, paired with an offshore E-1 Employment Visa now renewable up to 5 years under P.L. 2025-42; it does not lead to PR.",
+      unsponsored: "No job-seeker or passive-income visa exists; founders must obtain a Foreign Investment Business License ($250 fee, 10% paid-in capital for domestic corporations, citizen-only Reserved List sectors excluded) plus a Foreign Investor Work Permit and B-1 Business Visa (up to 2 years, $300 processing fee plus bond).",
+    },
+    settlementNote: "The Immigration Act 2006 grants no general permanent residence card for workers or investors (R-1 visas under 43 MIRC § 132 apply only to Certificate of Actual Residence holders and non-passported citizens). Discretionary naturalization requires 10 years’ ordinary residence (capped at 10 persons/year, conversational Marshallese, non-resident worker stays generally excluded) and renouncing prior citizenship; Constitution Art. XI § 2 offers a 3-year registration track only for parents of RMI citizens.",
+    spouseNote: "Accompanying spouses of E-1 or B-1 holders receive a G-1 General Visa for residence only and must obtain their own Labor Division Work Permit and E-1 visa to work; non-citizens married to an RMI citizen for 1+ year qualify for a dedicated Spouse Work Permit.",
+  },
+  Micronesia: {
+    headline: "Vietnamese passports enter 30 days visa-free, but FSM rejects Apostilles, offers no remote visa or general PR, and limits naturalization to FSM family or nationals.",
+    routeNotes: {
+      sponsored: "Employers obtain a Title 51 Nonresident Worker clearance (local labor test and 2+ years’ experience affidavit) plus a 50 FSMC § 103(6) Alien Worker’s Permit ($50 non-gov / $5 gov, max 1 year, renewable); time does not accrue toward PR.",
+      unsponsored: "No job-seeker or freelance visa. Investors need a Title 32 National Foreign Investment Permit and separate state permits (Pohnpei, Chuuk, Kosrae, or Yap) plus a 50 FSMC § 103(7) entry permit ($100), subject to local-equity rules and no PR track.",
+    },
+    settlementNote: "50 FSMC §§ 103–104 provides no general permanent resident permit (standard permits cap at 1 year). 7 FSMC § 204 limits naturalization (5 years’ residence, indigenous FSM language exam, Congress bill, and Presidential approval) to spouses or children of FSM citizens and FSM nationals; dual citizenship is allowed under the 2023 amendment and Public Law 23-140.",
+    spouseNote: "Spouses of noncitizen principals receive a 50 FSMC § 103(12) Dependent Entry Permit ($10) for residence only; local paid work requires their own Title 51 clearance, Alien Worker’s Permit ($50), and a $1,000 in-country change-of-status fee if switching.",
+  },
+  Tuvalu: {
+    headline: "Vietnamese passports get a 30-day Visitor’s Permit on arrival (AUD 100) and Tuvalu requires consular legalisation; no remote, post-study, or Working Holiday route exists, and there is no standalone PR card before 7-year naturalization (AUD 250,000 assets, dual citizenship allowed).",
+    routeNotes: {
+      sponsored: "Employers sponsor a Permit to Enter and Reside (AUD 20 processing, AUD 200 adult fee) valid up to 1 year and capped at 3 extensions in 5 years unless certified in the national interest; time does not yield a standalone PR card.",
+      unsponsored: "No job-seeker or passive visa exists; foreign founders must obtain Foreign Investment Facilitation Board approval outside citizen-reserved Schedule 1 trades, a business licence, and a Permit to Enter and Reside.",
+    },
+    settlementNote: "Tuvalu’s Immigration Act provides no standalone permanent residence card, capping residence permits at 4 years unless extended in the national interest. Citizenship by naturalization requires 7 years’ ordinary residence, AUD 250,000 in personal assets (2009 amendment), familiarity with laws and customs (no formal language test), and permits dual nationality under s. 9(1); marriage to a citizen entitles registration under s. 46 of the 2023 Constitution.",
+    spouseNote: "Spouses may join a permit holder on a dependant Permit to Enter and Reside (or enter for 1 year renewable if married to a Tuvalu citizen), but have no automatic work rights and need separate employment authorization.",
+  },
 };

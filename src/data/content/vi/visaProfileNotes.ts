@@ -1607,4 +1607,94 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Thường trú dài hạn (phí 1.500 USD + 50 USD online) xét sau 5 năm cư trú, không thi tiếng. Luật 2023 tăng nhập tịch lên 10 năm, cho phép song tịch (không ứng cử Quốc hội).",
     spouseNote: "Vợ/chồng theo diện phụ thuộc (Form 9) chỉ được cư trú kèm; muốn đi làm tại chỗ phải tự có công ty bảo lãnh và xin Work Permit riêng.",
   },
+  Comoros: {
+    headline: "VN nhận visa tại sân bay (30 EUR, 45 ngày); chưa dùng Apostille, Luật 26-012/AU mới ban hành 22/12/2026, nhập tịch 10 năm và hạn chế song tịch.",
+    routeNotes: {
+      sponsored: "Điều 150 Bộ luật Lao động cấm tuyển người nước ngoài chưa có thẻ lao động đặc biệt, kèm thẻ tạm trú 1 năm gia hạn qua DGPSN.",
+      unsponsored: "Lập công ty SARL 100% vốn ngoại qua một cửa ANPI Comores (vốn sàn 100.000 KMF) để xin carte de séjour doanh nhân; diện quốc tịch kinh tế 2008 đã dừng.",
+    },
+    settlementNote: "Thẻ cư trú 10 năm (không thi tiếng) xét chọn lọc; Luật Quốc tịch 79-12 đòi 10 năm (5 năm nếu sinh tại chỗ hoặc có công trạng), Điều 51 hạn chế song tịch tự nguyện.",
+    spouseNote: "Thẻ cư trú gia đình chỉ cho lưu trú; vợ/chồng đi kèm muốn đi làm tại chỗ phải có công ty riêng xin thẻ lao động đặc biệt.",
+  },
+  'Sao Tome and Principe': {
+    headline: "VN xin e-Visa 20 EUR (miễn 15 ngày nếu có visa Mỹ/Schengen/Canada); dùng Apostille, PR và quốc tịch 5 năm (hoặc CBI từ 90.000 USD).",
+    routeNotes: {
+      sponsored: "Cư trú lao động bảo lãnh (Luật 5/2008 Điều 35) đòi hợp đồng tối đa 3 năm/lần đầu, Bộ Lao động duyệt trước; cấm chuyển từ visa du lịch/du học.",
+      unsponsored: "Diện hành nghề độc lập/mở công ty (Điều 36) tính mốc PR 5 năm; ngoài ra Nghị định-Luật 07/2025 cấp quốc tịch trực tiếp (CBI) qua quỹ FNT từ 90.000 USD.",
+    },
+    settlementNote: "Thường trú (Điều 53) và nhập tịch (Luật 7/2022) đều cần 5 năm cư trú và tiếng Bồ Đào Nha; cho phép song tịch nhưng tối đa 2 quốc tịch ngoại.",
+    spouseNote: "Đoàn tụ gia đình (sau 1 năm cư trú) chỉ cho lưu trú; vợ/chồng muốn đi làm tại chỗ phải xin phép Bộ Lao động và thẻ lao động riêng.",
+  },
+  'Guinea-Bissau': {
+    headline: "VN cần e-Visa rgb-visa.com (63,95 EUR) hoặc visa sứ quán kèm sốt vàng da; chưa dùng Apostille, nhập tịch sau 6 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Theo Bộ luật Lao động 2022, chủ phải chứng minh thiếu nhân sự bản địa và xin Thanh tra Lao động (IGT) duyệt hợp đồng trước khi cấp thẻ cư trú.",
+      unsponsored: "Lập công ty SARL/SUARL 100% vốn ngoại chuẩn OHADA qua một cửa CFE (đã bỏ sàn vốn cứng cho SARL thường) để xin thẻ cư trú DGMF.",
+    },
+    settlementNote: "Chưa có lộ trình PR rõ trong luật gốc (gia hạn Cartão de Residência định kỳ). Theo Luật 6/2010, nhập tịch cần 6 năm (3 năm kết hôn + 1 năm cư trú) và cho phép song tịch.",
+    spouseNote: "Vợ/chồng theo diện đoàn tụ chỉ được cư trú kèm, không tự động đi làm; muốn làm việc tại chỗ phải có hợp đồng được IGT duyệt riêng.",
+  },
+  'Equatorial Guinea': {
+    headline: "VN xin e-Visa 75 USD (bắt buộc tiêm sốt vàng da); chưa dùng Apostille, thường trú 20 năm, quốc tịch diện thường tới 40 năm và không cho song tịch.",
+    routeNotes: {
+      sponsored: "Cần hợp đồng đăng ký và giấy phép Bộ Lao động (Loại A ngắn hạn, B 1–2 năm, C 3 năm) theo Luật 4/2021 và Luật 3/2010, kèm ưu tiên tuyển nội địa.",
+      unsponsored: "Không có visa tìm việc; người tự doanh (cuenta propia) hoặc nhà đầu tư phải xin giấy phép lao động, thẻ cư trú và đăng ký doanh nghiệp theo ngành.",
+    },
+    settlementNote: "Thường trú đòi 20 năm cư trú liên tục (Điều 29 Luật 3/2010), không thi tiếng. Theo Luật 3/2011, nhập tịch diện thường cần 40 năm (10 năm nếu kết hôn và chung sống), phải bỏ quốc tịch cũ.",
+    spouseNote: "Đoàn tụ gia đình chỉ cho cư trú; theo Điều 32 Luật 3/2010, vợ/chồng đi kèm vẫn phải xin giấy phép lao động riêng tại Bộ Lao động mới được đi làm.",
+  },
+  'Sierra Leone': {
+    headline: "VN xin eVisa từ 80–85 USD; chưa dùng Apostille, phí Work Permit 15.000 SLE/năm, nhập tịch diện thường 15 năm và cho phép song tịch.",
+    routeNotes: {
+      sponsored: "Giấy phép lao động và cư trú nộp qua cổng Unified Permit kèm đăng ký NCRA; lệ phí ngoài ECOWAS là 15.000 SLE/năm (~636 USD), gia hạn hằng năm.",
+      unsponsored: "Nhà đầu tư được duyệt qua NIB và SLID xin Investor Permit (tối đa 5 năm); chưa có visa tìm việc hay biểu phí chính thức cho Go-for-Growth trên cổng .gov.sl.",
+    },
+    settlementNote: "Luật Ngoại kiều 1965 chưa có thẻ thường trú tích lũy theo năm. Theo Luật Quốc tịch 1973, người không mang gốc Phi cần 15 năm để nhập tịch; cho phép song tịch từ 2006.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú diện phụ thuộc (sau khi đăng ký NCRA) nhưng không tự động đi làm; muốn làm việc tại chỗ phải xin Work Permit riêng.",
+  },
+  Liberia: {
+    headline: "VN xin e-VOA 102,50 USD; dùng Apostille, phí Work Permit tăng lên 3.000 USD/năm, chưa có PR phổ thông và hạn chế nhập tịch theo Hiến pháp.",
+    routeNotes: {
+      sponsored: "Chủ lao động đăng tuyển nội địa để xin Work Permit (phí 3.000 USD/năm từ 9/2025; NGO 200 USD) kèm thẻ Resident Permit tại LIS (cấp mới 750 USD).",
+      unsponsored: "Không có visa tìm việc; Luật Đầu tư 2010 yêu cầu vốn tối thiểu 500.000 USD (100% vốn ngoại) hoặc 300.000 USD (liên doanh từ 25% cổ phần Liberia).",
+    },
+    settlementNote: "Người nước ngoài gia hạn thẻ tạm trú từng năm, chưa có lộ trình thường trú chuẩn. Điều 27(b) Hiến pháp 1986 chỉ cho phép người gốc da đen nhập tịch.",
+    spouseNote: "Vợ/chồng theo thẻ phụ thuộc LIS chỉ được cư trú; muốn đi làm phải có công ty bảo lãnh xin Work Permit riêng (giảm còn 200 USD/năm nếu kết hôn công dân Liberia).",
+  },
+  Mauritania: {
+    headline: "VN xin e-Visa ANRPTS (đóng 55 EUR/60 USD tiền mặt khi đến); chưa dùng Apostille, chưa có thẻ PR chuẩn, nhập tịch 10 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động nộp qua cổng Rokhsa sau bước xét bản địa hóa; Permis A tối đa 1 năm (gia hạn 1 lần) kèm thẻ cư trú sinh trắc 1–5 năm.",
+      unsponsored: "Lập công ty SARL/SUARL 100% vốn qua Guichet Unique theo Luật Đầu tư 2025-006 (hoặc khu tự do Nouadhibou) để xin giấy phép và thẻ cư trú.",
+    },
+    settlementNote: "Chưa có thẻ thường trú vô thời hạn (thẻ cư trú sinh trắc tối đa 1–5 năm). Nhập tịch cần 10 năm (5 năm nếu kết hôn Sharia hoặc sinh tại chỗ), được giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú gia đình để lưu trú nhưng không tự động đi làm; muốn nhận lương tại chỗ phải xin giấy phép riêng qua Rokhsa.",
+  },
+  'Marshall Islands': {
+    headline: "VN được cấp Visa on Arrival miễn phí (tối đa 90 ngày) và dùng Apostille; chưa có thẻ PR chung, nhập tịch 10 năm giới hạn 10 người/năm, cấm song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin Work Permit (phí 250 USD/quý), kèm visa E-1 nộp từ ngoài nước (tối đa 5 năm theo luật P.L. 2025-42); không tính lên PR.",
+      unsponsored: "Nhà đầu tư xin giấy phép FIBL (phí 250 USD, tránh ngành cấm ngoại) rồi xin Work Permit nhà đầu tư và visa B-1 (tối đa 2 năm, phí 300 USD kèm ký quỹ).",
+    },
+    settlementNote: "Chưa có thẻ thường trú (PR) chung. Nhập tịch cần 10 năm cư trú thường xuyên (giới hạn 10 người/năm, biết tiếng Marshall) và bắt buộc bỏ quốc tịch cũ.",
+    spouseNote: "Vợ/chồng theo visa G-1 chỉ được cư trú kèm, muốn đi làm phải tự xin Work Permit và visa E-1 riêng (trừ vợ/chồng công dân RMI có diện riêng).",
+  },
+  Micronesia: {
+    headline: "VN miễn visa 30 ngày; chưa dùng Apostille, chưa có thẻ PR chung, nhập tịch chỉ dành cho người thân công dân FSM và cho phép song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xét thiếu nhân sự nội địa theo Title 51 (kèm xác nhận từ 2 năm kinh nghiệm) để xin Alien Worker Permit (phí 50 USD tư nhân, tối đa 1 năm).",
+      unsponsored: "Nhà đầu tư phải xin giấy phép liên bang (Title 32) và giấy phép từng bang (Pohnpei, Chuuk, Kosrae, Yap) kèm Entry Permit (100 USD), không lên PR.",
+    },
+    settlementNote: "Chưa có thẻ thường trú (PR) chung (gia hạn tối đa 1 năm/lần). Nhập tịch chỉ dành cho vợ/chồng, con của công dân FSM; cho phép song tịch từ luật 2023–2024.",
+    spouseNote: "Vợ/chồng đi kèm giữ Dependent Entry Permit (10 USD) chỉ để cư trú; muốn đi làm phải tự xin Alien Worker Permit (50 USD) và phí đổi diện 1.000 USD nếu chuyển tại chỗ.",
+  },
+  Tuvalu: {
+    headline: "VN nhận phép nhập cảnh tại sân bay 30 ngày (100 AUD); chưa dùng Apostille, chưa có thẻ PR riêng, nhập tịch 7 năm (tài sản 250.000 AUD) và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin Permit to Enter and Reside (phí xét 20 AUD, thẻ 200 AUD), hạn 1 năm và tối đa 3 lần gia hạn trong 5 năm trừ trường hợp đặc biệt.",
+      unsponsored: "Không có visa tìm việc; nhà đầu tư ngoại cần Foreign Investment Facilitation Board chấp thuận ngoài các ngành cấm ngoại (Schedule 1) và giấy phép kinh doanh.",
+    },
+    settlementNote: "Chưa có thẻ thường trú (PR) độc lập. Nhập tịch cần 7 năm cư trú thường xuyên, tài sản cá nhân tối thiểu 250.000 AUD (không thi tiếng) và cho phép song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cư trú phụ thuộc nhưng không tự động được đi làm; muốn làm việc tại chỗ phải xin giấy phép lao động riêng.",
+  },
 };

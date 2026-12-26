@@ -7557,4 +7557,395 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     sources: ["https://immigration.gov.sb", "https://immigration.gov.sb/working-resident-visa-long-term-employment", "https://commerce.gov.sb", "https://www.labour.gov.sb", "https://investsolomons.gov.sb", "https://parliament.gov.sb", "https://solomons.gov.sb", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.cbsi.com.sb/"],
     verifiedAt: "2026-12-26",
   },
+  Comoros: {
+    blogSlug: "comoros-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Carte spéciale de travailleur étranger + Carte de séjour",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "ANPI Company Setup (SARL) + Carte de séjour",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://dgpsn.km/", "https://justice.gouv.km/", "https://www.investcomoros.net/", "https://www.banque-comores.km/", "https://natlex.ilo.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/comores/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Sao Tome and Principe': {
+    blogSlug: "sao-tome-and-principe-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Residence (Art. 35)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "available",
+        programLabel: "Self-Employed (Art. 36) / CBI ($90k)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 5,
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 5,
+      citizenshipYearsFastTrack: 3,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.smf.st/", "https://www.smf.st/evisa/", "http://www.smf.st/ecidadao/index.php", "https://www.stp.gov.st/", "https://www.rstp.st/", "https://www.bcstp.st/", "https://www.vietcombank.com.vn/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  'Guinea-Bissau': {
+    blogSlug: "guinea-bissau-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Visa + Cartão de Residência",
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "CFE Company (OHADA SARL / SUARL)",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "unknown",
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 6,
+      citizenshipYearsFastTrack: 3,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.rgb-visa.com/", "https://www.cgrgba.gw/", "https://embaixadaguinebissau.pt/", "https://www.exteriores.gob.es/", "https://www.fao.org/faolex/results/details/en/c/LEX-FAOC247802/", "https://www.pgr.gw/", "https://www.mef.gw/", "https://citizenshiprightsafrica.org/", "https://www.refworld.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.bceao.int/", "https://www.vietcombank.com.vn/", "https://baochinhphu.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Equatorial Guinea': {
+    blogSlug: "equatorial-guinea-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Permiso de Trabajo (Tipo A/B/C)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Cuenta Propia / Investor",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 20,
+      prLanguageCefr: "none",
+      citizenshipYearsFastTrack: 10,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.equatorialguinea-evisa.com/", "https://mintrabajo.gob.gq/avisos/leyes-y-decretos-leyes-generales-de-trabajo-en-la-republica-de-guinea-ecuatorial/", "https://www.refworld.org/legal/legislation/natlegbod/2010/es/150026", "https://citizenshiprightsafrica.org/wp-content/uploads/2016/06/Eq-Guinea-ley-3-de-14-de-julio-2011.pdf", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/equatorial-guinea", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Sierra Leone': {
+    blogSlug: "sierra-leone-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Unified Work & Residence Permit",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Permit / Go-for-Growth",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 15,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.sl/", "https://slid.gov.sl/", "https://unifiedpermit.gov.sl/", "https://moelss.gov.sl/", "https://nra.gov.sl/", "https://sliepa.gov.sl/", "https://nib.gov.sl/", "https://www.moia.gov.sl/", "https://bsl.gov.sl/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Liberia: {
+    blogSlug: "liberia-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit + LIS Resident Permit",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "NIC Investor / Self-Employed ($300k–$500k)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://lis.gov.lr/", "https://visaonarrival.lis.gov.lr/", "https://rp.lis.gov.lr/", "https://mol.gov.lr/", "https://www.mofa.gov.lr/", "https://nic.gov.lr/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.cbl.org.lr/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Mauritania: {
+    blogSlug: "mauritania-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Permis A (Décret 2022-022)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "SARL / SUARL & Investment Code",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://anrpts.gov.mr/", "https://rokhsa.emploi.gov.mr/", "https://www.msgg.gov.mr/", "https://www.primature.gov.mr/", "https://www.ilo.org/", "https://citizenshiprightsafrica.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.bcm.mr/", "https://www.sbv.gov.vn/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Marshall Islands': {
+    blogSlug: "marshall-islands-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit + E-1 Employment Visa",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "FIBL + B-1 Business / Investor Permit",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 3,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://rmiimmigration.org/", "https://rmiimmigration.org/live-work-permits", "https://rmiimmigration.org/immigration-laws-policies", "https://rmiimmigration.org/download-forms", "https://www.rmiembassyus.org/", "https://rmiparliament.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.sbv.gov.vn/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Micronesia: {
+    blogSlug: "micronesia-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Alien Worker Permit (50/51 FSMC)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Foreign Investor Permit (32 FSMC)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://fsmembassy.fm/fsm-immigration-regulations/", "https://www.fsmlaw.org/fsm/code/title50/", "https://www.fsmlaw.org/fsm/code/title51/", "https://www.fsmlaw.org/fsm/code/title32/", "https://www.fsmlaw.org/fsm/code/title07/", "https://www.cfsm.gov.fm/", "https://gov.fm/", "https://www.state.gov/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Tuvalu: {
+    blogSlug: "tuvalu-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Permit to Enter and Reside (Employment)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "FDI Approval + Business Permit",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 7,
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://tuvalu-legislation.tv/cms/", "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0003/2014-0003_2.pdf", "https://finance.gov.tv/", "https://www.gov.uk/foreign-travel-advice/tuvalu/entry-requirements", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
 };
