@@ -1517,4 +1517,94 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Thường trú sau 10 năm tạm trú liên tục (Luật 13/19, không thi tiếng); nhập tịch sau 10 năm, cần tiếng Bồ Đào Nha và được phép giữ song tịch.",
     spouseNote: "Vợ/chồng đi kèm giữ visa tạm trú gia đình không tự động được đi làm tại chỗ; phải xin Visto de Trabalho do doanh nghiệp bảo lãnh riêng.",
   },
+  Benin: {
+    headline: "VN cần e-Visa từ 50 EUR và chưa dùng Apostille; không có visa làm từ xa, thẻ 10 năm sau 9 năm, nhập tịch 5 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin giấy phép DGT (50.000 XOF/năm, xét thị trường nội địa) kèm visa lao động và thẻ cư trú DEI (100.000–250.000 XOF), tính vào định cư.",
+      unsponsored: "Không có visa tìm việc hay thụ động; mở công ty SARL qua MonEntreprise.bj (phí 17.000 XOF, không sàn vốn) hoặc đầu tư ZES lấy thẻ 5 năm.",
+    },
+    settlementNote: "Luật 2025-15 cấp thẻ ưu đãi 10 năm (800.000 XOF, miễn thi tiếng) sau 2 lần gia hạn thẻ 3 năm (9 năm). Nhập tịch cần 5 năm và cho phép song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú phụ thuộc để ở cùng nhưng không tự động đi làm; muốn làm hưởng lương phải xin giấy phép lao động DGT riêng.",
+  },
+  Togo: {
+    headline: "VN cần e-Visa duyệt trước và chưa dùng Apostille; không có visa làm từ xa, thẻ thường 3 năm, nhập tịch 5 năm và không giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động phải xin phép tuyển dụng và duyệt hợp đồng tại DGT (tối đa 2 năm, phí gộp ~45% lương) kèm thẻ tạm trú DGDN (200.000 XOF/năm).",
+      unsponsored: "Lập công ty SARL/SARLU 100% vốn qua CFE (phí 33.250 XOF, vốn tự do) rồi xin thẻ tạm trú 1 năm (200.000 XOF); không có visa tìm việc.",
+    },
+    settlementNote: "Thẻ cư trú thường 3 năm (500.000 XOF) mở sau 3 năm, không thi tiếng; thẻ ưu đãi 5 năm (800.000 XOF) sau 12 năm. Nhập tịch sau 5 năm và phải bỏ quốc tịch cũ.",
+    spouseNote: "Vợ/chồng được cư trú theo diện gia đình nhưng muốn đi làm hưởng lương vẫn phải có giấy phép tuyển dụng và hợp đồng do DGT duyệt riêng.",
+  },
+  'The Gambia': {
+    headline: "Không có e-Visa, chưa dùng Apostille; chưa có thẻ thường trú (PR) chung, nhập tịch cần 15 năm và phải bỏ quốc tịch cũ.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin hạn ngạch ngoại (trần chung 20%), đóng thuế Expatriate Payroll Tax (100.000 GMD/năm, ngân sách 2027 tăng lên 200.000 GMD/năm) và xin Permit B gia hạn hằng năm.",
+      unsponsored: "Không có visa tìm việc; lập công ty qua GIEPA (gói ưu đãi SIC từ 250.000 USD vốn cố định) để tự bảo lãnh Permit B hoặc Permit C.",
+    },
+    settlementNote: "Luật Nhập cư hiện hành chưa có thẻ PR chung (chỉ gia hạn hằng năm). Nhập tịch cần 15 năm (7 năm nếu kết hôn công dân), biết ngôn ngữ bản địa hoặc Anh và phải bỏ quốc tịch cũ.",
+    spouseNote: "Vợ/chồng đi kèm giữ diện phụ thuộc (Permit A) và mang thẻ Alien ID; muốn đi làm tại chỗ phải có công ty bảo lãnh xin Permit B riêng.",
+  },
+  Malawi: {
+    headline: "VN cần e-Visa 75 USD; dùng Apostille, không có visa làm từ xa, PR 5 năm (phí 5.000 USD), quốc tịch 7 năm và hạn chế song tịch.",
+    routeNotes: {
+      sponsored: "TEP do chủ lao động nộp qua epermit.gov.mw kèm kế hoạch đào tạo người bản địa; phí 1.000 USD (NGO 500 USD), tối đa 2 năm và phải chờ duyệt ngoài Malawi.",
+      unsponsored: "Thẻ cư trú kinh doanh (BRP) hạn 5 năm, yêu cầu vốn tối thiểu 50.000 USD từ nước ngoài kèm phí 2.500 USD qua MITC (3.750 USD diện thường).",
+    },
+    settlementNote: "Thường trú (PRP, phí 5.000 USD) xét chọn lọc sau 5 năm cư trú, không thi tiếng. Nhập tịch cần 7 năm (5 năm nếu kết hôn), biết tiếng Anh hoặc Chichewa; song tịch chỉ áp dụng cho công dân từ khi sinh.",
+    spouseNote: "Vợ/chồng theo thẻ phụ thuộc (phí 100 USD/người) chỉ được cư trú kèm, muốn đi làm tại chỗ phải tự xin TEP hoặc BRP riêng.",
+  },
+  Djibouti: {
+    headline: "VN xin e-Visa 23 USD; chưa dùng Apostille, chưa có thẻ thường trú chung, nhập tịch sau 10 năm và cho giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xét ưu tiên nhân sự nội địa rồi xin giấy phép ANEFIP (hoặc DPFZA ở khu tự do); thẻ cư trú sinh trắc 1 năm phí 35.000 DJF/năm.",
+      unsponsored: "Không có visa tìm việc; nhà đầu tư hoặc giám đốc công ty đăng ký qua ANPI hay khu tự do DPFZA xin thẻ cư trú Investisseur hoặc Dirigeant gia hạn hằng năm.",
+    },
+    settlementNote: "Djibouti chưa có thẻ thường trú chung cho lao động phổ thông (gia hạn từng năm). Nhập tịch sau 10 năm (5 năm nếu có đóng góp lớn), được phép giữ song tịch.",
+    spouseNote: "Vợ/chồng được cấp thẻ cư trú gia đình để ở hợp pháp, nhưng muốn đi làm hưởng lương phải có công ty bảo lãnh xin giấy phép ANEFIP riêng.",
+  },
+  Gabon: {
+    headline: "VN xin e-Visa qua Libreville (85 EUR/1–3 tháng); chưa dùng Apostille, không có visa làm từ xa và luật 2026 nâng quốc tịch lên 10 năm.",
+    routeNotes: {
+      sponsored: "Nghị định 0150/PR/MTLCC (2025) siết trần lao động ngoại (10% quản lý, 15% kỹ thuật viên, 2% phổ thông), phí 500.000 XAF, kèm thẻ tạm trú 2 năm (150.000 XAF).",
+      unsponsored: "Được sở hữu 100% công ty SARL qua ANPI-Gabon (vốn sàn 100.000 XAF, cấm bán lẻ nhỏ); thẻ thường trú 10 năm đòi đầu tư tối thiểu 10 tỷ XAF.",
+    },
+    settlementNote: "Lao động thường gia hạn thẻ 2 năm/lần, chưa có thẻ thường trú theo năm; diện đầu tư 10 tỷ XAF mới có thẻ 10 năm. Luật 2026 nâng quốc tịch lên 10 năm (6 năm hôn nhân), giữ song tịch nhưng hạn chế chức vụ cấp cao.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú gia đình (150.000 XAF) nhưng không tự động được đi làm; muốn nhận lương tại chỗ phải có giấy phép lao động riêng theo hạn ngạch.",
+  },
+  Eswatini: {
+    headline: "VN xin visa 30 USD qua sứ quán; dùng Apostille, chưa có thẻ PR chuẩn cho người đi làm, nhập tịch 5 năm (trong 7 năm) và cấm song tịch.",
+    routeNotes: {
+      sponsored: "Cần doanh nghiệp bảo lãnh Temporary Residence Permit (Class A, tối đa 2 năm) kèm chứng minh không tuyển được người bản địa; không tính lên PR.",
+      unsponsored: "Nhà đầu tư/giám đốc xin Business TRP qua EIPA (giám đốc tối đa 5 năm, chưa có sàn vốn cứng) hoặc diện thu nhập độc lập Class I (từ 21 tuổi).",
+    },
+    settlementNote: "Đạo luật Nhập cư 1982 chưa có thẻ thường trú độc lập cho người làm thuê. Nhập tịch theo Điều 45(2) cần 5 năm trong 7 năm, biết tiếng siSwati hoặc Anh và bỏ quốc tịch cũ.",
+    spouseNote: "Vợ/chồng theo diện Dependent TRP chỉ được cư trú kèm, không tự động đi làm; muốn làm hưởng lương tại chỗ phải xin riêng Class A TRP.",
+  },
+  Lesotho: {
+    headline: "VN cần xin visa trước qua email Di trú (cổng e-Visa tạm ngưng), dùng Apostille; chưa có visa làm từ xa, cho phép song tịch sau 5 năm.",
+    routeNotes: {
+      sponsored: "Work Permit từ Bộ Lao động (tối đa 2 năm, chứng minh tuyển nội địa và đào tạo thay thế) kèm thẻ cư trú 2 năm, có tính mốc cư trú 5 năm.",
+      unsponsored: "Business Permit cho doanh nghiệp ngoại đòi vốn tối thiểu M2.000.000 (~112.360 USD), tạo ít nhất 6 việc làm cho dân bản địa và loại trừ 16 ngành bán lẻ nhỏ.",
+    },
+    settlementNote: "Thẻ cư trú vô thời hạn (Indefinite Permit) xét chọn lọc theo đóng góp kinh tế và an ninh, không thi tiếng. Quốc tịch sau 5 năm cư trú (biết Sesotho hoặc Anh, phí M70.000) và cho phép song tịch.",
+    spouseNote: "Thẻ đoàn tụ vợ/chồng (2 năm) chỉ cho phép lưu trú; muốn đi làm hưởng lương hoặc kinh doanh tại chỗ phải xin riêng Work Permit hoặc Business Permit.",
+  },
+  Kiribati: {
+    headline: "VN cần xin Visitor Visa trước (40 AUD); dùng Apostille, PR xét sau 7 năm và quốc tịch 10 năm bắt buộc thôi quốc tịch cũ.",
+    routeNotes: {
+      sponsored: "Work Permit và Work Visa đòi xét thị trường nội địa, phí visa mới 150 AUD và ký quỹ 1.000 AUD; thời gian cư trú hợp pháp tính vào thường trú.",
+      unsponsored: "Nhà đầu tư xin chứng nhận FIC tại MTCIC (phí 500–1.500 AUD, Nội các duyệt nếu vốn trên 250.000 AUD, tránh ngành cấm ngoại) rồi xin Investment Visa.",
+    },
+    settlementNote: "Thường trú nhân (phí 1.000 AUD) xét chọn lọc sau hơn 7 năm cư trú kèm biết tiếng Kiribati. Nhập tịch cần 10 năm theo sửa đổi 2022 và phải bỏ quốc tịch cũ.",
+    spouseNote: "Vợ/chồng đi kèm nộp hồ sơ riêng và chỉ được cư trú; muốn làm việc tại chỗ phải tự xin Work Permit và Work Visa do chủ lao động bảo lãnh.",
+  },
+  'Solomon Islands': {
+    headline: "VN cần e-Visa 100 USD và chưa dùng Apostille; PR xét sau 5 năm, quốc tịch tăng lên 10 năm từ luật sửa đổi 2023 và cho giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin Work Permit (tối đa 2 năm, kèm kế hoạch đào tạo nội địa) và Working Resident Visa nộp từ ngoài nước; thời gian này tính vào PR 5 năm.",
+      unsponsored: "Không có visa tìm việc; nhà đầu tư xin chứng nhận FIRC từ InvestSolomons (tránh ngành cấm ngoại) rồi nộp diện Provisional và Established Investor.",
+    },
+    settlementNote: "Thường trú dài hạn (phí 1.500 USD + 50 USD online) xét sau 5 năm cư trú, không thi tiếng. Luật 2023 tăng nhập tịch lên 10 năm, cho phép song tịch (không ứng cử Quốc hội).",
+    spouseNote: "Vợ/chồng theo diện phụ thuộc (Form 9) chỉ được cư trú kèm; muốn đi làm tại chỗ phải tự có công ty bảo lãnh và xin Work Permit riêng.",
+  },
 };

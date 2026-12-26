@@ -7159,4 +7159,402 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     sources: ["https://evisa.ao/", "https://www.sme.gov.ao/", "https://mirex.gov.ao/", "https://www.aipex.gov.ao/", "https://www.maptss.gov.ao/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
     verifiedAt: "2026-12-26",
   },
+  Benin: {
+    blogSlug: "benin-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "DGT Work Permit + DEI Resident Card",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "APIEx Company / ZES Investor Card",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 9,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.bj/", "https://service-public.bj/", "https://service-public.bj/public/services/service/PS00409", "https://sgg.gouv.bj/", "https://justice.bj/", "https://monentreprise.bj/", "https://anip.bj/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Togo: {
+    blogSlug: "togo-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "DGT Work Permit + Carte de séjour",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "CFE Company (SARL / SARLU)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 3,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://voyage.gouv.tg/", "https://service-public.gouv.tg/", "https://dgdn.gouv.tg/", "https://cfetogo.tg/", "https://investirautogo.tg/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  'The Gambia': {
+    blogSlug: "the-gambia-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Residential Permit B (Expatriate Quota)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Business / GIEPA SIC ($250k)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 15,
+      citizenshipYearsFastTrack: 7,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://gambia.gov.gm/", "https://gra.gm/", "https://www.giepa.gm/", "https://assembly.gm/", "https://gambiahc.org.uk/consular-services/visa-application/", "https://www.cbg.gm/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Malawi: {
+    blogSlug: "malawi-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Temporary Employment Permit (TEP)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "available",
+        programLabel: "Business Residence Permit (BRP)",
+        savingsFloorUsd: 50000,
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 5,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 7,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://evisa.gov.mw/", "https://www.immigration.gov.mw/", "https://www.immigration.gov.mw/permits/temporary-employee-permit/", "https://www.immigration.gov.mw/permits/business-residence-permit/", "https://www.immigration.gov.mw/permits/permanent-residence-permit/", "https://www.immigration.gov.mw/permits/student-permit/", "https://epermit.gov.mw/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.rbm.mw/"],
+    verifiedAt: "2026-12-26",
+  },
+  Djibouti: {
+    blogSlug: "djibouti-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "ANEFIP / DPFZA Work Permit",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor / Director (ANPI / DPFZA)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.evisa.gouv.dj/", "https://www.journalofficiel.dj/texte-juridique/loi-n40-an-19-8eme-l-relative-aux-conditions-dentree-et-de-sejour-des-etrangers-en-republique-de-djibouti/", "https://www.journalofficiel.dj/", "https://www.dpfza.gov.dj/", "https://www.banque-centrale.dj/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Gabon: {
+    blogSlug: "gabon-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Autorisation d’emploi + Carte de séjour",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "SARL (ANPI-Gabon) / 10B XAF PR",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 6,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.dgdi.ga/", "https://edgdi.dgdi.ga/", "https://journal-officiel.ga/", "https://investingabon.ga/", "https://gni-anpigabon.com/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Eswatini: {
+    blogSlug: "eswatini-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Temporary Residence Permit (Class A)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Director / Business TRP (EIPA) & Class I",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.gov.sz/index.php/services-sp-22242747/permits", "https://evisa.gov.sz/", "https://eswatinikualalumpur.org/", "https://investeswatini.org.sz/", "https://www.refworld.org/policy/legislation/natleggaz/swaz/1982/en/38072", "https://citizenshiprightsafrica.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.centralbank.org.sz/", "https://sbv.gov.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Lesotho: {
+    blogSlug: "lesotho-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit + 2-Yr Residence Permit",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Business Permit (M2M Capital)",
+        savingsFloorUsd: 112360,
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.homeaffairs.gov.ls/e-visa/", "https://www.homeaffairs.gov.ls/permits/", "https://www.homeaffairs.gov.ls/immigration/", "https://www.gov.ls/eservice/provision-of-work-permits/", "https://www.gov.ls/", "https://businessregistrations.gov.ls/", "https://www.obfc.org.ls/", "https://homeaffairslesotho.com/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.centralbank.org.ls/"],
+    verifiedAt: "2026-12-26",
+  },
+  Kiribati: {
+    blogSlug: "kiribati-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit + Work Visa",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investment Visa (FIC)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 7,
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 10,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.mfa.gov.ki/visa/", "https://www.mfa.gov.ki/immigration/", "https://www.mfai.gov.ki/", "https://immigration.mfai.gov.ki/", "https://kiribati.tradeportal.org/", "https://mtcic.gov.ki/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.paclii.org/", "https://natlex.ilo.org/", "https://www.rba.gov.au/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Solomon Islands': {
+    blogSlug: "solomon-islands-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit + Working Resident Visa",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Provisional / Established Investor (FIRC)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 5,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://immigration.gov.sb", "https://immigration.gov.sb/working-resident-visa-long-term-employment", "https://commerce.gov.sb", "https://www.labour.gov.sb", "https://investsolomons.gov.sb", "https://parliament.gov.sb", "https://solomons.gov.sb", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.cbsi.com.sb/"],
+    verifiedAt: "2026-12-26",
+  },
 };

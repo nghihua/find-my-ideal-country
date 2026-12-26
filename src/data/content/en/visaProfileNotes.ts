@@ -1517,4 +1517,94 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Permanent residence requires 10 consecutive years of temporary residence (Law 13/19); citizenship takes 10 years with Portuguese, and dual citizenship is allowed.",
     spouseNote: "Accompanying spouses on a Temporary Stay Visa do not get open work rights; local employment requires their own employer-sponsored Work Visa.",
   },
+  Benin: {
+    headline: "No digital nomad or working holiday visa; Vietnam needs an e-Visa and consular legalization, with 9-year PR, 5-year citizenship, and dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Employers apply online via DGT for a 12-month work permit (50,000 XOF, subject to labor-market suitability) paired with a DEI resident card (100,000–250,000 XOF); counts toward settlement.",
+      unsponsored: "No job-seeker or passive visa exists; incorporating a SARL via APIEx’s MonEntreprise.bj (17,000 XOF fee, no statutory capital floor) or investing in a ZES unlocks a 1–5 year resident card.",
+    },
+    settlementNote: "Law 2025-15 grants a 10-year privileged resident card (800,000 XOF, no language exam) after two renewals of the 3-year ordinary card (9 years). Under Law 2022-32, naturalization takes 5 years (same 5-year rule for spouses), requires language integration, and allows dual citizenship.",
+    spouseNote: "Dependent resident cards authorize stay only; an accompanying spouse must secure their own employer-sponsored DGT work permit and endorsed contract to work locally.",
+  },
+  Togo: {
+    headline: "Vietnamese passports need a pre-approved e-Visa and consular legalization (non-Apostille); no digital nomad, job-seeker, or working holiday visa exists.",
+    routeNotes: {
+      sponsored: "Employer-sponsored hires require prior hiring authorization and a DGT-vetted work contract (up to 2 years, renewable once, with a local-training plan and ~45% combined payroll fees) plus a DGDN Carte de séjour (200,000 XOF/yr).",
+      unsponsored: "Foreigners can register a 100%-owned SARL/SARLU via CFE (33,250 XOF non-ECOWAS fee; capital set freely) and apply for a 1-year Carte de séjour (200,000 XOF) with tax/social clearance; no job-seeker or passive-income visa exists.",
+    },
+    settlementNote: "A 3-year Carte de séjour ordinaire (500,000 XOF) opens after 3 years of stay with no language test, and a 5-year Carte privilégiée (800,000 XOF) after 12 years. Naturalization takes 5 years (Ord. 78-34 Art. 11), knowledge of a Togolese language, and express renunciation of prior citizenship.",
+    spouseNote: "Spouses may reside via family ties or a Carte privilégiée if married to a Togolese citizen, but Loi 2021-012 requires an employer’s hiring authorization and DGT-approved contract to take salaried local work.",
+  },
+  'The Gambia': {
+    headline: "No e-Visa, digital nomad, or working holiday visa; no general PR permit exists under current law, naturalisation takes 15 years, and applicants must renounce prior citizenship.",
+    routeNotes: {
+      sponsored: "Employers must clear an Expatriate Quota (general 20% foreign workforce cap), pay the annual GRA Payroll Tax (GMD 100,000/yr, doubling to GMD 200,000/yr in the 2027 Budget), and sponsor an annually renewable Residential Permit B.",
+      unsponsored: "No job-seeker or passive-income PR exists; founders can register a local company via GIEPA (Special Investment Certificate incentives start at USD 250,000 foreign fixed-asset investment) to hold Permit B or Permit C.",
+    },
+    settlementNote: "The operative Immigration Act (Cap. 16:02) provides annual permits only with no general PR tier (the pending 2026 Immigration Bill proposes indefinite stay only for Gambians’ foreign spouses). Naturalisation takes 15 continuous years (7 years by marriage), adequate English or a local language, and renouncing prior nationality under Section 12(4).",
+    spouseNote: "Dependent spouses hold residence-only status (plus an Alien ID Card if 18+) with no open work rights; local employment requires their own employer-sponsored Permit B.",
+  },
+  Malawi: {
+    headline: "Vietnamese travelers need a $75 e-Visa; Apostille is accepted, no remote-work or Working Holiday visa exists, PR opens at 5 years, and naturalized citizens cannot keep dual nationality.",
+    routeNotes: {
+      sponsored: "Employer-sponsored TEP via epermit.gov.mw requires local recruitment proof and a Malawian understudy plan; costs $1,000 ($500 NGO), runs up to 2 years (max 2 renewals), and requires waiting outside Malawi for initial approval.",
+      unsponsored: "Business Residence Permit (BRP) runs 5 years renewable with at least $50,000 USD invested from abroad plus a $2,500 MITC fee ($3,750 non-MITC), counting toward 5-year PR; no job-seeker visa exists.",
+    },
+    settlementNote: "Discretionary Permanent Residence ($5,000 fee, no language test) opens after 5 years of lawful ordinary residence. Naturalization requires 7 years (5 for Commonwealth citizens or eligible spouses) plus adequate English or a prescribed vernacular such as Chichewa; Malawi’s 2019 dual-citizenship reform covers birth/descent only.",
+    spouseNote: "Endorsed dependent spouses ($100 fee) receive residence rights only and cannot work automatically; local employment requires qualifying for a separate TEP or BRP.",
+  },
+  Djibouti: {
+    headline: "No digital nomad visa, Working Holiday, or permanent residence track; long-term work relies on renewable 1-year ANEFIP or DPFZA permits, with discretionary citizenship after 10 years and dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Requires an ANEFIP work permit (or DPFZA approval in Free Zones) after a national-priority hiring check; long-stay visas run 90 days to 12 months, paired with an annual biometric residence card (35,000 DJF/year for Asian nationals).",
+      unsponsored: "No job-seeker or points visa exists; foreign investors or company directors registered via ANPI or DPFZA Free Zones can obtain a renewable annual residence card marked Investisseur or Dirigeant (no statutory SARL capital floor).",
+    },
+    settlementNote: "Djibouti has no statutory permanent residence card for ordinary workers, relying on annual renewals. Naturalization takes 10 years of habitual residence (5 years for major service) by discretionary decree, requires knowledge of a local language, and allows dual citizenship.",
+    spouseNote: "Spouses of residents or citizens can hold a family carte de séjour for residence, but taking salaried work requires their own employer-sponsored ANEFIP work authorization.",
+  },
+  Gabon: {
+    headline: "No digital nomad or Working Holiday visa; 2025 work quotas add a 500,000 XAF fee, standard PR is closed outside a 10B XAF investor card, and 2026 law doubled citizenship to 10 years.",
+    routeNotes: {
+      sponsored: "Decree 0150/PR/MTLCC (2025) caps foreign hires at 10% managers, 15% technicians, and 2% general staff with a 500,000 XAF dossier fee (~$816), paired with a 2-year carte de séjour (150,000 XAF).",
+      unsponsored: "Foreigners may own 100% of a SARL via ANPI-Gabon (100,000 XAF OHADA minimum capital; small retail reserved for nationals), while the 10-year Permanent Resident Card requires at least 10 billion XAF (~$16.3M USD).",
+    },
+    settlementNote: "Ordinary workers hold renewable 2-year cartes de séjour with no standard time-based PR card; only 10 billion XAF investors get 10-year PR. Ordinance 0004/PR/2026 doubled naturalization to 10 years (6 years via marriage) with an integration certificate and discretionary approval; dual citizenship is allowed with top-office bans.",
+    spouseNote: "Dependent spouses qualify for a family carte de séjour for residence only; local employment requires an employer-sponsored autorisation d’emploi subject to national priority and the 2025 quotas.",
+  },
+  Eswatini: {
+    headline: "Vietnamese nationals need a $30 embassy visa; no digital nomad, Working Holiday, or standard work-based PR exists, with 5-in-7-year registration citizenship barring dual nationality.",
+    routeNotes: {
+      sponsored: "Employers must sponsor a Class A Temporary Residence Permit (Form 3) with strict localization proof that no citizen fits the role; issued up to 2 years, renewable, with no standard PR track.",
+      unsponsored: "No job-seeker or remote-work visa exists. EIPA facilitates up to 5-year TRP permits for company directors (project-vetted, no fixed USD floor), alongside Class I assured-income permits (21+).",
+    },
+    settlementNote: "The 1982 Immigration Act lacks a standard standalone PR card for salaried workers (an Investor PR bill remains pending). Section 45(2) citizenship by registration requires 5 years in 7 (12 months continuous) plus siSwati or English and renouncing prior nationality.",
+    spouseNote: "Dependent TRP holders receive residence rights only and cannot work automatically; local employment requires a separate job offer and an independent Class A work permit.",
+  },
+  Lesotho: {
+    headline: "Vietnam needs a pre-arranged visa via email (e-Visa portal suspended) and uses Apostilles; no nomad or working holiday visa, 5-year citizenship, dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Employers obtain a Ministry of Labour Work Permit (up to 2 yrs; M500 application, M1,500–M3,000 permit, M350 card) with local advertising and counterpart-training proof, paired with a 2-yr Residence Permit (M2,800 RPFC fee); counts toward settlement.",
+      unsponsored: "No job-seeker or passive visa. Foreign-owned Business Permits require at least M2,000,000 capital (~USD 112,360), employing 6+ locals, and exclude 16 retail trades reserved strictly for Basotho citizens, plus Work and Residence Permits.",
+    },
+    settlementNote: "Under the Aliens Control Act 1966, an Indefinite Permit is discretionary on economic or expert value with no language exam. Citizenship opens after 5 lawful years (adequate Sesotho or English, M70,000 naturalisation fee) and allows dual nationality under Lesotho’s 2018 Constitutional Eighth Amendment.",
+    spouseNote: "A 2-year Spouse Joining Spouse residence permit authorizes stay only; spouses have no automatic open work rights and must obtain a separate Work Permit or Business Permit to work locally.",
+  },
+  Kiribati: {
+    headline: "Vietnamese passports need an advance Visitor Visa (AUD 40); no remote-work, post-study bridge, or Working Holiday exists, with 7-year discretionary PR, 10-year citizenship, and single nationality only.",
+    routeNotes: {
+      sponsored: "Employer-sponsored Work Permit and Work Visa require a local labour-market test, localization plan, AUD 150 new visa fee (AUD 90 renewal), and an AUD 1,000 security bond (~AUD 1,190 / ~$776 USD total); lawful residence accrues toward PR.",
+      unsponsored: "No job-seeker, points, or startup-talent visa exists; founders must secure a Foreign Investment Certificate from MTCIC (AUD 500–1,500 fee, Cabinet approval above AUD 250,000, citizen-reserved sectors excluded) before applying for an Investment Visa.",
+    },
+    settlementNote: "Permanent Residence (AUD 1,000 fee) is discretionary via the Residency Visa Commission; MFAI guidance requires 7+ years’ ordinary residence, local ties, and conversational Kiribati (though Immigration Act 2019 s. 48 sets a 3-year filing floor). Citizenship requires PR plus 10 years’ residence under the 2022 amendment, conversational Kiribati, and renouncing prior nationality.",
+    spouseNote: "Accompanying spouses apply separately for dependent stay with no automatic work rights and must obtain their own employer-sponsored Work Permit and Work Visa to work locally.",
+  },
+  'Solomon Islands': {
+    headline: "No digital nomad, post-study, or working holiday visa; 5-year discretionary PR, 10-year naturalization since the 2023 amendment, dual citizenship allowed, and consular legalisation required for Vietnam.",
+    routeNotes: {
+      sponsored: "Employers obtain a Commissioner of Labour Work Permit (up to 2 years, labour-market check plus localization training plan) paired with an offshore Working Resident Visa; long-term employment time counts toward 5-year PR.",
+      unsponsored: "No job-seeker visa exists; investors must secure an InvestSolomons FIRC outside Reserved List sectors, pass the Provisional Investor (Form 6, Schedule 6 points test) and Established Investor (Form 7) track, and still hold a Work Permit to manage operations.",
+    },
+    settlementNote: "Five consecutive years of lawful stay qualify for discretionary Long-Term Resident PR ($1,500 USD plus $50 online fee, local sponsor required, no language exam). Under the Citizenship (Amendment) Act 2023, naturalization requires 10 years’ ordinary residence (up from 5-in-10), conversational English, Pijin, or a local vernacular, and permits dual citizenship (though dual citizens cannot sit in Parliament).",
+    spouseNote: "Accompanying spouses on a Foreign National Dependant Visa (Form 9) hold residence rights only and must independently secure an employer-sponsored Work Permit from the Commissioner of Labour to work locally.",
+  },
 };
