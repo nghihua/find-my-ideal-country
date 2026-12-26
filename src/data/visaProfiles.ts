@@ -7948,4 +7948,407 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     sources: ["https://tuvalu-legislation.tv/cms/", "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0003/2014-0003_2.pdf", "https://finance.gov.tv/", "https://www.gov.uk/foreign-travel-advice/tuvalu/entry-requirements", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html", "https://www.vietcombank.com.vn/"],
     verifiedAt: "2026-12-26",
   },
+  'Republic of the Congo': {
+    blogSlug: "republic-of-the-congo-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "ACPE Work Permit + Carte de Résident",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "ACPCE Company (OHADA SARL) + Investor Stay",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 10,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://interieur.gouv.cg/e-services", "https://www.gouvernement.cg/", "https://www.sgg.cg/", "https://www.acpe.cg/", "https://www.acpce.cg/", "https://www.ambacongofr.org/", "https://www.ambacongo-us.org/", "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements", "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/congo/", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/congo", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Democratic Republic of the Congo': {
+    blogSlug: "democratic-republic-of-the-congo-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Carte de travail + VET",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "SARL (GUCE) / VEO / Spécial",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 15,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 7,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.gouv.cd/", "https://www.dgm.cd/", "https://onem.cd/", "https://guichetunique.cd/", "https://www.anapi.cd/", "https://www.bcc.cd/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/democratic-republic-of-congo", "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo", "https://www.droitcongolais.info/"],
+    verifiedAt: "2026-12-26",
+  },
+  Guinea: {
+    blogSlug: "guinea-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "AGUIPE Permis de Travail (Type A/B/C) + VLS",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "APIP SARL / Code des Investissements",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 10,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipYearsFastTrack: 3,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.paf.gov.gn/visa", "https://service-public.gov.gn/", "https://apip.gov.gn/", "https://www.ilo.org/", "https://www.fao.org/", "https://www.refworld.org/", "https://citizenshiprightsafrica.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.bcrg-guinee.org/", "https://www.sbv.gov.vn/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Burkina Faso': {
+    blogSlug: "burkina-faso-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Visaed Contract + ANPE Carte de travail",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "CEFORE SARL / Investment Code",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 5,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.visaburkina.bf/", "https://www.police.gov.bf/", "https://www.anpe.gov.bf/", "https://cartedetravail.anpe.gov.bf/", "https://www.an.bf/", "https://www.gouvernement.gov.bf/", "https://www.legiburkina.gov.bf/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Burundi: {
+    blogSlug: "burundi-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit & Establishment Visa",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Establishment Visa (Business / Investor)",
+        savingsFloorUsd: 1500,
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://migration.gov.bi/", "https://isoko.gov.bi/", "https://investburundi.bi/", "https://www.presidence.gov.bi/", "https://www.finances.gov.bi/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.brb.bi/"],
+    verifiedAt: "2026-12-26",
+  },
+  Nauru: {
+    blogSlug: "nauru-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Local Business / Public Service Employment Visa",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Business Visa / ECRCP ($90k+)",
+        savingsFloorUsd: 90000,
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://justice.gov.nr/", "https://ronlaw.gov.nr/", "https://nauru.gov.nr/", "https://www.ecrcp.gov.nr/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'New Caledonia': {
+    blogSlug: "new-caledonia-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Salarié / Talent + DTEFP",
+        incomeFloorUsd: 1516,
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Entrepreneur / Talent Invest",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "limited",
+        programLabel: "Étudiant + RECE (L.446-1)",
+        postStudyMonths: 12,
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 5,
+      prYearsFastTrack: 3,
+      prLanguageCefr: "B1",
+      citizenshipYearsStandard: 5,
+      citizenshipYearsFastTrack: 2,
+      citizenshipLanguageCefr: "B2",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.nouvelle-caledonie.gouv.fr/Demarches/Accueil-des-etrangers/Conditions-d-entree-des-etrangers-en-Nouvelle-Caledonie", "https://www.nouvelle-caledonie.gouv.fr/Demarches/Accueil-des-etrangers/Conditions-d-entree-des-etrangers-en-Nouvelle-Caledonie/Documents-necessaires-pour-un-long-sejour-plus-de-3-mois/Vous-etes-ressortissant-d-un-pays-qui-ne-fait-pas-partie-de-l-Union-europeenne", "https://service-public.nc/lien-utile/autorisation-de-travail-pour-les-etrangers", "https://demarches.gouv.nc/autorisation_travail_etranger", "https://france-visas.gouv.fr/", "https://www.legifrance.gouv.fr/", "https://www.service-public.fr/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://gouv.nc/actualites/22-11-2024/encourager-la-mobilite-regionale-des-jeunes-avec-le-programme-piirog-nc"],
+    verifiedAt: "2026-12-26",
+  },
+  Greenland: {
+    blogSlug: "greenland-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit (GL1 / Fast Track GL5)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "closed",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 7,
+      prYearsFastTrack: 3,
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 9,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.nyidanmark.dk/en-GB/You-want-to-apply/The-Faroe-Islands-and-Greenland/Arbejde-i-Gr%C3%B8nland", "https://www.nyidanmark.dk/en-GB", "https://applyvisa.um.dk/", "https://uim.dk/", "https://www.retsinformation.dk/", "https://nalunaarutit.gl/", "https://suli.gl/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  'Puerto Rico': {
+    blogSlug: "puerto-rico-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "H-1B (Wage-Weighted) / L-1",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "EB-1A / EB-2 NIW / EB-5",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "available",
+        programLabel: "F-1 -> OPT / STEM OPT",
+        postStudyMonths: 36,
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 5,
+      citizenshipYearsFastTrack: 3,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.uscis.gov/working-in-the-united-states", "https://www.uscis.gov/citizenship/learn-about-citizenship/citizenship-and-naturalization", "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html", "https://travel.state.gov/content/travel/en/legal/travel-legal-considerations/Relinquishing-US-Nationality/Dual-Nationality.html", "https://www.statedepartment.pr.gov/foreigners", "https://www.statedepartment.pr.gov/apostilles-and-certifications", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Turkmenistan: {
+    blogSlug: "turkmenistan-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "WP Work Visa + Work Permit",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "IN Investment Visa",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://migration.gov.tm/", "https://evisa.migration.gov.tm/", "https://www.mfa.gov.tm/", "https://turkmenistan.gov.tm/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=12", "https://www.cbt.tm/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
 };

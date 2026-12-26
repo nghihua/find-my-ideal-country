@@ -1697,4 +1697,95 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Tuvalu’s Immigration Act provides no standalone permanent residence card, capping residence permits at 4 years unless extended in the national interest. Citizenship by naturalization requires 7 years’ ordinary residence, AUD 250,000 in personal assets (2009 amendment), familiarity with laws and customs (no formal language test), and permits dual nationality under s. 9(1); marriage to a citizen entitles registration under s. 46 of the 2023 Constitution.",
     spouseNote: "Spouses may join a permit holder on a dependant Permit to Enter and Reside (or enter for 1 year renewable if married to a Tuvalu citizen), but have no automatic work rights and need separate employment authorization.",
   },
+  'Republic of the Congo': {
+    headline: "Vietnamese passports need an advance visa (€55–€110 in Paris or $200 via Washington) plus mandatory Yellow Fever proof, and Congo requires consular legalization; no remote-work or post-study route exists, with 10-year privileged residence, 10-year citizenship, and dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Employers must post the vacancy with ACPE (Law 7-2019) before obtaining an APE/work authorization and contract visa (100,000 XAF visa plus 10,000 XAF card fee per Unicongo/ACPE schedules), paired with a long-stay visa and renewable Carte de Résident.",
+      unsponsored: "No job-seeker or passive-income visa exists; foreigners can own 100% of an OHADA SARL via ACPCE (no 1M XAF floor since Decree 2017-41), but Law 19-2005 bars petty retail, baking, and road transport and Law 17-2025 enforces a 70% local-hiring floor in SEZs.",
+    },
+    settlementNote: "Under Law 23-96 (amended by Law 29-2017), ordinary residents hold 1-year renewable cards, while the 5-year Carte de Résident Privilégié requires 10 years of uninterrupted stay and entering before age 35 (no language exam). Law 35-61 sets 10-year naturalization (5 years by marriage under Art. 18) with a French assimilation inquiry, and Constitution Art. 19 plus Law 32-2011 allow dual citizenship.",
+    spouseNote: "Dependent spouses may obtain a family Carte de Résident for stay only; local paid employment requires a separate employer-sponsored ACPE contract visa and work authorization.",
+  },
+  'Democratic Republic of the Congo': {
+    headline: "No digital nomad, post-study bridge, or working holiday visa; work uses strict sector quotas (2%–6.5%), PR takes 15 years, citizenship 7+ years, and dual nationality is banned.",
+    routeNotes: {
+      sponsored: "Employers secure an ONEM-endorsed contract, CNEE Carte de travail pour étranger, and a 1–2 year DGM Visa d’établissement de travail ($653), subject to a labor-market test, local-training plan, and 2025 sector quotas (2%–6.5%, 15% placement).",
+      unsponsored: "No job-seeker or passive visa exists; foreigners can set up a SARL/SARLU via GUCE ($70–$80 fee, no OHADA minimum capital) or apply under the Investment Code ($200k general / $10k SMEs) for a 3-year VEO ($700) or 5–10 year Spécial visa ($653–$700).",
+    },
+    settlementNote: "Under Ordinance 87-281, a permanent Visa d’établissement permanent ($1,500, no language exam) requires 15 uninterrupted years of lawful stay, active business or work, and tax clearance. Law 04/024 requires 7 years’ permanent residence, speaking a Congolese language, National Assembly assent, and renouncing prior citizenship.",
+    spouseNote: "Dependent spouses receive a family establishment visa for stay only; taking local employment requires their own ONEM-endorsed contract, CNEE Carte de travail, and DGM work-status alignment.",
+  },
+  Guinea: {
+    headline: "Ordinary Vietnamese passports use Guinea’s $100 paf.gov.gn e-Visa with mandatory Yellow Fever proof, and Guinea is outside the Apostille Convention; AGUIPE work permits cost $1,200–$3,000/yr with a 4-year contract cap, while 5-year citizenship allows dual nationality.",
+    routeNotes: {
+      sponsored: "Employers must obtain prior AGUIPE authorization and contract approval under Labour Code L/2014/072/CNT (foreign contracts capped at 4 years total, renewals included), pay annual biometric permit fees of $3,000 (Type A), $2,000 (Type B), or $1,200 (Type C), and meet Law L/2022/0010/CNT local-content quotas.",
+      unsponsored: "No job-seeker or remote-work visa exists; under Investment Code Law L/2015/008/CNT, foreign founders can incorporate a 100%-owned SARL via APIP-Guinée (~450,000–530,000 GNF registration, free minimum capital, media/broadcasting capped at 40%) alongside a $500/yr VLS and renewable Carte de résident.",
+    },
+    settlementNote: "Ordinary Carte de résident permits under Law L/94/019/CTRN run 1–3 years renewable, while a Carte de Résident Privilégié requires an administrative inquiry and 10+ years’ residence for economic promoters (or marriage to a citizen). Under the 2019 Civil Code (L/2019/035/AN), naturalization requires 5 years’ habitual residence (3 years if born in Guinea, for important service, or marriage with a child; 5 years married with 3 years’ residence otherwise), knowledge of at least one national language, and allows dual citizenship.",
+    spouseNote: "Accompanying spouses hold a dependent Carte de séjour or Carte de résident for residence only and must secure their own employer-sponsored AGUIPE work permit to take salaried employment (spouses of Guinean citizens qualify for a Carte de Résident Privilégié).",
+  },
+  'Burkina Faso': {
+    headline: "Vietnamese passports need an e-Visa (visaburkina.bf), yellow fever card, and consular legalization; active Level 4 security risks restrict most stays.",
+    routeNotes: {
+      sponsored: "Employers must advertise locally via ANPE, get the >3-month contract endorsed by the Labour Ministry, and file for an ANPE Carte de travail plus ONI Carte de séjour; counts toward 5-year permanent residence.",
+      unsponsored: "No job-seeker or remote visa exists; foreigners can register a 100%-owned SARL via CEFORE (no statutory minimum capital under OHADA) to seek a long-stay permit, subject to strict Police/ONI vetting.",
+    },
+    settlementNote: "Law 001-2024/ALT and the 2025 Family Code (Law 012-2025/ALT) require 5 uninterrupted years for permanent residence (no language exam), then naturalization at 10 years overall (5 years if married/stateless, no appeal on refusal), with dual citizenship allowed.",
+    spouseNote: "A dependent family residence permit covers stay only; accompanying spouses must secure their own employer-sponsored, Labour-Ministry-visaed contract and ANPE Carte de travail to work locally.",
+  },
+  Burundi: {
+    headline: "No Digital Nomad, Working Holiday, or post-study work visa; employer sponsorship and business establishment lead to a 2-year Establishment Visa, while PR is selective and citizenship takes 10 years (5 by marriage) with dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Employers secure a Labour Ministry Work Permit (typically up to 2 years, subject to a 4% gross-salary employer levy) before workers apply via CGM for a 2-year Establishment Visa ($500 fee, after ≥6 months in Burundi).",
+      unsponsored: "Self-employed founders with a local tax ID (NIF) and commercial register (RCCM) can apply for a 2-year Establishment Visa ($500 fee plus a $1,500 individual or $5,000 family bank guarantee); Investment Code incentives require $500,000 in Bujumbura or $250,000 in provinces.",
+    },
+    settlementNote: "Law No. 1/25 (2021) restricts Permanent Resident status ($1,200 fee, 5-year secure card) to Consultative Commission (CCER) approval for major investors, job creators, or 5-year spouses of citizens owning property. Naturalization under Law No. 1/013 requires 10 years of permanent residence (5 if married to a Burundian or for exceptional service), Kirundi assimilation, and allows dual citizenship.",
+    spouseNote: "Dependent family residency allows stay only and does not grant automatic work authorization; spouses must obtain their own employer-sponsored Work Permit to work locally.",
+  },
+  Nauru: {
+    headline: "Vietnamese passports need a pre-arrival Visitor’s Visa (AUD 50–250) and consular legalisation; no remote, post-study, or work-based PR route exists, while ECRCP offers direct citizenship from USD 90,000.",
+    routeNotes: {
+      sponsored: "Local Business (Employment) Visas cover 100%-Nauruan-owned employers up to 12 months (AUD 300 single / AUD 400 family), while the 2025 Public Service Employment Visa waives fees for government contracts; neither leads to PR.",
+      unsponsored: "No job-seeker visa exists. Business Visas (General) cost AUD 3,000 (3 mo) or AUD 6,000 (12 mo) outside citizen-reserved sectors, while ECRCP grants direct citizenship for USD 90,000 promotional (USD 115,000 standard) through June 2027 plus USD 11,000 in fees.",
+    },
+    settlementNote: "Nauru offers no general work-based PR (Reg 10 Residence Visas cover only dependants of citizens) and no general residence naturalization under the Naoero Citizenship Act 2017 (20 years if born in Nauru to non-citizens; 7 years via marriage; no language test). Dual citizenship is allowed under s. 16.",
+    spouseNote: "Spouses may reside on a Reg 7 Dependant’s Visa (AUD 1,000 standard, or AUD 400 combined under Local Business sponsorship), which expires on separation and grants no work rights without a separate Business or Employment Visa.",
+  },
+  'New Caledonia': {
+    headline: "A French overseas territory outside Schengen with local-employment protection on every job, 5-year PR (B1 French), and 5-year or 2-year French dual citizenship (B2).",
+    routeNotes: {
+      sponsored: "Employers must pass local-employment priority (Loi du pays 2010-9) and get a DTENC work authorization before a long-stay visa; pay must meet at least the 169,014 XPF/month SMG (~$1,516 USD), or qualify under local Carte Talent tracks.",
+      unsponsored: "CESEDA Art. L.446-3 allows independent Entrepreneur or Profession libérale permits with proven self-supporting income, alongside Carte Talent for innovative or direct investments, though no overseas job-seeker visa exists.",
+      postgradBridge: "Students at UNC need DTENC work authorization even for part-time jobs; CESEDA’s adapted 12-month RECE job-seeker bridge still faces local-employment rules, and study years do not count toward PR.",
+    },
+    settlementNote: "A 10-year carte de résident opens after 5 uninterrupted years (3 years for French spouses) with B1 French and a 40-question civic exam since Jan 2026. French naturalization takes 5 years (2 years after a 2-year French degree), B2 French in oral and written skills, and allows dual citizenship.",
+    spouseNote: "Spouses join on a family permit, but New Caledonia requires a prior DTENC work authorization subject to local-employment protection unless married or PACS-linked for 2+ years with a locally established resident.",
+  },
+  Greenland: {
+    headline: "Outside the EU and Schengen with separate SIRI permits, 7-year work-based PR, 9-year Danish citizenship, and dual nationality allowed.",
+    routeNotes: {
+      sponsored: "Employer-sponsored GL1 or certified Fast Track GL5 permits require Greenlandic collective-agreement terms and usually a municipal labor-market permit after a 14-day suli.gl posting, with SIRI fees taking effect 1 Jan 2027.",
+    },
+    settlementNote: "Work-based PR takes 7 continuous years in the same sector (3 years for family reunification) with conversational Danish or Greenlandic; Danish citizenship takes 9 Kingdom years, 2 years on PR, effortless Danish/Greenlandic conversation, and allows dual nationality.",
+    spouseNote: "Spouses on GL2 accompanying-family permits do not receive mainland Denmark’s automatic open work rights and generally need separate work authorization under Greenlandic labor rules.",
+  },
+  'Puerto Rico': {
+    headline: "US federal immigration law applies identically in Puerto Rico: no Digital Nomad visa or local residency decree exists, so entry relies on US B-1/B-2, F-1 OPT (up to 36 months STEM), wage-weighted H-1B, or L-1.",
+    routeNotes: {
+      sponsored: "Federal US rules apply: H-1B stays capped at 85,000/year with FY 2027 wage-weighted draws (1 entry at Level I to 4 at Level IV, and the proposed $100k fee remains court-blocked in late 2026); L-1 transfers after 1 year abroad skip the lottery.",
+      unsponsored: "Puerto Rico’s Act 60 is strictly a tax decree and grants zero visa status; self-sponsorship requires federal EB-1A, EB-2 NIW, or EB-5 ($800,000 TEA or $1,050,000 standard plus 10 jobs), while Vietnam is not an E-2 treaty country.",
+      postgradBridge: "SEVP-certified Puerto Rico universities issue F-1 I-20s with identical federal benefits: 12 months of OPT after graduation, plus a 24-month STEM OPT extension (36 months total) at E-Verify employers before needing work sponsorship.",
+    },
+    settlementNote: "US Green Card rules govern Puerto Rico: time on temporary visas does not auto-convert to PR, and Vietnam-born applicants are barred from the DV Lottery. Residence in Puerto Rico counts fully toward US citizenship (5 years after PR, or 3 if married to a US citizen; dual nationality allowed) via the English and 2025 Civics tests.",
+    spouseNote: "Federal dependent rules apply: H-4 spouses cannot work until the H-1B holder has an approved I-140 (or 6-year AC21 extension), F-2 dependents cannot work, and L-2S spouses of L-1 holders can work right away.",
+  },
+  Turkmenistan: {
+    headline: "Tourists use the Oct 2026 e-Visa portal (e-TU USD 40 + border fees), but work requires a 10%-capped WP permit, no Apostille applies, and PR needs Presidential approval.",
+    routeNotes: {
+      sponsored: "Employer-sponsored WP work visas and annual work permits (iş rugsatnamasy) face a strict 90% local / 10% foreign staff quota and do not create an automatic PR timeline.",
+      unsponsored: "No standardized Golden Visa exists; foreign founders may apply for an IN investment visa on a case-by-case basis, while permanent residence still requires Presidential approval.",
+    },
+    settlementNote: "Under Article 14 of the Law on Migration, permanent residence requires a petition to the President (mainly Turkmen ethnicity, marriage, or close citizen family); the 2013 Citizenship Law sets 5 years of PR, conversational Turkmen, and bans dual citizenship.",
+    spouseNote: "Accompanying spouses on dependent FM or PR visas have stay rights only and must secure their own employer-sponsored WP visa and work permit under the 10% foreign-worker quota to work.",
+  },
 };

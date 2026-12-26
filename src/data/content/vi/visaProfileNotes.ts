@@ -1697,4 +1697,95 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Chưa có thẻ thường trú (PR) độc lập. Nhập tịch cần 7 năm cư trú thường xuyên, tài sản cá nhân tối thiểu 250.000 AUD (không thi tiếng) và cho phép song tịch.",
     spouseNote: "Vợ/chồng đi kèm được cư trú phụ thuộc nhưng không tự động được đi làm; muốn làm việc tại chỗ phải xin giấy phép lao động riêng.",
   },
+  'Republic of the Congo': {
+    headline: "VN cần xin visa trước (không có VOA, bắt buộc sốt vàng da); chưa dùng Apostille, thẻ ưu đãi và quốc tịch đều 10 năm, cho phép song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động đăng tuyển qua ACPE (Luật 7-2019), xin phép APE và duyệt hợp đồng (100.000 XAF + 10.000 XAF thẻ), kèm thẻ cư trú 1 năm.",
+      unsponsored: "Lập công ty SARL 100% vốn qua ACPCE (không sàn vốn cứng), nhưng Luật 19-2005 cấm bán lẻ nhỏ/làm bánh/vận tải và ZES ép 70% nhân sự bản địa.",
+    },
+    settlementNote: "Thẻ cư trú ưu đãi 5 năm đòi 10 năm ở liên tục và nhập cảnh trước tuổi 35 (không thi tiếng). Nhập tịch cần 10 năm (5 năm nếu kết hôn) và giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú gia đình để lưu trú, không tự động đi làm; muốn làm việc tại chỗ phải có hợp đồng qua ACPE và giấy phép riêng.",
+  },
+  'Democratic Republic of the Congo': {
+    headline: "VN xin e-Visa kèm phí sân bay (tổng 390 USD/7 ngày), chưa dùng Apostille; PR 15 năm, quốc tịch từ 7 năm và cấm song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin duyệt hợp đồng tại ONEM, thẻ lao động CNEE và Visa d’établissement de travail (VET, 1–2 năm, 653 USD), chịu trần 2%–6,5% theo ngành.",
+      unsponsored: "Lập công ty SARL qua GUCE (phí 70–80 USD, không sàn vốn) hoặc dự án ANAPI để xin VEO 3 năm (700 USD) hay visa đặc biệt 5–10 năm.",
+    },
+    settlementNote: "Thẻ thường trú vĩnh viễn VEP (1.500 USD, không thi tiếng) cần 15 năm cư trú liên tục. Luật 04/024 xét nhập tịch sau 7 năm thường trú, biết tiếng Congo và cấm song tịch.",
+    spouseNote: "Vợ/chồng đi kèm chỉ được cư trú đoàn tụ; muốn đi làm hưởng lương phải có hợp đồng riêng được ONEM duyệt và thẻ lao động CNEE.",
+  },
+  Guinea: {
+    headline: "VN xin e-Visa 100 USD trên paf.gov.gn (sốt vàng da); chưa dùng Apostille, phí lao động AGUIPE 1.200–3.000 USD/năm, nhập tịch 5 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin AGUIPE duyệt và đóng phí thẻ năm 3.000 USD (Loại A), 2.000 USD (B) hoặc 1.200 USD (C); hợp đồng ngoại tối đa 4 năm tính cả gia hạn.",
+      unsponsored: "Lập SARL 100% vốn qua APIP-Guinée (phí ~450.000–530.000 GNF, vốn tự chọn, trừ báo chí giới hạn 40%) kèm VLS 500 USD/năm và thẻ cư trú.",
+    },
+    settlementNote: "Thẻ cư trú đặc quyền cần thẩm tra và 10 năm với doanh nhân (không thi tiếng). Nhập tịch theo Bộ luật Dân sự 2019 cần 5 năm (3 năm nếu sinh tại chỗ) và giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú phụ thuộc để lưu trú nhưng không tự động đi làm; muốn nhận lương tại chỗ phải xin giấy phép AGUIPE riêng.",
+  },
+  'Burkina Faso': {
+    headline: "VN cần e-Visa visaburkina.bf (từ 33.000 XOF) và chưa dùng Apostille; PR 5 năm, quốc tịch 10 năm (giữ song tịch), nhưng cảnh báo an ninh cấp 4.",
+    routeNotes: {
+      sponsored: "Công ty đăng tuyển qua ANPE, xin Bộ Lao động duyệt hợp đồng >3 tháng và cấp Carte de travail cùng thẻ cư trú ONI; tính vào mốc 5 năm.",
+      unsponsored: "Lập công ty SARL 100% vốn qua CEFORE (luật OHADA không đặt sàn vốn) để xin thẻ cư trú nhưng xét duyệt an ninh rất chặt.",
+    },
+    settlementNote: "Luật 001-2024/ALT và Bộ luật Gia đình 2025 cấp thường trú sau 5 năm (không thi tiếng); nhập tịch xét ở mốc 10 năm (5 năm nếu kết hôn) và giữ song tịch.",
+    spouseNote: "Vợ/chồng theo thẻ cư trú gia đình chỉ được lưu trú; muốn đi làm hưởng lương phải có hợp đồng được duyệt và Carte de travail riêng tại ANPE.",
+  },
+  Burundi: {
+    headline: "VN đăng ký trước qua migration.gov.bi (90 USD/30 ngày) và dùng Apostille; Visa d’établissement 2 năm (500 USD), PR xét chọn lọc, quốc tịch 10 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin giấy phép lao động (tối đa 2 năm, phí 4% lương gộp năm) để người lao động xin Visa d’établissement 2 năm (phí 500 USD).",
+      unsponsored: "Người tự doanh có NIF và RCCM xin Visa d’établissement 2 năm (phí 500 USD kèm ký quỹ 1.500 USD/người hoặc 5.000 USD/gia đình).",
+    },
+    settlementNote: "Thường trú (phí 1.200 USD, thẻ 5 năm) xét chọn lọc qua Hội đồng CCER. Nhập tịch cần 10 năm thường trú (5 năm nếu kết hôn), biết tiếng Kirundi và giữ song tịch.",
+    spouseNote: "Thẻ cư trú diện phụ thuộc chỉ cho lưu trú, không tự động đi làm; vợ/chồng muốn làm việc tại chỗ phải có công ty bảo lãnh xin giấy phép riêng.",
+  },
+  Nauru: {
+    headline: "VN phải xin Visitor’s Visa trước (50–250 AUD); chưa dùng Apostille, chưa có PR từ đi làm, nhưng có quốc tịch đầu tư ECRCP từ 90.000 USD và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Local Business (Employment) Visa tối đa 12 tháng (300 AUD cá nhân / 400 AUD gia đình); Public Service Employment Visa (2025) miễn phí cho hợp đồng công.",
+      unsponsored: "Business Visa phí 3.000 AUD (3 tháng) hoặc 6.000 AUD (12 tháng); chương trình ECRCP cấp thẳng quốc tịch từ 90.000 USD (ưu đãi đến 6/2027) cộng 11.000 USD phí.",
+    },
+    settlementNote: "Nauru chưa có thẻ PR từ đi làm hay nhập tịch diện thường theo năm ở (20 năm nếu sinh tại Nauru; 7 năm kết hôn). Cho phép song tịch (Điều 16).",
+    spouseNote: "Vợ/chồng theo Dependant’s Visa (1.000 AUD, hoặc 400 AUD gộp diện Local Business) chỉ được cư trú, muốn đi làm phải xin Business hoặc Employment Visa riêng.",
+  },
+  'New Caledonia': {
+    headline: "Lãnh thổ hải ngoại Pháp ngoài Schengen (visa 9 EUR), dùng Apostille; bảo hộ việc làm bản địa chặt, PR 5 năm (B1) và quốc tịch Pháp song tịch 5 hoặc 2 năm (B2).",
+    routeNotes: {
+      sponsored: "Chủ lao động xét bảo hộ việc làm bản địa (Luật 2010-9) và xin giấy phép DTENC; lương tối thiểu đạt SMG 169.014 XPF/tháng (~1.516 USD), hoặc diện Carte Talent.",
+      unsponsored: "Điều L.446-3 CESEDA cho phép diện tự doanh Entrepreneur / Profession libérale tự chủ tài chính hoặc Carte Talent dự án đổi mới/đầu tư.",
+      postgradBridge: "Sinh viên UNC vẫn phải xin giấy phép DTENC khi làm thêm; diện tìm việc 12 tháng RECE chịu luật bảo hộ việc làm bản địa và năm học không tính vào PR.",
+    },
+    settlementNote: "Thẻ cư trú 10 năm xét sau 5 năm liên tục (3 năm nếu kết hôn người Pháp) kèm B1 tiếng Pháp và bài thi công dân 40 câu từ 1/2026. Quốc tịch Pháp cần 5 năm (2 năm nếu học bằng đại học Pháp) kèm B2, giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm diện gia đình nhưng không tự động đi làm: phải xin giấy phép DTENC theo luật việc làm bản địa, trừ khi kết hôn/PACS từ 2 năm và sống chung với người đủ thâm niên cư trú.",
+  },
+  Greenland: {
+    headline: "Ngoài EU và Schengen, dùng thẻ SIRI riêng và Apostille; thu phí từ 1/1/2027, PR 7 năm cùng nhóm ngành, quốc tịch Đan Mạch 9 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Thẻ lao động GL1 hoặc Fast Track GL5 do chủ bảo lãnh theo thỏa ước tập thể Greenland, cần giấy phép địa phương sau 14 ngày đăng tuyển trên suli.gl.",
+    },
+    settlementNote: "Thường trú theo việc làm cần 7 năm liên tục cùng nhóm ngành (3 năm nếu đoàn tụ vợ/chồng) kèm giao tiếp tiếng Đan Mạch hoặc Greenland; quốc tịch cần 9 năm tại Vương quốc Đan Mạch, 2 năm giữ PR và giữ song tịch.",
+    spouseNote: "Vợ/chồng theo thẻ GL2 không có quyền tự do đi làm như ở Đan Mạch lục địa mà cần xin phép lao động riêng theo quy định Greenland.",
+  },
+  'Puerto Rico': {
+    headline: "Puerto Rico áp dụng nguyên vẹn luật di trú liên bang Mỹ: cần visa B-1/B-2 để du lịch, không có Digital Nomad Visa, đi làm theo H-1B/L-1 hoặc F-1 OPT (36 tháng STEM).",
+    routeNotes: {
+      sponsored: "H-1B trần 85.000 suất/năm, từ FY 2027 xét trọng số theo bậc lương (Bậc I 1 vé, Bậc IV 4 vé; phí 100.000 USD đang bị tòa án chặn); L-1 chuyển nội bộ né xổ số.",
+      unsponsored: "Ưu đãi thuế Act 60 không cấp quyền cư trú; tự bảo lãnh theo diện liên bang EB-1A, EB-2 NIW hoặc EB-5 (từ 800.000 USD vùng TEA / 1.050.000 USD vùng thường).",
+      postgradBridge: "Đại học chuẩn SEVP cấp I-20 diện F-1 như đất liền Mỹ: tốt nghiệp có 12 tháng OPT và nhóm STEM gia hạn thêm 24 tháng (tổng 36 tháng).",
+    },
+    settlementNote: "Áp dụng luật thẻ xanh Mỹ (không tự lên PR theo số năm). Thời gian sống tại Puerto Rico tính đủ để nhập tịch Mỹ sau 5 năm (3 năm nếu cưới công dân Mỹ), được giữ song tịch.",
+    spouseNote: "Vợ/chồng H-4 chỉ được đi làm sau khi duyệt I-140 (hoặc gia hạn quá 6 năm), F-2 không được đi làm, còn L-2S theo diện L-1 được đi làm ngay.",
+  },
+  Turkmenistan: {
+    headline: "VN xin e-Visa e-TU từ 10/2026 (40 USD + phí cửa khẩu); chưa dùng Apostille, visa WP vướng trần 10%, PR trình Tổng thống và cấm song tịch.",
+    routeNotes: {
+      sponsored: "Visa lao động WP và giấy phép năm chịu trần tối đa 10% nhân sự nước ngoài tại doanh nghiệp, không tự động cộng dồn lên thường trú.",
+      unsponsored: "Chưa có Golden Visa chuẩn hóa; nhà đầu tư có thể xin visa IN xét từng trường hợp, nhưng thẻ thường trú vẫn do Tổng thống phê duyệt.",
+    },
+    settlementNote: "Theo Điều 14 Luật Di trú, thường trú phải trình Tổng thống (chủ yếu gốc Turkmen, kết hôn hoặc thân nhân); Luật Quốc tịch 2013 cần 5 năm giữ PR và cấm song tịch.",
+    spouseNote: "Vợ/chồng đi kèm diện FM/PR chỉ được cư trú; muốn đi làm phải tự xin visa WP bảo lãnh và giấy phép lao động riêng trong hạn ngạch 10%.",
+  },
 };
