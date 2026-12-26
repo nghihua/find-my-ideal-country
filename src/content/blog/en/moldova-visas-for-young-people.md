@@ -1,10 +1,10 @@
 ---
 title: "Visa Moldova cho người trẻ muốn đi làm và định cư"
-description: "Visa Moldova 2026: có e-Visa, Digital Nomad từ 9/2025 (52.200 MDL/tháng), IT Park thuế gộp 7%, vợ/chồng được đi làm mở và cho phép song tịch."
+description: "Visa Moldova 2026: có e-Visa, Digital Nomad từ 9/2025 (52.200 MDL/tháng), IT Park thuế gộp 7%, vợ/chồng được tự do đi làm và cho phép song tịch."
 pubDate: 2026-12-25T14:16:06+07:00
 ---
 
-Moldova là một trong những nước ngoài EU ở Đông Âu mở chính sách khá thân thiện với dân công nghệ và làm việc từ xa: **có [Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/) mới hiệu lực từ tháng 9/2025**, **khu công nghệ IT Park thuế gộp 7%**, **vợ/chồng được đi làm mở** và **cho phép [song tịch](/vi/blog/how-dual-citizenship-works/)**. Điểm cần lưu ý là nước này **không có visa ở lại tìm việc sau tốt nghiệp** và lộ trình quốc tịch chuẩn khá dài (**10 năm**).
+Moldova là một trong những nước ngoài EU ở Đông Âu mở chính sách khá thân thiện với dân công nghệ và làm việc từ xa: **có [Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/) mới hiệu lực từ tháng 9/2025**, **khu công nghệ IT Park thuế gộp 7%**, **vợ/chồng được tự do đi làm** và **cho phép [song tịch](/vi/blog/how-dual-citizenship-works/)**. Điểm cần lưu ý là nước này **không có visa ở lại tìm việc sau tốt nghiệp** và lộ trình quốc tịch chuẩn khá dài (**10 năm**).
 
 Số liệu bên dưới mình tra từ [igm.gov.md](https://igm.gov.md/), [evisa.gov.md](https://www.evisa.gov.md/), [mitp.md](https://mitp.md/) và [mfa.gov.md](https://www.mfa.gov.md/) (tỷ giá cuối tháng 12/2026: 1 USD ≈ 18,78 MDL ≈ 26.050 VND, 1 EUR ≈ 20,06 MDL, 1 MDL ≈ 1.400 VND).
 
@@ -30,7 +30,7 @@ Số liệu bên dưới mình tra từ [igm.gov.md](https://igm.gov.md/), [evis
 ## 4. Du học và chuyện vợ/chồng đi làm
 
 - **Du học:** Thẻ tạm trú du học không cho phép làm thêm tự do, **không có [visa ở lại tìm việc sau tốt nghiệp](/vi/blog/what-is-post-study-work-visa/)** và **không tính vào PR**.
-- **Vợ/chồng đi kèm (Điều 40 Luật 200/2010):** Đây là điểm cộng rất lớn. Vợ/chồng giữ thẻ đoàn tụ gia đình có **quyền đi làm mở**: được đi làm thuê, làm tự do hoặc mở công ty tại Moldova mà **không cần xin giấy phép lao động riêng**.
+- **Vợ/chồng đi kèm (Điều 40 Luật 200/2010):** Đây là điểm cộng rất lớn. Vợ/chồng giữ thẻ đoàn tụ gia đình được **tự do đi làm**: đi làm thuê, làm tự do hoặc mở công ty tại Moldova mà **không cần xin giấy phép lao động riêng**.
 
 ## 5. Thường trú nhân (PR) và quốc tịch
 

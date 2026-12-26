@@ -32,7 +32,7 @@ Grenada đã ban hành luật cho phép làm việc từ xa (Đạo luật số 
 
 ## 4. Du học và chuyện vợ/chồng đi làm
 
-- **Du học:** Visa sinh viên (ví dụ tại Đại học St. George's) không kèm quyền đi làm mở, **không có [visa ở lại tìm việc sau tốt nghiệp](/vi/blog/what-is-post-study-work-visa/)** và không tính vào PR.
+- **Du học:** Visa sinh viên (ví dụ tại Đại học St. George's) không tự động được đi làm, **không có [visa ở lại tìm việc sau tốt nghiệp](/vi/blog/what-is-post-study-work-visa/)** và không tính vào PR.
 - **Vợ/chồng đi kèm:** Thân nhân đi cùng người giữ *Work Permit* không tự động được đi làm; muốn làm việc tại chỗ phải tự có công ty bảo lãnh xin giấy phép riêng tại Bộ Lao động.
 
 ## 5. Thường trú nhân (PR) và quốc tịch

@@ -1427,5 +1427,94 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "5 continuous years qualify for PR on eligible permits (TEP is generally excluded). Citizenship takes 10 years, with dual citizenship barred on naturalization.",
     "spouseNote": "Dependent spouses do not get automatic work rights; working locally requires separate authorization or their own TEP."
-  }
+  },
+  Tajikistan: {
+    headline: "No digital nomad or working holiday visa exists; Type M work requires a local sponsor and citizenship needs 5 years after permanent residence.",
+    routeNotes: {
+      sponsored: "Type M work visa requires a local sponsoring employer, a Ministry of Labour work permit, and annual quota approval; renewed annually and counts toward PR.",
+      unsponsored: "Type C (Cyrillic С) investor visa targets major foreign investors, typically referencing USD 500,000 for 3 years or USD 1,000,000 for 5 years.",
+    },
+    settlementNote: "Under Tajikistan’s 2015 Citizenship Law, naturalization requires 5 years of continuous PR (max 3 months/year absent), conversational Tajik, and single nationality except with Russia.",
+    spouseNote: "Accompanying spouses may reside legally with a Type M principal but must secure their own Type M work visa and separate work permit to work locally.",
+  },
+  Suriname: {
+    headline: "Visa-free 90 days for Vietnam (USD 58 Entry Fee required); accepts Apostille, 5-year PR and citizenship path, no dual citizenship.",
+    routeNotes: {
+      sponsored: "Requires both a Ministry of Labour work permit (werkvergunning) and MKV residence permit after a labour-market test; renewed annually and counts toward PR.",
+      unsponsored: "No Golden Visa exists; self-directed founders register a company (such as an N.V.) via KKF, obtain sector licenses, and then apply for temporary residence.",
+    },
+    settlementNote: "Permanent residence requires 5 years of continuous legal stay without a CEFR exam; naturalization requires 5 years, Dutch or Sranan Tongo, and renouncing prior nationality.",
+    spouseNote: "Dependent spouses of foreign workers receive residence only and must obtain their own separate work permit to work locally.",
+  },
+  Cuba: {
+    headline: "eVisa USD 30 plus D’Viajeros replaces the paper card; no Apostille, no remote visa, and work stays depend on state or JV sponsorship.",
+    routeNotes: {
+      sponsored: "Requires pre-approval by MTSS and MININT through a Cuban state entity, joint venture, or Law 118 foreign-investment project for a D-1 visa; does not automatically count toward PR.",
+    },
+    settlementNote: "Permanent residence is tightly restricted mainly to close family of Cuban citizens; Law 172 (effective Nov 2026) sets 5 years of PR for naturalization and enforces effective citizenship.",
+    spouseNote: "Dependent temporary residence carries no automatic work rights; spouses must obtain separate authorization through MININT and MTSS to work locally.",
+  },
+  Guyana: {
+    headline: "Guyana has no digital nomad or working holiday visa; legal stays center on employer-sponsored work permits, GO-Invest business routes, and naturalisation.",
+    routeNotes: {
+      sponsored: "Employer-sponsored work permits via the Ministry of Home Affairs require local labor checks, tax compliance, and renewals up to 3 years.",
+      unsponsored: "No job-seeker or Golden Visa exists; investors register a local company with GO-Invest to seek an employer or investor work permit.",
+    },
+    settlementNote: "No standalone PR card exists; renew temporary permits toward naturalisation (5 of 7 years plus 12 continuous months). Dual citizenship carries restrictions.",
+    spouseNote: "Dependent status does not grant local work rights; an accompanying spouse must obtain their own independent employment visa and work permit.",
+  },
+  Kosovo: {
+    headline: "No standalone digital nomad or working holiday visa; long-term stay runs mainly through work sponsorship or an active local business.",
+    routeNotes: {
+      sponsored: "Employer-sponsored temporary residence via MPB and EARK, issued for 1 year and renewable; subject to labor-market rules and counts toward PR.",
+      unsponsored: "No job-seeker visa; forming an active Sh.P.K. company supports self-employed residence, while buying property alone does not grant residency.",
+    },
+    settlementNote: "PR requires 5 years of continuous temporary stay plus an official-language test; citizenship takes 5 more years on PR and allows dual nationality.",
+    spouseNote: "Family reunification permits allow qualifying spouses to work subject to local permit procedures; confirm EARK clearance before starting a job.",
+  },
+  Mozambique: {
+    headline: "No digital nomad or working holiday visa; Vietnam needs an e-Visa and consular legalization, with 10-year PR, 10-year citizenship, and no dual nationality.",
+    routeNotes: {
+      sponsored: "Employer-sponsored work permit under MITESS foreign-labour quotas (5–15% by headcount) plus an annual renewable DIRE card; counts toward 10-year PR.",
+      unsponsored: "No standalone passive visa; APIEX-approved investor projects under Law 8/2023 typically start around USD 500,000 and grant residence counting toward PR.",
+    },
+    settlementNote: "Law 23/2022 grants permanent DIRE after 10 continuous years of legal stay (card renewed every 5 years). Naturalization requires 10 years, Portuguese or a local language, and renouncing prior nationality.",
+    spouseNote: "Dependent DIRE status authorizes residence only; spouses must obtain their own separate MITESS work permit within labour quotas to work locally.",
+  },
+  Myanmar: {
+    headline: "Myanmar gives Vietnamese passports 30 days visa-free; long-term work requires a sponsored Business Visa and stay permit.",
+    routeNotes: {
+      sponsored: "Business e-Visa is USD 70; 3, 6, or 12-month eStay renewals and re-entry visas require MyCO company, MIC, or ministry sponsorship.",
+      unsponsored: "DICA MyCO foreign company setup has no statutory minimum capital, though MIC permits and tax incentives carry strict cash-capital and banking checks.",
+    },
+    settlementNote: "Renewable 5-year PR is selective (3 consecutive years’ stay, USD 500 application, USD 1,000/yr); the 1982 Citizenship Law bars dual citizenship.",
+    spouseNote: "Dependent stay permits carry no automatic work rights; a spouse must secure their own sponsored Business Visa and stay permit to work locally.",
+  },
+  Cameroon: {
+    headline: "No Digital Nomad or Working Holiday visa. Work requires MINEFOP approval; 10-year resident card takes 6 years, citizenship 5 years, no dual nationality.",
+    routeNotes: {
+      sponsored: "Employment contract must be endorsed by MINEFOP under the 1992 Labour Code (fee equals 2 months’ gross pay for non-Africans); 2-year renewable, counts toward PR.",
+      unsponsored: "Company formation via CFCE (SARL/SA) plus tax and business licenses unlocks a renewable 2-year independent Carte de Séjour through DGSN; no job-seeker visa.",
+    },
+    settlementNote: "Six continuous years of lawful stay qualify for the 10-year Carte de Résident (no language test). Naturalization requires 5 consecutive years under the 1968 Nationality Code, assimilation, and renouncing prior citizenship.",
+    spouseNote: "Dependent spouses receive a renewable Carte de Séjour for stay only; working locally requires their own employer-sponsored contract endorsed by MINEFOP.",
+  },
+  "Côte d'Ivoire": {
+    headline: "No standalone digital nomad or working holiday visa; work requires AEJ contract approval. Renewable 5-year resident card, 5-year naturalization, and restricted dual citizenship.",
+    routeNotes: {
+      sponsored: "Employers must pass a local labor-market test and obtain work-contract approval via AEJ (formerly AGEPE), paired with a 5-year ONECI biometric resident card (300,000 XOF for non-ECOWAS nationals).",
+      unsponsored: "Foreigners can form a SARL or SASU via CEPICI’s single window (no statutory minimum capital for a SARL; 100% foreign ownership generally permitted). No job-seeker or digital nomad visa exists.",
+    },
+    settlementNote: "ONECI issues a renewable 5-year biometric resident card with no language exam. Naturalization by decree requires 5 years of habitual residence (2 years if married to an Ivorian or born locally) and French integration; Article 48 restricts voluntary dual citizenship.",
+    spouseNote: "A dependent resident card (conjoint pris en charge) covers stay only. Spouses must obtain their own employment contract and AEJ work permit to work locally.",
+  },
+  Angola: {
+    headline: "Vietnam needs an e-Visa and consular legalization; work uses a 70/30 quota, PR and citizenship take 10 years, and dual citizenship is allowed.",
+    routeNotes: {
+      sponsored: "Work Visa (Visto de Trabalho) via SME runs 1 year renewable; employers face a 70% Angolan workforce quota and sectoral ministry clearance.",
+      unsponsored: "Investor Visa via AIPEX under Law 10/18 has no statutory capital floor, but approval is discretionary on viability; no standalone digital nomad visa exists.",
+    },
+    settlementNote: "Permanent residence requires 10 consecutive years of temporary residence (Law 13/19); citizenship takes 10 years with Portuguese, and dual citizenship is allowed.",
+    spouseNote: "Accompanying spouses on a Temporary Stay Visa do not get open work rights; local employment requires their own employer-sponsored Work Visa.",
+  },
 };

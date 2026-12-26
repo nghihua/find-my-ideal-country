@@ -18,7 +18,7 @@ Mình tổng hợp lại các quy định hiện hành theo cổng Thẻ Vàng q
 
 Đây là đường phổ biến và lợi thế nhất cho người trẻ Việt muốn ở lại Đài Loan lâu dài:
 
-- **Ở lại tìm việc tới 2 năm:** sinh viên quốc tế tốt nghiệp bậc cao đẳng/đại học trở lên tại Đài Loan được gia hạn cư trú tối đa **2 năm** với quyền đi làm mở (không cần xin giấy phép lao động riêng trong giai đoạn chuyển tiếp này).
+- **Ở lại tìm việc tới 2 năm:** sinh viên quốc tế tốt nghiệp bậc cao đẳng/đại học trở lên tại Đài Loan được gia hạn cư trú tối đa **2 năm** và tự do đi làm (không cần xin giấy phép lao động riêng trong giai đoạn chuyển tiếp này).
 - **Lợi thế trừ năm khi xin APRC:** nếu tốt nghiệp tại Đài Loan, bạn được trừ thẳng số năm cư trú vào mốc 5 năm xin thẻ vĩnh viễn:
   - Tốt nghiệp cao đẳng hoặc cử nhân: trừ **1 năm**.
   - Tốt nghiệp thạc sĩ: trừ **2 năm**.

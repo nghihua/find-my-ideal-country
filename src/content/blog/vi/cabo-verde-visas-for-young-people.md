@@ -31,7 +31,7 @@ Số liệu bên dưới mình tra từ [ease.gov.cv](https://www.ease.gov.cv), 
 
 ## 4. Du học và chuyện vợ/chồng đi làm
 
-- **Du học:** Cần xin visa du học trước, không tự động có quyền đi làm mở, **không có [visa ở lại tìm việc sau tốt nghiệp](/vi/blog/what-is-post-study-work-visa/)** và không tính vào PR.
+- **Du học:** Cần xin visa du học trước, không tự động có quyền đi làm, **không có [visa ở lại tìm việc sau tốt nghiệp](/vi/blog/what-is-post-study-work-visa/)** và không tính vào PR.
 - **Vợ/chồng đi kèm:** Thẻ đoàn tụ gia đình (*Reagrupamento Familiar*) **không tự động cho quyền đi làm tại chỗ**; muốn đi làm phải xin giấy phép lao động riêng.
 
 ## 5. Thường trú nhân (PR) và quốc tịch

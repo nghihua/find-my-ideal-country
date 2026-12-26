@@ -586,7 +586,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "unsponsored": "Innovation Visa (B-2) tối đa 24 tháng qua vườn ươm IIA duyệt; không được hưởng lương tại chỗ và không cộng thời gian vào thường trú."
     },
     "settlementNote": "Không có lộ trình thường trú chuẩn từ việc làm. Nhập tịch diện thường cần 3/5 năm giữ thẻ thường trú, biết tiếng Do Thái và từ bỏ quốc tịch cũ.",
-    "spouseNote": "Vợ/chồng đi kèm B-1 Hi-Tech được xin giấy phép làm việc mở (EAS); diện B-1 thường không tự động có quyền đi làm tại chỗ."
+    "spouseNote": "Vợ/chồng đi kèm B-1 Hi-Tech được xin giấy phép làm việc tự do (EAS); diện B-1 thường không tự động có quyền đi làm tại chỗ."
   },
   "Italy": {
     "headline": "Blue Card và Digital Nomad (~€25.000–€28.000+/năm) không vướng hạn ngạch, du học học phí rẻ, nhưng quốc tịch mất 10 năm và cần tiếng Ý B1.",
@@ -793,7 +793,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng đi kèm diện Unidad Familiar được giảm 50% phí thẻ INM nhưng phải xin thêm giấy phép làm việc tại INM nếu muốn nhận việc hay kinh doanh tại chỗ."
   },
   "Moldova": {
-    "headline": "Có e-Visa, visa làm từ xa từ 9/2025, IT Park thuế gộp 7%, vợ/chồng được đi làm mở và giữ song tịch; chưa có visa tìm việc sau tốt nghiệp.",
+    "headline": "Có e-Visa, visa làm từ xa từ 9/2025, IT Park thuế gộp 7%, vợ/chồng tự do đi làm và giữ song tịch; chưa có visa tìm việc sau tốt nghiệp.",
     "routeNotes": {
       "sponsored": "Diện Type D/AM kèm thẻ tạm trú làm việc qua IGM; lương sàn 2026 là 6.300 MDL/tháng (~335 USD), hạn 1–2 năm và có tính thường trú.",
       "unsponsored": "Mở SRL góp vốn từ 522.000 MDL (~27.796 USD) hoặc tạo 1 việc làm; riêng MITP áp thuế gộp 7% và cấp thẻ chuyên gia IT đến 4 năm.",
@@ -1193,7 +1193,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "postgradBridge": "Visa du học đại học cho làm thêm 20 giờ/tuần nhưng không có visa tìm việc sau tốt nghiệp; phải chuyển sang diện tay nghề hoặc tính điểm."
     },
     "settlementNote": "Đủ 5 năm visa lao động (hoặc trực tiếp với Critical Skills + 5 năm kinh nghiệm) được xin PR; thêm 5 năm PR xin quốc tịch, được giữ song tịch.",
-    "spouseNote": "Vợ chồng hoặc bạn đời lâu năm (diện 11(6)) không tự động có quyền đi làm mở; phải xin xác nhận đi làm gắn với hợp đồng lao động cụ thể."
+    "spouseNote": "Vợ chồng hoặc bạn đời lâu năm (diện 11(6)) không tự động được tự do đi làm; phải xin xác nhận đi làm gắn với hợp đồng lao động cụ thể."
   },
   "South Korea": {
     "headline": "Hàn Quốc tách rõ đường thợ EPS E-9 lên E-7-4 và đường học D-2 sang D-10 rồi E-7-1, cùng hướng về F-2-7 và vĩnh trú F-5.",
@@ -1427,5 +1427,94 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     },
     "settlementNote": "5 năm cư trú liên tục diện hợp lệ được xin thường trú (TEP thường bị loại trừ). Quốc tịch cần 10 năm, cấm song tịch khi nhập tịch.",
     "spouseNote": "Vợ/chồng đi kèm theo diện phụ thuộc không tự động đi làm; muốn làm việc hưởng lương tại chỗ phải xin phép hoặc TEP riêng."
-  }
+  },
+  Tajikistan: {
+    headline: "VN xin e-Visa 30 USD (60 ngày); chưa có visa làm từ xa, dùng Apostille, đi làm qua visa M có hạn ngạch và cấm song tịch.",
+    routeNotes: {
+      sponsored: "Visa lao động M cần doanh nghiệp địa phương bảo lãnh, giấy phép lao động và hạn ngạch hàng năm; thời gian cư trú có tính xét thường trú.",
+      unsponsored: "Visa đầu tư loại C (chữ Kirin С) dành cho nhà đầu tư lớn, mức tham chiếu khoảng 500.000 USD cho 3 năm hoặc 1.000.000 USD cho 5 năm.",
+    },
+    settlementNote: "Luật quốc tịch 2015 yêu cầu 5 năm thường trú liên tục, biết tiếng Tajik giao tiếp; không cho phép song tịch trừ hiệp định với Nga.",
+    spouseNote: "Vợ/chồng đi theo visa phụ thuộc được cư trú nhưng phải tự xin visa lao động M và giấy phép lao động riêng để đi làm.",
+  },
+  Suriname: {
+    headline: "VN miễn visa 90 ngày (mua phí nhập cảnh 58 USD); dùng Apostille, 5 năm lên thường trú và quốc tịch nhưng không cho phép song tịch.",
+    routeNotes: {
+      sponsored: "Cần đồng thời giấy phép lao động (werkvergunning) và cư trú MKV; doanh nghiệp phải xét thị trường lao động, gia hạn hàng năm và có tính xét thường trú.",
+      unsponsored: "Không có Golden Visa; hướng tự chủ là mở công ty (như N.V.) qua Phòng Thương mại KKF, xin giấy phép kinh doanh ngành nghề rồi nộp hồ sơ tạm trú.",
+    },
+    settlementNote: "Đủ 5 năm cư trú hợp pháp liên tục để xét thường trú (không yêu cầu thi ngoại ngữ CEFR) hoặc quốc tịch (cần biết tiếng Hà Lan hoặc Sranan Tongo); phải thôi quốc tịch cũ.",
+    spouseNote: "Vợ/chồng đi kèm lao động nước ngoài chỉ được cư trú, muốn đi làm tại chỗ phải tự xin giấy phép lao động riêng.",
+  },
+  Cuba: {
+    headline: "VN xin eVisa 30 USD (+ D'Viajeros); chưa dùng Apostille, không có visa làm từ xa, chỉ chuyên gia bảo lãnh mới ở lại làm việc được.",
+    routeNotes: {
+      sponsored: "Bắt buộc doanh nghiệp nhà nước, liên doanh hoặc dự án đầu tư nước ngoài được duyệt bảo lãnh qua MTSS và MININT để cấp visa D-1; không tự động tính vào thường trú.",
+    },
+    settlementNote: "Thường trú (Residencia Permanente) xét rất hẹp, chủ yếu qua gia đình công dân Cuba; quốc tịch theo Luật 172 cần 5 năm giữ PR và áp nguyên tắc quốc tịch hiệu lực.",
+    spouseNote: "Thẻ tạm trú đi kèm không tự động có quyền đi làm; vợ/chồng muốn làm việc tại Cuba phải xin giấy phép riêng qua MININT và MTSS.",
+  },
+  Guyana: {
+    headline: "VN cần visa trước; chưa có visa làm từ xa hay thẻ PR độc lập, đi qua bảo lãnh/đầu tư GO-Invest và nhập tịch sau 5/7 năm + 12 tháng cuối.",
+    routeNotes: {
+      sponsored: "Giấy phép lao động qua Bộ Nội vụ cần chủ bảo lãnh, xét lao động nội địa và gia hạn hàng năm tối đa 3 năm.",
+      unsponsored: "Không có visa tìm việc hay làm từ xa; nhà đầu tư mở công ty, đăng ký GO-Invest để xin giấy phép lưu trú và làm việc kinh doanh.",
+    },
+    settlementNote: "Không có thẻ thường trú độc lập; gia hạn tạm trú rồi xin nhập tịch sau 5/7 năm cộng 12 tháng liên tục, song tịch có hạn chế.",
+    spouseNote: "Vợ/chồng đi kèm không tự động đi làm tại địa phương; muốn nhận việc tại Guyana phải tự xin giấy phép lao động riêng.",
+  },
+  Kosovo: {
+    headline: "Miễn visa 15 ngày nếu có Schengen nhiều lần; chưa có visa làm từ xa, lên PR sau 5 năm tạm trú (thi tiếng), thêm 5 năm nhập tịch và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ bảo lãnh qua Bộ Nội vụ (MPB) và cơ quan lao động; lương sàn 500 EUR/tháng (từ 7/2026), gia hạn hàng năm và tính mốc 5 năm PR.",
+      unsponsored: "Không có diện tìm việc; mở công ty TNHH (Sh.P.K.) hoạt động thật để xin tạm trú tự doanh, còn mua nhà không tự cấp quyền cư trú.",
+    },
+    settlementNote: "5 năm tạm trú liên tục xin thường trú (thi tiếng Albania hoặc Serbia); thêm 5 năm PR để nhập tịch và cho phép song tịch.",
+    spouseNote: "Vợ/chồng đoàn tụ gia đình không tự động được tự do đi làm; cần đáp ứng điều kiện và thủ tục lao động địa phương.",
+  },
+  Mozambique: {
+    headline: "Không có visa làm từ xa hay Working Holiday; VN cần xin e-Visa trước, chưa dùng Apostille, thường trú và quốc tịch đều 10 năm, không giữ song tịch.",
+    routeNotes: {
+      sponsored: "Giấy phép lao động qua hạn ngạch Bộ Lao động (5–15% tùy quy mô) kèm thẻ cư trú DIRE gia hạn hàng năm, được tính vào mốc 10 năm thường trú.",
+      unsponsored: "Không có diện thụ động riêng; visa đầu tư qua APIEX theo Luật 8/2023 thường yêu cầu dự án từ 500.000 USD, cấp thẻ cư trú và tính thường trú.",
+    },
+    settlementNote: "Đủ 10 năm cư trú hợp pháp liên tục được xin thẻ thường trú DIRE (đổi thẻ mỗi 5 năm). Quốc tịch cũng cần 10 năm, biết tiếng Bồ Đào Nha và bỏ quốc tịch cũ.",
+    spouseNote: "Vợ/chồng theo thẻ DIRE phụ thuộc chỉ được lưu trú kèm, muốn làm việc hưởng lương tại chỗ phải xin giấy phép lao động riêng theo hạn ngạch.",
+  },
+  Myanmar: {
+    headline: "VN miễn visa 30 ngày; làm việc dài hạn cần visa kinh doanh và eStay bảo lãnh, chưa dùng Apostille và cấm song tịch.",
+    routeNotes: {
+      sponsored: "Visa kinh doanh e-Visa 70 USD; gia hạn eStay 3, 6 hoặc 12 tháng cần công ty MyCO, MIC hoặc bộ ngành bảo lãnh kèm visa tái nhập cảnh.",
+      unsponsored: "Thành lập công ty nước ngoài qua DICA MyCO không quy định vốn tối thiểu cứng; dự án xin giấy phép MIC cần chứng minh vốn góp và kiểm tra ngân hàng.",
+    },
+    settlementNote: "Thẻ thường trú 5 năm xét chọn lọc cho chuyên gia, nhà đầu tư sau 3 năm cư trú (phí xét 500 USD, phí năm 1.000 USD); Luật Quốc tịch 1982 cấm song tịch.",
+    spouseNote: "Người phụ thuộc không có quyền đi làm tự động; vợ/chồng muốn làm việc tại chỗ phải tự xin visa kinh doanh và giấy phép cư trú riêng.",
+  },
+  Cameroon: {
+    headline: "Không có visa làm từ xa hay Working Holiday; VN cần e-Visa, chưa dùng Apostille, thẻ cư trú 10 năm sau 6 năm và không giữ song tịch.",
+    routeNotes: {
+      sponsored: "Hợp đồng lao động phải do MINEFOP duyệt (phí 2 tháng lương gộp cho người ngoài châu Phi), cấp tối đa 2 năm, gia hạn được và tính vào mốc 6 năm.",
+      unsponsored: "Lập công ty qua CFCE (SARL/SA) kèm đăng ký thuế và giấy phép kinh doanh, sau đó xin thẻ cư trú độc lập 2 năm qua DGSN; không có visa tìm việc.",
+    },
+    settlementNote: "Đủ 6 năm cư trú hợp pháp liên tục được xét thẻ cư trú 10 năm (không thi tiếng). Nhập tịch xét sau 5 năm (Luật 1968), cần hòa nhập và bỏ quốc tịch cũ.",
+    spouseNote: "Vợ/chồng theo diện phụ thuộc chỉ được cư trú kèm; muốn đi làm hưởng lương tại chỗ cần hợp đồng lao động riêng do MINEFOP phê duyệt.",
+  },
+  "Côte d'Ivoire": {
+    headline: "Không có visa làm từ xa hay Working Holiday; đi làm cần AEJ duyệt hợp đồng, thẻ cư trú 5 năm, nhập tịch 5 năm và hạn chế song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động phải qua AEJ (trước là AGEPE) duyệt hợp đồng và xét ưu tiên nhân sự nội địa, kèm thẻ cư trú ONECI 5 năm (300.000 XOF), có tính mốc 5 năm.",
+      unsponsored: "Mở công ty SARL/SASU qua CEPICI (không quy định vốn tối thiểu với SARL, cho phép 100% vốn ngoại). Không có visa tìm việc hay làm từ xa.",
+    },
+    settlementNote: "Thẻ cư trú ONECI hạn 5 năm, gia hạn được, không thi tiếng. Nhập tịch cần 5 năm (2 năm nếu kết hôn công dân); Điều 48 hạn chế song tịch tự nguyện.",
+    spouseNote: "Thẻ cư trú diện phụ thuộc (conjoint pris en charge) chỉ cho lưu trú; vợ/chồng muốn làm việc hưởng lương cần hợp đồng và giấy phép AEJ riêng.",
+  },
+  Angola: {
+    headline: "VN cần e-Visa, chưa dùng Apostille; đi làm bảo lãnh theo hạn ngạch 70/30, 10 năm lên thường trú và quốc tịch, được giữ song tịch.",
+    routeNotes: {
+      sponsored: "Visto de Trabalho do SME cấp có thời hạn 1 năm, gia hạn được; doanh nghiệp chịu hạn ngạch 70% lao động bản địa và duyệt từ bộ ngành.",
+      unsponsored: "Visto de Investidor theo Luật 10/18 cần dự án đăng ký AIPEX, không có mức vốn sàn luật định nhưng duyệt tùy mức khả thi; không có visa làm từ xa.",
+    },
+    settlementNote: "Thường trú sau 10 năm tạm trú liên tục (Luật 13/19, không thi tiếng); nhập tịch sau 10 năm, cần tiếng Bồ Đào Nha và được phép giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm giữ visa tạm trú gia đình không tự động được đi làm tại chỗ; phải xin Visto de Trabalho do doanh nghiệp bảo lãnh riêng.",
+  },
 };

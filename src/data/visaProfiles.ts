@@ -6764,5 +6764,399 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
       "https://zimparis.gov.zw/"
     ],
     "verifiedAt": "2026-12-25"
-  }
+  },
+  Tajikistan: {
+    blogSlug: "tajikistan-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Type M Work Visa",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Type C Investor Visa",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 5,
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.evisa.tj", "https://www.visa.gov.tj", "https://mfa.tj", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Suriname: {
+    blogSlug: "suriname-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Work Permit + MKV",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "KKF Business / N.V. Formation",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 5,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://suriname.vfsevisa.com/", "https://icf.sr/", "https://gov.sr/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Cuba: {
+    blogSlug: "cuba-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "D-1 Work Visa",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "closed",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 5,
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://cubaminrex.cu/", "https://evisacuba.cu/", "https://dviajeros.mitrans.gob.cu/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Guyana: {
+    blogSlug: "guyana-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Permit / Employment Visa",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "GO-Invest Business / Investor Permit",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.minfor.gov.gy/", "https://moha.gov.gy/", "https://www.guyanaconsulatenewyork.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.bankofguyana.org.gy/", "https://parliament.gov.gy/"],
+    verifiedAt: "2026-12-26",
+  },
+  Kosovo: {
+    blogSlug: "kosovo-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Temp. Residence (Work / MPB)",
+        incomeFloorUsd: 535,
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Company Formation (Sh.P.K.)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 5,
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "unknown",
+    sources: ["https://mpb.rks-gov.net/", "https://www.mfa-ks.net/", "https://gzk.rks-gov.net/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
+  Mozambique: {
+    blogSlug: "mozambique-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Visa + DIRE (MITESS Quota)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Visa (APIEX, Law 8/2023)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 10,
+      prLanguageCefr: "unknown",
+      citizenshipYearsStandard: 10,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.gov.mz", "https://www.apiex.gov.mz", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.constituteproject.org/constitution/Mozambique_2007", "https://www.refworld.org/"],
+    verifiedAt: "2026-12-26",
+  },
+  Myanmar: {
+    blogSlug: "myanmar-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Business Visa + eStay Permit (3/6/12m)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "DICA MyCO Company / MIC Investor",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 3,
+      prLanguageCefr: "none",
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "no-work-or-no-dependents",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.moip.gov.mm/", "https://estay.moip.gov.mm/", "https://www.mip.gov.mm/", "https://www.mofa.gov.mm/", "https://movas.dica.gov.mm/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.mpa.gov.mm/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Cameroon: {
+    blogSlug: "cameroon-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "MINEFOP Contract Endorsement + Carte de Séjour",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "CFCE Company Setup + Independent Carte de Séjour",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 6,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.evisacam.cm/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cameroon", "https://www.prc.cm/", "https://www.ilo.org/", "https://www.refworld.org/"],
+    verifiedAt: "2026-12-26",
+  },
+  "Côte d'Ivoire": {
+    blogSlug: "cote-divoire-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "AEJ Work Permit + 5-Yr Resident Card",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "CEPICI Company (SARL / SASU)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 5,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipYearsFastTrack: 2,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://snedai.com/", "https://www.oneci.ci/", "https://cepici.ci/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://servicepublic.gouv.ci/"],
+    verifiedAt: "2026-12-26",
+  },
+  Angola: {
+    blogSlug: "angola-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "Work Visa (Visto de Trabalho)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Visa (Visto de Investidor / AIPEX)",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 10,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.ao/", "https://www.sme.gov.ao/", "https://mirex.gov.ao/", "https://www.aipex.gov.ao/", "https://www.maptss.gov.ao/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"],
+    verifiedAt: "2026-12-26",
+  },
 };

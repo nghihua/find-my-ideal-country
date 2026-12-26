@@ -36,7 +36,7 @@ Nếu đã có chuyên môn và tìm được công ty Canada nhận bảo lãnh
 - **Global Talent Stream (GTS):** nhánh xử lý nhanh (mục tiêu khoảng 2 tuần) trong khung TFWP dành cho các vị trí công nghệ và chuyên môn cao thuộc danh sách thiếu hụt hoặc được công ty tăng trưởng cao bảo lãnh.
 - **Francophone Mobility (không cần LMIA):** dành cho ứng viên nói tiếng Pháp đạt tối thiểu **NCLC 5** có job offer làm việc ngoài tỉnh bang Quebec (áp dụng cho mọi nhóm nghề TEER 0 đến 5), giúp chủ lao động tuyển thẳng mà không phải qua bước LMIA.
 
-**Quyền làm việc cho vợ/chồng đi kèm:** Vợ/chồng của người giữ **Closed Work Permit** hoặc **PGWP** chỉ được xin giấy phép làm việc mở (*Spousal Open Work Permit*) nếu người nộp chính làm nghề nhóm **TEER 0, TEER 1** hoặc nhóm **TEER 2, TEER 3** thuộc danh sách ưu tiên thiếu nhân lực và giấy phép còn hạn ít nhất 16 tháng (còn diện du học sinh chỉ mở cho bậc thạc sĩ từ 16 tháng trở lên hoặc tiến sĩ). Khi hồ sơ đã vào diện nộp PR kinh tế hoặc nhận PR, vợ/chồng đi kèm được cấp quyền làm việc tự do tại Canada.
+**Quyền làm việc cho vợ/chồng đi kèm:** Vợ/chồng của người giữ **Closed Work Permit** hoặc **PGWP** chỉ được xin giấy phép làm việc không gắn chủ lao động (*Spousal Open Work Permit*) nếu người nộp chính làm nghề nhóm **TEER 0, TEER 1** hoặc nhóm **TEER 2, TEER 3** thuộc danh sách ưu tiên thiếu nhân lực và giấy phép còn hạn ít nhất 16 tháng (còn diện du học sinh chỉ mở cho bậc thạc sĩ từ 16 tháng trở lên hoặc tiến sĩ). Khi hồ sơ đã vào diện nộp PR kinh tế hoặc nhận PR, vợ/chồng đi kèm được cấp quyền làm việc tự do tại Canada.
 
 ## 4. Lên thẻ thường trú (PR): Express Entry và PNP
 

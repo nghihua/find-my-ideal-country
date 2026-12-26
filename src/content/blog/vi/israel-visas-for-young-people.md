@@ -33,7 +33,7 @@ Số liệu bên dưới mình tra từ [israel-entry.piba.gov.il](https://israe
 ## 4. Du học và chuyện vợ/chồng đi làm
 
 - **Du học (A/2):** Bị **cấm đi làm**, **không có [visa ở lại tìm việc sau tốt nghiệp](/vi/blog/what-is-post-study-work-visa/)** và không tính vào PR.
-- **Vợ/chồng đi kèm:** Nếu người chính giữ **B-1 Hi-Tech**, vợ/chồng được xin giấy phép làm việc mở (**EAS**) không bị áp sàn lương. Ngược lại, vợ/chồng của người giữ **B-1 thường** không tự động có quyền đi làm tại chỗ.
+- **Vợ/chồng đi kèm:** Nếu người chính giữ **B-1 Hi-Tech**, vợ/chồng được xin giấy phép làm việc tự do (**EAS**, không gắn với một chủ lao động cố định) không bị áp sàn lương. Ngược lại, vợ/chồng của người giữ **B-1 thường** không tự động có quyền đi làm tại chỗ.
 
 ## 5. Thường trú nhân (PR) và quốc tịch
 
@@ -47,7 +47,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 Israel hợp để đi làm chuyên gia công nghệ lương cao trong vài năm để tích lũy kinh nghiệm và thu nhập, không hợp nếu mục tiêu là định cư dài hạn hay làm remote.
 
 1. Nhớ xin visa **B-2** trước khi đi du lịch hoặc công tác ngắn ngày; không dùng ETA-IL.
-2. Nhắm đúng nhóm **B-1 Hi-Tech** nếu đi theo cặp, vì vợ/chồng mới xin được giấy phép làm việc mở EAS.
+2. Nhắm đúng nhóm **B-1 Hi-Tech** nếu đi theo cặp, vì vợ/chồng mới xin được giấy phép làm việc tự do EAS.
 3. Đừng kỳ vọng 5 năm làm việc sẽ đổi được thẻ PR; xác định rõ đây là chặng làm việc có thời hạn.
 
 Tra cứu thêm tại [gov.il](https://www.gov.il/en/pages/work_permit_for_foreign_experts) và [israel-entry.piba.gov.il](https://israel-entry.piba.gov.il/).

@@ -27,7 +27,7 @@ Chi tiết hơn bạn xem ở bài [Working Holiday visa là gì](/vi/blog/what-
 
 - **[Chứng minh tài chính](/vi/blog/what-is-proof-of-funds/):** mức sinh hoạt phí tối thiểu là **20.000 NZD/năm** (~280 triệu đồng), chưa tính học phí năm đầu và vé máy bay.
 - **Quyền làm thêm:** tối đa **25 tiếng/tuần** trong học kỳ và toàn thời gian vào kỳ nghỉ chính thức.
-- **Visa ở lại sau tốt nghiệp (PSWV):** tối đa **3 năm** tùy bậc học (cử nhân, thạc sĩ, tiến sĩ được hưởng quyền làm việc mở với mọi chủ lao động, không cần job offer khi nộp đơn).
+- **Visa ở lại sau tốt nghiệp (PSWV):** tối đa **3 năm** tùy bậc học (cử nhân, thạc sĩ, tiến sĩ được tự do làm việc cho mọi chủ lao động, không cần job offer khi nộp đơn).
 
 ## 4. Đi làm: AEWV (Accredited Employer Work Visa)
 
@@ -35,7 +35,7 @@ Nếu xin được việc tại công ty nằm trong danh sách chủ lao độn
 - Từ **10/3/2025**, yêu cầu kinh nghiệm cho các nhóm nghề thấp hơn giảm từ 3 xuống **2 năm** (hoặc dùng bằng cấp đạt chuẩn NZQCF tương ứng).
 - Thời hạn ở liên tục tối đa với nhóm nghề kỹ năng thấp hơn (cấp 4 và 5) cũng được kéo lên tới **3 năm**.
 
-**Quyền làm việc cho vợ/chồng đi kèm:** Người giữ **AEWV** làm nghề bậc **ANZSCO 1–3** đạt tối thiểu 80% lương trung vị (**28,00 NZD/giờ**, ~392.000 đồng/giờ theo mốc trung vị 35 NZD/giờ) có thể bảo lãnh vợ/chồng hoặc bạn đời sang theo diện visa làm việc mở (*Partner of a Worker Work Visa*), còn nhóm nghề bậc 4–5 bị hạn chế hơn nhiều (trừ khi đạt từ 1,5 lần lương trung vị, thuộc Green List hoặc các thỏa thuận ngành đặc thù). Khi lên diện **SMC** hoặc **Green List**, vợ/chồng hợp pháp được nộp chung hồ sơ thường trú và có quyền làm việc toàn thời gian.
+**Quyền làm việc cho vợ/chồng đi kèm:** Người giữ **AEWV** làm nghề bậc **ANZSCO 1–3** đạt tối thiểu 80% lương trung vị (**28,00 NZD/giờ**, ~392.000 đồng/giờ theo mốc trung vị 35 NZD/giờ) có thể bảo lãnh vợ/chồng hoặc bạn đời sang theo diện visa làm việc tự do (*Partner of a Worker Work Visa*), còn nhóm nghề bậc 4–5 bị hạn chế hơn nhiều (trừ khi đạt từ 1,5 lần lương trung vị, thuộc Green List hoặc các thỏa thuận ngành đặc thù). Khi lên diện **SMC** hoặc **Green List**, vợ/chồng hợp pháp được nộp chung hồ sơ thường trú và có quyền làm việc toàn thời gian.
 
 ## 5. Lên thẻ cư trú (Resident Visa): SMC 6 điểm và Green List
 
