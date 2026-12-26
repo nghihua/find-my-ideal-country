@@ -1879,4 +1879,82 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Luật Di trú 2011 chưa có thẻ PR độc lập (chỉ cấp thẻ 1, 2 hoặc 5 năm gia hạn). Quốc tịch sau 10 năm (5 năm kết hôn), không thi tiếng và giữ song tịch.",
     spouseNote: "Vợ/chồng đi kèm được gia hạn thẻ cư trú theo người chính nhưng muốn làm việc tại chỗ phải tự xin giấy phép lao động riêng.",
   },
+  Somalia: {
+    headline: "VN xin eTAS liên bang 64 USD (riêng Somaliland thu 60 USD tại sân bay); chưa dùng Apostille, cảnh báo an ninh cấp 4 và hạn chế song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin Work Permit tại MoLSA (320 USD/3 tháng, 490 USD/6 tháng, 780 USD/12 tháng) kèm thẻ cư trú ICA; rủi ro an ninh cao.",
+      unsponsored: "Nhà đầu tư đăng ký qua Bộ Thương mại và SOMINVEST để xin thẻ cư trú ICA (vẫn cần Work Permit nếu trực tiếp điều hành).",
+    },
+    settlementNote: "ICA xét thường trú chọn lọc (không có lộ trình tự động theo năm). Luật 1962 quy định 7 năm nhập tịch (2 năm nếu mẹ người Somalia), hạn chế song tịch.",
+    spouseNote: "Thẻ cư trú diện phụ thuộc chỉ cho lưu trú; vợ/chồng đi kèm muốn làm việc tại chỗ phải xin Work Permit MoLSA riêng.",
+  },
+  Chad: {
+    headline: "VN bắt buộc xin e-Visa trên evisa.td (~150 USD, sốt vàng da); chưa dùng Apostille, chưa có PR độc lập, nhập tịch 15 năm (giữ song tịch) và cảnh báo an ninh cấp 4.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin phép và duyệt hợp đồng trước tại ONAPE (phí 1/12 lương năm) kèm thẻ cư trú ANATS gia hạn từng năm.",
+      unsponsored: "Lập công ty SARL 100% vốn qua một cửa ANIE (vốn tối thiểu 100.000 XAF, ~163 USD) để xin thẻ cư trú 1 năm gia hạn, không có PR.",
+    },
+    settlementNote: "Nghị định 0128/2024 chỉ cấp thẻ cư trú gia hạn 1 năm (không có thẻ PR độc lập). Nhập tịch theo Sắc lệnh 1962 cần 15 năm, không thi tiếng và giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm người lao động chỉ được lưu trú phụ thuộc; muốn làm việc hợp pháp phải có chủ bảo lãnh xin phép ONAPE riêng.",
+  },
+  Mali: {
+    headline: "VN cần xin visa trước và tiêm sốt vàng da; chưa dùng Apostille, thẻ cư trú 5 năm, quốc tịch 10 năm (giữ song tịch) nhưng cảnh báo an ninh 2026 rất cao.",
+    routeNotes: {
+      sponsored: "Theo Luật 2017-021, chủ lao động qua xét thị trường nội địa để DNT duyệt hợp đồng và cấp Permis de travail (tối đa 2 năm đầu), kèm thẻ cư trú 5 năm.",
+      unsponsored: "Lập công ty SARL/SAS qua API-Mali không sàn vốn cứng (tối thiểu 5.000 XOF/cổ phần), nhưng vẫn cần xét duyệt thẻ cư trú.",
+    },
+    settlementNote: "Thẻ Carte de résident 5 năm gia hạn được (không thi tiếng), nhưng mất hiệu lực nếu rời Mali quá 6 tháng liên tục. Nhập tịch cần 10 năm, giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp phép lưu trú nhưng muốn đi làm hưởng lương tại chỗ phải có hợp đồng được DNT duyệt và Permis de travail riêng.",
+  },
+  Niger: {
+    headline: "VN xin visa dán trước (70–100 EUR) và tiêm sốt vàng da; chưa dùng Apostille, cảnh báo an ninh cấp 4, chưa có PR chuẩn và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin Bộ Lao động chấp thuận và ANPE đóng dấu hợp đồng trước (tối đa 2+2 năm kèm kế hoạch thay thế nhân sự bản địa), sau đó làm permis de séjour.",
+      unsponsored: "Lập công ty SARL/SARLU 100% vốn tại Maison de l’Entreprise (tự định vốn điều lệ, phí ~17.500 XOF) hoặc qua ANPIPS để xin thẻ cư trú.",
+    },
+    settlementNote: "Sắc lệnh 2025-02 và Nghị định 2025-739 yêu cầu thẻ cư trú sau 3 tháng, chưa có PR vĩnh viễn. Nhập tịch cần 10 năm (3 năm kết hôn), không thi CEFR và giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp permis de séjour gia đình để lưu trú; muốn đi làm hưởng lương phải có hợp đồng được Bộ Lao động chấp thuận và ANPE cấp dấu.",
+  },
+  'Central African Republic': {
+    headline: "VN bắt buộc xin visa sứ quán trước kèm sốt vàng da; chưa dùng Apostille, chưa có PR riêng, nhập tịch 5 năm (cấm song tịch) và cảnh báo an ninh cấp 4.",
+    routeNotes: {
+      sponsored: "Theo Luật 09.004, cần hợp đồng được Bộ Lao động/ACFPE duyệt, chấp thuận trước từ Bộ Ngoại giao tại Bangui và thẻ cư trú 1–2 năm.",
+      unsponsored: "Lập doanh nghiệp OHADA qua GUFE để xin carte de séjour kèm thẻ thương nhân (carte de commerçant); không có visa tìm việc.",
+    },
+    settlementNote: "Chưa có thẻ PR riêng cho nước thứ ba (gia hạn thẻ 1–2 năm). Nhập tịch cần 5 năm cư trú liên tục theo sắc lệnh Tổng thống, Điều 10 Hiến pháp 2023 cấm song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú gia đình để lưu trú, nhưng muốn đi làm hưởng lương phải có hợp đồng riêng được Bộ Lao động duyệt.",
+  },
+  Eritrea: {
+    headline: "VN cần xin visa trước (du lịch chỉ trong Asmara, đi tỉnh cần giấy phép riêng); chưa dùng Apostille, chưa có PR, nhập tịch 20 năm và cấm song tịch.",
+    routeNotes: {
+      sponsored: "Người nước ngoài cần giấy phép lao động MLHW (Proc. 118/2001 & LN 80/2003) và đăng ký hằng năm; chủ yếu chỉ duyệt ngành khai khoáng, kỹ thuật, viện trợ.",
+      unsponsored: "Proc. 59/1994 điều chỉnh nhà đầu tư nhưng thực tế bị hạn chế bởi kiểm soát ngoại hối gắt và xét duyệt từng trường hợp; không có visa tìm việc.",
+    },
+    settlementNote: "Chỉ cấp thẻ cư trú gia hạn (đăng ký hằng năm), chưa có PR luật định. Nhập tịch cần 20 năm cư trú (3 năm kết hôn tại chỗ), cấm song tịch.",
+    spouseNote: "Thẻ cư trú có thể cấp kèm cho vợ/chồng để lưu trú; muốn đi làm hưởng lương vẫn phải có chủ bảo lãnh xin giấy phép lao động riêng.",
+  },
+  'North Korea': {
+    headline: "VN không du lịch tự túc được (2025–2026 hầu như vẫn đóng cửa ngoài các đoàn Nga); chưa dùng Apostille, không có PR dân sự, chỉ có visa bảo lãnh nhà nước.",
+    routeNotes: {
+      sponsored: "Nhân sự tại cơ quan ngoại giao, LHQ/NGO hoặc dự án vốn ngoại/Rason cần cơ quan nhà nước bảo lãnh để Bộ Ngoại giao duyệt visa; cấm vận siết chặt và không tính PR.",
+    },
+    settlementNote: "Chỉ cấp giấy tạm trú gắn với nhiệm vụ, chưa có thẻ PR dân sự. Xin nhập tịch phải trình Đoàn Chủ tịch Hội nghị Nhân dân Tối cao xét riêng; song tịch bị hạn chế.",
+    spouseNote: "Thân nhân đi kèm chỉ giới hạn ở phái đoàn ngoại giao, LHQ hoặc diện doanh nghiệp duyệt đặc biệt; không tự động được tham gia thị trường lao động nội địa.",
+  },
+  Palestine: {
+    headline: "Israel/COGAT kiểm soát toàn bộ cửa khẩu và chưa có visa Palestine độc lập; VN cần visa B/2 Israel (105 NIS) kèm duyệt COGAT, chưa dùng Apostille và cảnh báo không đi lại 2026.",
+    routeNotes: {
+      sponsored: "Làm việc tại Bờ Tây vừa cần giấy phép Bộ Lao động Palestine vừa cần COGAT Israel duyệt trước (thường nộp trước 45 ngày, có thể ký quỹ tới 70.000 NIS); Gaza gần như đóng cửa.",
+    },
+    settlementNote: "Không có lộ trình thường trú hay nhập tịch độc lập cho người nước ngoài (Hiệp định Oslo II giữ quyền kiểm soát sổ hộ tịch phía Israel/COGAT).",
+    spouseNote: "Lưu trú diện phụ thuộc không tự động cấp quyền đi làm; vợ/chồng đi kèm cần giấy phép lao động riêng hoặc diện đoàn tụ được COGAT phê duyệt.",
+  },
+  'Vatican City': {
+    headline: "Không có visa du lịch Vatican riêng (VN cần visa Schengen Ý 90 EUR); không có lao động thương mại, DNV, WHV hay PR dân sự và chưa dùng Apostille.",
+    routeNotes: {
+      sponsored: "Không có giấy phép lao động phổ thông; tuyển dụng chỉ giới hạn ở chức vụ Tòa Thánh hoặc Phủ Thống đốc theo Luật CXXXI/2011.",
+    },
+    settlementNote: "Không có thường trú dân sự hay nhập tịch theo số năm; quốc tịch và cư trú gắn chặt nhiệm sở, được giữ quốc tịch gốc và chấm dứt khi hết nhiệm kỳ.",
+    spouseNote: "Vợ/chồng và con vị thành niên có thể được duyệt cư trú cùng nhưng diện phụ thuộc không có quyền đi làm nếu không có bổ nhiệm riêng.",
+  },
 };

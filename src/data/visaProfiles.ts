@@ -8750,4 +8750,348 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     sources: ["https://www.evisa.gov.ss/", "https://mofaic.gov.ss/visas", "https://mol.gov.ss/page/work-permit-applications", "https://workpermit.eservices.gov.ss/", "https://mojca.gov.ss/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://boss.gov.ss/"],
     verifiedAt: "2026-12-26",
   },
+  Somalia: {
+    blogSlug: "somalia-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Work Permit (MoLSA) + Stay Permit (ICA)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Stay Permit (ICA / SOMINVEST)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 7,
+      citizenshipYearsFastTrack: 2,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://etas.gov.so/", "https://immigration.gov.so/", "https://somalia.gov.so/", "https://molsa.gov.so/", "https://invest.gov.so/", "https://centralbank.gov.so/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.vietcombank.com.vn/", "https://vnembassy-daressalaam.mofa.gov.vn/", "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements", "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/somalia-travel-advisory.html", "https://www.smartraveller.gov.au/destinations/africa/somalia", "https://www.refworld.org/"],
+    verifiedAt: "2026-12-26",
+  },
+  Chad: {
+    blogSlug: "chad-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "ONAPE Work Permit + Carte de Résident",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "ANIE SARL (100k XAF) / Investor Stay",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 15,
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.td/", "https://anats.td/", "https://onape.td/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad", "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Chad.html", "https://www.gov.uk/foreign-travel-advice/chad", "https://www.refworld.org/", "https://www.ilo.org/", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Mali: {
+    blogSlug: "mali-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "DNT Work Permit + 5-Yr Carte de Résident",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "API-Mali SARL / SAS (OHADA)",
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "clear",
+      prYearsStandard: 5,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 1,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.diplomatiemdc.gouv.ml/vitrine/", "https://police.gouv.ml/", "https://demarchesadministratives.gouv.ml/", "https://sgg-mali.ml/", "https://apimali.gov.ml/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali"],
+    verifiedAt: "2026-12-26",
+  },
+  Niger: {
+    blogSlug: "niger-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "ANPE Contract Visa (Art. 48) + Permis de séjour",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "MDE OHADA SARL / Investment Code (ANPIPS)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 3,
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://mfpte.gouv.ne/wp-content/uploads/2025/09/Niger-Code-2012-du-travail.pdf", "https://anpe-niger.ne/", "https://mde.ne/", "https://anpips.ne/", "https://www.ambaniger-bruxelles.be/", "https://www.embassyofniger-usa.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/niger", "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/niger-travel-advisory.html", "https://www.gov.uk/foreign-travel-advice/niger", "https://www.refworld.org/", "https://citizenshiprightsafrica.org/", "https://www.bceao.int/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'Central African Republic': {
+    blogSlug: "central-african-republic-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Work Visa + Carte de Séjour (Loi 09.004)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "OHADA Company (GUFE) + Carte de Commerçant",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://paris.diplomatie.gouv.cf/", "https://www.ambassaderca.be/", "https://usrcaembassy.org/", "https://evisa-centrafrique.com/", "https://acfpe.net/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://citizenshiprightsafrica.org/", "https://www.refworld.org/", "https://wwwnc.cdc.gov/travel/destinations/traveler/none/central-african-republic", "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/central-african-republic-travel-advisory.html", "https://www.gov.uk/foreign-travel-advice/central-african-republic", "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/republique-centrafricaine/", "https://www.beac.int/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Eritrea: {
+    blogSlug: "eritrea-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "MoLHW Work Permit (Proc. 118/2001 & LN 80/2003)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor / Private Undertaking (Proc. 59/1994)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 20,
+      citizenshipYearsFastTrack: 3,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.refworld.org/legal/legislation/natlegbod/1992/14094", "https://natlex.ilo.org/dyn/natlex2/r/natlex/show_country?p_i=31045", "https://natlex.ilo.org/dyn/natlex2/r/natlex/show_country?p_i=61291", "https://natlex.ilo.org/dyn/natlex2/r/natlex/show_country?p_i=91365", "https://ericon.org.au/visa/", "https://us.embassyeritrea.org/", "https://eritreaembassy-japan.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=12", "https://www.gov.uk/foreign-travel-advice/eritrea", "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Eritrea.html", "https://shabait.com/", "https://www.vietcombank.com.vn/en-US/LCY/exchange-rate"],
+    verifiedAt: "2026-12-26",
+  },
+  'North Korea': {
+    blogSlug: "north-korea-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "State / FIE Sponsor Visa (MFA)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "closed",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "no-work-or-no-dependents",
+    apostilleForVietnam: "non-member",
+    sources: ["http://www.mfa.gov.kp/", "http://www.ryongnamsan.edu.kp/", "https://www.refworld.org/legal/legislation/natlegbod/2017/123164", "https://www.ecoi.net/en/document/1429994.html", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://treasury.un.org/operationalrates/OperationalRates.php", "https://www.dailynk.com/", "https://mofa.gov.vn/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Palestine: {
+    blogSlug: "palestine-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "COGAT Permit + PA MoL Work Permit",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "closed",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "unknown",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.gov.il/en/departments/coordination-of-government-activities-in-the-territories", "https://www.gov.il/en/departments/policies/cogat-foreigners-procedure", "https://israel-entry.piba.gov.il/", "https://embassies.gov.il/hanoi/Pages/default.aspx", "https://www.mol.pna.ps", "https://www.moi.pna.ps", "https://www.pipa.ps", "https://www.pma.ps", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.mofa.gov.vn/", "https://www.gov.uk/foreign-travel-advice/the-occupied-palestinian-territories", "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/israel-west-bank-and-gaza-travel-advisory.html", "https://www.smartraveller.gov.au/destinations/middle-east/palestine"],
+    verifiedAt: "2026-12-26",
+  },
+  'Vatican City': {
+    blogSlug: "vatican-city-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Holy See / Governorate Appointment",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "closed",
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "no-work-or-no-dependents",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.vaticanstate.va/phocadownload/leggi-decreti/Leggesullacittadinanzalresidenzaelaccesso.pdf", "https://vaticanstate.va/phocadownload/Legge-Fondamentale-dello-Stato-della-Citta-del-Vaticano-del-31-Luglio-2026.pdf", "https://www.vaticanstate.va/en/state-and-government/general-informations/population.html", "https://vaticanstate.va/en/state-and-government/legislation-and-regulations/staff-regulations-of-the-governorate.html", "https://www.vatican.va/content/leo-xiv/it/motu_proprio/documents/20251123-regolamento-personale-curia-romana.html", "https://vistoperitalia.esteri.it/", "https://ambhanoi.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
 };

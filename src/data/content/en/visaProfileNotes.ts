@@ -1879,4 +1879,82 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "The Passports and Immigration Act 2011 offers no standalone PR—only renewable 1-year Temporary, 2-year Ordinary, or 5-year Special Residence Permits. Naturalization under Nationality Act 2011 takes 10 continuous years (5 via marriage), has no statutory language exam, and allows dual citizenship.",
     spouseNote: "Passports and Immigration Act 2011 s.23 extends residence permits to spouses and dependents, but Labour Act 2017 s.46(3) still requires a separate employer-sponsored Ministry of Labour work permit to work locally.",
   },
+  Somalia: {
+    headline: "Vietnamese passports need Somalia’s $64 federal eTAS (while Somaliland separately charges $60 on arrival), consular legalisation (non-Apostille), and face Level 4 advisories, with no remote, post-study, or working holiday routes.",
+    routeNotes: {
+      sponsored: "Employers must obtain a MoLSA Work Permit ($320 for 3 months, $490 for 6 months, or $780 for 12 months) before work begins plus an ICA Permit of Stay (passport ≥1 year, approved contract, security guarantee); Level 4 security risks and federal/Somaliland splits heavily limit civilian roles.",
+      unsponsored: "No job-seeker or passive visa exists; foreign investors register with the Ministry of Commerce and SOMINVEST for an ICA Investor Permit of Stay (plus a MoLSA Work Permit if actively managing operations), though security and split governance constrain viability.",
+    },
+    settlementNote: "ICA administers temporary and discretionary permanent residence under Law No. 6/2023, but ordinary work permits have no automatic statutory PR ladder or CEFR test. Citizenship Law No. 28/1962 sets 7 years for naturalization (2 years for a child of a Somali mother); Provisional Constitution Art. 8(3) protects dual citizenship for Somali citizens, while unrepealed 1962 Art. 4(c) still textually asks naturalization applicants to renounce prior nationality.",
+    spouseNote: "Dependent stay permits authorize residence only and grant no automatic work rights; accompanying spouses must secure their own employer-sponsored MoLSA work permit and ICA authorization to work locally.",
+  },
+  Chad: {
+    headline: "Vietnamese passports must use the mandatory evisa.td portal (~$150, Yellow Fever proof) and consular legalization; Chad has no remote, post-study, or standalone PR track, takes 15 years for citizenship (dual nationality allowed), and carries 2026 Level 4 security warnings.",
+    routeNotes: {
+      sponsored: "Under Labour Code Law 038/PR/96 and Decree 0128/2024, employers must secure prior ONAPE employment authorization and a visaed contract (1/12 annual salary fee) before work starts, paired with an ANATS 1-year renewable Carte de résident; Level 4 security risks sharply limit formal hiring.",
+      unsponsored: "No job-seeker or passive visa exists; under Investment Charter Law 006/PR/2008 and OHADA rules, foreigners can register a 100%-owned SARL via ANIE’s Guichet Unique (100,000 XAF minimum capital, ~$163) to seek a 1-year renewable Carte de résident, subject to strict vetting.",
+    },
+    settlementNote: "Decree 0128/PR/PM/MSPI/2024 Art. 48 provides 1-year renewable residence permits for stays over 90 days with no standalone PR tier. Under Nationality Ordinance 33/PG-INT (1962), naturalization requires 15 years of habitual residence (or a marriage declaration option with a 1-year government opposition window) with no statutory language test, and dual citizenship is allowed (subject to Art. 7 domicile rules).",
+    spouseNote: "Accompanying spouses of foreign workers hold dependent stay only and must obtain their own employer-sponsored ONAPE work authorization and visaed contract to work legally; legal spouses of Chadian citizens receive a special stay regime under Decree 0128/2024 Art. 48.",
+  },
+  Mali: {
+    headline: "VN needs a pre-approved visa, Yellow Fever proof, and consular legalization; no remote or WHV route, 5-year resident card, 10-year citizenship, dual nationality allowed, severe 2026 travel warnings.",
+    routeNotes: {
+      sponsored: "Under Law No. 2017-021 (Art. L.26), employers must clear a local labor-market check and obtain Direction Nationale du Travail contract approval plus a Permis de travail (up to 2 years initially), paired with a 5-year Carte de résident.",
+      unsponsored: "No job-seeker or passive-income visa exists; foreigners can incorporate a SARL or SAS via API-Mali with no statutory SARL capital floor (5,000 XOF min per share), though residence still requires immigration approval.",
+    },
+    settlementNote: "Law No. 04-058 (Art. 16) provides a 5-year renewable Carte de résident with no language test, voided after >6 continuous months abroad. Naturalization under Law No. 2011-087 takes 10 years (1-year opposition window via marriage), requires community integration, and permits dual citizenship.",
+    spouseNote: "Dependent spouses receive stay authorization under Law No. 04-058, but salaried local work requires their own DNT-approved employment contract and Permis de travail under Art. L.26.",
+  },
+  Niger: {
+    headline: "Vietnamese passports need a pre-arrival embassy visa (€70–€100 or $155), yellow fever card, and consular legalisation; no remote, post-study, or PR card exists amid 2026 AES/Level 4 security warnings.",
+    routeNotes: {
+      sponsored: "Under Niger’s Labour Code (Law No. 2012-45 Art. 48 & Decree No. 2017-682), employers must secure prior Ministry of Labour approval and an ANPE contract visa before entry (capped at 2 years, renewable once for 4 years total with a local-succession plan) before obtaining a permis de séjour.",
+      unsponsored: "No job-seeker or passive residency visa exists; foreign founders can register a 100%-owned OHADA SARL/SARLU via Maison de l’Entreprise (free capital floor, 5,000 XOF min share, ~17,500 XOF base filing fee, valid visa required) or seek Investment Code (ANPIPS) incentives, then apply for a permis de séjour.",
+    },
+    settlementNote: "Ordinance No. 2025-02 (13 Jan 2025) and Decree No. 2025-739 (26 Dec 2025) require foreigners staying over 3 months to hold a renewable permis de séjour or carte de résident, with no statutory PR card. Under Ordinance No. 84-33 and Law No. 2014-60, discretionary naturalization takes 10 years (3 years via marriage to a Nigerien citizen) with no statutory CEFR test and allows dual nationality (subject to 2024 provisional security-revocation ordinances).",
+    spouseNote: "Dependent spouses are declared for a family permis de séjour covering residence only; under Labour Code Art. 48 and Decree No. 87-076 Art. 13, spouses must obtain their own employer-sponsored, ANPE-visaed written employment contract to work locally.",
+  },
+  'Central African Republic': {
+    headline: "Vietnamese citizens need a pre-arrival embassy visa and mandatory Yellow Fever shot; no Digital Nomad or standalone PR tier exists, naturalization takes 5 years (no dual citizenship), and 2026 Do Not Travel warnings apply.",
+    routeNotes: {
+      sponsored: "Loi n° 09.004 requires a local employer contract endorsed by the Ministry of Labor/ACFPE, prior Bangui Foreign Ministry clearance for a long-stay visa, and a renewable 1–2 year carte de séjour.",
+      unsponsored: "No job-seeker or passive visa exists; foreign founders can register an OHADA company via GUFE and seek a carte de séjour plus Ministry of Commerce carte de commerçant.",
+    },
+    settlementNote: "CAR issues renewable 1–2 year cartes de séjour without a general standalone PR permit for third-country nationals (10-year cards after 3 years apply only bilaterally with France). Naturalization requires 5 years of habitual residence by presidential decree (restored in 1984), and Art. 10 of the 2023 Constitution bars dual citizenship.",
+    spouseNote: "Accompanying spouses can hold a dependent carte de séjour for residence, but taking local paid employment requires a separate employer-sponsored contract endorsed by the Ministry of Labor.",
+  },
+  Eritrea: {
+    headline: "No Digital Nomad, post-study work, or Working Holiday routes, and no statutory permanent residence; naturalization takes 20 years (3 via marriage) with prior nationality renounced and no Apostille.",
+    routeNotes: {
+      sponsored: "Under Labour Proclamation No. 118/2001 (Art. 8) and Legal Notice No. 80/2003, non-nationals require an employer-sponsored Ministry of Labour and Human Welfare work permit plus annual registration under Proclamation No. 127/2002; approvals are tightly restricted to unavailable skills (mainly mining, aid, or technical roles) and online procedures are sparse.",
+      unsponsored: "Investment Proclamation No. 59/1994 and Legal Notice No. 80/2003 cover foreign investors and private undertakings registered under Proclamation No. 127/2002, though state and PFDJ dominance, strict FX controls, and case-by-case vetting limit independent entry; no points-based or job-seeker visa exists.",
+    },
+    settlementNote: "Proclamation No. 24/1992 issues renewable residence permits (requiring annual registration under Proclamation No. 127/2002) with no statutory permanent residence track. Under Nationality Proclamation No. 21/1992, naturalization requires 20 years of domicile (3 years if married to and cohabiting in Eritrea with an Eritrean citizen), speaking an Eritrean language, and renouncing prior citizenship; dual nationality is not allowed.",
+    spouseNote: "Under Proclamation No. 24/1992 (Art. 15), a residence permit may extend to a spouse and dependents for stay only; taking paid employment requires an independent employer-sponsored work permit under Legal Notice No. 80/2003.",
+  },
+  'North Korea': {
+    headline: "Ordinary VN passports cannot travel independently (2025–2026 general tourism remains largely closed outside Russian groups); no Apostille, remote, post-study, or PR path exists, and only state-sponsored visas apply.",
+    routeNotes: {
+      sponsored: "Foreign staff in diplomatic missions, UN/NGOs, or approved Foreign-Invested Enterprises and Rason SEZ projects require prior state sponsorship, MFA visa clearance, and local security registration; UN sanctions and border controls strictly limit issuance, with no PR accrual.",
+    },
+    settlementNote: "DPRK’s Immigration Law and stay rules offer only temporary Stay or Residence Certificates tied to an assignment with no civilian PR card; under Nationality Law Art. 6, foreign naturalization requires a discretionary Presidium of the Supreme People’s Assembly petition with no statutory years or language exam, and dual nationality is restricted.",
+    spouseNote: "Dependent accompaniment is tightly limited to diplomatic, UN, or exceptional state-approved enterprise postings; accompanying spouses receive stay-only status and have no automatic right to enter the domestic labor market.",
+  },
+  Palestine: {
+    headline: "Israel/COGAT controls external borders with no independent Palestinian visa regime; Vietnamese passports need an advance Israeli B/2 visa (105 NIS) plus COGAT clearance, no PR or remote route exists, and 2026 Do Not Travel warnings apply.",
+    routeNotes: {
+      sponsored: "Working in the West Bank requires both a PA Ministry of Labour permit under Labour Law No. 7/2000 and advance Israeli COGAT authorization (usually filed 45+ days ahead, with duration caps and guarantees up to NIS 70,000), while Gaza remains effectively closed outside vetted humanitarian missions; none accrue PR.",
+    },
+    settlementNote: "Palestine has no independent PR or foreign naturalization track: Oslo II Art. 28 leaves Population Registry changes subject to Israeli/COGAT approval, no sovereign citizenship law is operationalized under Basic Law Art. 7, and Palestine is outside the Apostille Convention.",
+    spouseNote: "Dependent stay does not grant automatic open work rights; under COGAT’s West Bank foreigner procedure, spouses of workers or local residents need separate work authorization or approved family-unification/accompanying-relative status.",
+  },
+  'Vatican City': {
+    headline: "No separate Vatican tourist visa (Italian Schengen Type C rules apply); no commercial work, nomad, WHV, or civilian PR track, and non-Apostille.",
+    routeNotes: {
+      sponsored: "There is no general commercial work permit; employment is limited to Holy See or Governorate appointments under staff regulations, with residence strictly tied to office under Law CXXXI/2011.",
+    },
+    settlementNote: "Law CXXXI/2011 offers no civilian permanent residence or years-based naturalization; functional citizenship and authorized residence depend on office or service, allow keeping original nationality, and lapse once service ends.",
+    spouseNote: "Under Law CXXXI/2011 (Arts. 1–2), spouses and minor children may be authorized to reside with a citizen or resident, but dependent stay grants zero general work rights without a separate Holy See or Italian appointment.",
+  },
 };
