@@ -8351,4 +8351,403 @@ export const VISA_PROFILES: Record<string, VisaSettlementProfile> = {
     sources: ["https://migration.gov.tm/", "https://evisa.migration.gov.tm/", "https://www.mfa.gov.tm/", "https://turkmenistan.gov.tm/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=12", "https://www.cbt.tm/", "https://www.vietcombank.com.vn/"],
     verifiedAt: "2026-12-26",
   },
+  Venezuela: {
+    blogSlug: "venezuela-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Transeúnte Laboral (TR-L)",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "TR-I (Investor) / TR-RE (Rentista)",
+        incomeFloorUsd: 1200,
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "limited",
+        programLabel: "No DN Visa (TR-RE $1,200/mo)",
+        incomeFloorUsd: 1200,
+        countsTowardPr: true,
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 1,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "accepted",
+    sources: ["https://www.saime.gob.ve/", "https://www.saime.gob.ve/extranjeria-2-2/", "https://www.consuladodevenezuelaenmadrid.com/", "https://www.venezuela.or.jp/", "https://consulvenbilbao.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.bcv.org.ve/", "https://www.vietcombank.com.vn/", "https://ve.usembassy.gov/", "https://www.gov.uk/foreign-travel-advice/venezuela"],
+    verifiedAt: "2026-12-26",
+  },
+  Haiti: {
+    blogSlug: "haiti-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Permis d’emploi (MAST) + Permis de séjour",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Permis de séjour (Investor / Independent)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipYearsFastTrack: 2,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://immigration.mict.gouv.ht/informations-utiles/obtention-dun-permis-de-sejour-en-haiti/", "https://delidoc.gouv.ht/ikat/", "https://mjsp.gouv.ht/", "https://www.brh.ht/", "https://mef.gouv.ht/", "https://vietnamhaitiembassy.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Haiti.html", "https://www.gov.uk/foreign-travel-advice/haiti/entry-requirements", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Iran: {
+    blogSlug: "iran-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Type F Work Visa + MCLS Permit",
+        countsTowardPr: true,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "5-Yr Investor / Deposit Residency",
+        savingsFloorUsd: 100000,
+        countsTowardPr: true,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prYearsStandard: 5,
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.mfa.ir/en/", "https://evisatraveller.mfa.ir/en/request/visa_types/", "https://vietnam.mfa.ir/", "https://en.mfa.ir/", "https://www.investiniran.ir/", "https://saorg.ir/", "https://www.cbi.ir/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.vietcombank.com.vn/", "https://www.gov.uk/foreign-travel-advice/iran"],
+    verifiedAt: "2026-12-26",
+  },
+  Iraq: {
+    blogSlug: "iraq-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "available",
+        programLabel: "MOLSA Work Permit (Inst. 1/2026) / KRG",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Residence (Law 13/2006)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.iq/", "https://eservice.evisa.iq/", "https://visit.gov.krd/", "https://gov.krd/", "https://molsa.gov.iq/", "https://investpromo.gov.iq/", "https://mofa.gov.iq/", "https://cbi.iq/", "https://www.vietcombank.com.vn/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.gov.uk/foreign-travel-advice/iraq", "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/iraq-travel-advisory.html"],
+    verifiedAt: "2026-12-26",
+  },
+  Syria: {
+    blogSlug: "syria-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "MoSAL Work Permit + Work Residence",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Residency (Decree 114/2025)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipYearsFastTrack: 2,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://mofaex.gov.sy/", "https://evisa.sy/", "https://sia.gov.sy/", "https://cb.gov.sy/", "https://www.refworld.org/legal/legislation/natlegbod/2023/147359", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.mofa.gov.vn/", "https://www.vietcombank.com.vn/", "https://www.gov.uk/foreign-travel-advice/syria/entry-requirements", "https://travel.state.gov/"],
+    verifiedAt: "2026-12-26",
+  },
+  Libya: {
+    blogSlug: "libya-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Work Permit (Law 12/2010 & Wafed)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Residency (Law 9/2010)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 2,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "restricted",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://evisa.gov.ly/", "https://wafed.gov.ly/", "https://labour.gov.ly/", "https://ejraat.gov.ly/", "https://cbl.gov.ly/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements", "https://security-legislation.ly/"],
+    verifiedAt: "2026-12-26",
+  },
+  Afghanistan: {
+    blogSlug: "afghanistan-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Work/Entry Visa + MoLSA Work Permit",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "ACBR Company / Business Visa",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "no-work-or-no-dependents",
+    apostilleForVietnam: "non-member",
+    sources: ["https://mfa.gov.af/en/page/30209/", "http://econsulate.mfa.gov.af/", "https://afghanconsulate.ae/", "https://moci.gov.af/", "https://www.refworld.org/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/afghanistan-travel-advisory.html", "https://www.gov.uk/foreign-travel-advice/afghanistan", "https://www.smartraveller.gov.au/destinations/asia/afghanistan", "https://mofa.gov.vn/", "https://www.dab.gov.af/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  Yemen: {
+    blogSlug: "yemen-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Work Permit (Tasreeh Amal) + Iqamah",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor / Business Residence (GIA)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "closed",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "selective-or-quota",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "not-allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://yemenevisa.org/", "https://mofa-ye.org/", "https://yemenembassy.my/", "https://www.yemenembassy.org/consuloraffairs/visa-services/", "https://www.yemenembassynl.org/consulate/yemen-entry-visa-request", "https://english.cby-ye.com/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://www.vietcombank.com.vn/", "https://www.refworld.org/", "https://www.ilo.org/"],
+    verifiedAt: "2026-12-26",
+  },
+  Sudan: {
+    blogSlug: "sudan-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "Work Permit (MoL) + Residence (MoI)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor Residence (Act 2021, $250k)",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 2,
+      citizenshipLanguageCefr: "unknown",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.moj.gov.sd/", "https://passports.gov.sd/", "https://www.sudanembassy.org/", "https://www.sudanembassy.org.uk/", "https://www.sudanembassy.nl/", "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://cbos.gov.sd/", "https://www.vietcombank.com.vn/"],
+    verifiedAt: "2026-12-26",
+  },
+  'South Sudan': {
+    blogSlug: "south-sudan-visas-for-young-people",
+    routes: {
+      sponsored: {
+        status: "limited",
+        programLabel: "MoL Work Permit (1 yr)",
+        countsTowardPr: false,
+      },
+      unsponsored: {
+        status: "limited",
+        programLabel: "Investor (IPA 2009) / Individual WP",
+        countsTowardPr: false,
+      },
+      remote: {
+        status: "closed",
+      },
+      postgradBridge: {
+        status: "closed",
+        countsTowardPr: false,
+      },
+      vocational: {
+        status: "unknown",
+      },
+      workingHoliday: {
+        status: "closed",
+      },
+    },
+    settlement: {
+      prFeasibility: "closed",
+      prLanguageCefr: "none",
+      citizenshipYearsStandard: 10,
+      citizenshipYearsFastTrack: 5,
+      citizenshipLanguageCefr: "none",
+      dualCitizenship: "allowed",
+    },
+    spouseWorkRights: "conditional",
+    apostilleForVietnam: "non-member",
+    sources: ["https://www.evisa.gov.ss/", "https://mofaic.gov.ss/visas", "https://mol.gov.ss/page/work-permit-applications", "https://workpermit.eservices.gov.ss/", "https://mojca.gov.ss/", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41", "https://boss.gov.ss/"],
+    verifiedAt: "2026-12-26",
+  },
 };

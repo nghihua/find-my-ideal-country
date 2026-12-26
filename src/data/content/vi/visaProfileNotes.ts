@@ -1788,4 +1788,95 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Theo Điều 14 Luật Di trú, thường trú phải trình Tổng thống (chủ yếu gốc Turkmen, kết hôn hoặc thân nhân); Luật Quốc tịch 2013 cần 5 năm giữ PR và cấm song tịch.",
     spouseNote: "Vợ/chồng đi kèm diện FM/PR chỉ được cư trú; muốn đi làm phải tự xin visa WP bảo lãnh và giấy phép lao động riêng trong hạn ngạch 10%.",
   },
+  Venezuela: {
+    headline: "VN xin visa du lịch 50 USD tại sứ quán Hà Nội; dùng Apostille, trần 10% lao động ngoại, xét PR sau 1 năm, quốc tịch 10 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Transeúnte Laboral (TR-L) đòi Bộ Lao động và Bộ Nội vụ duyệt trước; LOTTT Điều 27 giới hạn tối đa 10% lao động ngoại ở công ty từ 10 người.",
+      unsponsored: "Transeúnte Inversionista (TR-I, 3 năm) cần đầu tư sản xuất được duyệt; Rentista (TR-RE) cần thu nhập thụ động ngoài nước tối thiểu 1.200 USD/tháng.",
+      remote: "Chưa có Digital Nomad Visa riêng; chỉ người có thu nhập thụ động (lương hưu/cho thuê) từ 1.200 USD/tháng mới xét được TR-RE.",
+    },
+    settlementNote: "Diện Transeúnte có thể nộp SAIME xin thẻ Residente (gia hạn 5 năm, không thi tiếng) sau 1 năm nhưng xét duyệt chậm. Nhập tịch cần 10 năm (5 năm kết hôn), giữ song tịch.",
+    spouseNote: "Vợ/chồng theo diện TR-F chỉ được cư trú, không tự động đi làm; muốn làm việc tại chỗ phải xin duyệt Bộ Lao động và chuyển sang TR-L.",
+  },
+  Haiti: {
+    headline: "VN xin visa trước tại sứ quán Hà Nội (khai iKat + 10 USD khi đến); chưa dùng Apostille, cảnh báo an ninh cấp 4, chưa có PR riêng và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động bảo lãnh Permis d’emploi tại MAST (phí 50% lương tháng, trần 5% nhân sự ngoại, thuế môn bài 45%) và thẻ cư trú DIE (5.000 HTG/năm).",
+      unsponsored: "Nhà đầu tư hoặc lao động tự do (phí MAST 1.000 HTG) xin Permis de séjour hằng năm (5.000 HTG/năm, tối thiểu 200 USD ngân hàng).",
+    },
+    settlementNote: "Chưa có thẻ PR riêng (gia hạn Permis de séjour hằng năm theo năm tài khóa). Đủ 5 năm cư trú (2 năm ngành hữu ích) được xin nhập tịch; cho phép song tịch.",
+    spouseNote: "Vợ/chồng phụ thuộc xin Permis de séjour kèm người bảo lãnh nhưng muốn đi làm hưởng lương phải xin Permis d’emploi riêng tại MAST.",
+  },
+  Iran: {
+    headline: "VN được miễn visa du lịch 15 ngày (không gia hạn); chưa dùng Apostille, cấm song tịch và có cảnh báo không đi lại năm 2026.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin giấy phép MCLS (chứng minh thiếu người Iran thay thế) trước khi cấp visa Type F trên evisa.mfa.ir; cấm vận chặn thẻ ngân hàng quốc tế.",
+      unsponsored: "Diện cư trú 5 năm theo khung OIETAI yêu cầu gửi tối thiểu 100.000 USD tại ngân hàng Iran được cấp phép hoặc đầu tư được duyệt.",
+    },
+    settlementNote: "Sau 5 năm cư trú hợp pháp ngoài diện du học có thể xin thường trú xét chọn lọc (không thi CEFR). Nhập tịch theo Điều 979 cần 5 năm; cấm song tịch.",
+    spouseNote: "Thẻ gia đình chỉ cho lưu trú; vợ/chồng đi kèm phải tự xin giấy phép lao động MCLS riêng, trừ trường hợp kết hôn với công dân Iran.",
+  },
+  Iraq: {
+    headline: "Cảnh báo an ninh cấp cao; chưa dùng Apostille, hai hệ thống visa Liên bang và Kurdistan tách riêng, chưa có PR chuẩn, nhập tịch 10 năm và giữ song tịch.",
+    routeNotes: {
+      sponsored: "Iraq Liên bang (Chỉ thị 1/2026) và vùng Kurdistan cấp giấy phép lao động 1 năm tách biệt, trần 50% lao động ngoại và không tính lên PR.",
+      unsponsored: "Không có visa tìm việc; chỉ dự án theo Luật Đầu tư 13/2006 được cấp thẻ cư trú nhà đầu tư 3 năm gia hạn.",
+    },
+    settlementNote: "Luật Cư trú 76/2017 chưa có thẻ PR chuẩn. Luật Quốc tịch 26/2006 xét nhập tịch sau 10 năm (5 năm nếu kết hôn), cho phép song tịch trừ chức vụ cấp cao.",
+    spouseNote: "Thẻ phụ thuộc gia đình chỉ cho cư trú kèm; vợ/chồng muốn làm việc tại chỗ phải có công ty bảo lãnh xin giấy phép lao động riêng.",
+  },
+  Syria: {
+    headline: "VN cần duyệt an ninh trước và nộp phí visa 50 USD (cổng e-Visa đang tắt); chưa dùng Apostille, chưa có PR chuẩn và cảnh báo an ninh cấp cao nhất.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin MoSAL duyệt hợp đồng trước khi cấp thẻ cư trú lao động 1 năm gia hạn; thẩm tra an ninh gắt và quy định chuyển tiếp còn biến động.",
+      unsponsored: "Sắc lệnh 114/2025 cho phép lập dự án 100% vốn ngoại qua SIA để xin thẻ cư trú nhà đầu tư, nhưng rủi ro ngân hàng và hành chính cao.",
+    },
+    settlementNote: "Luật 2/2014 chưa có PR vô thời hạn chuẩn (chỉ có thẻ 3 năm hoặc Đặc biệt 5 năm). Nhập tịch tùy xét sau 5 năm (2 năm với vợ công dân Syria), hạn chế song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được cấp thẻ cư trú gia đình sau kiểm tra tài chính và an ninh, nhưng muốn đi làm tại chỗ phải có giấy phép MoSAL riêng.",
+  },
+  Libya: {
+    headline: "Không có PR chuẩn, visa làm từ xa hay Working Holiday; chưa dùng Apostille, chính quyền chia rẽ Tripoli/Benghazi và hạn chế song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin duyệt qua wafed.gov.ly và Bộ Lao động theo Luật 12/2010 (nền 75% nhân sự Libya); chia rẽ hành chính làm thực thi thiếu đồng nhất.",
+      unsponsored: "Nhà đầu tư ngoài dầu khí được duyệt có thể xin thẻ tạm trú gia hạn 5 năm theo Luật Đầu tư 9/2010 nhưng rủi ro an ninh và ngân hàng cao.",
+    },
+    settlementNote: "Luật 6/1987 chỉ cấp tạm trú (tự mất nếu rời quá 3 tháng liên tục). Nhập tịch cần 10 năm (dưới 50 tuổi; 2 năm với phụ nữ kết hôn công dân Libya), hạn chế song tịch.",
+    spouseNote: "Thẻ đoàn tụ gia đình chỉ cho cư trú; vợ/chồng muốn đi làm phải có công ty bảo lãnh và xin giấy phép lao động riêng theo Luật 12/2010.",
+  },
+  Afghanistan: {
+    headline: "VN cần xin visa trước (~80–133 USD, 30 ngày), không có sứ quán tại Hà Nội; chưa dùng Apostille, cấm song tịch và cảnh báo an ninh cấp cao nhất.",
+    routeNotes: {
+      sponsored: "Cần thư chấp thuận trước từ Bộ Ngoại giao tại Kabul để xin visa nhập cảnh, sau đó làm giấy phép lao động MoLSA 1 năm (tuổi 18–65).",
+      unsponsored: "Không có visa tìm việc; nhà đầu tư lập công ty qua ACBR (vốn thường từ 1.000.000 AFN, ~14.919 USD) để xin visa kinh doanh gia hạn từng kỳ.",
+    },
+    settlementNote: "Chưa có diện thường trú dân sự rõ ràng. Luật Quốc tịch 2000 ghi mốc 5 năm nhưng cấm song tịch, thực tế nhập tịch hiện rất bất định.",
+    spouseNote: "Thị thực và giấy phép lao động MoLSA chỉ cấp theo từng cá nhân; vợ/chồng không có quyền đi làm tự động.",
+  },
+  Yemen: {
+    headline: "VN phải xin visa trước (50–65 USD tại sứ quán hoặc tour đi Socotra); chưa dùng Apostille, xung đột cấp 4 chia tách Aden/Sana’a và cấm song tịch.",
+    routeNotes: {
+      sponsored: "Chủ lao động xin giấy phép Tasreeh Amal (trần 10% lao động ngoại), duyệt an ninh IPNA và thẻ Iqamah 1 năm; thực tế bị siết chặt vì chiến sự.",
+      unsponsored: "Không có visa tìm việc; Luật Đầu tư cho phép sở hữu 100% ngoài ngành cấm kèm cư trú dự án 1–3 năm qua GIA nhưng bị gián đoạn bởi chia tách chính quyền.",
+    },
+    settlementNote: "Thẻ lao động tạm không tự lên PR; Luật Quốc tịch 6/1990 quy định 10 năm (5 năm gốc Yemen/chuyên gia), biết tiếng Ả Rập và phải bỏ quốc tịch cũ.",
+    spouseNote: "Thẻ cư trú gia đình chỉ cho lưu trú; vợ/chồng đi kèm muốn làm việc tại chỗ phải có chủ bảo lãnh và giấy phép lao động MOSAL riêng.",
+  },
+  Sudan: {
+    headline: "VN xin visa trước có duyệt nội địa (~154 USD); chưa dùng Apostille, nội chiến làm đình trệ nặng, chưa có PR chuẩn, nhập tịch 10 năm và giữ song tịch (trừ Nam Sudan).",
+    routeNotes: {
+      sponsored: "Chủ lao động xin giấy phép Bộ Lao động và chấp thuận Bộ Nội vụ (thêm HAC nếu làm NGO); chiến sự đang làm đình trệ nặng việc cấp phép.",
+      unsponsored: "Theo Luật Khuyến khích Đầu tư 2021, nhà đầu tư ký quỹ tối thiểu 250.000 USD cho dự án được duyệt sẽ nhận thẻ cư trú theo thời hạn dự án.",
+    },
+    settlementNote: "Chưa có lộ trình PR tự động từ đi làm (gia hạn thẻ tạm trú). Nhập tịch theo Luật 1994 (sửa đổi 2011) cần 10 năm (2 năm với vợ công dân Sudan), giữ song tịch trừ Nam Sudan.",
+    spouseNote: "Thẻ cư trú diện phụ thuộc chỉ cho lưu trú; vợ/chồng đi kèm muốn làm việc hợp pháp phải xin giấy phép lao động riêng qua Bộ Lao động.",
+  },
+  'South Sudan': {
+    headline: "VN xin e-Visa 50 USD (sốt vàng da); chưa dùng Apostille, hạn ngạch nội địa 80%, phí giấy phép 500–4.000 USD/năm, chưa có PR độc lập và cảnh báo an ninh cấp 4.",
+    routeNotes: {
+      sponsored: "Chủ lao động nộp trên workpermit.eservices.gov.ss (phí đơn 100 USD + 500–4.000 USD/năm tùy bậc nghề), đạt tỷ lệ 80% lao động Nam Sudan.",
+      unsponsored: "Nhà đầu tư theo Luật 2009 hoặc cá nhân đăng ký mục Individual/Freelancer vẫn phải xin giấy phép lao động riêng tại Bộ Lao động.",
+    },
+    settlementNote: "Luật Di trú 2011 chưa có thẻ PR độc lập (chỉ cấp thẻ 1, 2 hoặc 5 năm gia hạn). Quốc tịch sau 10 năm (5 năm kết hôn), không thi tiếng và giữ song tịch.",
+    spouseNote: "Vợ/chồng đi kèm được gia hạn thẻ cư trú theo người chính nhưng muốn làm việc tại chỗ phải tự xin giấy phép lao động riêng.",
+  },
 };

@@ -1788,4 +1788,95 @@ export const VISA_PROFILE_NOTES_EN: Record<string, VisaSettlementLocalizedNotes>
     settlementNote: "Under Article 14 of the Law on Migration, permanent residence requires a petition to the President (mainly Turkmen ethnicity, marriage, or close citizen family); the 2013 Citizenship Law sets 5 years of PR, conversational Turkmen, and bans dual citizenship.",
     spouseNote: "Accompanying spouses on dependent FM or PR visas have stay rights only and must secure their own employer-sponsored WP visa and work permit under the 10% foreign-worker quota to work.",
   },
+  Venezuela: {
+    headline: "VN passports need a $50 embassy tourist visa; work stays face a 90% local-hiring quota, though 1-year PR, 10-year citizenship, dual nationality, and Apostilles apply.",
+    routeNotes: {
+      sponsored: "Transeúnte Laboral (TR-L) requires prior Ministry of Labour and Interior authorization before consular filing; LOTTT Art. 27 caps foreign staff at 10% (20% of payroll) for 10+ worker firms, and counts toward PR.",
+      unsponsored: "No job-seeker visa exists; Transeúnte Inversionista (TR-I, 3-year) requires an approved productive investment (real estate alone does not qualify), while Rentista (TR-RE) needs $1,200/month in foreign passive income.",
+      remote: "Venezuela has no dedicated digital nomad visa; only remote recipients of lawful foreign rental or pension income ($1,200/month plus $500/dependent) can use TR-RE, which bars local salaried work.",
+    },
+    settlementNote: "Qualifying Transeúnte holders can apply to SAIME for 5-year renewable Residente status after 1 continuous year with no language exam, though processing is discretionary; citizenship takes 10 years (5 via marriage to a Venezuelan) and allows dual nationality.",
+    spouseNote: "Spouses receive a Transeúnte Familiar (TR-F) residence visa with no automatic work rights; taking local employment requires separate Ministry of Labour approval and a switch to TR-L.",
+  },
+  Haiti: {
+    headline: "No digital nomad, post-study work, or working holiday routes, and severe 2026 gang security warnings; stays over 90 days require an annual Permis de séjour, with 5-year naturalization and dual citizenship allowed.",
+    routeNotes: {
+      sponsored: "Employers must sponsor a MAST Permis d’emploi (Labour Code Arts. 306–315; 50% of 1 month’s salary fee, 5% foreign staff cap, 45% DGI foreigner license tax) plus an annual DIE Permis de séjour (HTG 5,000/yr).",
+      unsponsored: "Investors (2002 Investment Code Art. 11) and independent professionals (MAST Permis de travail, HTG 1,000) can apply for an annual Permis de séjour (HTG 5,000/yr, $200 bank floor), though Port-au-Prince in-person filing faces severe security disruption.",
+    },
+    settlementNote: "Haiti has no separate permanent residence card; foreigners renew an annual fiscal-year Permis de séjour (Oct 1–Sep 30). Naturalization opens after 5 continuous years (2 years for useful professions) via MJSP; 2012 Constitution allows dual nationality.",
+    spouseNote: "Dependent spouses may obtain a Permis de séjour with a local guarantor, but taking local paid employment requires their own MAST Permis d’emploi unless exempt through qualifying marriage to a Haitian citizen.",
+  },
+  Iran: {
+    headline: "Vietnam passports get 15-day visa-free tourism (non-extendable); no Apostille, no remote or post-study work route, and 5-year discretionary PR or citizenship with no dual nationality.",
+    routeNotes: {
+      sponsored: "Employers need advance Ministry of Labour (MCLS) work-permit clearance under Labour Law Arts. 120–121 (proving no qualified Iranian is available) before a Type F work visa on evisa.mfa.ir; sanctions also block international banking.",
+      unsponsored: "No job-seeker visa exists; OIETAI’s 5-year renewable residency framework requires at least $100,000 USD deposited in an authorized Iranian bank or approved capital investment (originally $250,000 under the 2019 decree).",
+    },
+    settlementNote: "Under the 1973 Executive Regulations (Art. 5), 5 years of lawful non-student residence (2 years in special cases) allows applying for discretionary Permanent Residence with no statutory CEFR test. Civil Code Art. 979 sets 5 years for naturalization (exemptions under Arts. 976/980), and Iran does not recognize dual citizenship.",
+    spouseNote: "Dependent family residency grants stay only; spouses need their own MCLS work permit under Labour Law Art. 120 unless exempt via marriage to an Iranian citizen (Art. 122) or covered under FIPPA investor bylaws.",
+  },
+  Iraq: {
+    headline: "Severe security advisories, no digital nomad, post-study, or working holiday visas, and no standard PR track; work requires separate Federal Iraq or Kurdistan Region sponsorship, and Iraq rejects Apostilles.",
+    routeNotes: {
+      sponsored: "Federal Iraq (MOLSA Instructions No. 1/2026) and the Kurdistan Region run separate 1-year employer-sponsored work permits with a 50% foreign-worker cap, labor-market checks, and no automatic PR.",
+      unsponsored: "No job-seeker or freelance visa exists; only licensed Investment Law No. 13/2006 projects grant 3-year renewable investor residency, accruing no PR status.",
+    },
+    settlementNote: "Residence Law No. 76/2017 offers no civilian permanent residence card. Nationality Law No. 26/2006 sets 10 consecutive lawful years for naturalization (5 years via Iraqi spouse) with no statutory Arabic test and allows dual citizenship (except senior state roles).",
+    spouseNote: "Dependent family residency grants stay only with zero automatic work rights; spouses must secure an independent employer-sponsored work permit under Labour Law No. 37/2015.",
+  },
+  Syria: {
+    headline: "Vietnam needs advance security clearance and a $50 cash visa under Decision 128; e-Visa is offline, no PR/nomad/WHV exists, and Syria is outside Apostille.",
+    routeNotes: {
+      sponsored: "Employers must secure prior Ministry of Social Affairs and Labour (MoSAL) contract approval under Law No. 17/2010 before obtaining a 1-year renewable Work Residence under Law No. 2/2014; security vetting is strict and transitional rules remain fluid.",
+      unsponsored: "No job-seeker or freelance visa exists. Legislative Decree No. 114/2025 allows 100% foreign-owned projects via the Syrian Investment Authority with investor residency, though banking, compliance, and transitional administrative risks remain high.",
+    },
+    settlementNote: "Law No. 2/2014 offers no unconditional PR, capping long stays at 3-year Regular (5-year stay) or 5-year renewable Special Residence (15-year stay, or 5 years for valued service). Discretionary citizenship takes 5 years with Arabic literacy (2 years for wives of Syrians); Art. 10 restricts dual nationality without prior permission.",
+    spouseNote: "Dependent spouses receive derivative family residency under Art. 24 of Law No. 2/2014 upon financial and security checks, but taking local employment still requires an employer-sponsored MoSAL work permit under Law No. 17/2010.",
+  },
+  Libya: {
+    headline: "No permanent residency, remote visa, or working holiday; work requires employer sponsorship under divided governance, with 10-year discretionary naturalization and restricted dual citizenship.",
+    routeNotes: {
+      sponsored: "Employers must secure prior Ministry of Labour approval via wafed.gov.ly and a work visa under Law No. 12/2010 (Art. 9), subject to localization quotas (75% Libyan staff baseline); split Tripoli/Benghazi authority creates uneven recognition and no PR credit.",
+      unsponsored: "No job-seeker visa exists; under Investment Law No. 9/2010, approved non-oil investors and key managers can obtain renewable 5-year residency via the Privatization and Investment Board, though practical access is constrained by security and split governance.",
+    },
+    settlementNote: "Law No. 6/1987 grants renewable temporary stay only (automatically lost after >3 months abroad) with no standard work-to-PR path. Naturalization under Law No. 24/2010 requires 10 continuous years (under age 50), or 2 years for foreign women married to Libyan men, with restricted dual citizenship.",
+    spouseNote: "Family joining permits under Law No. 6/1987 (Art. 10) cover residence only; spouses cannot work automatically and must obtain their own Ministry of Labour work permit and employer sponsorship under Law No. 12/2010.",
+  },
+  Afghanistan: {
+    headline: "Vietnamese passports need a pre-arranged visa (~$80–$133, 30 days) with no Hanoi embassy, no Apostille, no remote or PR track, and Level 4 Do Not Travel advisories.",
+    routeNotes: {
+      sponsored: "Requires prior MoFA Kabul clearance for a Work/Entry Visa followed by an annual MoLSA Work Permit (ages 18–65); de facto governance and security advisories severely restrict civilian hiring.",
+      unsponsored: "No overseas job-seeker visa exists; founders register an ACBR company (typically AFN 1,000,000 declared capital, ~$14,919 USD) for renewable Business Visas that do not lead to PR.",
+    },
+    settlementNote: "The 2015 Foreigners Travel and Residence Law provides only renewable temporary stays with no open civilian PR program. The 2000 Citizenship Law sets a 5-year residence rule (Art. 15) with Islamic-tenet conditions, bars dual citizenship (Art. 7), and lacks verified naturalization practice under de facto rule.",
+    spouseNote: "MoLSA work permits and MoFA clearances apply strictly to individual sponsored workers; dependent accompaniment is exceptional and grants no local work authorization without separate sponsorship.",
+  },
+  Yemen: {
+    headline: "Vietnamese passports need an advance visa ($50–$65 consular or agency-arranged Socotra permit) and consular legalization; Level 4 conflict splits Aden and Sana’a rules, with no remote, post-study, or working holiday routes and dual citizenship disallowed.",
+    routeNotes: {
+      sponsored: "Employers must secure a Ministry of Social Affairs and Labour work permit (Tasreeh Amal) under Labour Code Law 5/1995 (10% foreign-staff cap and local-availability test) plus IPNA security clearance and a 1-year renewable Iqamah (up to 3 years in oil or banking), though missions heavily restrict issuance amid ongoing conflict.",
+      unsponsored: "No job-seeker or passive Golden Visa exists; Investment Law 15/2010 (and Sana’a Law 3/2025) allows 100% foreign ownership outside restricted sectors (trade, banking, oil, mining) with GIA-facilitated 1–3 year project residence, though split governance and Level 4 instability severely limit viability.",
+    },
+    settlementNote: "Ordinary work permits do not convert to PR; under Law 47/1991, 5-year Ordinary and most 10-year Special Residence tiers applied to pre-1991 residents, leaving only discretionary Ministerial Special Residence for notable contributors (no language test). Law 6/1990 sets 10-year naturalization (5 years for Yemeni origin/experts; 4 years’ marriage for foreign wives of citizens) with Arabic proficiency and requires renouncing prior nationality.",
+    spouseNote: "Dependent family residence under Law 47/1991 covers stay only (up to 5 years renewable for foreign wives of Yemeni citizens under Art. 13 of Decree 4/1994); accompanying spouses must obtain their own employer-sponsored MOSAL work permit to work legally.",
+  },
+  Sudan: {
+    headline: "Vietnamese passports need a pre-approved Embassy visa (~$154), consular legalisation (non-Apostille), and face severe war disruption; employer or $250k investor permits renew temporarily with 10-year citizenship.",
+    routeNotes: {
+      sponsored: "Under the Employment of Non-Sudanese Act 2001, employers must pass a local labor-market test for a Ministry of Labour work permit and Ministry of Interior clearance (plus HAC approval for NGOs); ongoing war severely disrupts issuance.",
+      unsponsored: "No job-seeker or passive visa exists; under the Investment Encouragement Act 2021 (Arts. 21–22), foreign investors depositing at least USD 250,000 for an approved project get project-duration residence permits.",
+    },
+    settlementNote: "Sudan offers no automatic work-to-PR ladder, so foreign residents renew temporary permits. Under the Sudanese Nationality Act 1994 (as amended 2011), naturalization requires 10 continuous legal years (2 years for a foreign woman married to a Sudanese man) with no formal CEFR exam, and dual nationality is allowed except with South Sudan.",
+    spouseNote: "A dependent family residence permit authorizes stay only; accompanying spouses must secure their own Ministry of Labour work permit under local labor-market rules to take formal employment.",
+  },
+  'South Sudan': {
+    headline: "No digital nomad visa, standalone PR, or working holiday; employer work permits face 80% local quotas and high fees amid 2026 Level 4 security warnings.",
+    routeNotes: {
+      sponsored: "Under Labour Act 2017 s.46, employers apply via workpermit.eservices.gov.ss ($100 form plus $500–$4,000/yr by skill tier) after proving local unavailability and meeting South Sudan’s 80% national-staff rule.",
+      unsponsored: "No job-seeker visa exists; registered investors under the Investment Promotion Act 2009 (via OSSIC) or Individual freelancers on workpermit.eservices.gov.ss still require Ministry of Labour work permits.",
+    },
+    settlementNote: "The Passports and Immigration Act 2011 offers no standalone PR—only renewable 1-year Temporary, 2-year Ordinary, or 5-year Special Residence Permits. Naturalization under Nationality Act 2011 takes 10 continuous years (5 via marriage), has no statutory language exam, and allows dual citizenship.",
+    spouseNote: "Passports and Immigration Act 2011 s.23 extends residence permits to spouses and dependents, but Labour Act 2017 s.46(3) still requires a separate employer-sponsored Ministry of Labour work permit to work locally.",
+  },
 };
