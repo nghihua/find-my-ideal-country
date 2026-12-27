@@ -7,7 +7,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   Afghanistan: {
     tagline:
-      'Những dãy núi hùng vĩ, cảnh quan thung lũng rộng lớn và các truyền thống văn hóa lâu đời.',
+      'Núi cao bao quanh, sinh hoạt gắn chặt với gia đình, nhưng an ninh và quyền tự do bị siết chặt.',
     realityCheck:
       'Tình hình an ninh, những hạn chế trong sinh hoạt thường ngày và khả năng tiếp cận dịch vụ có thể thay đổi nhanh chóng; hãy tham khảo hướng dẫn đi lại chính thức mới nhất trước khi cân nhắc đến thăm hoặc sinh sống tại đây.',
     culture:
@@ -33,7 +33,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Armenia: {
     tagline:
-      'Cảnh núi non hùng vĩ, những thị trấn cổ kính và đời sống cộng đồng gắn bó.',
+      'Mùa đông rét buốt, Yerevan có nhiều quán cà phê nhỏ, người dân hơi kín tiếng lúc đầu nhưng quen rồi rất thân.',
     realityCheck:
       'Mùa đông có thể rất lạnh, còn các dịch vụ tập trung chủ yếu tại những thành phố lớn.',
     culture:
@@ -59,7 +59,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Azerbaijan: {
     tagline:
-      'Bờ biển Caspi, những thị trấn cổ và thủ đô Baku không ngừng đổi thay.',
+      'Baku nhiều gió biển và nhà cao tầng mới, nhưng ra khỏi thủ đô là nhịp sống chậm và thủ tục rườm rà.',
     realityCheck:
       'Khí hậu và nhịp sống thường ngày khác biệt đáng kể giữa Baku và các vùng nông thôn.',
     culture:
@@ -85,7 +85,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Bahrain: {
     tagline:
-      'Quốc đảo nhỏ giữa vùng Vịnh, có đời sống xã hội cởi mở, những dịp cuối tuần sôi động với các giải đua xe và cộng đồng người nước ngoài đông đảo.',
+      'Đảo nhỏ vùng Vịnh sống thoải mái hơn nhiều nước lân cận, mùa hè nóng ẩm và dễ sống nếu biết tiếng Anh.',
     realityCheck:
       'Độ ẩm mùa hè rất cao, tuần làm việc nghỉ vào thứ Sáu và quy định áp dụng cho người bản địa khác biệt đáng kể so với người nước ngoài.',
     culture:
@@ -111,7 +111,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Bangladesh: {
     tagline:
-      'Những đô thị đông đúc, sôi động và miền sông nước đậm dấu ấn văn hóa Bengal.',
+      'Đông đúc, kẹt xe kéo dài ở Dhaka, chi phí sinh hoạt rẻ nhưng nắng nóng và ô nhiễm khá nặng.',
     realityCheck:
       'Tình trạng ngập lụt theo mùa, nắng nóng và chất lượng không khí khác nhau tùy địa phương; nên kiểm tra điều kiện thực tế tại nơi đến.',
     culture:
@@ -137,7 +137,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Bhutan: {
     tagline:
-      'Vương quốc Himalaya có lượng phát thải carbon âm, những tu viện cheo leo bên vách núi và nhịp phát triển được chủ động duy trì chậm rãi.',
+      'Núi rừng yên ả, người dân điềm đạm, nhưng phí du lịch cao và cơ hội làm việc không nhiều.',
     realityCheck:
       'Quy định du lịch thu phí theo ngày, chính sách cư trú có kiểm soát và địa hình núi non khiến tốc độ thay đổi chậm, đồng thời hạn chế khả năng tiếp cận.',
     culture:
@@ -163,7 +163,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Georgia: {
     tagline:
-      'Cái nôi của rượu vang, những tháp canh cổ trên núi, các bữa tiệc Supra huyền thoại và chính sách visa rộng mở quanh năm.',
+      'Rượu vang rẻ, ăn uống no nê, visa dễ ở dài ngày nhưng lái xe đường núi ẩu và giấy tờ nhiều bước.',
     realityCheck:
       'Phong cách lái xe thất thường trên các tuyến đường núi ở vùng xa, cùng những quan niệm xã hội bảo thủ bên ngoài các cộng đồng cởi mở tại Tbilisi.',
     culture:
@@ -189,7 +189,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   India: {
     tagline:
-      'Thế giới gia vị đầy màu sắc, những triết lý tâm linh nghìn năm, ngành công nghệ đổi mới và nhịp sống sôi động không ngừng.',
+      'Mỗi bang như một nước riêng, phố xá ồn ào nhưng chi phí rẻ, đổi lại kẹt xe và thủ tục khá mệt.',
     realityCheck:
       'Các đô thị lớn có thể gây quá tải giác quan bởi tiếng ồn và mật độ hoạt động dày đặc; chất lượng không khí ở những thành phố phía bắc cũng biến động theo mùa.',
     culture:
@@ -215,7 +215,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Iran: {
     tagline:
-      'Những thành phố lịch sử, cảnh quan đa dạng và các truyền thống vùng miền đậm nét.',
+      'Người dân lịch sự, thích trà và thơ ca, nhưng quy định công cộng khá chặt và thẻ quốc tế không dùng được.',
     realityCheck:
       'Quy định nhập cảnh, khả năng thanh toán và các quy tắc tại địa phương có thể phức tạp; hãy tham khảo hướng dẫn chính thức mới nhất.',
     culture:
@@ -241,7 +241,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Iraq: {
     tagline:
-      'Di sản Lưỡng Hà cổ đại, những thành phố lâu đời và nền văn hóa đa dạng trên vùng đất từng là cái nôi của nhiều nền văn minh.',
+      'Có nhiều di tích cổ và người dân mến khách, nhưng điện nước hay chập chờn và an ninh từng vùng rất khác nhau.',
     realityCheck:
       'Tình hình an ninh và chất lượng dịch vụ khác biệt đáng kể giữa các khu vực; hãy tham khảo hướng dẫn chính thức mới nhất.',
     culture:
@@ -267,7 +267,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Israel: {
     tagline:
-      'Những đô thị Địa Trung Hải tập trung nhiều công ty khởi nghiệp, các địa danh linh thiêng lâu đời và phong cách giao tiếp thẳng thắn nổi tiếng.',
+      'Nói chuyện thẳng thừng, công ty startup mọc san sát bên bờ biển nhưng chi phí đắt và tình hình an ninh luôn căng.',
     realityCheck:
       'Diễn biến an ninh có thể nhanh chóng làm thay đổi sinh hoạt thường ngày, trong khi chi phí nhà ở thuộc hàng cao nhất thế giới.',
     culture:
@@ -293,7 +293,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Jordan: {
     tagline:
-      'Những hẻm núi đá được chạm khắc kỳ vĩ ở Petra, biển cát Wadi Rum và lòng hiếu khách nồng hậu nổi tiếng của vùng Levant.',
+      'Sa mạc, phố đá cổ và người dân dễ gần, giá sinh hoạt không hề rẻ nếu tính theo thu nhập địa phương.',
     realityCheck:
       'Tình trạng khan hiếm nước, nguy cơ bất ổn lan rộng từ các nước lân cận và thị trường việc làm hạn chế bên ngoài Amman đều ảnh hưởng đến các kế hoạch dài hạn.',
     culture:
@@ -319,7 +319,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Kazakhstan: {
     tagline:
-      'Những thành phố hiện đại, thảo nguyên bao la và các vùng núi hùng vĩ.',
+      'Thảo nguyên rộng mênh mông, Almaty xanh và mát, mùa đông lạnh sâu và mọi thứ đều cách nhau rất xa.',
     realityCheck:
       'Khoảng cách địa lý rất lớn và nhiệt độ thay đổi khắc nghiệt theo mùa ảnh hưởng đáng kể đến việc đi lại lẫn sinh hoạt thường ngày.',
     culture:
@@ -345,7 +345,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Kuwait: {
     tagline:
-      'Một xã hội vùng Vịnh dung hòa đời sống đô thị hiện đại với những truyền thống lâu đời.',
+      'Xã hội khá kín đáo, xăng rẻ, mùa hè nóng gắt nên người dân chủ yếu sinh hoạt trong nhà và trung tâm thương mại.',
     realityCheck:
       'Nắng nóng mùa hè rất gay gắt; hãy kiểm tra các quy định cư trú và lao động mới nhất trước khi lên kế hoạch.',
     culture:
@@ -371,7 +371,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Kyrgyzstan: {
     tagline:
-      'Cuộc sống xoay quanh núi non, với những truyền thống du mục lâu đời và tình cộng đồng bền chặt.',
+      'Sát chân núi cao, chi phí nhẹ nhàng, người dân thật thà nhưng hạ tầng ngoài thủ đô còn thô sơ.',
     realityCheck:
       'Thời tiết miền núi, hạ tầng và dịch vụ có chất lượng rất khác nhau khi ra ngoài các thành phố lớn.',
     culture:
@@ -397,7 +397,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Lebanon: {
     tagline:
-      'Văn hóa quán cà phê Beirut bền bỉ qua biến động, địa hình cho phép đi từ núi tuyết xuống biển và một nền ẩm thực thuộc hàng xuất sắc thế giới.',
+      'Đồ ăn ngon, quán cà phê Beirut bám trụ dai dẳng, nhưng điện chập chờn và kinh tế còn nhiều biến động.',
     realityCheck:
       'Kinh tế và tiền tệ bất ổn, tình trạng mất điện cùng những đợt căng thẳng an ninh định kỳ đòi hỏi luôn có phương án dự phòng.',
     culture:
@@ -423,7 +423,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Maldives: {
     tagline:
-      'Cuộc sống trên những đảo san hô giữa các đầm nước xanh ngọc, với hai nhịp sống khác biệt giữa đảo nghỉ dưỡng và đảo dân cư.',
+      'Nước biển xanh ngắt và yên ả, nhưng đời sống thật trên đảo dân cư khác xa những khu nghỉ dưỡng.',
     realityCheck:
       'Gần như mọi thứ đều phải nhập khẩu, quy định địa phương khác nhau tùy loại đảo, và mực nước biển dâng là mối đe dọa lâu dài.',
     culture:
@@ -449,7 +449,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Nepal: {
     tagline:
-      'Những cộng đồng miền núi gắn bó, các thành phố sôi động và cánh cửa dẫn vào dãy Himalaya.',
+      'Rẻ, chậm rãi và gần sát Himalaya, người dân dễ chịu nhưng bụi bặm và điện đường chưa ổn định.',
     realityCheck:
       'Ô nhiễm không khí và các rủi ro theo mùa khác nhau đáng kể tùy thung lũng và độ cao.',
     culture:
@@ -475,7 +475,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Oman: {
     tagline:
-      'Những thung lũng có dòng nước theo mùa, thị trấn pháo đài cổ và phong thái lịch thiệp, điềm đạm của vùng Vịnh, giữa bờ biển uốn lượn như vịnh hẹp và những cồn cát sa mạc.',
+      'Yên tĩnh, sạch sẽ và người dân rất lịch sự, nhưng muốn đi lại hằng ngày thì gần như phải có ô tô.',
     realityCheck:
       'Khoảng cách di chuyển xa, mùa hè nóng gay gắt và thị trường việc làm trầm lắng hơn so với các nước láng giềng nổi bật khác trong vùng Vịnh.',
     culture:
@@ -501,7 +501,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Pakistan: {
     tagline:
-      'Pakistan kết hợp những siêu đô thị đầy năng lượng, truyền thống vùng miền lâu đời và cảnh quan núi non hùng vĩ.',
+      'Đô thị lớn đông đúc, đồ ăn ngon và núi phía bắc đẹp, nhưng trời nóng và đường sá còn nhiều chỗ yếu.',
     realityCheck:
       'Chất lượng không khí và tình hình an ninh khác biệt rõ rệt giữa các vùng; hãy kiểm tra hướng dẫn chính thức và thông tin địa phương mới nhất.',
     culture:
@@ -527,7 +527,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Palestine: {
     tagline:
-      'Những thành phố cổ ở Bờ Tây, các triền đồi trồng ô liu và đời sống cộng đồng bền bỉ giữa muôn vàn khó khăn.',
+      'Làng cổ trên đồi ô liu, hàng xóm gắn bó thân thiết nhưng việc đi lại và sinh hoạt hằng ngày gặp nhiều cản trở.',
     realityCheck:
       'Hạn chế đi lại, bất ổn chính trị và khả năng tiếp cận các dịch vụ đều phụ thuộc rất lớn vào tình hình thực tế tại từng thời điểm.',
     culture:
@@ -553,7 +553,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Qatar: {
     tagline:
-      'Một quốc gia nhỏ gọn bên vùng Vịnh, với thủ đô phát triển nhanh, bờ biển sa mạc và cộng đồng cư dân quốc tế đa dạng.',
+      'Gọn gàng, hiện đại và an toàn ở Doha, nắng nóng kéo dài và cư dân phần lớn là người nước ngoài.',
     realityCheck:
       'Cái nóng mùa hè khắc nghiệt và các quy định địa phương có ảnh hưởng rõ rệt đến đời sống hằng ngày.',
     culture:
@@ -579,7 +579,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   'Saudi Arabia': {
     tagline:
-      'Những đô thị đổi thay nhanh chóng, cảnh quan sa mạc rộng lớn và các truyền thống địa phương được gìn giữ qua nhiều thế hệ.',
+      'Đô thị đang thay đổi rất nhanh, lương không đóng thuế thu nhập nhưng mùa hè nóng gắt và quy định xã hội còn chặt.',
     realityCheck:
       'Nắng nóng cực độ và luật pháp địa phương tác động đến đời sống hằng ngày; hãy kiểm tra các yêu cầu nhập cảnh và cư trú hiện hành.',
     culture:
@@ -605,7 +605,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   'Sri Lanka': {
     tagline:
-      'Những đồi chè miền cao, thành phố cổ, bờ biển lướt sóng và nét thân thiện, cởi mở của đời sống trên đảo.',
+      'Đồi chè mát mẻ, biển hợp lướt sóng, nhịp sống chậm rãi nhưng thủ tục giấy tờ hay kéo dài.',
     realityCheck:
       'Quá trình phục hồi kinh tế sau khủng hoảng diễn ra không đồng đều; tình trạng thiếu nhiên liệu, điện hoặc hàng nhập khẩu vẫn có thể tái diễn.',
     culture:
@@ -631,7 +631,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Syria: {
     tagline:
-      'Những thành phố cổ kính, di sản văn hóa lâu đời và cảnh quan đa dạng.',
+      'Phố cổ từng rất sầm uất, người dân bền bỉ giữ nếp nhà, nhưng hậu quả xung đột còn hằn rõ khắp nơi.',
     realityCheck:
       'An ninh, cơ sở hạ tầng và khả năng tiếp cận các dịch vụ vẫn rất khó lường; nên tham khảo khuyến cáo chính thức.',
     culture:
@@ -656,7 +656,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
     ],
   },
   Tajikistan: {
-    tagline: 'Núi non hùng vĩ, cộng đồng gắn bó và bản sắc vùng miền đậm nét.',
+    tagline: 'Địa hình toàn núi, sinh hoạt giản dị theo gia đình, lương thấp và mùa đông nhiều vùng gần như bị cô lập.',
     realityCheck:
       'Thời tiết khắc nghiệt ở vùng núi cao và giao thông đến các khu vực hẻo lánh có thể ảnh hưởng đáng kể đến việc đi lại.',
     culture:
@@ -682,7 +682,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Turkmenistan: {
     tagline:
-      'Ashgabat với những công trình cẩm thạch trắng, di tích Con đường Tơ lụa và một trong những xã hội khép kín nhất thế giới.',
+      'Ashgabat phủ kín đá cẩm thạch trắng, đường phố vắng hoe và xin visa vào đây cực kỳ khó.',
     realityCheck:
       'Việc nhập cảnh bị hạn chế nghiêm ngặt, hoạt động đi lại trong nước bị giám sát và nhiều khu vực yêu cầu du khách phải có hướng dẫn viên.',
     culture:
@@ -708,7 +708,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   'United Arab Emirates': {
     tagline:
-      'Không thu thuế thu nhập cá nhân, kiến trúc sa mạc mang dáng dấp tương lai, cuộc sống xa hoa an toàn và vị thế giao điểm quốc tế.',
+      'Sạch sẽ, an toàn, miễn thuế thu nhập nhưng mùa hè nóng đổ lửa và chi phí ở phố lớn rất đắt.',
     realityCheck:
       'Mùa hè sa mạc cực kỳ khắc nghiệt, nhiệt độ thường vượt 45°C; luật pháp và chuẩn mực xã hội mang tính bảo thủ nghiêm ngặt, trong khi chi phí điều hòa không khí có thể rất cao.',
     culture:
@@ -734,7 +734,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Uzbekistan: {
     tagline:
-      'Những thành phố lịch sử trên Con đường Tơ lụa, điểm nghỉ dưỡng giữa núi non và đời sống đô thị đang chuyển mình nhanh chóng.',
+      'Phố cổ nhiều gạch men xanh, tàu cao tốc sạch sẽ và giá sống rẻ, nhưng thủ tục hành chính vẫn còn chậm.',
     realityCheck:
       'Mùa hè nóng và mùa đông lạnh; biết tiếng địa phương sẽ giúp việc tiếp cận các dịch vụ và sinh hoạt hằng ngày thuận tiện hơn.',
     culture:
@@ -760,7 +760,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Yemen: {
     tagline:
-      'Kiến trúc cổ giữa núi non, những cảng biển lâu đời và truyền thống vùng miền độc đáo.',
+      'Nhà cổ dựng cheo leo giữa núi, người dân gắn bó với cộng đồng, nhưng chiến sự và thiếu thốn còn kéo dài.',
     realityCheck:
       'Xung đột và khủng hoảng nhân đạo khiến việc đi lại cũng như khả năng tiếp cận dịch vụ trở nên vô cùng khó lường; cần kiểm tra khuyến cáo chính thức.',
     culture:

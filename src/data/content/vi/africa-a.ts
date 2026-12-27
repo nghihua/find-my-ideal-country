@@ -7,7 +7,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   Algeria: {
     tagline:
-      'Những thành phố ven Địa Trung Hải, sa mạc Sahara rộng lớn và bề dày lịch sử lâu đời.',
+      'Xăng và bánh mì rẻ nhờ trợ giá, quán cà phê ngoài trời đông từ chiều, nhưng thuê nhà ở thủ đô rất khó.',
     realityCheck:
       'Tiếng Pháp và tiếng Ả Rập đều rất hữu ích trong giao tiếp; khoảng cách di chuyển giữa các điểm đến khá xa và thời tiết có thể rất nóng.',
     culture:
@@ -33,7 +33,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Benin: {
     tagline:
-      'Những thành phố ven Đại Tây Dương, di sản các vương quốc cổ và đời sống văn hóa sôi động.',
+      'Tín ngưỡng Vodun vẫn hiện diện ngoài phố, chợ Dantokpa ồn ào từ sáng, đi lại cần biết tiếng Pháp.',
     realityCheck:
       'Tiếng Pháp là ngôn ngữ chính trong các cơ quan và dịch vụ công; cơ sở hạ tầng còn khác biệt đáng kể giữa các khu vực.',
     culture:
@@ -59,7 +59,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   'Burkina Faso': {
     tagline:
-      'Những miền đất Sahel khô nóng, truyền thống nghệ thuật phong phú và tình cộng đồng gắn bó.',
+      'Sinh hoạt rẻ nhưng nắng nóng gắt, người dân giữ kỹ lễ nghi chào hỏi, đi xa cần để ý an ninh.',
     realityCheck:
       'Tiếng Pháp rất hữu ích khi sử dụng các dịch vụ công; thời tiết nắng nóng và tình hình an ninh khác nhau tùy khu vực.',
     culture:
@@ -85,7 +85,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   'Cabo Verde': {
     tagline:
-      'Quần đảo Creole giữa Đại Tây Dương, nổi tiếng với nhạc morna, những cung đường leo núi lửa và làn gió biển thổi đều quanh năm.',
+      'Mười đảo gió lộng giữa biển, sống chậm rãi cùng tiếng nhạc morna, đồ nhập khẩu khá đắt và khan nước.',
     realityCheck:
       'Hàng nhập khẩu đắt đỏ, nguồn nước khan hiếm, còn việc đi lại giữa các đảo phụ thuộc vào lịch bay và lịch phà.',
     culture:
@@ -111,7 +111,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   "Côte d'Ivoire": {
     tagline:
-      'Abidjan náo nhiệt, những bãi biển bên Đại Tây Dương và nền ẩm thực phong phú.',
+      'Đường phố Abidjan nhộn nhịp, tối đến tụ tập ở quán maquis, thuê nhà khá cao và mùa mưa hay ngập.',
     realityCheck:
       'Tiếng Pháp gần như không thể thiếu khi sử dụng các dịch vụ; điều kiện sinh sống cũng khác biệt đáng kể giữa các thành phố lớn và những khu vực còn lại.',
     culture:
@@ -137,7 +137,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Egypt: {
     tagline:
-      'Những kim tự tháp cổ đại, hoàng hôn huyền thoại trên sông Nile, rạn san hô rực rỡ ở Biển Đỏ và nhịp sống phố phường không ngơi nghỉ.',
+      'Phố xá ồn ào không ngủ, đồ ăn đường phố rẻ, kẹt xe Cairo mệt mỏi và chuẩn mực xã hội khá bảo thủ.',
     realityCheck:
       'Giao thông ồn ào và chất lượng không khí ở Cairo có thể gây ngột ngạt; luật pháp và các chuẩn mực xã hội nhìn chung mang tính bảo thủ.',
     culture:
@@ -163,7 +163,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   'The Gambia': {
     tagline:
-      'Đất nước nhỏ ven Đại Tây Dương, nổi bật với những khu chợ nhộn nhịp, âm nhạc truyền thống và cảnh sắc sông nước.',
+      'Đất nước nhỏ chạy dọc sông, dùng tiếng Anh thuận tiện, sống rẻ nhưng điện ngoài khu du lịch chập chờn.',
     realityCheck:
       'Thời tiết nắng nóng, mùa mưa và khả năng tiếp cận dịch vụ y tế khác nhau tùy từng khu vực.',
     culture:
@@ -189,7 +189,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Ghana: {
     tagline:
-      'Truyền thống văn hóa đặc sắc, đời sống nghệ thuật sôi động và những miền duyên hải đầy sức sống.',
+      'Dùng tiếng Anh dễ hòa nhập, phố ăn uống đông vui tối thứ Sáu, song thuê nhà ở Accra khá đắt.',
     realityCheck:
       'Thời tiết nắng nóng, mùa mưa và chất lượng cơ sở hạ tầng khác nhau tùy từng khu vực.',
     culture:
@@ -215,7 +215,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Guinea: {
     tagline:
-      'Bờ biển Đại Tây Dương, cảnh sắc cao nguyên hùng vĩ và truyền thống âm nhạc, cộng đồng lâu đời.',
+      'Vùng cao mát mẻ nhưng thủ đô Conakry kẹt xe suốt, sống rẻ nếu xài đồ địa phương nhưng điện yếu và mạng chậm.',
     realityCheck:
       'Tiếng Pháp rất cần thiết khi sử dụng nhiều dịch vụ; cơ sở hạ tầng còn chênh lệch đáng kể giữa các khu vực.',
     culture:
@@ -241,7 +241,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   'Guinea-Bissau': {
     tagline:
-      'Quần đảo Bijagós hoang sơ, nền kinh tế gắn với cây điều và nhịp sống Tây Phi thong dong, ngập tràn âm nhạc.',
+      'Nhịp sống chậm bám theo mùa điều, hàng hóa khan hiếm nên đắt, hạ tầng còn yếu và chính trị bất ổn.',
     realityCheck:
       'Bất ổn chính trị và cơ sở hạ tầng còn rất hạn chế; tiếng Bồ Đào Nha và Crioulo là hai ngôn ngữ chủ đạo trong đời sống thường ngày.',
     culture:
@@ -267,7 +267,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Liberia: {
     tagline:
-      'Lịch sử lập quốc gắn với những người hồi hương từ châu Mỹ, bờ biển Đại Tây Dương lý tưởng để lướt sóng và những cánh rừng nhiệt đới đang hồi sinh.',
+      'Bờ biển hợp lướt sóng, người dân nói tiếng Anh dễ gần, nhưng đường sá và điện nước còn thiếu thốn.',
     realityCheck:
       'Mùa mưa kéo dài và khắc nghiệt, các dịch vụ hạ tầng thiếu ổn định, trong khi chi phí sinh hoạt ở thành phố chịu ảnh hưởng lớn từ giá cả tính bằng đô la Mỹ. Nên kiểm tra tình hình thực tế trước khi lên kế hoạch.',
     culture:
@@ -293,7 +293,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Libya: {
     tagline:
-      'Bờ biển Địa Trung Hải đầy nắng, những miền sa mạc rộng lớn và các di tích cổ đại.',
+      'Bờ biển nhiều nắng và xăng rất rẻ, nhưng bất ổn kéo dài khiến đời sống và đi lại còn nhiều rủi ro.',
     realityCheck:
       'Tình hình an ninh và chất lượng dịch vụ công khác nhau tùy khu vực; hãy tham khảo khuyến cáo đi lại chính thức mới nhất.',
     culture:
@@ -319,7 +319,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Mali: {
     tagline:
-      'Những nền văn hóa lâu đời ven sông Niger, các đô thị thương mại huyền thoại như Timbuktu và truyền thống âm nhạc nổi tiếng khắp thế giới.',
+      'Âm nhạc truyền thống nổi tiếng dọc sông Niger, nắng nóng khô khốc, đi lại liên tỉnh bị hạn chế an ninh.',
     realityCheck:
       'Rủi ro an ninh đặc biệt nghiêm trọng tại miền Bắc và miền Trung; các khuyến cáo chính thức hiện nay khuyên không nên đến phần lớn những khu vực này.',
     culture:
@@ -345,7 +345,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Mauritania: {
     tagline:
-      'Sa mạc Sahara bao la, những cảng cá bên bờ Đại Tây Dương và các đô thị caravan cổ kính như Chinguetti.',
+      'Sa mạc trải dài tới bờ biển lộng gió, nếp sống Hồi giáo kín đáo, nắng nóng gay gắt và ít dịch vụ.',
     realityCheck:
       'Nắng nóng khắc nghiệt, khoảng cách địa lý rất lớn và những vấn đề nhân quyền đã được ghi nhận khiến việc cập nhật khuyến cáo chính thức là điều thiết yếu.',
     culture:
@@ -371,7 +371,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Morocco: {
     tagline:
-      'Những ngôi nhà riad với hoa văn khảm tinh xảo, đường mòn xuyên dãy Atlas, chợ gia vị ngào ngạt hương thơm và chén trà bạc hà nồng hậu.',
+      'Chợ cũ đông đúc thơm mùi gia vị, tàu cao tốc tiện lợi, người dân quen mặc cả và uống trà bạc hà.',
     realityCheck:
       'Văn hóa mặc cả phổ biến tại các khu chợ du lịch, chuẩn mực pháp lý còn bảo thủ và mùa hè khá nóng ở các thành phố nằm sâu trong đất liền.',
     culture:
@@ -397,7 +397,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Niger: {
     tagline:
-      'Những đồi cát Sahara, các ốc đảo giữa núi Aïr và những cộng đồng nông nghiệp ven sông Niger.',
+      'Đời sống bám vào mùa mưa và sông Niger, chi phí thấp nhưng thời tiết khắc nghiệt, hạ tầng rất hạn chế.',
     realityCheck:
       'Bất ổn sau đảo chính và xung đột vũ trang tại nhiều khu vực; phần lớn khuyến cáo chính thức đều khuyên không nên đến Niger.',
     culture:
@@ -423,7 +423,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Nigeria: {
     tagline:
-      'Một quốc gia trẻ, đa dạng, với sức ảnh hưởng lớn trong nghệ thuật, âm nhạc, ẩm thực và kinh doanh.',
+      'Dân số trẻ, nhạc với buôn bán sôi động hết cỡ nhưng kẹt xe ở Lagos rất ngán và điện hay cúp.',
     realityCheck:
       'Điều kiện sống khác biệt đáng kể giữa các bang và thành phố; nên cập nhật thông tin về an ninh và hạ tầng tại từng địa phương.',
     culture:
@@ -449,7 +449,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Senegal: {
     tagline:
-      'Bờ biển Đại Tây Dương, âm nhạc sôi động và truyền thống hiếu khách lâu đời.',
+      'Nhạc sống và đấu vật đường phố sôi nổi ở Dakar, sống cởi mở dễ kết bạn, tiếng Pháp gần như bắt buộc.',
     realityCheck:
       'Tiếng Pháp đóng vai trò quan trọng khi sử dụng các dịch vụ; khí hậu nóng và điều kiện mùa mưa khác nhau tùy vùng.',
     culture:
@@ -475,7 +475,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   'Sierra Leone': {
     tagline:
-      'Di sản Creole của Freetown, những bãi biển rợp bóng cọ trên bán đảo và đời sống nghệ thuật đang hồi sinh.',
+      'Bãi biển đẹp ngay sát thủ đô, người dân nói tiếng Anh và thân thiện nhưng mùa mưa lớn hay gây ngập.',
     realityCheck:
       'Mùa mưa có thể gây gián đoạn sinh hoạt; nguồn điện thiếu ổn định, và tiếng Krio hoặc tiếng Anh rất cần thiết để giao tiếp thuận lợi hằng ngày.',
     culture:
@@ -501,7 +501,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Togo: {
     tagline:
-      'Nhịp sống đô thị ven biển, những khu chợ sôi động và cảnh quan đa dạng từ nam chí bắc.',
+      'Đất nước nhỏ dễ đi từ biển lên núi, chợ búa nhộn nhịp suốt ngày, thủ tục hành chính dùng tiếng Pháp.',
     realityCheck:
       'Tiếng Pháp là ngôn ngữ chính trong các dịch vụ công; khí hậu nóng và mùa mưa khác nhau tùy vùng.',
     culture:
@@ -527,7 +527,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Tunisia: {
     tagline:
-      'Bờ Địa Trung Hải ngập nắng, những phố cổ giàu dấu ấn lịch sử và văn hóa cà phê sôi động.',
+      'Cà phê vỉa hè ngồi kín người từ sáng, sống khá dễ chịu ven biển, chi phí mềm hơn nhiều nước châu Âu.',
     realityCheck:
       'Tiếng Ả Rập và tiếng Pháp hữu ích trong đời sống thường ngày; nắng nóng và tình trạng thiếu nước thay đổi theo mùa.',
     culture:

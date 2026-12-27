@@ -7,7 +7,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   'Antigua and Barbuda': {
     tagline:
-      'Quốc đảo song sinh nổi tiếng với văn hóa thuyền buồm, 365 bãi biển và di sản hàng hải English Harbour.',
+      'Đảo nhỏ nhiều thuyền buồm, gặp nhau phải chào hỏi trước và Chủ nhật hàng quán nghỉ gần hết.',
     realityCheck:
       'Thường xuyên đối mặt với nguy cơ bão, giá hàng nhập khẩu cao và tình trạng hạn chế sử dụng nước vào mùa khô trên các đảo nhỏ.',
     culture:
@@ -33,7 +33,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Bahamas: {
     tagline:
-      'Hàng trăm đảo nhỏ, bãi cát hồng và ngành tài chính quốc tế ngoài khơi, cùng tiện nghi kiểu Mỹ.',
+      'Không đánh thuế thu nhập cá nhân, bay sang Miami chưa tới một giờ nhưng tiền điện và đồ nhập rất đắt.',
     realityCheck:
       'Mùa bão, giá hàng nhập khẩu cao và việc vận chuyển giữa các đảo thuộc nhóm Family Islands là những thách thức thường trực.',
     culture:
@@ -59,7 +59,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Barbados: {
     tagline:
-      'Những buổi chiều bên quán rum, văn hóa cricket và hạ tầng hiện đại, chỉn chu.',
+      'Tác phong chỉn chu kiểu Anh, xe buýt chạy đều khắp đảo và tối thứ Sáu ai cũng đổ ra chợ cá Oistins.',
     realityCheck:
       'Chi phí nhập khẩu, nguy cơ bão và nhịp du lịch theo mùa định hình cả giá cả lẫn dòng người.',
     culture:
@@ -85,7 +85,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Cuba: {
     tagline:
-      'Phố cổ giàu lịch sử, âm nhạc và nhịp sống thường nhật đậm tính cộng đồng.',
+      'Phố cổ lúc nào cũng có nhạc, hàng xóm hay hỗ trợ nhau nhưng điện nước và mạng thường thiếu.',
     realityCheck:
       'Nguồn hàng hóa cùng khả năng tiếp cận các phương thức thanh toán và dịch vụ có thể bị hạn chế.',
     culture:
@@ -111,7 +111,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Dominica: {
     tagline:
-      '‘Đảo Thiên nhiên’: hồ nước sôi, đường mòn xuyên rừng mưa và cộng đồng nhỏ giàu sức sáng tạo.',
+      'Ít du lịch ồn ào, rừng mưa rậm sát đường làng và cuối tuần các gia đình rủ nhau lên suối nấu ăn.',
     realityCheck:
       'Công cuộc tái thiết sau bão vẫn tiếp diễn, dịch vụ y tế còn hạn chế và lịch phà phụ thuộc vào thời tiết.',
     culture:
@@ -137,7 +137,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Dominican Republic': {
     tagline:
-      'Cuộc sống ven biển ấm áp, âm nhạc sôi động và văn hóa giao tiếp cởi mở.',
+      'Nhộn nhịp đúng chất đảo lớn, tối tụ tập bàn domino trước tạp hóa và cuối tuần kẹt xe đổ ra bãi biển.',
     realityCheck:
       'Nắng nóng, mùa bão và khả năng tiếp cận dịch vụ khác nhau tùy từng khu vực.',
     culture:
@@ -163,7 +163,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Grenada: {
     tagline:
-      '‘Đảo Gia vị’: đồi hương nhục đậu khấu, công viên điêu khắc dưới nước và nhịp sống thị trấn bình yên.',
+      'Thị trấn nhỏ yên ả, bếp nhà nào cũng có vị nhục đậu khấu và người dân nói chuyện rất nhẹ nhàng.',
     realityCheck:
       "Vị trí tương đối biệt lập, chi phí nhập khẩu cao và việc vận chuyển dễ bị ảnh hưởng trong mùa bão; lịch học của trường đại học cũng tác động đến nhịp sống St George's.",
     culture:
@@ -189,7 +189,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Haiti: {
     tagline:
-      'Di sản nghệ thuật, văn hóa đầy tự hào và đời sống cộng đồng kiên cường.',
+      'Người dân thẳng thắn và giàu bản sắc nhưng sinh hoạt hằng ngày gặp nhiều khó khăn vì an ninh bất ổn.',
     realityCheck:
       'Tình hình an ninh, cơ sở hạ tầng và khả năng tiếp cận dịch vụ y tế khác biệt rất lớn giữa các khu vực; cần tham khảo khuyến cáo chính thức mới nhất.',
     culture:
@@ -215,7 +215,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Jamaica: {
     tagline:
-      'Cái nôi reggae, cà phê Blue Mountain, ẩm thực đường phố và sức sáng tạo khó trộn lẫn.',
+      'Quê hương nhạc reggae, ăn nói lém lỉnh, đồ nướng jerk cay nồng nhưng cần chọn kỹ khu phố để ở.',
     realityCheck:
       'Tình hình tội phạm khác biệt rõ rệt giữa các khu phố; cần chú ý đến an ninh nơi ở và tham khảo hướng dẫn địa phương mới nhất.',
     culture:
@@ -241,7 +241,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Saint Kitts and Nevis': {
     tagline:
-      'Liên bang hai đảo nhỏ, với pháo đài lịch sử, những cung đường leo núi và cộng đồng expat khiêm tốn.',
+      'Hai đảo nhỏ gần nhau đến mức ai cũng quen mặt, nhịp sống chậm rãi và đi lại phụ thuộc chuyến phà.',
     realityCheck:
       'Việc vận chuyển và cung ứng trên các đảo nhỏ có nhiều hạn chế, mùa bão gây gián đoạn và dịch vụ y tế chuyên sâu còn thiếu.',
     culture:
@@ -267,7 +267,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Saint Lucia': {
     tagline:
-      'Hai đỉnh Piton, thung lũng núi lửa có thể khám phá bằng ô tô và nhịp sống dựa nhiều vào du lịch.',
+      'Đường đèo quanh co sát núi lửa, nói xen tiếng Anh với Kwéyòl và tối thứ Sáu tiệc đường phố ồn ã.',
     realityCheck:
       'Giá hàng nhập khẩu cao, nguy cơ bão và những con đường quanh co khiến việc đi lại, mua sắm và giải quyết công việc hằng ngày mất nhiều thời gian.',
     culture:
@@ -293,7 +293,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Saint Vincent and the Grenadines': {
     tagline:
-      'Một đảo chính núi lửa cùng 32 đảo nhỏ rải rác, lý tưởng cho những chuyến đi thuyền buồm.',
+      'Đảo cảng mộc mạc không kiểu cách, nhiều hòn đảo nhỏ quanh vùng và đi đâu cũng phải canh giờ phà chạy.',
     realityCheck:
       'Các đợt phun trào núi lửa từng buộc cư dân ở phía bắc đảo phải sơ tán, còn việc di chuyển bằng phà chi phối gần như mọi hoạt động trên quần đảo.',
     culture:
@@ -319,7 +319,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Trinidad and Tobago': {
     tagline:
-      'Cuộc sống đảo Caribbean, lễ hội sôi động và ẩm thực đa dạng.',
+      'Kinh tế mạnh về dầu khí, đồ ăn đường phố phong phú và người dân hay tụ tập trò chuyện tới khuya.',
     realityCheck:
       'Chi phí sinh hoạt và mức độ an toàn khác nhau đáng kể giữa hai đảo cũng như giữa các khu phố; nên tham khảo thông tin và khuyến cáo tại địa phương.',
     culture:
@@ -345,7 +345,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Puerto Rico': {
     tagline:
-      'Phố cổ với pháo đài 500 năm tuổi, salsa và reggaetón, rừng mưa sát biển và dịch vụ bưu chính Mỹ.',
+      'Dùng đô la Mỹ nhưng sống kiểu Latinh, cuối tuần nhảy salsa ngoài quảng trường nhưng điện hay cúp.',
     realityCheck:
       'Tình trạng mất điện tái diễn, mùa bão vào mỗi mùa thu và tỷ lệ tội phạm ở các khu đô thị cao hơn đáng kể so với đất liền Mỹ.',
     culture:

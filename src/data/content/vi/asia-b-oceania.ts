@@ -7,7 +7,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   Brunei: {
     tagline:
-      'Xứ sở dầu mỏ thanh bình, nơi những thánh đường vàng son nép mình bên rừng già Borneo.',
+      'Rừng rậm sát phố, xăng rẻ và an ninh tốt, nhưng đời sống khá lặng lẽ vì không có rượu và đóng cửa sớm.',
     realityCheck:
       'Luật Sharia ảnh hưởng sâu rộng đến đời sống xã hội, rượu bị cấm và các hoạt động giải trí buổi tối khá trầm lắng.',
     culture:
@@ -33,7 +33,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Cambodia: {
     tagline:
-      'Từ những ngọn tháp Angkor cổ kính đến nhịp sống bình dị bên dòng Mekong..',
+      'Chi phí rẻ, tiêu được cả đô la Mỹ lẫn riel, nhưng giao thông hơi ẩu và bệnh viện tốt chủ yếu ở phố lớn.',
     realityCheck:
       'Thời tiết nóng, mùa mưa và khả năng tiếp cận dịch vụ y tế khác nhau đáng kể tùy từng nơi.',
     culture:
@@ -58,7 +58,8 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
     ],
   },
   China: {
-    tagline: 'Một đất nước rộng lớn, muôn sắc văn hóa, vạn dặm kỳ quan.',
+    tagline:
+      'Tàu cao tốc phủ khắp nơi, mua gì cũng quét mã, nhưng các vùng chênh nhau xa và mạng bị chặn nhiều.',
     realityCheck:
       'Đời sống thường ngày khác biệt rất lớn giữa các thành phố; khả năng sử dụng tiếng Quan Thoại, những hạn chế về internet và quy định địa phương có thể ảnh hưởng đáng kể đến trải nghiệm.',
     culture:
@@ -84,7 +85,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Laos: {
     tagline:
-      'Xứ sở thanh bình của những thị trấn ven sông, núi xanh và di sản Phật giáo.',
+      'Nhịp sống chậm hiếm thấy, chi phí rẻ bên dòng Mekong, nhưng dịch vụ y tế và đi lại ngoài thủ đô còn yếu.',
     realityCheck:
       'Giao thông và khả năng tiếp cận dịch vụ y tế ở nông thôn còn hạn chế so với thủ đô.',
     culture:
@@ -110,7 +111,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Malaysia: {
     tagline:
-      'Thiên đường ẩm thực đường phố, rừng già xanh thẳm, đô thị hiện đại và nhịp sống đa văn hóa thân tình.',
+      'Đồ ăn ngon và rẻ, dùng tiếng Anh khá thoải mái, nhưng ra khỏi trung tâm Kuala Lumpur là gần như phải tự lái xe.',
     realityCheck:
       'Ngoài các tuyến đường sắt trung tâm Kuala Lumpur, người dân phụ thuộc nhiều vào ô tô; luật liên bang cũng có những quy định bảo thủ liên quan đến LGBTQ+.',
     culture:
@@ -136,7 +137,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Mongolia: {
     tagline:
-      'Thảo nguyên trải dài bất tận, di sản du mục lâu đời và thủ đô không ngừng chuyển mình.',
+      'Thảo nguyên mênh mông, người dân thẳng tính, nhưng mùa đông thủ đô rét sâu và không khí ô nhiễm.',
     realityCheck:
       'Không khí mùa đông ở Ulaanbaatar thuộc hàng ô nhiễm nhất thế giới, còn khoảng cách giữa các dịch vụ rất lớn.',
     culture:
@@ -162,7 +163,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Myanmar: {
     tagline:
-      'Miền đất của những ngôi chùa vàng, đồng bằng ven sông và bản sắc văn hóa đa dạng.',
+      'Chùa vàng và quán trà vỉa hè thân quen, nhưng cắt điện kéo dài và tình hình an ninh vẫn còn bất ổn.',
     realityCheck:
       'Tình hình an ninh và khả năng tiếp cận dịch vụ biến động; nên tra cứu hướng dẫn chính thức hiện tại.',
     culture:
@@ -188,7 +189,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'North Korea': {
     tagline:
-      'Một đất nước khép kín, với thủ đô Bình Nhưỡng hoành tráng và bộ máy nhà nước kiểm soát nghiêm ngặt.',
+      'Khép kín tuyệt đối, đời sống và đi lại chịu giám sát gắt gao, người ngoài không thể tự do đến ở.',
     realityCheck:
       'Không thể tự do chuyển đến sinh sống độc lập; người nước ngoài chỉ có thể đến theo các chuyến tham quan được phê duyệt hoặc nhiệm vụ công tác được cấp phép, dưới sự giám sát nghiêm ngặt.',
     culture:
@@ -214,7 +215,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Philippines: {
     tagline:
-      '7000 hòn đảo nhiệt đới, tiếng hát karaoke rộn ràng và lòng hiếu khách nồng hậu.',
+      'Nhiều đảo đẹp, người dân thân thiện và nói tiếng Anh tốt, nhưng Manila kẹt xe triền miên và mùa bão kéo dài.',
     realityCheck:
       'Metro Manila thường xuyên ùn tắc nghiêm trọng; mùa bão kéo theo những trận mưa lớn, còn chất lượng internet giữa các khu vực có sự chênh lệch đáng kể.',
     culture:
@@ -240,7 +241,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Singapore: {
     tagline:
-      'Đảo quốc xanh giữa lòng đô thị tương lai, ẩm thực đường phố trứ danh và nhịp sống hiện đại.',
+      'Sạch bong, đúng giờ, ăn ở food court rất rẻ nhưng thuê nhà đắt đỏ và đi làm áp lực cao.',
     realityCheck:
       'Tiền thuê nhà tư nhân và chi phí sở hữu ô tô thuộc hàng đắt đỏ nhất thế giới. Khí hậu nóng ẩm quanh năm, trong khi môi trường làm việc có tính cạnh tranh cao.',
     culture:
@@ -266,7 +267,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'Timor-Leste': {
     tagline:
-      'Quốc gia trẻ nhất Đông Nam Á, với biển ngọc san hô, núi rừng cà phê và sức sống kiên cường.',
+      'Đất nước trẻ, biển sạch và vùng trồng cà phê mát mẻ, nhưng đường sá và y tế ngoài thủ đô còn thiếu thốn.',
     realityCheck:
       'Ngoài thủ đô Dili, cơ sở hạ tầng và dịch vụ y tế còn hạn chế. Muốn sử dụng nhiều dịch vụ thiết yếu, bạn cần biết tiếng Tetum hoặc tiếng Bồ Đào Nha.',
     culture:
@@ -292,7 +293,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Fiji: {
     tagline:
-      "Ba trăm ba mươi hòn đảo nhiệt đới, đầm phá xanh ngọc và lời chào 'Bula' nồng hậu.",
+      'Biển ấm và người dân hay cười bắt chuyện, nhưng xa đất liền nên hàng nhập khẩu khá đắt.',
     realityCheck:
       'Mùa bão thường kéo dài từ tháng 11 đến tháng 4; việc đi lại giữa các đảo không đơn giản, còn người nước ngoài phải tuân theo những quy định riêng khi thuê đất thuộc sở hữu cộng đồng.',
     culture:
@@ -318,7 +319,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Kiribati: {
     tagline:
-      'Những đảo san hô ngay giữa đường xích đạo, trải rộng khắp Thái Bình Dương và chênh vênh trước biến đổi khí hậu.',
+      'Chuỗi đảo san hô sát mực nước biển, sống giản dị nhưng luôn lo chuyện nước biển dâng.',
     realityCheck:
       'Nguồn nước ngọt và hàng hóa tiếp tế phụ thuộc nhiều vào các chuyến tàu vận tải, còn triều cường ngày càng gây ngập lụt tại một số khu vực của Tarawa.',
     culture:
@@ -344,7 +345,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'Marshall Islands': {
     tagline:
-      'Quần đảo san hô của những người con biển cả, nơi nghệ thuật hàng hải truyền đời hòa cùng dấu ấn Hoa Kỳ.',
+      'Quần đảo san hô bé xíu, sống dựa vào biển và dùng đồng đô la Mỹ.',
     realityCheck:
       'Người muốn sinh sống tại đây cần đáp ứng các điều kiện cư trú theo Hiệp ước Liên kết Tự do với Hoa Kỳ (Compact of Free Association). Quốc gia này cũng thường xuyên chịu ảnh hưởng của bão và có nguồn nước ngọt tự nhiên rất hạn chế.',
     culture:
@@ -370,7 +371,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Micronesia: {
     tagline:
-      'Bốn bang giữa Thái Bình Dương bao la, những xác tàu ngủ yên dưới làn nước và nhịp sống làng đảo bình dị.',
+      'Nhịp sống làng đảo thong thả giữa đại dương, nước trong vắt nhưng dịch vụ hiện đại rất khan hiếm.',
     realityCheck:
       'Các chuyến bay giữa các đảo vừa ít vừa đắt. Bốn bang trong liên bang có sự khác biệt rất lớn về văn hóa và đời sống, gần như bốn quốc gia riêng biệt.',
     culture:
@@ -396,7 +397,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Nauru: {
     tagline:
-      'Đảo san hô đơn độc giữa đại dương, nơi cuộc sống cộng đồng đan xen cùng di sản khai thác phosphate.',
+      'Đảo nhỏ đi vòng quanh mất chưa đầy một giờ, cộng đồng khép kín và dấu vết khai khoáng còn lộ rõ.',
     realityCheck:
       'Diện tích đất rất nhỏ; nước và điện phụ thuộc nhiều vào nguồn cung bên ngoài, còn số lượng khách được cấp visa bị giới hạn nghiêm ngặt.',
     culture:
@@ -422,7 +423,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Palau: {
     tagline:
-      'Quần đảo Đá xanh ngọc, hồ Sứa kỳ ảo và vùng biển được gìn giữ như báu vật.',
+      'Biển rất sạch và vắng người, hợp với ai thích lặn biển nhưng chi phí sinh hoạt và vé máy bay khá đắt.',
     realityCheck:
       'Các chuyến bay đến đây còn hạn chế, hàng nhập khẩu có giá cao và những quy định bảo vệ môi trường nghiêm ngặt ảnh hưởng đến cả sinh hoạt thường ngày.',
     culture:
@@ -448,7 +449,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'Papua New Guinea': {
     tagline:
-      'Xứ sở của 800 ngôn ngữ, văn hóa cao nguyên và thiên nhiên hoang sơ từ núi rừng đến biển san hô.',
+      'Hơn 800 ngôn ngữ khác nhau, văn hóa bản địa rất riêng nhưng đi lại khó và an ninh ở thành phố còn rủi ro.',
     realityCheck:
       'Cần chủ động lên kế hoạch để đảm bảo an toàn cá nhân. Tập quán sở hữu đất truyền thống ảnh hưởng đến việc tìm chỗ ở, còn chất lượng dịch vụ khác biệt đáng kể giữa các tỉnh.',
     culture:
@@ -474,7 +475,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Samoa: {
     tagline:
-      "Nếp sống cộng đồng theo tinh thần fa'a Sāmoa, hồ bơi tự nhiên giữa lòng núi lửa và nhịp sống thong dong dưới bóng dừa.",
+      'Sống chậm theo nếp làng gia đình, Chủ nhật gần như nghỉ hết và ai cũng quen mặt hàng xóm.',
     realityCheck:
       'Ngày Chủ nhật gần như dành trọn cho nhà thờ và gia đình, còn mùa bão kéo dài từ tháng 11 đến tháng 4.',
     culture:
@@ -500,7 +501,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'Solomon Islands': {
     tagline:
-      'Những vũng biển lưu dấu xác tàu Thế chiến II, sở hữu đất theo tập tục bản địa và nhịp sống làng đảo trải khắp chín tỉnh.',
+      'Rừng biển còn hoang sơ, đất đai theo tập tục bản địa, nhưng đường sá và y tế ngoài thủ đô còn hạn chế.',
     realityCheck:
       'Đi lại giữa các đảo và dịch vụ cơ bản còn nhiều hạn chế; tại Honiara, cần chú ý đến mức độ an toàn của từng khu vực.',
     culture:
@@ -526,7 +527,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Tonga: {
     tagline:
-      'Vương quốc bản địa cuối cùng của Thái Bình Dương, với những đảo san hô, ngày Chủ nhật tĩnh lặng và nghi lễ hoàng gia truyền đời.',
+      'Vương quốc nhỏ yên ả, ngày Chủ nhật im ắng hẳn, người dân trọng lễ nghi gia đình và nhà thờ.',
     realityCheck:
       'Đất nước thường xuyên chịu ảnh hưởng của bão, phà giữa các đảo có lịch trình hạn chế, và nhiều hoạt động phải đóng cửa vào Chủ nhật theo quy định được hiến pháp bảo vệ.',
     culture:
@@ -552,7 +553,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Tuvalu: {
     tagline:
-      'Một quốc đảo bé nhỏ, xa xôi giữa Thái Bình Dương, với những bờ đảo thấp và tình làng nghĩa xóm bền chặt.',
+      'Quốc đảo bé xíu, hàng xóm biết mặt nhau hết, hàng hóa phải chờ tàu chở tới và luôn lo nước biển dâng.',
     realityCheck:
       'Tàu tiếp tế không đến thường xuyên, internet còn hạn chế, và triều cường ngày càng ảnh hưởng đến Funafuti.',
     culture:
@@ -578,7 +579,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Vanuatu: {
     tagline:
-      'Tám mươi hòn đảo núi lửa, những ngôi làng gìn giữ phong tục tổ tiên (kastom) và vùng biển nổi tiếng với những xác tàu đắm.',
+      'Đảo núi lửa yên bình, giữ nhiều phong tục làng cũ, thỉnh thoảng mất điện hoặc có bão nhiệt đới.',
     realityCheck:
       'Mùa bão có thể rất khắc nghiệt, hoạt động núi lửa là rủi ro hiện hữu, và việc đi lại giữa các đảo phụ thuộc nhiều vào thời tiết.',
     culture:
@@ -604,7 +605,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'New Caledonia': {
     tagline:
-      'Đầm phá xanh ngọc giữa Thái Bình Dương, những buổi sáng đậm chất Pháp và văn hóa Melanesia chỉ cách thủ đô một chuyến thuyền.',
+      'Sáng uống cà phê bánh mì kiểu Pháp bên biển xanh, chi phí khá cao vì gần như mọi thứ đều nhập về.',
     realityCheck:
       'Giá hàng nhập khẩu ngang mặt bằng Australia, tiếng Pháp gần như bắt buộc ngoài ngành du lịch, và các cuộc bạo loạn năm 2024 cho thấy căng thẳng chính trị có thể khiến đường phố tê liệt nhanh đến mức nào.',
     culture:

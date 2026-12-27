@@ -8,7 +8,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_CURATED: Record<string, CountryDossierProse> = {
   Portugal: {
     tagline:
-      'Bờ biển Đại Tây Dương ngập nắng, con người thân thiện, gần gũi và nhịp sống thư thái bậc nhất châu Âu.',
+      'Nắng quanh năm ven bờ Đại Tây Dương, nhịp sống thong thả và người dân nói tiếng Anh khá tốt.',
     realityCheck:
       'Các thủ tục hành chính (nhập cư AIMA, điện nước, ngân hàng) có thể kéo dài đến mức nản lòng. Nhiều căn hộ cũ không có hệ thống sưởi trung tâm, khiến mùa đông ẩm thấp càng khó chịu.',
     culture:
@@ -34,7 +34,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Netherlands: {
     tagline:
-      'Xã hội bình đẳng, xe đạp là phương tiện di chuyển phổ biến, lối giao tiếp thẳng thắn và quy hoạch đô thị tinh tế.',
+      'Đi đâu cũng bằng xe đạp, người dân nói chuyện thẳng thắn và tan làm đúng giờ để về nhà.',
     realityCheck:
       'Tình trạng thiếu nhà ở nghiêm trọng trên toàn quốc khiến việc tìm thuê nhà trở nên vô cùng cạnh tranh, trong khi mùa đông thường âm u và nhiều gió.',
     culture:
@@ -60,7 +60,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Norway: {
     tagline:
-      'Những vịnh hẹp hùng vĩ, mặt trời lúc nửa đêm, xã hội công bằng với niềm tin cộng đồng cao và người dân đặc biệt yêu thích hoạt động ngoài trời.',
+      'Người dân rất mê leo núi, ra đường giữ khoảng cách lịch sự nhưng rất tin tưởng lẫn nhau.',
     realityCheck:
       'Ăn uống bên ngoài và đồ uống có cồn cực kỳ đắt đỏ. Văn hóa tự làm mọi thứ khiến dịch vụ thuê ngoài có chi phí cao, trong khi mùa đông vừa tối kéo dài vừa lạnh dưới 0°C.',
     culture:
@@ -86,7 +86,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Spain: {
     tagline:
-      'Những quảng trường náo nhiệt về đêm, văn hóa tapas sôi động, hơi ấm Địa Trung Hải và cuộc sống chủ yếu diễn ra ngoài trời.',
+      'Tối 9 giờ mới ăn cơm, quảng trường lúc nào cũng đông người và mùa hè nóng hầm hập.',
     realityCheck:
       'Tỷ lệ thất nghiệp trong nước vẫn cao, khiến việc tìm việc tại địa phương không dễ dàng. Các vùng nội địa phải hứng chịu những đợt nắng nóng cực đoan vào mùa hè, còn thủ tục hành chính nổi tiếng là chậm chạp.',
     culture:
@@ -112,7 +112,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Germany: {
     tagline:
-      'Mọi thứ vận hành chính xác, hiệu quả, không gian xanh rộng khắp, sự coi trọng cân bằng công việc – cuộc sống và bề dày lịch sử.',
+      'Tàu xe đúng giờ, luật lệ rõ ràng, Chủ nhật hàng quán nghỉ hết và tan làm là thôi không đụng tới việc.',
     realityCheck:
       'Cửa hàng đóng cửa nghiêm ngặt vào Chủ nhật, kể cả siêu thị. Thủ tục hành chính vẫn phụ thuộc nhiều vào giấy tờ và quy trình trực tiếp (như đăng ký cư trú Anmeldung), trong khi dịch vụ thuê người làm việc nhà thường khá đắt.',
     culture:
@@ -138,7 +138,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Italy: {
     tagline:
-      'Nghệ thuật hiện diện khắp phố phường, niềm đam mê ẩm thực, những quảng trường lịch sử và nghệ thuật tận hưởng cuộc sống dolce far niente.',
+      'Người dân uống cà phê sáng ngay ở quầy, ăn uống kỹ tính nhưng thủ tục giấy tờ chậm đến phát bực.',
     realityCheck:
       'Bộ máy hành chính rườm rà và nổi tiếng chậm chạp, cơ hội phát triển sự nghiệp tại địa phương hạn chế nếu không ở các trung tâm có nhiều công ty đa quốc gia, còn rào cản ngôn ngữ thể hiện rõ khi ra khỏi các thành phố lớn.',
     culture:
@@ -164,7 +164,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   France: {
     tagline:
-      'Di sản ẩm thực phong phú, quán cà phê đậm chất văn chương, tuần làm việc 35 giờ và niềm say mê mãnh liệt với nghệ thuật sống.',
+      'Nghỉ trưa thong thả, người dân hay tranh luận thẳng thắn và làm 35 tiếng một tuần là chuyện bình thường.',
     realityCheck:
       'Tiếng Pháp gần như là điều kiện bắt buộc để sinh hoạt và xử lý thủ tục hành chính. Các đợt đình công trong ngành giao thông và lao động diễn ra định kỳ, đôi khi làm đảo lộn lịch trình thường ngày.',
     culture:
@@ -190,7 +190,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   'United Kingdom': {
     tagline:
-      'Văn hóa quán pub ấm cúng, miền quê giàu dấu ấn lịch sử, óc hài hước sắc sảo và nhịp sống quốc tế sôi động.',
+      'Trời âm u gần nửa năm, cuối tuần rủ nhau ra pub và cách nói chuyện lúc nào cũng nửa đùa nửa thật.',
     realityCheck:
       'Thời tiết xám xịt, âm u kéo dài suốt mùa thu và mùa đông; chi phí tàu hỏa và nhà ở cao; thời gian chờ khám chữa bệnh trong hệ thống y tế công thường rất lâu.',
     culture:
@@ -216,7 +216,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Switzerland: {
     tagline:
-      'Sự chuẩn xác đặc trưng vùng Alps, hồ nước trong vắt, không gian công cộng sạch đẹp, trật tự và mức sống thịnh vượng hàng đầu.',
+      'Tàu chạy chuẩn từng phút, đường phố sạch bóng nhưng mức giá đắt đỏ và hàng xóm rất kín tiếng.',
     realityCheck:
       'Chi phí sinh hoạt cực kỳ đắt đỏ: bảo hiểm y tế tư nhân là bắt buộc, một bữa ăn bình dân cũng có thể tốn hơn 770 nghìn ₫. Giờ yên tĩnh (Ruhezeit) được thực thi nghiêm ngặt và các cửa hàng đóng cửa hoàn toàn vào Chủ nhật.',
     culture:
@@ -242,7 +242,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Greece: {
     tagline:
-      'Biển Aegean xanh ngọc, cội nguồn triết học cổ đại, ẩm thực Địa Trung Hải và bầu trời xanh ngút ngàn.',
+      'Ăn tối muộn bên bàn taverna ngoài trời, biển xanh quanh đảo nhưng thủ tục giấy tờ rất chậm.',
     realityCheck:
       'Thủ tục hành chính nhà nước chậm chạp và phức tạp, mùa hè nắng nóng gay gắt cùng tình trạng quá tải khách du lịch vào mùa cao điểm, trong khi mức lương trong nước khá khiêm tốn.',
     culture:
@@ -268,7 +268,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Japan: {
     tagline:
-      'Mọi thứ vận hành cực kỳ hiệu quả, phép lịch sự sâu sắc, sự ấm áp kín đáo và những quy tắc ứng xử ngầm không thành văn.',
+      'Đúng giờ từng phút, sạch sẽ ngăn nắp, người dân lịch sự kín tiếng và nhiều quy tắc ngầm.',
     realityCheck:
       'Bộ máy hành chính cứng nhắc (vẫn cần con dấu hanko và nhiều thủ tục giấy tờ trực tiếp), rào cản ngôn ngữ lớn bên ngoài các trung tâm đô thị và những quy tắc ứng xử ngầm khá khắt khe.',
     culture:
@@ -320,7 +320,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   'South Korea': {
     tagline:
-      'Internet và dịch vụ số phủ khắp đời sống, công nghệ đổi mới thần tốc, cuộc sống về đêm sôi động và niềm tự hào về những cung điện cổ kính.',
+      'Làm gì cũng nhanh gọn, quán xá sáng đèn tới khuya nhưng áp lực cạnh tranh rất căng.',
     realityCheck:
       'Áp lực phải tuân theo các chuẩn mực xã hội rất lớn, quan điểm pháp lý còn bảo thủ đối với quyền LGBTQ+, cùng mùa hè nóng ẩm nối tiếp những tháng mùa đông có nhiệt độ xuống dưới 0°C.',
     culture:
@@ -346,7 +346,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Thailand: {
     tagline:
-      'Những ngôi chùa dát vàng, niềm đam mê ẩm thực trứ danh, những hòn đảo nhiệt đới tuyệt đẹp và xứ sở nụ cười.',
+      'Đồ ăn đường phố ngon rẻ, biển đảo dễ đi nhưng kẹt xe ở Bangkok vẫn triền miên.',
     realityCheck:
       'Nắng nóng và độ ẩm nhiệt đới gay gắt vào giữa trưa, khói bụi từ hoạt động đốt phụ phẩm nông nghiệp theo mùa ở miền Bắc và thủ tục gia hạn visa dài hạn phức tạp.',
     culture:
@@ -372,7 +372,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Taiwan: {
     tagline:
-      'Những khu chợ đêm nổi tiếng, đường sắt xuyên núi ngoạn mục, cộng đồng có mức độ an toàn cao và người dân nổi tiếng thân thiện.',
+      'Chợ đêm mở tới khuya, đường phố an toàn, tàu điện tiện lợi và người dân hay giúp đỡ tự nhiên.',
     realityCheck:
       'Mùa hè nóng ẩm gay gắt kèm nguy cơ bão theo mùa, nhiều nhà ở cũ thiếu hệ thống cách nhiệt hiện đại và vị thế địa chính trị phức tạp.',
     culture:
@@ -398,7 +398,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Indonesia: {
     tagline:
-      'Những hòn đảo núi lửa, điểm lướt sóng giữa biển nhiệt đới, truyền thống chăm sóc sức khỏe tinh thần và văn hóa đa dạng giữa các đảo.',
+      'Mỗi hòn đảo một kiểu sống, biển hợp lướt sóng nhưng Bali khác một trời một vực với các đảo khác.',
     realityCheck:
       'Ùn tắc xe máy tại các khu du lịch, những thay đổi pháp lý mang xu hướng bảo thủ ở cấp quốc gia và các đợt mưa gió mùa nhiệt đới kéo dài, dữ dội.',
     culture:
@@ -424,7 +424,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Mexico: {
     tagline:
-      'Sắc màu rực rỡ, lòng hiếu khách nồng hậu, tinh hoa ẩm thực được UNESCO công nhận và niềm vui sống bất tận.',
+      'Ăn uống ngon từ sáng tới khuya, ngoài phố lúc nào cũng đông vui và chuyện gia đình rất được coi trọng.',
     realityCheck:
       'Mức độ an toàn khác biệt đáng kể giữa các khu phố và vùng miền, đòi hỏi người dân phải luôn cảnh giác và hiểu rõ môi trường xung quanh; nước máy tại các đô thị không an toàn để uống trực tiếp.',
     culture:
@@ -450,7 +450,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Canada: {
     tagline:
-      'Những vùng hoang dã bao la nguyên sơ, niềm tin vào thể chế và tinh thần công dân tiến bộ, sự ấm áp đa văn hóa và không khí núi rừng trong lành.',
+      'Đất rộng thưa người, hàng xóm lịch sự dễ chịu nhưng mùa đông tuyết rơi kéo dài nhiều tháng.',
     realityCheck:
       'Mùa đông khắc nghiệt kéo dài với nhiệt độ dưới 0°C, áp lực chi phí nhà ở rất lớn tại các thành phố lớn và những khu ngoại ô rộng mênh mông phụ thuộc gần như hoàn toàn vào ô tô.',
     culture:
@@ -476,7 +476,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   'Costa Rica': {
     tagline:
-      'Lối sống Pura Vida thong thả, hệ sinh thái đa dạng hàng đầu thế giới, những khu rừng mây và thiên đường sinh thái thanh bình.',
+      'Rừng núi gần sát khu dân cư, nhịp sống chậm theo kiểu Pura Vida và chuyện đi lại không vội được.',
     realityCheck:
       'Việc bảo trì cơ sở hạ tầng diễn ra chậm chạp (nhiều tuyến đường nông thôn đầy ổ gà), mưa lớn kéo dài trong mùa mưa và thuế nhập khẩu cao khiến đồ điện tử đắt đỏ.',
     culture:
@@ -502,7 +502,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Colombia: {
     tagline:
-      'Khí hậu mùa xuân quanh năm, nhịp điệu salsa sôi động, những đỉnh Andes hùng vĩ và lòng hiếu khách nồng hậu.',
+      'Khí hậu vùng núi mát quanh năm, âm nhạc rộn ràng cuối tuần và chi phí dễ chịu hơn nhiều nước Âu Mỹ.',
     realityCheck:
       'Sống ở đô thị đòi hỏi sự cảnh giác và khả năng xử lý tình huống trên đường phố; muốn vượt qua các dãy núi thường phải di chuyển bằng máy bay nội địa, trong khi tình trạng ùn tắc giao thông rất nghiêm trọng.',
     culture:
@@ -528,7 +528,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Australia: {
     tagline:
-      'Những bãi biển cát vàng, lối sống năng động ngoài trời, văn hóa cà phê hàng đầu thế giới và tình bạn thân tình, phóng khoáng kiểu Australia.',
+      'Cà phê sáng ngon, cuối tuần người dân hay ra biển hoặc công viên, đi làm thoải mái nhưng giá nhà rất đắt.',
     realityCheck:
       'Vị trí địa lý xa xôi khiến việc đi lại quốc tế tốn kém, giá nhà ở các thành phố lớn rất cao và chi phí thuê thợ làm các công việc trong nhà đắt đỏ, khiến nhiều người chọn tự sửa chữa.',
     culture:
@@ -554,7 +554,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   'New Zealand': {
     tagline:
-      'Những vùng núi non hoang sơ phủ tuyết ngoạn mục, sự tôn trọng văn hóa Māori, nhịp sống ven biển thong thả và không khí trong lành.',
+      'Đường phố yên tĩnh, đi chút xíu là tới rừng biển và nhịp sống chậm hơn hẳn các thành phố lớn.',
     realityCheck:
       'Vị trí địa lý biệt lập khiến các chuyến bay về châu Âu và châu Á rất đắt đỏ, đời sống phụ thuộc nhiều vào ô tô và mức độ phơi nhiễm tia UV cao.',
     culture:

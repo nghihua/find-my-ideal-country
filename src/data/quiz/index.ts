@@ -20,12 +20,12 @@ export type { QuizQuestion };
  *  age → income. 'other' keeps personalized passport scoring off. */
 function buildPassportQuestion(locale: Locale): QuizQuestion {
   const en = locale !== 'vi';
-  const stageName = en ? 'Essentials & Dealbreakers' : 'Điều kiện tiên quyết';
-  const question = en ? 'What passport do you hold?' : 'Bạn mang quốc tịch nào?';
+  const stageName = en ? 'Essentials & Dealbreakers' : 'Điều kiện bắt buộc';
+  const question = en ? 'What passport do you hold?' : 'Bạn đang cầm hộ chiếu nước nào?';
   const subtitle = en
     ? 'Working-holiday eligibility depends on nationality, so this personalizes the working-holiday route. Answering is optional; this stays in your browser.'
-    : 'Khả năng du lịch kết hợp làm việc phụ thuộc vào quốc tịch, nên câu này giúp cá nhân hóa diện visa đó. Trả lời là tự nguyện; dữ liệu chỉ lưu trong trình duyệt này.';
-  const optionDesc = en ? 'You hold this passport.' : 'Bạn mang hộ chiếu nước này.';
+    : 'Working Holiday kén hộ chiếu nên câu này giúp lọc đúng diện bạn đi được. Không bắt buộc, dữ liệu chỉ lưu trên trình duyệt của bạn.';
+  const optionDesc = en ? 'You hold this passport.' : 'Mình cầm hộ chiếu nước này.';
   const rawPassports = getPassportOptions();
   const orderedPassports = !en && rawPassports.includes('Vietnam')
     ? ['Vietnam', ...rawPassports.filter((name) => name !== 'Vietnam')]
@@ -38,8 +38,8 @@ function buildPassportQuestion(locale: Locale): QuizQuestion {
       icon: 'fa-solid fa-passport',
     })),
     {
-      label: en ? 'Other passport / prefer not to say' : 'Quốc tịch khác / không muốn cung cấp',
-      desc: en ? 'Skip passport-based route personalization.' : 'Bỏ qua việc cá nhân hóa theo quốc tịch.',
+      label: en ? 'Other passport / prefer not to say' : 'Hộ chiếu khác / bỏ qua',
+      desc: en ? 'Skip passport-based route personalization.' : 'Không lọc theo hộ chiếu.',
       value: 'other',
       icon: 'fa-solid fa-asterisk',
       isNoPreference: true,

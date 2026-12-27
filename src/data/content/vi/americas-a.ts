@@ -7,7 +7,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   Argentina: {
     tagline:
-      'Điệu tango nồng nàn, những bữa tiệc nướng asado trứ danh, kiến trúc mang phong cách Paris ở Buenos Aires và những dòng sông băng hùng vĩ Patagonia.',
+      'Ăn tối sau 10 giờ đêm, cuối tuần nướng thịt, ai cũng mê bóng đá và quen tính tiền theo tỷ giá đô.',
     realityCheck:
       'Kinh tế biến động và tỷ giá thay đổi liên tục khiến việc quản lý tiền mặt và theo dõi tỷ giá chợ đen (dólar blue) trở thành điều cần thiết.',
     culture:
@@ -33,7 +33,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Belize: {
     tagline:
-      'Bờ biển Caribbean, rạn san hô chắn bờ lớn nhất Tây Bán cầu và sự giao thoa văn hóa phóng khoáng trong một quốc gia nói tiếng Anh.',
+      'Nói tiếng Anh kiểu Caribbean, nhịp sống chậm rì, ra rạn san hô dễ hơn đi trung tâm thương mại.',
     realityCheck:
       'Nguy cơ bão nhiệt đới, đường sá xuống cấp trong mùa mưa và dịch vụ y tế chuyên sâu còn hạn chế bên ngoài Belize City.',
     culture:
@@ -59,7 +59,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Bolivia: {
     tagline:
-      'Những thành phố trên cao nguyên, cánh đồng muối kỳ vĩ và các truyền thống bản địa vẫn được gìn giữ mạnh mẽ.',
+      'Thủ đô cao hơn 3.600 mét, không khí loãng, chợ quê sầm uất và nếp sống bản địa đậm ngay trên phố.',
     realityCheck:
       'Độ cao lớn và khả năng tiếp cận giao thông có thể ảnh hưởng đáng kể đến sinh hoạt hằng ngày cũng như sức khỏe.',
     culture:
@@ -85,7 +85,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Brazil: {
     tagline:
-      'Nhịp samba sôi động, vẻ hùng vĩ của Amazon, niềm đam mê bóng đá cuồng nhiệt và tinh thần lạc quan lan tỏa.',
+      'Dân tình dễ bắt chuyện, cuối tuần tụ tập quán góc phố nhưng sống ở đô thị lớn phải cảnh giác.',
     realityCheck:
       'Sống an toàn đòi hỏi sự cảnh giác và hiểu biết về từng địa bàn tại các đô thị lớn; thành thạo tiếng Bồ Đào Nha cũng gần như là điều bắt buộc.',
     culture:
@@ -111,7 +111,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Chile: {
     tagline:
-      'Dãy Andes làm phông nền hùng vĩ, những đường bờ biển Thái Bình Dương, môi trường sống hiện đại ổn định và thiên nhiên hoang sơ Patagonia.',
+      'Xếp hàng trật tự, tàu điện và dịch vụ làm việc khá bài bản nhưng dân địa phương nói tiếng Tây Ban Nha cực nhanh.',
     realityCheck:
       'Tiếng Tây Ban Nha Chile có tốc độ nói nhanh và nhiều biến thể khẩu ngữ, cần thời gian để làm quen; sương mù ô nhiễm mùa đông tại thung lũng Santiago cũng có thể kéo dài.',
     culture:
@@ -137,7 +137,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Ecuador: {
     tagline:
-      'Dãy Andes, bờ biển Thái Bình Dương và rừng mưa Amazon cùng hội tụ trong một đất nước có diện tích khiêm tốn.',
+      'Dùng đô la Mỹ, đi vài tiếng là đổi từ núi mát sang biển nóng, nhịp sống giản dị và ít tốn kém.',
     realityCheck:
       'Độ cao, khí hậu và điều kiện an toàn thay đổi đáng kể tùy từng vùng.',
     culture:
@@ -163,7 +163,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   'El Salvador': {
     tagline:
-      'Những bãi biển Thái Bình Dương, cảnh quan núi lửa và nhịp sống đô thị trẻ trung, sôi động trong một đất nước nhỏ gọn.',
+      'Đất nước nhỏ gọn, xài đô la Mỹ, sáng đi làm chiều lướt sóng và tối xếp hàng mua bánh pupusa.',
     realityCheck:
       'Hãy cập nhật hướng dẫn an toàn tại địa phương và tình hình thời tiết theo mùa trước khi quyết định nơi sinh sống.',
     culture:
@@ -189,7 +189,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Guatemala: {
     tagline:
-      'Những cộng đồng vùng cao nguyên, di sản Maya lâu đời và các thành phố cổ rực rỡ sắc màu.',
+      'Vùng cao mát quanh năm, chợ phiên bản địa đầy màu vải dệt nhưng đường sá thủ đô kẹt xe kéo dài.',
     realityCheck:
       'Độ cao, mùa mưa và điều kiện an toàn khác nhau đáng kể tùy từng điểm đến.',
     culture:
@@ -215,7 +215,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Guyana: {
     tagline:
-      'Bờ biển Đại Tây Dương, rừng mưa nhiệt đới bạt ngàn và một xã hội đa văn hóa sử dụng tiếng Anh.',
+      'Đất nước nói tiếng Anh hiếm hoi ở Nam Mỹ, nhiều kênh rạch chống ngập và kinh tế đang phất nhờ dầu khí.',
     realityCheck:
       'Cơ sở hạ tầng và khả năng tiếp cận dịch vụ y tế còn hạn chế bên ngoài các trung tâm dân cư lớn.',
     culture:
@@ -241,7 +241,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Honduras: {
     tagline:
-      'Hai dải bờ biển Caribbean và Thái Bình Dương, những thị trấn miền núi và đời sống văn hóa địa phương sôi động.',
+      'Quần đảo lặn biển giá mềm, thị trấn cà phê trên núi mát mẻ nhưng an ninh chênh lệch mạnh từng vùng.',
     realityCheck:
       'An ninh và chất lượng dịch vụ công khác biệt đáng kể giữa các thành phố và vùng miền; hãy cập nhật hướng dẫn an toàn tại địa phương.',
     culture:
@@ -267,7 +267,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Nicaragua: {
     tagline:
-      'Những hồ nước rộng lớn, núi lửa hùng vĩ, các thành phố lịch sử và thị trấn ven biển với nhịp sống thong thả.',
+      'Chi phí sống thấp, thành phố cổ dưới chân núi lửa và chiều mát ngồi ghế bập bênh trước hiên.',
     realityCheck:
       'Nắng nóng, bão theo mùa và điều kiện sinh hoạt khác biệt tùy từng vùng.',
     culture:
@@ -293,7 +293,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Panama: {
     tagline:
-      'Ngã tư của những tuyến hàng hải, đường chân trời rực sáng bên bờ biển, nền kinh tế sử dụng đồng USD và những quần đảo nhiệt đới xanh tươi.',
+      'Trung tâm ngân hàng dùng đô la Mỹ, làm việc theo giờ New York và chạy xe một tiếng là từ biển này sang biển kia.',
     realityCheck:
       'Độ ẩm nhiệt đới cao và những cơn mưa dông buổi chiều; khoảng cách về điều kiện sống giữa thủ đô hiện đại và vùng nông thôn khá rõ rệt.',
     culture:
@@ -319,7 +319,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Paraguay: {
     tagline:
-      'Nhịp sống thong thả tại quốc gia không giáp biển, với những thành phố ven sông và nền văn hóa địa phương đậm nét.',
+      'Điện rẻ, sống chậm, người dân hay cầm ly trà lạnh tereré và nói xen cả tiếng Tây Ban Nha lẫn tiếng Guaraní.',
     realityCheck:
       'Tiếng Tây Ban Nha và tiếng Guaraní đều quan trọng nếu muốn hòa nhập vào đời sống thường ngày.',
     culture:
@@ -345,7 +345,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Peru: {
     tagline:
-      'Bờ biển Thái Bình Dương, cao nguyên Andes hùng vĩ và nền ẩm thực vùng miền phong phú.',
+      'Ăn uống ngon từ hàng rong đến nhà hàng, mùa đông Lima âm u kéo dài và đường núi đi lại tốn thời gian.',
     realityCheck:
       'Độ cao, khí hậu và cơ sở hạ tầng khác biệt đáng kể giữa các vùng.',
     culture:
@@ -371,7 +371,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Suriname: {
     tagline:
-      'Một quốc gia nhỏ đa văn hóa, với những cánh rừng mưa nhiệt đới và cảnh quan sông ngòi rộng lớn.',
+      'Dùng tiếng Hà Lan ngay cạnh rừng Amazon, nhiều sắc tộc sống hòa thuận nhưng trời nóng ẩm quanh năm.',
     realityCheck:
       'Tiếng Hà Lan là ngôn ngữ chính thức; phần lớn dịch vụ tập trung tại Paramaribo.',
     culture:
@@ -397,7 +397,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   'United States': {
     tagline:
-      'Cơ hội kinh tế rộng mở, phong cảnh đẹp như phim, tinh thần khởi nghiệp mạnh mẽ và nền văn hóa đa dạng.',
+      'Nhiều cơ hội việc làm nhưng ngoài vài thành phố lớn là phải có ô tô, y tế đắt và tiền tip cao.',
     realityCheck:
       'Ngoài New York và San Francisco, phần lớn người dân cần ô tô để đi lại. Chi phí y tế cao và văn hóa tiền tip cũng làm tăng đáng kể chi phí sinh hoạt.',
     culture:
@@ -423,7 +423,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Uruguay: {
     tagline:
-      'Những bãi biển Đại Tây Dương yên bình, văn hóa uống mate, các quyền tự do dân sự tiến bộ và nền dân chủ ổn định.',
+      'An toàn, yên ả, người dân điềm đạm ôm bình mate ra bờ kè nhưng giá cả đắt hơn nhiều người nghĩ.',
     realityCheck:
       'Thực phẩm, công nghệ và đồ điện tử có giá khá cao do thuế nhập khẩu; gió biển mùa đông thường lạnh và ẩm.',
     culture:
@@ -449,7 +449,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Venezuela: {
     tagline:
-      'Bờ biển Caribbean đầy nắng, những dãy núi hùng vĩ và các truyền thống văn hóa phong phú.',
+      'Mọi người xởi lởi, mê bóng chày, ăn bánh arepa đêm nhưng điện nước hay chập chờn vì khủng hoảng.',
     realityCheck:
       'Điều kiện kinh tế, an ninh và dịch vụ khác biệt đáng kể; hãy tham khảo khuyến cáo chính thức mới nhất trước khi đi.',
     culture:

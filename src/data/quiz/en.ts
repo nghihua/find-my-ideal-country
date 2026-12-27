@@ -343,9 +343,10 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
     id: 'settlementGoal',
     stage: 1,
     stageName: 'Essentials & Dealbreakers',
+    multiSelect: true,
     question: 'What is your long-term stay or passport goal?',
     subtitle:
-      'Separates countries great for a 1–3 year stint from those offering clear PR or dual citizenship.',
+      'Select one or more. Separates countries great for a 1–3 year stint from those offering clear PR or dual citizenship.',
     category: 'aboutYou',
     options: [
       {

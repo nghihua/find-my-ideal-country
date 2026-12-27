@@ -7,7 +7,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   Albania: {
     tagline:
-      'Những bãi biển Riviera, thị trấn cổ với kiến trúc đá từ thời Ottoman và sự hiếu khách nồng hậu đặc trưng của vùng Balkan.',
+      'Biển đẹp, chi phí còn mềm, người dân ngồi cà phê suốt buổi nhưng ngoài phố lớn vẫn chủ yếu xài tiền mặt.',
     realityCheck:
       'Ngoài các thành phố, tiền mặt vẫn là phương thức thanh toán phổ biến; chất lượng điện và đường sá không đồng đều, còn mưa mùa đông có thể khiến việc đi lại chậm trễ.',
     culture:
@@ -33,7 +33,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Andorra: {
     tagline:
-      'Vi quốc gia miễn thuế nằm giữa dãy Pyrenees, với các khu trượt tuyết, đường mòn đi bộ và nhịp sống miền núi yên bình, ngăn nắp.',
+      'Nước nhỏ nằm giữa hai dãy núi, thuế thấp nên mua sắm rẻ nhưng nhà thuê ít và đắt.',
     realityCheck:
       'Giấy phép cư trú yêu cầu khoản ký quỹ hoặc bằng chứng thu nhập, và phần lớn hoạt động tập trung ở hai thị trấn nằm trong thung lũng.',
     culture:
@@ -59,7 +59,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Austria: {
     tagline:
-      'Vẻ thanh lịch cổ điển của di sản đế chế, những thung lũng Alps được gìn giữ chỉn chu và chất lượng sống hàng đầu.',
+      'Nhiều quán cà phê kiểu cũ, đi tàu hơn tiếng là lên núi nhưng Chủ nhật hàng quán đóng cửa gần hết.',
     realityCheck:
       'Cửa hàng đóng cửa nghiêm ngặt vào Chủ nhật, quy định giờ yên tĩnh (Ruhezeit) khá khắt khe, và chi phí ăn uống cùng dịch vụ cao.',
     culture:
@@ -85,7 +85,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Belarus: {
     tagline:
-      'Những đại lộ rộng lớn mang dấu ấn thời Xô viết, rừng nguyên sinh và đời sống công cộng ngăn nắp, ít phiền toái.',
+      'Đại lộ rộng thênh thang, tàu điện sạch sẽ đúng giờ nhưng chuyện giấy tờ và hàng ngoại đều khó.',
     realityCheck:
       'Đàn áp chính trị và các lệnh trừng phạt khiến đời sống thường nhật bị cô lập; quy định nhập cảnh thay đổi thường xuyên và cần tham khảo hướng dẫn chính thức mới nhất.',
     culture:
@@ -111,7 +111,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Belgium: {
     tagline:
-      'Những quảng trường thị trấn thời Trung cổ, bia thủ công đẳng cấp thế giới, nghệ thuật làm sô-cô-la tinh xảo và vị trí ngay trung tâm châu Âu.',
+      'Đi tàu sang nước lân cận rất tiện, nhiều loại bia ngon nhưng trời hay mưa âm u và thuế thu nhập cao.',
     realityCheck:
       'Thuế thu nhập cá nhân cao và mùa thu đông thường xuyên xám xịt, mưa gió.',
     culture:
@@ -137,7 +137,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   'Bosnia and Herzegovina': {
     tagline:
-      'Những thung lũng núi, thị trấn cổ và văn hóa quán cà phê sôi nổi, gắn kết cộng đồng.',
+      'Thị trấn nằm lọt giữa thung lũng, người dân ngồi cà phê hàng giờ và chi phí sống khá dễ chịu.',
     realityCheck:
       'Chất lượng không khí mùa đông có thể xấu đi ở một số thung lũng đô thị.',
     culture:
@@ -163,7 +163,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Bulgaria: {
     tagline:
-      'Những bãi biển bên bờ Biển Đen, các thung lũng trồng hoa hồng và nho làm vang, cùng chi phí sinh hoạt tại các thành phố lớn thuộc hàng thấp nhất châu Âu.',
+      'Chi phí thuộc nhóm rẻ nhất EU, núi nằm ngay sát thủ đô nhưng mùa đông âm u và hay có sương mù.',
     realityCheck:
       'Hành chính chậm chạp, mùa đông đồng bằng xám xịt, và dân số già hoá ngoài Sofia và Plovdiv.',
     culture:
@@ -189,7 +189,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Croatia: {
     tagline:
-      'Làn nước Adriatic trong vắt, những cung điện ven biển mang kiến trúc Venice, văn hóa cà phê thư thái và hàng nghìn hòn đảo.',
+      'Biển trong, phố cổ ven bờ đẹp nhưng mùa đông hàng quán nghỉ gần hết, còn mùa hè giá tăng gấp đôi.',
     realityCheck:
       'Các thị trấn ven biển tĩnh lặng và dịch vụ đóng cửa suốt mùa đông thấp điểm, còn lương nội địa vẫn thấp.',
     culture:
@@ -215,7 +215,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Cyprus: {
     tagline:
-      'Cuộc sống trên hòn đảo ngập nắng, nơi văn hóa của cộng đồng người Síp gốc Hy Lạp và gốc Thổ Nhĩ Kỳ cùng tồn tại, bên cạnh môi trường thuế thấp hấp dẫn doanh nghiệp.',
+      'Nói tiếng Anh đi đâu cũng được, tắm biển tới tận cuối thu nhưng không có xe riêng thì rất bất tiện.',
     realityCheck:
       'Một hòn đảo chia đôi: dịch vụ, bất động sản và di chuyển khác nhau giữa nam và bắc; mùa hè dữ dội.',
     culture:
@@ -241,7 +241,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   'Czech Republic': {
     tagline:
-      'Những ngọn tháp Gothic như bước ra từ truyện cổ tích, truyền thống bia pilsner nổi tiếng, phố cổ thuận tiện cho việc đi bộ và vị trí ngay trung tâm châu Âu.',
+      'Tàu điện phủ khắp thành phố, bia còn rẻ hơn nước lọc nhưng tiếng bản địa khó học và nhà thuê khan hiếm.',
     realityCheck:
       'Tiếng Séc nổi tiếng khó với người nước ngoài, và giấy tờ hành chính thường chậm.',
     culture:
@@ -267,7 +267,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Denmark: {
     tagline:
-      'Không khí ấm cúng theo tinh thần hygge, mạng lưới đường cao tốc dành cho xe đạp hàng đầu thế giới, thiết kế đặc trưng Đan Mạch và mức độ tin cậy xã hội rất cao.',
+      'Đường xe đạp rộng hơn đường ô tô, ai cũng thẳng tính nhưng mùa đông tối sớm và nhà thuê rất khó kiếm.',
     realityCheck:
       'Mùa đông tối tăm và nhiều gió, cạnh tranh nhà ở gay gắt tại Copenhagen, và chi phí ăn uống bên ngoài đắt đỏ.',
     culture:
@@ -293,7 +293,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Estonia: {
     tagline:
-      'Chính phủ tiên phong trong số hóa dịch vụ công, khu phố cổ Tallinn từ thời Trung cổ và những cánh rừng thông bạt ngàn bên bờ Baltic.',
+      'Giấy tờ nhà nước làm trên mạng gần hết, phố cổ gọn gàng nhưng mùa đông lạnh buốt và ít nắng.',
     realityCheck:
       'Mùa đông tối dài, thị trường nhỏ xoay quanh Tallinn, và tiếng Estonia hay tiếng Nga cần cho một số thủ tục hành chính.',
     culture:
@@ -319,7 +319,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Finland: {
     tagline:
-      'Quốc gia thường xuyên đứng đầu bảng xếp hạng hạnh phúc, văn hóa sauna đặc sắc, những cánh rừng phương Bắc nguyên sơ và nhịp sống thanh bình.',
+      'Tắm sauna đều như cơm bữa, sống gần rừng hồ yên tĩnh nhưng mùa đông tối gần như cả ngày.',
     realityCheck:
       'Những mùa đông Bắc Âu dài và giá lạnh, giao tiếp hướng nội với small talk hiếm hoi, và thuế rượu cao.',
     culture:
@@ -345,7 +345,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Hungary: {
     tagline:
-      'Văn hóa quán cà phê lâu đời và sang trọng ở Budapest, các nhà tắm khoáng nóng và vùng trồng nho làm vang dọc thung lũng sông với chi phí thuộc hàng thấp nhất EU.',
+      'Tắm khoáng nóng ngay giữa thủ đô, chi phí dễ chịu hơn Tây Âu nhưng tiếng bản địa khó học.',
     realityCheck:
       'Một số quyền tự do dân sự và tự do báo chí bị chính sách chính phủ làm nguội lạnh; muốn xử lý giấy tờ thì tiếng Hungary là bắt buộc.',
     culture:
@@ -371,7 +371,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Iceland: {
     tagline:
-      'Những suối nước nóng địa nhiệt, hiện tượng mặt trời lúc nửa đêm, bãi biển cát đen và cảnh quan núi lửa kỳ vĩ như ngoài hành tinh.',
+      'Mùa hè trời sáng cả đêm, ngâm suối nóng quanh năm nhưng gió giật mạnh và giá cả rất chát.',
     realityCheck:
       'Chi phí thực phẩm, đi chợ và ăn uống bên ngoài thuộc hàng đắt đỏ nhất thế giới, thời tiết gió giật mạnh khó lường, và cuộc sống phụ thuộc nhiều vào ô tô.',
     culture:
@@ -397,7 +397,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Ireland: {
     tagline:
-      'Văn hóa vui chơi, chuyện trò rôm rả được gọi là craic, sự hiếu khách chân thành, những vách đá xanh hùng vĩ và ngành công nghệ phát triển mạnh.',
+      'Chuyện trò rôm rả ở quán pub, nhiều hãng công nghệ lớn nhưng mưa gió suốt và tiền nhà quá cao.',
     realityCheck:
       'Khủng hoảng nhà ở nghiêm trọng tại Dublin và Cork với giá thuê cực đắt, cộng thêm mưa phùn dai dẳng và trời âm u triền miên.',
     culture:
@@ -423,7 +423,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Kosovo: {
     tagline:
-      'Quốc gia trẻ nhất châu Âu, với không khí quán cà phê trẻ trung ở Pristina, những thị trấn miền núi mang dấu ấn Ottoman và các hẻm núi hoang sơ.',
+      'Dân số trẻ, quán cà phê đông kín từ sáng tới tối và chi phí sống khá nhẹ ví.',
     realityCheck:
       'Việc được công nhận một phần gây rắc rối cho một số hộ chiếu, visa và chuyến bay; điện và bộ máy hành chính vẫn thất thường.',
     culture:
@@ -449,7 +449,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Latvia: {
     tagline:
-      'Những bãi biển Baltic với cát vàng ánh hổ phách, kiến trúc Art Nouveau ở Riga và những miền quê yên tĩnh thoang thoảng hương thông, nơi nhịp sống chậm rãi.',
+      'Rừng thông nằm sát bờ biển, phố cổ Riga kiến trúc đẹp và vùng ngoài thành phố sống rất chậm rãi.',
     realityCheck:
       'Mùa đông dài và tối, thị trường lao động dồn về Riga; biết tiếng Latvia hay tiếng Nga giúp nhiều khi cần dịch vụ.',
     culture:
@@ -475,7 +475,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Liechtenstein: {
     tagline:
-      'Công quốc giàu có giữa dãy Alps, nổi bật với những lâu đài, ngành ngân hàng và các cung đường đi bộ giữa Thụy Sĩ và Áo.',
+      'Đất nước bé xíu kẹp giữa Thụy Sĩ với Áo, sạch sẽ giàu có nhưng việc làm ngoài tài chính không nhiều.',
     realityCheck:
       'Nhà ở và giấy phép cư trú đều khan hiếm, và nhiều nhu cầu thiết thực phải tràn sang Áo hoặc Thụy Sĩ.',
     culture:
@@ -501,7 +501,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Lithuania: {
     tagline:
-      'Kiến trúc Baroque ở Vilnius, ngành công nghệ tài chính (fintech) phát triển nhanh và những vùng hồ xen rừng rộng lớn, đủ để dành trọn những ngày cuối tuần khám phá.',
+      'Phố cổ Vilnius gọn gàng, ngành công nghệ phát triển nhanh và cuối tuần người dân hay đi nghỉ ở vùng rừng hồ.',
     realityCheck:
       'Đông lạnh và tối kéo dài, nông thôn co rút; dịch vụ và việc làm tụ về Vilnius và Kaunas.',
     culture:
@@ -527,7 +527,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Luxembourg: {
     tagline:
-      'Thủ đô đa ngôn ngữ với ngành tài chính phát triển, nép mình giữa những thung lũng xanh và lâu đài cổ; phương tiện giao thông công cộng miễn phí trên toàn quốc.',
+      'Xe buýt và tàu miễn phí toàn quốc, lương cao và đa ngôn ngữ nhưng tiền thuê nhà rất nặng.',
     realityCheck:
       'Nhà ở khan hiếm và đắt đỏ, trong khi phần lớn người lao động đi làm từ bên kia biên giới Pháp, Bỉ hoặc Đức.',
     culture:
@@ -553,7 +553,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Malta: {
     tagline:
-      'Quần đảo Địa Trung Hải sử dụng tiếng Anh rộng rãi, nổi bật với mùa lễ hội làng festa, các điểm lặn biển và cộng đồng người nước ngoài sinh sống đông đảo.',
+      'Đảo nhỏ nói tiếng Anh rộng rãi, lễ hội làng nối tiếp nhau nhưng đường sá đông và kẹt xe dễ gặp.',
     realityCheck:
       'Đây là một trong những quốc gia có mật độ dân số cao nhất châu Âu: mùa hè đông đúc, nhà ở khan hiếm và tiếng ồn từ các công trình xây dựng kéo dài theo mùa.',
     culture:
@@ -579,7 +579,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Moldova: {
     tagline:
-      'Một trong những vùng ít được du khách ghé thăm nhất châu Âu, với những ngôi làng bên tu viện, hầm rượu vang quy mô khổng lồ và nhịp sống nông thôn thong thả.',
+      'Ít khách du lịch, rượu vang làm ngay trong làng và nhịp sống nông thôn chậm rãi.',
     realityCheck:
       'Moldova vẫn là một trong những nền kinh tế nghèo nhất châu Âu; chi phí năng lượng, tình trạng di cư và việc sử dụng tiếng Romania hoặc tiếng Nga đều ảnh hưởng rõ rệt đến đời sống hằng ngày.',
     culture:
@@ -605,7 +605,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Monaco: {
     tagline:
-      'Sự xa hoa đặc trưng của Địa Trung Hải, từ những bến cảng sang trọng đến đường đua Formula 1 trên phố, trong một quốc gia nhỏ nổi tiếng về an ninh.',
+      'Bến du thuyền sát đường đua phố, an ninh cực chặt nhưng mức giá chỉ hợp với người rất dư dả.',
     realityCheck:
       'Muốn định cư phải chứng minh có tài sản đáng kể hoặc có việc làm tại Monaco, trong khi phần lớn người lao động đi làm từ Pháp.',
     culture:
@@ -631,7 +631,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Montenegro: {
     tagline:
-      'Vịnh Kotor với mặt nước len giữa những dãy núi dựng đứng, các bãi biển Adriatic và cao nguyên Durmitor hoang sơ, tất cả trong một đất nước nhỏ bé.',
+      'Vịnh biển nằm lọt giữa núi cao, lái xe một ngày là đi được nhiều chỗ nhưng đường sá còn nhỏ hẹp.',
     realityCheck:
       'Đời sống ven biển phụ thuộc vào mùa du lịch; thủ tục hành chính chậm chạp và cơ sở hạ tầng phục vụ mùa đông còn hạn chế.',
     culture:
@@ -657,7 +657,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   'North Macedonia': {
     tagline:
-      'Những điểm nghỉ dưỡng bên hồ và giữa núi non, cùng thủ đô sôi động với mức chi tiêu phải chăng.',
+      'Hồ trên núi mát mẻ, đồ ăn ngon đầy đặn và chi phí sống ở thủ đô vẫn khá dễ chịu.',
     realityCheck:
       'Biết tiếng địa phương sẽ giúp ích đáng kể khi làm thủ tục hành chính và tìm việc bên ngoài các khu vực trung tâm.',
     culture:
@@ -683,7 +683,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Poland: {
     tagline:
-      'Nền kinh tế phục hồi và phát triển mạnh mẽ, di sản lịch sử bền bỉ, những quán ăn bình dân milk bar ấm cúng và cuộc sống tiện nghi với chi phí hợp lý.',
+      'Kinh tế lên nhanh, quán ăn bình dân ngon rẻ và sống ở đô thị lớn thoải mái hơn nhiều người nghĩ.',
     realityCheck:
       'Chất lượng không khí mùa đông có thể kém đi vì sưởi than ở các thị trấn nhỏ, và chính sách xã hội vẫn bảo thủ hơn Tây Âu.',
     culture:
@@ -709,7 +709,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Romania: {
     tagline:
-      'Những thị trấn Trung cổ ở Transylvania, vùng hoang dã thuộc dãy Carpathian và một trong những cộng đồng công nghệ phát triển nhanh nhất châu Âu.',
+      'Dân làm công nghệ đông, mạng nhanh giá rẻ và từ phố cổ đi lên núi chỉ mất vài tiếng.',
     realityCheck:
       'Đường sá nông thôn và dịch vụ y tế còn kém xa Tây Âu; động đất là một rủi ro đã được ghi nhận tại Bucharest.',
     culture:
@@ -735,7 +735,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Russia: {
     tagline:
-      'Lãnh thổ rộng lớn với cảnh quan đa dạng, những đô thị lớn giàu di sản văn hóa và sự khác biệt rõ rệt về khí hậu cũng như lối sống giữa các vùng.',
+      'Lãnh thổ lớn nhất thế giới, thành phố lớn hoành tráng nhưng mùa đông rét buốt và mỗi vùng một kiểu thời tiết.',
     realityCheck:
       'Khí hậu, dịch vụ và điều kiện đi lại khác biệt rất lớn giữa các vùng trên cả nước; hãy tham khảo hướng dẫn chính thức mới nhất trước khi lên kế hoạch.',
     culture:
@@ -761,7 +761,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   'San Marino': {
     tagline:
-      'Nền cộng hòa có lịch sử từ thời Trung cổ nằm trên đỉnh núi, với những tòa tháp dựng bên vách đá, nhìn xuống vùng đồi Emilia-Romagna.',
+      'Nước nhỏ nằm trên đỉnh núi, nhìn xuống toàn cảnh rộng rãi và yên ắng hơn mấy khu du lịch bên dưới.',
     realityCheck:
       'Giấy phép cư trú bị giới hạn theo chỉ tiêu, và gần như mọi nhu cầu sinh hoạt thực tế đều được đáp ứng thông qua các thị trấn lân cận của Ý.',
     culture:
@@ -787,7 +787,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Serbia: {
     tagline:
-      'Cuộc sống về đêm sôi động suốt ngày đêm trên những con thuyền neo bên sông ở Belgrade, ẩm thực thịnh soạn và chi phí sinh hoạt hợp lý tại các thành phố lớn.',
+      'Tiệc đêm ngay trên sà lan ven sông, đồ ăn nhiều thịt và chi phí sống ở Belgrade khá mềm.',
     realityCheck:
       'Khói bụi mùa đông có thể bao phủ Belgrade, còn những bất ổn xoay quanh tiến trình hội nhập EU khiến một số kế hoạch dài hạn trở nên khó lường.',
     culture:
@@ -813,7 +813,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Slovakia: {
     tagline:
-      'Những cung đường trekking trên dãy High Tatras, các thị trấn nghỉ dưỡng suối khoáng và những thành phố lịch sử nhỏ gọn với mức sống phải chăng ngay sát Áo.',
+      'Nằm sát Áo nhưng chi phí mềm hơn nhiều, có nhiều suối khoáng nóng và đường leo núi đẹp.',
     realityCheck:
       'Thị trường việc làm quốc tế khá nhỏ; khu vực nông thôn phía đông có mức lương và chất lượng dịch vụ thấp hơn vùng Bratislava.',
     culture:
@@ -839,7 +839,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Slovenia: {
     tagline:
-      'Hồ Bled và dãy Alps Julian chỉ cách Ljubljana chưa đầy một giờ, một thủ đô nhỏ gọn, nơi nhịp sống chậm rãi gắn liền với văn hóa quán cà phê.',
+      'Thủ đô nhỏ gọn, đi bộ khắp nơi rất tiện, chưa tới một giờ là ra hồ lên núi và quán cà phê ngồi rất thoải mái.',
     realityCheck:
       'Nhà ở tại Ljubljana khan hiếm, và tiếng Slovenia là yêu cầu cần thiết trong phần lớn công việc hành chính cũng như các vị trí chuyên môn.',
     culture:
@@ -865,7 +865,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Sweden: {
     tagline:
-      'Lối sống chừng mực theo tinh thần lagom, thiên nhiên quần đảo còn nguyên sơ, những giờ nghỉ cà phê fika và tinh thần đổi mới dựa trên sự bình đẳng.',
+      'Người dân có thói quen nghỉ uống cà phê fika giữa giờ, sống chừng mực ít khoe khoang nhưng mùa đông dài và tối.',
     realityCheck:
       'Nhiệt độ có thể xuống dưới 0°C và thời gian có ánh sáng ban ngày rất ngắn vào mùa đông, trong khi việc tìm thuê căn hộ thường phải chờ đợi lâu.',
     culture:
@@ -891,7 +891,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Turkey: {
     tagline:
-      'Eo biển Bosphorus nối liền hai bờ Âu – Á, văn hóa trà đậm dấu ấn Ottoman, không khí náo nhiệt ở các khu chợ và những bờ biển xanh ngọc.',
+      'Một bờ là Âu một bờ là Á, trà nóng rót suốt ngày và khu chợ lúc nào cũng ồn ào đông đúc.',
     realityCheck:
       'Lạm phát nội tệ cao khiến giá cả hàng ngày biến động khó lường, trong khi giao thông ở Istanbul thường xuyên ùn tắc nghiêm trọng.',
     culture:
@@ -917,7 +917,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Ukraine: {
     tagline:
-      'Những thành phố giàu dấu ấn lịch sử, đời sống cộng đồng gắn kết và cảnh quan thiên nhiên đa dạng.',
+      'Phố xá nhiều kiến trúc cũ, người dân rất đoàn kết nhưng đời sống đang chịu nhiều ảnh hưởng vì chiến sự.',
     realityCheck:
       'Tình hình an ninh chịu ảnh hưởng trực tiếp từ cuộc chiến đang diễn ra; hãy tham khảo hướng dẫn đi lại chính thức mới nhất trước khi lên kế hoạch.',
     culture:
@@ -943,7 +943,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   'Vatican City': {
     tagline:
-      'Quốc gia nhỏ nhất thế giới, đồng thời là trung tâm toàn cầu của Giáo hội Công giáo, nằm trọn trong lòng thành phố Rome.',
+      'Nước nhỏ nhất thế giới nằm gọn giữa Rome, chủ yếu là nhà thờ, bảo tàng và bộ máy giáo hội.',
     realityCheck:
       'Quốc tịch gắn với chức vụ chứ không phải quyền cư trú thông thường: chỉ giáo sĩ, lính gác và một số nhân viên nhất định mới sinh sống bên trong tường thành.',
     culture:
@@ -969,7 +969,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Greenland: {
     tagline:
-      'Những chuyến đi thuyền qua các vịnh hẹp phủ đầy băng ở Bắc Cực, di sản săn bắt của người Inuit, thủ đô nhỏ như một ngôi làng và nhịp sống chịu ảnh hưởng sâu sắc bởi sự thay đổi ánh sáng theo mùa.',
+      'Đi lại giữa các thị trấn chủ yếu bằng thuyền hoặc máy bay, mùa hè sáng trắng đêm còn mùa đông tối mịt.',
     realityCheck:
       'Mùa đông có những ngày ngắn và âm u, gần như mọi mặt hàng nhập khẩu đều có giá cao hơn mặt bằng Đan Mạch, còn các thị trấn chỉ kết nối với nhau bằng đường hàng không và đường biển.',
     culture:

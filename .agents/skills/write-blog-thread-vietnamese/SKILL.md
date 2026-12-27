@@ -2,18 +2,20 @@
 name: write-blog-thread-vietnamese
 description: >-
   Writes Vietnamese blog posts for Tui đi đâu in the candid, scannable
-  Vietnamese Threads tone, backed by live official web research, and mirrors
-  the exact Vietnamese post into both `vi` and `en` blog folders (no English
-  translation). Use when asked to write, draft, or rewrite a blog post in
-  Vietnamese Threads style or using write-blog-thread-vietnamese.
+  Vietnamese Threads tone, backed by live official web research, for
+  `src/content/blog/vi/` only (do not mirror Vietnamese posts into `en/`).
+  Use when asked to write, draft, or rewrite a blog post in Vietnamese Threads
+  style or using write-blog-thread-vietnamese.
 ---
 
 # Write Blog (Threads Việt Nam Style)
 
 Creates honest, practical relocation blog posts in the conversational voice of
 Vietnamese Threads, grounded in fresh official sources, for
-`src/content/blog/vi/` and mirrors the exact Vietnamese file into
-`src/content/blog/en/`.
+`src/content/blog/vi/`. Country-specific visa guides (`*-visas-for-young-people.md`)
+live **only** in `src/content/blog/vi/` — never mirror verbatim Vietnamese files
+into `src/content/blog/en/`. Only universal concept/glossary explainers should
+have an adapted English version in `src/content/blog/en/`.
 
 ## Workflow
 
@@ -30,13 +32,17 @@ Vietnamese Threads, grounded in fresh official sources, for
    (`YYYY-MM-DDTHH:MM:SS+07:00`, e.g., `date "+%Y-%m-%dT%H:%M:%S+07:00"`) so
    multiple posts published on the same day sort newest-first by creation time
    instead of falling back to alphabetical slug order.
-4. **Mirror verbatim to `en`:** copy the exact Vietnamese file to
-   `src/content/blog/en/<slug>.md` without translating it. Keeping the post
-   Vietnamese-only avoids English phrasing bleeding into the Vietnamese prose.
+4. **Do NOT mirror to `en/`:** leave Vietnamese-only posts (including all
+   `*-visas-for-young-people.md` country visa guides) solely in
+   `src/content/blog/vi/`. `vercel.json` 301-redirects `/en/blog/*-visas-for-young-people/`
+   to `/vi/blog/`, and `scripts/qc-visa-profiles.mjs` validates `vi/` only.
+   If the post is a universal concept explainer that also belongs in English,
+   write a separate native English adaptation in `src/content/blog/en/` instead
+   of copying the Vietnamese file.
 5. **Verify the build:** run `npm run build` so Astro validates the content
    collection schema (`src/content.config.ts`), especially `description` ≤ 160
-   characters, and confirms both `/vi/blog/<slug>/` and `/en/blog/<slug>/`
-   prerender cleanly.
+   characters, and confirms `/vi/blog/<slug>/` (plus its `.md` mirror)
+   prerenders cleanly.
 
 ## Voice & Style Rules
 
@@ -147,6 +153,6 @@ Every country visa blog post for young professionals & long-term settlement feed
 - [ ] Frontmatter `description` is ≤ 160 characters
 - [ ] Frontmatter `pubDate` includes full time and `+07:00` offset
       (`YYYY-MM-DDTHH:MM:SS+07:00`)
-- [ ] `src/content/blog/en/<slug>.md` is an exact verbatim copy of
-      `src/content/blog/vi/<slug>.md`
+- [ ] Saved in `src/content/blog/vi/<slug>.md` only (no verbatim Vietnamese
+      copy placed in `src/content/blog/en/`)
 - [ ] `npm run build` exits 0
