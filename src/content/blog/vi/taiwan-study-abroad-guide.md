@@ -39,7 +39,7 @@ Mức yêu cầu cụ thể dao động nhẹ theo từng trường và văn ph�
 
 ## 5. Ngôn ngữ học tập: chọn tiếng Trung hay tiếng Anh
 
-- **Bậc Cử nhân:** chương trình **tiếng Trung** vẫn chiếm đa số. Chương trình dạy hoàn toàn bằng tiếng Anh có ở các trường lớn (như NTU, NTHU, NYCU, NCKU...) nhưng số lượng ngành hẹp hơn.
+- **Bậc Cử nhân:** chương trình **tiếng Trung** vẫn chiếm đa số. Chương trình dạy hoàn toàn bằng tiếng Anh có ở các trường lớn (như NTU, NTHU, NYCU, NCKU...) nhưng số lượng ngành ít hơn.
 - **Bậc Thạc sĩ và Tiến sĩ:** chương trình **tiếng Anh** rất phổ biến ở khối kỹ thuật, điện tử, bán dẫn và kinh tế. Tuy nhiên, nếu muốn đi làm ngoài các tập đoàn công nghệ lớn sau khi tốt nghiệp, tiếng Trung giao tiếp tốt vẫn tạo lợi thế rất rõ về lương lẫn cơ hội tuyển dụng.
 
 ## 6. Quy định làm thêm và cái bẫy giấy phép lao động

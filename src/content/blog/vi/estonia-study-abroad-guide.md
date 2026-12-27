@@ -39,7 +39,7 @@ Công dân ngoài EU cần xin visa dài hạn loại D (phí **120 EUR, ~3,3 tr
 
 Tính gộp cả học phí tiếng Anh tầm trung (3.000 đến 8.000 EUR) cộng sinh hoạt phí thực tế ở Tallinn hay Tartu, ngân sách một năm đầu thường rơi vào khoảng **380 đến 560 triệu đồng**. Ở Tartu thường nhẹ tiền thuê nhà hơn Tallinn một chút.
 
-## 4. Học bổng: Cử nhân rất hẹp, Tiến sĩ là điểm sáng
+## 4. Học bổng: Cử nhân rất ít, Tiến sĩ là điểm sáng
 
 - **Bậc Cử nhân:** học bổng nhà nước **Harno** gần như **không dành cho ngành đại trà**, mà chỉ cấp cho các chương trình liên quan đến **ngôn ngữ và văn hóa Estonia** (mức sinh hoạt phí **350 EUR/tháng, ~9,7 triệu đồng**). Nếu học ngành kinh tế hay IT hệ Cử nhân, bạn chủ yếu trông vào học bổng giảm học phí riêng của từng trường.
 - **Bậc Thạc sĩ:** Việt Nam nằm trong danh sách đủ điều kiện nộp **học bổng chính phủ Harno** (mở rộng cho tất cả các ngành, thường nhận đơn vào tầm tháng 9 đến tháng 10). Mức hỗ trợ sinh hoạt là **350 EUR/tháng (~9,7 triệu đồng)**. Lưu ý là học bổng Harno này **không tự động bao gồm học phí**, nên bạn vẫn cần kết hợp suất miễn giảm học phí từ trường.
@@ -76,7 +76,7 @@ Khi tìm được việc đúng hạn, bạn chuyển sang thẻ cư trú lao đ
 ## Tóm gọn cho ai lười đọc
 
 - **Chi phí năm đầu:** Học phí tiếng Anh thường gặp **1.500 đến 15.000 EUR/năm**, cộng mức chứng minh sinh hoạt **880 EUR/tháng (10.560 EUR/năm)**. Tổng thực tế một năm đầu thường tầm **380 đến 560 triệu đồng**.
-- **Học bổng theo bậc:** Cử nhân rất hẹp (Harno chỉ xét ngành ngôn ngữ/văn hóa Estonia). Thạc sĩ Việt Nam nộp được **Harno (350 EUR/tháng)** nhưng cần kết hợp miễn giảm học phí trường. Tiến sĩ miễn học phí và thường nhận lương nghiên cứu (như Đại học Tartu từ **2.100 EUR/tháng gross**).
+- **Học bổng theo bậc:** Cử nhân rất ít (Harno chỉ xét ngành ngôn ngữ/văn hóa Estonia). Thạc sĩ Việt Nam nộp được **Harno (350 EUR/tháng)** nhưng cần kết hợp miễn giảm học phí trường. Tiến sĩ miễn học phí và thường nhận lương nghiên cứu (như Đại học Tartu từ **2.100 EUR/tháng gross**).
 - **Ở lại làm sau tốt nghiệp:** Được ở lại **270 ngày** tìm việc và đi làm không cần giấy phép riêng, khi ký hợp đồng lao động sẽ được hưởng điều kiện chuyển đổi đơn giản hóa. Trong lúc học cũng không bị giới hạn giờ làm nhưng bắt buộc duy trì tải học chính quy.
 
 Kiểm tra danh sách ngành học, học bổng và thủ tục mới nhất tại [Study in Estonia](https://www.studyinestonia.ee/), [Harno](https://www.harno.ee/) và [Cảnh sát và Biên phòng Estonia (PPA)](https://www.politsei.ee/).

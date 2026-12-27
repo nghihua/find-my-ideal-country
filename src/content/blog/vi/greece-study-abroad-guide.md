@@ -45,7 +45,7 @@ Cộng sơ **tổng chi phí tối thiểu năm đầu** (học phí + 7.800 EUR
 
 Thực tế sống ở Athens hay Thessaloniki (nhà thuê, ăn uống, đi lại) dễ rơi vào **700 đến 1.200 EUR/tháng (~19,5 đến 33,4 triệu đồng)**, nên bạn nhớ dự trù thêm phần đệm. Bù lại, sinh viên trường công đủ điều kiện thu nhập/thành tích có thể được ăn miễn phí tại nhà ăn trường và hưởng y tế cơ bản.
 
-## 4. Học bổng: Cử nhân hiếm, Thạc sĩ/PhD có nhưng hẹp
+## 4. Học bổng: Cử nhân hiếm, Thạc sĩ/PhD có nhưng ít suất
 
 - **Bậc Cử nhân:** cơ quan học bổng quốc gia **IKY** chủ yếu hỗ trợ sinh viên Hy Lạp/EU, không mở rộng đại trà cho sinh viên ngoài EU tự túc. Hướng chính phủ đáng để ý nhất cho bậc Cử nhân là học bổng của **Bộ Ngoại giao Hy Lạp** (nộp qua đại sứ quán/lãnh sự quán, có thể miễn học phí, cho 1 năm học tiếng Hy Lạp và trợ cấp khoảng **650 EUR/tháng ≈ 18,1 triệu đồng**), nhưng suất ít và phụ thuộc đợt thông báo từng năm.
 - **Bậc Thạc sĩ và Tiến sĩ:** IKY đôi khi mở gói cho người nước ngoài theo hiệp định văn hóa song phương. Ngoài ra có **Quỹ Onassis** (Onassis Foundation) cấp học bổng Thạc sĩ/PhD khá uy tín cho ứng viên quốc tế ở một số lĩnh vực cụ thể. Một vài khoa tiếng Anh tại NKUA hay AUTh cũng có miễn giảm học phí một phần cho hồ sơ điểm cao.

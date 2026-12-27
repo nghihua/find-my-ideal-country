@@ -8,7 +8,7 @@ Nếu bạn muốn học đại học bằng tiếng Anh theo chuẩn khối Anh
 
 *(Tỷ giá tham khảo cuối tháng 12/2026: **1 ZAR ≈ 1.460 VND**, **1 USD ≈ 26.000 VND**. Số liệu đối chiếu từ DHA, USAf, SAQA, NRF, UCT và Wits; bạn nhớ kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.)*
 
-Nói nhanh để bạn đỡ sốt ruột: tổng chi phí một năm (gồm học phí quốc tế lẫn sinh hoạt) thường rơi vào tầm 342 đến 648+ triệu đồng ở Cape Town và Johannesburg (có thể kéo xuống quanh 272 triệu nếu ở ký túc xá hoặc trường tỉnh); học bổng toàn phần cho sinh viên Việt Nam rất hiếm ở bậc Cử nhân và hẹp ở bậc Thạc sĩ, Tiến sĩ do nhiều quỹ chỉ ưu tiên công dân châu Phi; tốt nghiệp xong không có visa tìm việc mở mà phải xin thẳng diện Critical Skills hoặc General Work Visa.
+Nói nhanh để bạn đỡ sốt ruột: tổng chi phí một năm (gồm học phí quốc tế lẫn sinh hoạt) thường rơi vào tầm 342 đến 648+ triệu đồng ở Cape Town và Johannesburg (có thể kéo xuống quanh 272 triệu nếu ở ký túc xá hoặc trường tỉnh); học bổng toàn phần cho sinh viên Việt Nam rất hiếm ở bậc Cử nhân và ít ở bậc Thạc sĩ, Tiến sĩ do nhiều quỹ chỉ ưu tiên công dân châu Phi; tốt nghiệp xong không có visa tìm việc mở mà phải xin thẳng diện Critical Skills hoặc General Work Visa.
 
 ## 1. Điều kiện đầu vào: THPT Việt Nam cần miễn trừ USAf
 

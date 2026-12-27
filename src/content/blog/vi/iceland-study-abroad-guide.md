@@ -53,7 +53,7 @@ Lưu ý rất quan trọng về giấy tờ: Cục Di trú yêu cầu sao kê t�
 
 ## 4. Học bổng và hỗ trợ tài chính
 
-Nói thiệt lòng là cơ hội săn học bổng ở Iceland khá hẹp:
+Nói thiệt lòng là học bổng ở Iceland khá ít:
 
 - **Bậc Cử nhân:** University of Iceland **không** cấp học bổng đầu vào đại trà cho sinh viên quốc tế. Cơ hội nổi bật nhất là **Học bổng Chính phủ Iceland** (do Viện Árni Magnússon quản lý), chỉ cấp khoảng 12 suất toàn cầu mỗi năm cho người theo học ngành **Tiếng Iceland như ngôn ngữ thứ hai** (*Icelandic as a Second Language*), hỗ trợ phí ghi danh và sinh hoạt phí trong 9 tháng học (tháng 9 đến tháng 5). Gói này ưu tiên ứng viên đã có nền tảng nhân văn hoặc đã học qua các mô-đun tiếng Iceland trực tuyến.
 - **Bậc Thạc sĩ:** học bổng toàn phần từ nhà trường rất hiếm; sinh viên ngoài EU chủ yếu tự túc hoặc tìm học bổng ngoài nước. Hỗ trợ nội bộ thường chỉ mở cho sinh viên đang theo học có thành tích tốt.
