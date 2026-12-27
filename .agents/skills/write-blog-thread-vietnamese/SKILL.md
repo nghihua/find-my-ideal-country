@@ -136,6 +136,25 @@ Every country visa blog post for young professionals & long-term settlement feed
    - **Permanent Residence (PR)** separated from Citizenship: standard years (+ major fast-tracks), PR predictability (rule-based vs. quota/opaque), and approximate **CEFR level** (`A2`/`B1`/`B2`) if a language test is required.
    - **Citizenship:** years required, approximate **CEFR level** (`A2`/`B1`/`B2`), and explicit **dual citizenship (`song tịch`)** policy (*allowed*, *restricted*, or *not allowed*).
 
+## Mandatory 8-Block Checklist (for `*-study-abroad-guide.md`)
+
+Each country needs only **2 hub guides total**: `*-study-abroad-guide.md` (study) and `*-visas-for-young-people.md` (work & settlement). Do **not** split undergrad, postgrad, and a hollow middle hub into 3–4 separate posts.
+
+**Structure rule (no duplicate summary boxes):**
+- Right after the intro hook, add **one short teaser sentence** (e.g., *"Nói nhanh để bạn đỡ sốt ruột: ..."*) hinting at the 3 top parent/student questions (**annual cost**, **scholarship reality**, **post-study work stay**).
+- Put the **single structured 3-bullet breakdown** in `## Tóm gọn cho ai lười đọc` at the bottom (same 3 priorities: chi phí 1 năm, học bổng theo bậc, ở lại làm sau tốt nghiệp) + official verification links.
+
+**Required 8 blocks (covering both Cử nhân from THPT and Thạc sĩ/Tiến sĩ where they differ):**
+
+1. **Entry Eligibility (THPT vs. Đại học):** state whether a Vietnamese THPT diploma enters Bachelor's Year 1 directly or needs a prep year (*Studienkolleg* / Foundation), 1–2 years of Vietnamese university, or a language school bridge; state credential verification steps (e.g., APS, *anabin*). Separately note direct Master's/PhD entry (no prep year needed).
+2. **Annual Tuition Bands:** separate local-language vs. English-taught public tuition, note state/university exceptions and announced future increases, and cover Master's fee differences when applicable.
+3. **Year-1 Proof of Funds & Living Cost:** official amount + VND conversion, acceptable format (blocked account / GIC / bank book / sponsorship), and practical buffer/city-cost caveats.
+4. **Scholarships & Bonded Grants:** split honestly between **Bachelor's** (rare vs. open) and **Master's / PhD** (flagship government schemes like DAAD/MEXT/GKS/CSC, stipends, paid PhD positions, or bonded tuition grants like Singapore MOE).
+5. **Language of Instruction:** contrast Bachelor's vs. Master's/PhD English-taught availability plus required language certificates (IELTS/TOEFL vs. CEFR local language).
+6. **Student Part-Time Work Rules & Traps:** legal hours/days per term vs. holidays, exemptions (e.g., on-campus *HiWi*, mandatory internships), hard traps (on-campus Year-1 only, bans, automated caps), and realistic cost-offset warning.
+7. **Non-University / Vocational Pathways:** paid dual training or practical colleges where relevant (e.g., *Ausbildung*, *senmon gakko*, Polytechnics, TAFE, Canada Colleges + PGWP caveats) with stipend/language requirements.
+8. **Post-Graduation Stay & Settlement Handoff:** post-study open work permit duration and direct internal link to `/vi/blog/<country>-visas-for-young-people/`.
+
 ## Quality Checklist
 
 - [ ] Numbers, dates, and discontinued programs verified online from official
@@ -143,6 +162,10 @@ Every country visa blog post for young professionals & long-term settlement feed
 - [ ] All 6 mandatory blocks covered for `*-visas-for-young-people.md` posts
       (closed routes stated explicitly, dual citizenship stated, CEFR levels
       named, spouse work rights noted)
+- [ ] All 8 mandatory blocks covered for `*-study-abroad-guide.md` posts
+      (both Cử nhân and Thạc sĩ/Tiến sĩ addressed, 1-line top teaser, 3-bullet
+      bottom TL;DR covering cost / scholarship / post-study stay, link to
+      `*-visas-for-young-people`)
 - [ ] Title has no *"nha"*, *"nhé"*, *"nè"*
 - [ ] Zero em dashes (`—`), zero dramatic ellipses (`…`), and no *"ê"*
 - [ ] Scanned for AI tells (cliché contrasts, filler buzzwords, over-bolding,
