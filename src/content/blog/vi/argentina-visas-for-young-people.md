@@ -11,7 +11,7 @@ Thông tin dưới đây mình tra từ [argentina.gob.ar](https://www.argentina
 ## 1. Hiểu nhầm phổ biến
 
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Argentina ký với Úc, New Zealand, Pháp, Đức, Hàn Quốc và nhiều nước khác, nhưng chưa có Việt Nam.
-- **Digital Nomad ở Argentina dùng để lấy quốc tịch 2 năm:** Không được. Thẻ này chỉ cho ở tạm **180 + 180 ngày**, không cấp thẻ DNI, không tính vào PR hay quốc tịch. Chưa kể trên `argentina.gob.ar`, diện này chỉ mở cho quốc tịch được miễn visa du lịch (hộ chiếu Việt Nam bình thường không nằm trong nhóm đó).
+- **Digital Nomad ở Argentina dùng để lấy quốc tịch 2 năm:** Không được. Thẻ này chỉ cho ở tạm **180 + 180 ngày**, không cấp thẻ DNI, không tính vào PR hay quốc tịch. Chưa kể trên `argentina.gob.ar`, diện này chỉ áp dụng cho quốc tịch được miễn visa du lịch (hộ chiếu Việt Nam bình thường không nằm trong nhóm đó).
 - **Vào Argentina bằng AVE miễn sao có visa Schengen:** Đã đổi. Công dân Việt Nam giờ chỉ xin được **AVE** (phí **400 USD, ~10,4 triệu VND**, không hoàn lại) nếu có **visa Mỹ** còn hạn; visa Schengen không còn dùng thay được nữa. Nếu không có thì xin visa dán tại Đại sứ quán Argentina ở Hà Nội.
 - **Bẫy 2 năm quốc tịch dưới luật DNU 366/2025:** Luật mới chuyển xét duyệt nhập tịch sang Di trú (DNM) và định nghĩa "cư trú liên tục 2 năm" là **không rời Argentina lần nào** trong 2 năm đó. Ra nước ngoài 1 chuyến là đếm lại từ đầu.
 - **Dùng được tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Có nha. Argentina không phản đối Việt Nam, nên từ sau 11/9/2026 giấy tờ Việt Nam dùng Apostille được (sang tới nơi dịch công chứng tiếng Tây Ban Nha là xong).

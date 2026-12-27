@@ -1,6 +1,6 @@
 ---
 title: "Visa Afghanistan cho người trẻ muốn đi làm và định cư"
-description: "Visa Afghanistan 2026: cần visa trước (~80–133 USD, 30 ngày); chưa dùng Apostille, không có DNV/PR mở, cấm song tịch và cảnh báo an ninh cấp cao nhất."
+description: "Visa Afghanistan 2026: cần visa trước (~80–133 USD, 30 ngày); chưa dùng Apostille, không có DNV hay lộ trình PR, cấm song tịch và cảnh báo an ninh cấp cao nhất."
 pubDate: 2026-12-26T22:35:16+07:00
 ---
 

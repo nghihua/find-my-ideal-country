@@ -4,7 +4,7 @@ description: "Visa Cabo Verde 2026: VN cần visa trước + EASE (4.400 CVE); R
 pubDate: 2026-12-25T15:59:43+07:00
 ---
 
-Cabo Verde hay được nhắc đến như thiên đường **[Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/)** chi phí mềm ở Đại Tây Dương, nhưng cầm hộ chiếu Việt Nam thì có một lưu ý quan trọng: **chương trình Remote Working hiện chỉ mở cho công dân/cư dân châu Âu, Bắc Mỹ, CPLP và ECOWAS**. Ngược lại, **thẻ xanh mua nhà từ 80.000 EUR** mở rộng hơn, nước này **dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/)** và **cho phép [song tịch](/vi/blog/how-dual-citizenship-works/)**.
+Cabo Verde hay được nhắc đến như thiên đường **[Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/)** chi phí mềm ở Đại Tây Dương, nhưng cầm hộ chiếu Việt Nam thì có một lưu ý quan trọng: **chương trình Remote Working hiện chỉ áp dụng cho công dân/cư dân châu Âu, Bắc Mỹ, CPLP và ECOWAS**. Ngược lại, **thẻ xanh mua nhà từ 80.000 EUR** mở rộng hơn, nước này **dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/)** và **cho phép [song tịch](/vi/blog/how-dual-citizenship-works/)**.
 
 Số liệu bên dưới mình tra từ [ease.gov.cv](https://www.ease.gov.cv), [remoteworkingcaboverde.gov.cv](https://www.remoteworkingcaboverde.gov.cv/) và [gov.cv](https://www.gov.cv) (tỷ giá cuối tháng 12/2026: 1 EUR = 110,265 CVE cố định; 1 USD ≈ 103 CVE ≈ 26.000 VND; 1 CVE ≈ 256 VND).
 

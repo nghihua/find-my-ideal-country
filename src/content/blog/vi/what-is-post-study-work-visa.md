@@ -24,7 +24,7 @@ Rất nhiều bạn tính *"học 4 năm + làm 1 năm = đủ 5 năm lên PR"*,
 
 ## 3. Lưu ý trước khi xuống tiền đi học
 
-- Kiểm tra **điều kiện bậc học**: nhiều nước chỉ cho **thạc sĩ/tiến sĩ** ở lại tìm việc (ví dụ **Cyprus** chỉ mở cho thạc sĩ/tiến sĩ, **Pháp** RECE chủ yếu từ thạc sĩ trở lên), còn bậc cử nhân hoặc cao đẳng bị giới hạn hơn (**Canada** siết PGWP cao đẳng theo ngành thiếu người).
+- Kiểm tra **điều kiện bậc học**: nhiều nước chỉ cho **thạc sĩ/tiến sĩ** ở lại tìm việc (ví dụ **Cyprus** chỉ áp dụng cho thạc sĩ/tiến sĩ, **Pháp** RECE chủ yếu từ thạc sĩ trở lên), còn bậc cử nhân hoặc cao đẳng bị giới hạn hơn (**Canada** siết PGWP cao đẳng theo ngành thiếu người).
 - Nhớ xem có **giới hạn tuổi hoặc ngoại ngữ** lúc nộp visa sau tốt nghiệp không (như **Úc 485** hạ trần tuổi còn **35** và đòi IELTS 6.5).
 
 ## Tóm gọn cho ai lười đọc

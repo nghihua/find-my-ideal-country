@@ -184,7 +184,7 @@ export const vi: UIStrings = {
   'reason.visa.limited':
     'Có diện visa cho hướng đi này nhưng giới hạn đối tượng, chỉ tiêu hoặc điều kiện xét duyệt',
   'reason.visa.passportClosed':
-    'Chương trình Working Holiday chưa mở cho hộ chiếu bạn chọn',
+    'Chương trình Working Holiday chưa áp dụng cho hộ chiếu bạn chọn',
   'reason.visa.tooOld':
     'Độ tuổi của bạn vượt mức trần của chương trình Working Holiday tại đây',
   'reason.visa.underAge':
@@ -192,7 +192,7 @@ export const vi: UIStrings = {
   'reason.visa.incomeShort':
     'Thu nhập của bạn thấp hơn mức sàn yêu cầu của diện visa làm việc từ xa',
   'reason.visa.closed':
-    'Nước này hiện không mở diện visa bạn chọn',
+    'Nước này hiện không có diện visa bạn chọn',
   'reason.visa.noPrAccrual':
     'Visa làm việc từ xa không được tính năm lên thường trú (PR); muốn ở lâu dài cần đổi sang diện khác',
   'reason.visa.prClear':
@@ -222,10 +222,9 @@ export const vi: UIStrings = {
 
   // Quiz fit panel (dossier card comparing a country against the saved quiz)
   'fit.title': 'Độ phù hợp với bạn',
-  'fit.subtitle': 'Chấm theo lần làm quiz gần nhất',
+  'fit.subtitle': '{score}/{max} điểm từ {count} tiêu chí được chấm',
   'fit.conflictsTitle': 'Tiêu chí không phù hợp với bạn',
-  'fit.mismatchesTitle': 'Điểm thấp nhất',
-  'fit.mismatchesOtherTitle': 'Các tiêu chí khác điểm thấp',
+  'fit.breakdownTitle': 'Chi tiết điểm phù hợp',
   'fit.visaSectionTitle': 'Visa & định cư theo lựa chọn của bạn',
   'fit.visaJumpLink': 'Xem chi tiết các diện visa bên dưới ↓',
   'fit.clear': 'Xóa câu trả lời đã lưu',
@@ -242,7 +241,7 @@ export const vi: UIStrings = {
   'fit.dim.convenience': 'Tiện nghi hàng ngày',
   'fit.dim.weekend': 'Nhịp cuối tuần',
   'fit.dim.climate': 'Khí hậu',
-  'fit.dim.weather': 'Dải thời tiết',
+  'fit.dim.weather': 'Thời tiết',
   'fit.dim.religion': 'Tôn giáo',
   'fit.dim.openness': 'Cởi mở với người nước ngoài',
   'fit.dim.fabric': 'Mức độ gắn kết cộng đồng',
@@ -283,36 +282,33 @@ export const vi: UIStrings = {
   'fit.visa.labelResidency': 'Quyền cư trú',
   'fit.visa.residencyNote':
     'Bạn đã có sẵn quốc tịch hoặc thẻ cư trú nên không chấm mục xin visa.',
-  'fit.visa.route.available':
-    'Có diện chính thức phù hợp với lựa chọn của bạn.',
+  'fit.visa.route.available': 'Có diện này.',
   'fit.visa.route.availableWithFloor':
-    'Có diện chính thức (yêu cầu lương/thu nhập từ ~{amount}/tháng).',
-  'fit.visa.route.limited':
-    'Có mở nhưng kèm điều kiện gắt, hạn ngạch hoặc giới hạn đối tượng.',
+    'Có diện này (lương/thu nhập từ ~{amount}/tháng).',
+  'fit.visa.route.limited': 'Có, nhưng kén hồ sơ hoặc ít suất.',
   'fit.visa.route.limitedWithFloor':
-    'Có mở nhưng xét gắt hoặc giới hạn chỉ tiêu (sàn ~{amount}/tháng).',
+    'Có, nhưng ít suất hoặc kén hồ sơ (sàn ~{amount}/tháng).',
   'fit.visa.route.postgradAvailable':
     'Cho ở lại tìm việc khoảng {months} tháng sau khi tốt nghiệp.',
   'fit.visa.route.postgradLimited':
     'Có hướng ở lại sau tốt nghiệp (~{months} tháng), kèm điều kiện hạn chế.',
   'fit.visa.route.noPr':
-    'Có mở, nhưng thời gian ở diện này không được tính thẳng lên thường trú (PR).',
+    'Có diện này, nhưng thời gian ở không tính lên thường trú (PR).',
   'fit.visa.route.noPrWithFloor':
-    'Có mở (sàn ~{amount}/tháng), nhưng thời gian ở không tính lên thường trú (PR).',
+    'Có diện này (sàn ~{amount}/tháng), nhưng thời gian ở không tính lên thường trú (PR).',
   'fit.visa.route.incomeShort':
     'Yêu cầu thu nhập từ ~{amount}/tháng, cao hơn mức bạn chọn.',
   'fit.visa.route.whPassportOpen':
-    'Có mở cho hộ chiếu {passport} (cần đáp ứng chỉ tiêu và điều kiện hồ sơ).',
-  'fit.visa.route.whPassportClosed': 'Chưa mở cho hộ chiếu {passport}.',
+    'Áp dụng cho hộ chiếu {passport} (có giới hạn suất và điều kiện hồ sơ).',
+  'fit.visa.route.whPassportClosed': 'Chưa áp dụng cho hộ chiếu {passport}.',
   'fit.visa.route.whTooOld':
-    'Mở cho hộ chiếu {passport} nhưng giới hạn tối đa {max} tuổi (thấp hơn độ tuổi bạn chọn).',
+    'Áp dụng cho hộ chiếu {passport} nhưng giới hạn tối đa {max} tuổi (thấp hơn độ tuổi bạn chọn).',
   'fit.visa.route.whTooYoung':
-    'Mở cho hộ chiếu {passport} nhưng yêu cầu từ {min} tuổi trở lên.',
+    'Áp dụng cho hộ chiếu {passport} nhưng yêu cầu từ {min} tuổi trở lên.',
   'fit.visa.route.whLimited':
-    'Chỉ mở cho một số quốc tịch đối tác và có giới hạn tuổi.',
-  'fit.visa.route.closed': 'Nước này hiện không có diện visa này.',
-  'fit.visa.route.unknown':
-    'Chưa có thông tin xác nhận chính thức cho diện này.',
+    'Chỉ áp dụng cho một số quốc tịch đối tác và có giới hạn tuổi.',
+  'fit.visa.route.closed': 'Không có diện này.',
+  'fit.visa.route.unknown': 'Chưa rõ thông tin.',
   'fit.visa.route.fallbackDifficulty':
     'Chưa có dữ liệu riêng cho diện này (mức độ xin visa chung: {difficulty}).',
   'fit.visa.labelSettlement': 'Định cư lâu dài',
@@ -625,7 +621,7 @@ export const vi: UIStrings = {
     'Chi phí là mức tiết kiệm cho một người mỗi tháng. Các mục tiếng Anh, không khí, thiên tai, nước máy và visa tra từ nguồn công khai (EF EPI, IQAir, ThinkHazard, CDC, trang di trú). Chưa kiểm chứng được thì ghi rõ là chưa rõ.',
   'home.featuredTitle': 'Ba nước thường được xem',
   'home.featuredAll': 'Xem đủ {count} nước',
-  'home.blogTitle': 'Bài mới về visa',
+  'home.blogTitle': 'Bài viết mới',
   'home.blogAll': 'Xem tất cả',
   'home.closingTitle': 'Tóm gọn cho ai lười đọc',
   'home.closingBody':

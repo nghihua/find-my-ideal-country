@@ -12,7 +12,7 @@ Số liệu bên dưới mình tra từ [migracion.go.cr](https://migracion.go.c
 
 - **Hộ chiếu Việt Nam được miễn visa vào Costa Rica:** Không. Việt Nam thuộc **Nhóm 4 (*Visa Restringida*)**, bắt buộc xin duyệt trước qua lãnh sự quán phụ trách (như Singapore) hoặc luật sư tại Costa Rica. Ngoại lệ duy nhất là nếu bạn đang giữ **visa nhập cảnh nhiều lần hoặc thẻ cư trú còn hạn của Mỹ, Canada, Nhật Bản hoặc Hàn Quốc** thì được miễn visa du lịch riêng.
 - **Digital Nomad ở 2 năm rồi nối lên PR:** Không được. Diện *Estancia Nómada Digital* (Luật 10.008) là dạng cư trú tạm không định cư (*Estancia*), **không cộng một ngày nào vào PR**.
-- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Chỉ có thỏa thuận song phương với vài nước như Canada, chưa mở cho Việt Nam.
+- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Chỉ có thỏa thuận song phương với vài nước như Canada, chưa áp dụng cho Việt Nam.
 - **Tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Costa Rica không phản đối Việt Nam, nên từ sau 11/9/2026 giấy tờ hai nước dùng tem Apostille trực tiếp được luôn.
 
 ## 2. Digital Nomad (3.000 USD/tháng, tối đa 2 năm)

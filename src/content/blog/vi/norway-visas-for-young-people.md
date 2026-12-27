@@ -1,6 +1,6 @@
 ---
 title: "Visa Na Uy cho người trẻ muốn định cư"
-description: "Các đường visa định cư Na Uy còn mở và đã đóng cho người trẻ theo quy định UDI, kèm những con số thực tế cần biết trước khi đi."
+description: "Các đường visa định cư Na Uy đang áp dụng và không áp dụng cho người trẻ theo quy định UDI, kèm những con số thực tế cần biết trước khi đi."
 pubDate: 2026-12-22T21:41:37+07:00
 ---
 
@@ -12,7 +12,7 @@ Thiệt lòng mà nói, muốn sang định cư ở Na Uy thì khó hơn nhiều
 
 Trước khi tính gì tiếp, gạch trước 2 diện hay bị hiểu nhầm nhất:
 
-- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Nhiều bạn thấy Úc hay New Zealand có nên tưởng Na Uy cũng mở. Không có đâu. Na Uy chỉ ký hiệp định song phương với vài nước như Úc, Canada, Nhật Bản, New Zealand, Argentina. Việt Nam chưa nằm trong danh sách. Ngay cả với người đủ điều kiện thì giấy phép cũng chỉ tối đa 1 năm, giới hạn 6 tháng mỗi công ty và không được tính vào thường trú.
+- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Nhiều bạn thấy Úc hay New Zealand có nên tưởng Na Uy cũng có. Không có đâu. Na Uy chỉ ký hiệp định song phương với vài nước như Úc, Canada, Nhật Bản, New Zealand, Argentina. Việt Nam chưa nằm trong danh sách. Ngay cả với người đủ điều kiện thì giấy phép cũng chỉ tối đa 1 năm, giới hạn 6 tháng mỗi công ty và không được tính vào thường trú.
 - **[Au Pair](/vi/blog/what-is-au-pair/):** Ai còn đọc bài cũ trên mạng về diện này thì bỏ qua đi. Na Uy đã bãi bỏ hoàn toàn chương trình Au Pair cho người ngoài EU/EEA từ ngày 15/3/2024.
 - **Không có visa Digital Nomad:** Na Uy không có thị thực dành cho người làm việc từ xa hưởng lương nước ngoài. Nếu muốn xin diện tự doanh (*self-employed*) với tư cách lao động có tay nghề, bạn bắt buộc phải có hợp đồng cung cấp dịch vụ với một doanh nghiệp tại Na Uy và đáp ứng mức thu nhập theo chuẩn UDI (quần đảo Svalbard có quy chế riêng nhưng không dẫn tới cư trú hay định cư ở đất liền Na Uy).
 

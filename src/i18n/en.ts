@@ -239,10 +239,9 @@ export const en = {
 
   // Quiz fit panel (dossier card comparing a country against the saved quiz)
   'fit.title': 'Fit vs. your quiz answers',
-  'fit.subtitle': 'Scored against your last completed quiz',
+  'fit.subtitle': '{score}/{max} pts across {count} scored criteria',
   'fit.conflictsTitle': 'Fails your dealbreakers',
-  'fit.mismatchesTitle': 'Weakest matches',
-  'fit.mismatchesOtherTitle': 'Other weak matches',
+  'fit.breakdownTitle': 'Score breakdown',
   'fit.visaSectionTitle': 'Visa & settlement for your answers',
   'fit.visaJumpLink': 'See full visa details below ↓',
   'fit.clear': 'Clear saved answers',
@@ -651,7 +650,7 @@ export const en = {
     'Living costs reflect a modest monthly solo budget. English access, air quality, hazards, tap water, and visa routes draw from public sources (EF EPI, IQAir, ThinkHazard, CDC, and official immigration pages). Anything unverified is marked unknown.',
   'home.featuredTitle': 'Three popular profiles',
   'home.featuredAll': 'See all {count} countries',
-  'home.blogTitle': 'Recent visa notes',
+  'home.blogTitle': 'Recent guides',
   'home.blogAll': 'See all posts',
   'home.closingTitle': 'Short version if you skipped ahead',
   'home.closingBody':

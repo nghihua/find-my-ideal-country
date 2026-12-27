@@ -10,7 +10,7 @@ Bài này mình tổng hợp theo luật di trú mới nhất năm 2026 của Hy
 
 ## 1. Hiểu nhầm phổ biến
 
-- **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt.** Hy Lạp không mở diện này cho hộ chiếu Việt Nam.
+- **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt.** Hy Lạp không có diện này cho hộ chiếu Việt Nam.
 - **Digital Nomad Visa không nộp từ bên trong Hy Lạp được nữa.** Bạn bắt buộc phải xin visa quốc gia loại D tại đại sứ quán/lãnh sự quán ở nước cư trú trước khi bay sang đổi thẻ.
 - **Năm du học không tính thẳng vào 7 năm xin quốc tịch.** Nhiều người tưởng học 4 năm rồi đi làm 3 năm là đủ nộp quốc tịch, nhưng luật Hy Lạp không tính kiểu đó. Đồng hồ 7 năm thường chỉ bắt đầu chạy sau khi bạn chuyển sang thẻ đi làm hoặc thẻ cư trú độc lập khác.
 - **Golden Visa không còn mốc đại trà €250.000 ở Athens nữa.** Mức €250.000 giờ bị bó hẹp vào một số trường hợp đặc biệt như chuyển đổi công năng nhà thương mại hoặc trùng tu di sản.

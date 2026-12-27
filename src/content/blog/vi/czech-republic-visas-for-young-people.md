@@ -12,7 +12,7 @@ Bài này mình tổng hợp theo quy định mới nhất năm 2026 từ Bộ N
 
 - **Tem [Apostille](/vi/blog/apostille-vs-consular-legalization/) Việt Nam không dùng được ở Séc.** Dù Việt Nam đã tham gia Công ước Apostille từ 11/9/2026, Séc (giống Đức và Áo) đã gửi phản đối, nên giấy tờ cấp tại Việt Nam nộp vào Séc vẫn phải **hợp pháp hóa lãnh sự** theo cách cũ.
 - **Không có [Working Holiday Visa](/vi/blog/what-is-working-holiday-visa/) cho người Việt.**
-- **Chương trình Digital Nomad của Séc không mở cho hộ chiếu Việt Nam.** Diện xét nhanh dành cho chuyên gia IT và marketing làm việc từ xa này hiện chỉ áp dụng cho một nhóm quốc tịch được chỉ định (như Mỹ, Anh, Canada, Úc, Nhật, Hàn Quốc, Đài Loan hay Singapore), không bao gồm Việt Nam.
+- **Chương trình Digital Nomad của Séc không áp dụng cho hộ chiếu Việt Nam.** Diện xét nhanh dành cho chuyên gia IT và marketing làm việc từ xa này hiện chỉ áp dụng cho một nhóm quốc tịch được chỉ định (như Mỹ, Anh, Canada, Úc, Nhật, Hàn Quốc, Đài Loan hay Singapore), không bao gồm Việt Nam.
 - **Thời gian du học không tính đủ 100% vào thường trú nhân.** Khi cộng dồn để đạt mốc 5 năm xin thường trú (*trvalý pobyt*), thời gian ở bằng thẻ du học chỉ được tính **một nửa (50%)**, tức 2 năm học mới tính thành 1 năm.
 
 ## 2. Đường đi làm: Employee Card và EU Blue Card

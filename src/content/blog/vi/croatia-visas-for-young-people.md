@@ -10,7 +10,7 @@ Mình tổng hợp lại theo luật mới nhất năm 2026 từ Bộ Nội vụ
 
 ## 1. Hiểu nhầm phổ biến
 
-- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Chưa mở cho Việt Nam.
+- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Chưa áp dụng cho Việt Nam.
 - **Digital Nomad không dẫn tới định cư:** Luật mới cho ở tối đa **18 tháng** (tăng từ 12 tháng cũ), nhưng không cộng năm lên PR hay quốc tịch. Hết hạn phải đợi **6 tháng** mới nộp lại được.
 - **Vào EU và Schengen rồi:** Croatia đã gia nhập cả [EU lẫn Schengen](/vi/blog/eu-eea-schengen-difference/) từ năm 2023, đi lại châu Âu rất tiện.
 - **Dùng được tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Croatia không phản đối Việt Nam, nên từ sau 11/9/2026 giấy tờ đi gọn hơn trước nhiều.

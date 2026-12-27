@@ -43,7 +43,7 @@ Diện duy nhất có thẻ thường trú **PRS (10 năm, gia hạn thêm 10 n�
 
 Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/) và [song tịch](/vi/blog/how-dual-citizenship-works/).
 
-- **Thường trú nhân (PR):** **Đóng** với lao động đi làm hưởng lương; chỉ mở cho nhà đầu tư FDI đạt ngưỡng *PRS* bên trên.
+- **Thường trú nhân (PR):** **Đóng** với lao động đi làm hưởng lương; chỉ áp dụng cho nhà đầu tư FDI đạt ngưỡng *PRS* bên trên.
 - **Quốc tịch:**
   - Diện thường (Điều 6): Ở cộng dồn **11 năm trong vòng 14 năm** trước **12 tháng cuối ở liên tục** (tổng khoảng **12 năm**).
   - Kết hôn với công dân Ấn Độ: **7 năm** cư trú thông thường tại Ấn Độ.
@@ -55,6 +55,6 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 
 1. Nếu đi diện **Employment Visa (`E`)**, nhớ đăng ký **e-FRRO trong 14 ngày** sau khi hạ cánh để tránh phạt.
 2. Vợ/chồng đi kèm muốn đi làm thì chuẩn bị sẵn phương án xin **visa `E` riêng** đạt chuẩn 25.000 USD/năm.
-3. Đừng tính chuyện ở lâu tự lên PR hay giữ song tịch vì luật Ấn Độ không mở cho lao động thông thường.
+3. Đừng tính chuyện ở lâu tự lên PR hay giữ song tịch vì luật Ấn Độ không có lộ trình này cho lao động thông thường.
 
 Tra cứu thêm tại [indianvisaonline.gov.in](https://indianvisaonline.gov.in/evisa/tvoa.html) và [mha.gov.in](https://www.mha.gov.in/).

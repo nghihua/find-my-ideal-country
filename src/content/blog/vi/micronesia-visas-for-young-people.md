@@ -4,7 +4,7 @@ description: "Visa Micronesia 2026: VN miễn visa 30 ngày; chưa dùng Apostil
 pubDate: 2026-12-26T15:33:11+07:00
 ---
 
-Liên bang Micronesia (FSM) dùng đồng **USD** và rất dễ ghé chơi ngắn ngày: **hộ chiếu Việt Nam được [miễn visa](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) 30 ngày** (gia hạn tối đa 90 ngày). Nhưng nếu định tính chuyện ở lâu dài thì gần như không có lộ trình định cư diện thường: **chưa dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/)**, **chưa có thẻ thường trú (PR) phổ thông**, và **nhập tịch chỉ mở cho vợ/chồng hoặc con của công dân FSM**.
+Liên bang Micronesia (FSM) dùng đồng **USD** và rất dễ ghé chơi ngắn ngày: **hộ chiếu Việt Nam được [miễn visa](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/) 30 ngày** (gia hạn tối đa 90 ngày). Nhưng nếu định tính chuyện ở lâu dài thì gần như không có lộ trình định cư diện thường: **chưa dùng tem [Apostille](/vi/blog/apostille-vs-consular-legalization/)**, **chưa có thẻ thường trú (PR) phổ thông**, và **nhập tịch chỉ áp dụng cho vợ/chồng hoặc con của công dân FSM**.
 
 Số liệu bên dưới mình tra từ [fsmembassy.fm](https://fsmembassy.fm/fsm-immigration-regulations/), [fsmlaw.org](https://www.fsmlaw.org/fsm/code/title50/), [cfsm.gov.fm](https://www.cfsm.gov.fm/) và [hcch.net](https://www.hcch.net/en/instruments/conventions/status-table/?cid=41) (tỷ giá cuối tháng 12/2026: 1 USD ≈ 25.701–26.100 VND).
 
@@ -34,7 +34,7 @@ Số liệu bên dưới mình tra từ [fsmembassy.fm](https://fsmembassy.fm/fs
 Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permanent-residence-vs-citizenship/).
 
 - **Thường trú nhân:** Luật Di trú (50 FSMC) **chưa có thẻ PR phổ thông** (các thẻ tạm trú tối đa 1 năm/lần).
-- **Quốc tịch (7 FSMC § 204):** Cần **5 năm cư trú hợp pháp**, đỗ bài thi **ngôn ngữ bản địa**, được Quốc hội và Tổng thống duyệt. Tuy nhiên, diện này **chỉ áp dụng cho vợ/chồng hoặc con của công dân FSM**, không mở cho lao động nước ngoài độc lập.
+- **Quốc tịch (7 FSMC § 204):** Cần **5 năm cư trú hợp pháp**, đỗ bài thi **ngôn ngữ bản địa**, được Quốc hội và Tổng thống duyệt. Tuy nhiên, diện này **chỉ áp dụng cho vợ/chồng hoặc con của công dân FSM**, không áp dụng cho lao động nước ngoài độc lập.
 - **[Song tịch](/vi/blog/how-dual-citizenship-works/):** **Được phép** sau tu chính Hiến pháp 2023 và Luật **P.L. 23-140** (cuối năm 2024).
 
 ## Tóm gọn cho ai lười đọc

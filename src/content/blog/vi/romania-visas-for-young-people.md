@@ -24,7 +24,7 @@ Từ tháng 8/2026, Romania bỏ giấy phép giấy cũ (*aviz de angajare*) v�
   - **Điều kiện:** Hợp đồng từ 6 tháng, bằng đại học (dân IT có **3 năm kinh nghiệm trong 7 năm gần nhất** thay bằng được).
   - **Lợi thế:** **Không bị hạn ngạch**, không phải [xét thị trường lao động](/vi/blog/what-is-employer-sponsorship-and-lmt/), thẻ cấp tới **3 năm** và tính 100% vào PR.
 - **Lao động thường (D/AM2):**
-  - Năm 2026 hạn ngạch giảm xuống còn **90.000 suất**, chỉ mở cho ngành nằm trong danh sách thiếu nhân lực.
+  - Năm 2026 hạn ngạch giảm xuống còn **90.000 suất**, chỉ áp dụng cho ngành nằm trong danh sách thiếu nhân lực.
   - Lương tối thiểu quốc gia từ 1/7/2026 là **4.325 RON/tháng (~€809, ~22,4 triệu VND)**.
   - Luật mới bắt công ty ký hợp đồng song ngữ và lo khóa học tiếng Romania hội nhập 6 tháng; người lao động cũng hạn chế đổi chủ trong 6 tháng đầu.
 

@@ -310,8 +310,6 @@ const VISA_FIT_ICONS: Record<VisaFitTone, { icon: string; color: string }> = {
   neutral: { icon: 'fa-solid fa-circle-question', color: 'text-[#80868b]' },
 };
 
-const VISA_DIM_KEYS = new Set(['visa', 'settlement', 'visaLanguage', 'partnerWork']);
-
 function escapeHtml(value: string): string {
   return value
     .replace(/&/g, '&amp;')
@@ -354,25 +352,79 @@ function buildFitPanelHTML(data: CountryData): string {
     priorityAnswer && priorityAnswer !== 'no-preference'
       ? t(`fit.priority.${priorityAnswer}` as Parameters<typeof t>[0])
       : undefined;
-  const candidateRows = visaItems.length
-    ? fit.dimensionResults.filter((row) => !VISA_DIM_KEYS.has(row.key))
-    : fit.dimensionResults;
-  const weakest = [...candidateRows]
-    .filter((row) => row.max > 0 && row.score / row.max < 0.6)
-    .filter((row) => row.key !== 'priority' || priorityLabel)
-    // A mean can hide an individual failure (e.g. social rights averaging a
-    // must-have tier-2 LGBTQ+ record up to 6/10) — surface those too. Exclude
-    // 'visa' where multiple selected routes are OR-alternatives (best route wins).
-    .concat(
-      [...candidateRows].filter(
-        (row) =>
-          row.key !== 'visa' &&
-          (row.parts ?? []).some((p) => p.bad) &&
-          row.score / row.max >= 0.6,
-      ),
-    )
-    .sort((a, b) => a.score / a.max - b.score / b.max)
-    .slice(0, 3);
+  const scoredRows = fit.dimensionResults.filter(
+    (row) => row.max > 0 && (row.key !== 'priority' || priorityLabel),
+  );
+  const totalScoreRaw = scoredRows.reduce((sum, row) => sum + row.score, 0);
+  const totalMaxRaw = scoredRows.reduce((sum, row) => sum + row.max, 0);
+  const formatPts = (value: number): string =>
+    Number.isInteger(value) ? String(value) : value.toFixed(1).replace(/\.0$/, '');
+  const scoreSummary = {
+    score: formatPts(Math.round(totalScoreRaw * 10) / 10),
+    max: formatPts(Math.round(totalMaxRaw * 10) / 10),
+    count: scoredRows.length,
+  };
+  const labelForRow = (row: (typeof scoredRows)[number]): string =>
+    row.key === 'priority' && priorityLabel
+      ? priorityLabel
+      : t((FIT_DIM_LABELS[row.key] ?? `fit.dim.${row.key}`) as Parameters<typeof t>[0]);
+  const barColorForRatio = (ratio: number): string =>
+    ratio >= 0.8 ? 'bg-[#34a853]' : ratio >= 0.6 ? 'bg-[#fbbc04]' : 'bg-[#ea4335]';
+
+  const allRowsSorted = [...scoredRows].sort(
+    (a, b) => b.score / b.max - a.score / a.max || b.max - a.max,
+  );
+
+  const renderDimDetail = (row: (typeof scoredRows)[number]): string => {
+    const isVisaRow =
+      row.key === 'visa' ||
+      row.key === 'settlement' ||
+      row.key === 'visaLanguage' ||
+      row.key === 'partnerWork';
+    if (isVisaRow && visaItems.length) return '';
+    if (row.key === 'climate' && row.parts?.length) {
+      const climateLabel = t(
+        (FIT_DIM_LABELS[row.parts[0].key] ??
+          'badge.climate.default') as Parameters<typeof t>[0],
+      );
+      return t('fit.climate.actual', { climate: climateLabel });
+    }
+    if (isVisaRow && row.parts?.some((p) => p.bad)) {
+      const flaggedParts = row.parts.filter((p) => p.bad);
+      const gates = new Map<string, string[]>();
+      for (const p of flaggedParts) {
+        const cause = 'flag' in p && p.flag ? p.flag : 'missing';
+        const itemLabel = t(
+          (FIT_DIM_LABELS[p.key] ?? `fit.dim.${p.key}`) as Parameters<typeof t>[0],
+        );
+        gates.set(cause, [...(gates.get(cause) ?? []), itemLabel]);
+      }
+      const difficulty = flaggedParts.find((p) => p.fallback)?.fallback;
+      const causeText = [...gates.entries()]
+        .map(([cause, items]) =>
+          t(
+            (cause === 'missing'
+              ? 'fit.visa.missing'
+              : `fit.visa.flag.${cause}`) as Parameters<typeof t>[0],
+            { items: items.join(' · ') },
+          ),
+        )
+        .join(' · ');
+      return (
+        causeText +
+        (difficulty
+          ? ` (${t('fit.visa.generalDifficulty', { difficulty: localizedFactorLabel(difficulty) })})`
+          : '')
+      );
+    }
+    const flagged = (row.parts ?? [])
+      .filter((p) => p.bad)
+      .map((p) =>
+        t((FIT_DIM_LABELS[p.key] ?? `fit.dim.${p.key}`) as Parameters<typeof t>[0]),
+      )
+      .join(' · ');
+    return flagged ? t('fit.env.flagged', { items: flagged }) : '';
+  };
 
   return `
     <section id="fit-card" data-percent="${fit.matchPercent}" class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 space-y-3 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
@@ -381,7 +433,7 @@ function buildFitPanelHTML(data: CountryData): string {
           <h3 class="font-display font-medium text-xs uppercase tracking-wider text-[#1a73e8] flex items-center gap-2">
             <i class="fa-solid fa-bullseye text-[#1a73e8]"></i> ${t('fit.title')}
           </h3>
-          <p class="text-[10px] text-[#5f6368] mt-0.5">${t('fit.subtitle')}</p>
+          <p class="text-[10px] text-[#5f6368] mt-0.5 tabular-nums">${t('fit.subtitle', scoreSummary)}</p>
         </div>
         <span class="${band.bg} ${band.text} text-sm font-semibold rounded-full px-3 py-1 shrink-0">${fit.matchPercent}%</span>
       </div>
@@ -432,74 +484,32 @@ function buildFitPanelHTML(data: CountryData): string {
       }
 
       ${
-        weakest.length
+        allRowsSorted.length > 0
           ? `
-      <div class="space-y-1.5">
+      <div class="space-y-2 pt-1">
         <div class="text-[10px] font-semibold uppercase tracking-wider text-[#5f6368] flex items-center gap-1.5">
-          <i class="fa-solid fa-gauge-simple-high text-[#5f6368]"></i> ${t(visaItems.length ? 'fit.mismatchesOtherTitle' : 'fit.mismatchesTitle')}
+          <i class="fa-solid fa-chart-simple text-[#5f6368]"></i> ${t('fit.breakdownTitle')}
         </div>
         <div class="space-y-2">
-          ${weakest
+          ${allRowsSorted
             .map((row) => {
-              let detail = '';
-              if (row.key === 'climate' && row.parts?.length) {
-                const climateLabel = t(
-                  (FIT_DIM_LABELS[row.parts[0].key] ??
-                    'badge.climate.default') as Parameters<typeof t>[0],
-                );
-                detail = t('fit.climate.actual', { climate: climateLabel });
-              } else if ((row.key === 'visa' || row.key === 'settlement' || row.key === 'visaLanguage' || row.key === 'partnerWork') && row.parts?.some((p) => p.bad)) {
-                const flaggedParts = row.parts.filter((p) => p.bad);
-                // Flagged paths group by cause: a personalized gate (passport/
-                // age/income) explains the exclusion; otherwise the cause is
-                // the generic visaFit fallback.
-                const gates = new Map<string, string[]>();
-                for (const p of flaggedParts) {
-                  const cause = 'flag' in p && p.flag ? p.flag : 'missing';
-                  const itemLabel = t(
-                    (FIT_DIM_LABELS[p.key] ??
-                      `fit.dim.${p.key}`) as Parameters<typeof t>[0],
-                  );
-                  gates.set(cause, [...(gates.get(cause) ?? []), itemLabel]);
-                }
-                const difficulty = flaggedParts.find(
-                  (p) => p.fallback,
-                )?.fallback;
-                const causeText = [...gates.entries()]
-                  .map(([cause, items]) =>
-                    t(
-                      (cause === 'missing'
-                        ? 'fit.visa.missing'
-                        : `fit.visa.flag.${cause}`) as Parameters<typeof t>[0],
-                      { items: items.join(' · ') },
-                    ),
-                  )
-                  .join(' · ');
-                detail =
-                  causeText +
-                  (difficulty
-                    ? ` (${t('fit.visa.generalDifficulty', { difficulty: localizedFactorLabel(difficulty) })})`
-                    : '');
-              } else {
-                const flagged = (row.parts ?? [])
-                  .filter((p) => p.bad)
-                  .map((p) =>
-                    t(
-                      (FIT_DIM_LABELS[p.key] ??
-                        `fit.dim.${p.key}`) as Parameters<typeof t>[0],
-                    ),
-                  )
-                  .join(' · ');
-                if (flagged) detail = t('fit.env.flagged', { items: flagged });
-              }
+              const ratio = row.score / row.max;
+              const barColor = barColorForRatio(ratio);
+              const scoreColor =
+                ratio >= 0.8
+                  ? 'text-[#137333]'
+                  : ratio >= 0.6
+                    ? 'text-[#b06000]'
+                    : 'text-[#c5221f]';
+              const detail = renderDimDetail(row);
               return `
             <div>
               <div class="flex items-center justify-between text-[11px] mb-0.5">
-                <span class="text-[#3c4043]">${row.key === 'priority' && priorityLabel ? priorityLabel : t((FIT_DIM_LABELS[row.key] ?? `fit.dim.${row.key}`) as Parameters<typeof t>[0])}</span>
-                <span class="text-[#5f6368] tabular-nums">${Math.round(row.score)}/${Math.round(row.max)}</span>
+                <span class="text-[#3c4043]">${labelForRow(row)}</span>
+                <span class="${scoreColor} font-medium tabular-nums">${formatPts(Math.round(row.score * 10) / 10)}/${formatPts(row.max)}</span>
               </div>
               <div class="h-1 rounded-full bg-[#f1f3f4] overflow-hidden">
-                <div class="h-full bg-[#ea4335]" style="width:${Math.round((row.score / row.max) * 100)}%"></div>
+                <div class="h-full ${barColor}" style="width:${Math.round(ratio * 100)}%"></div>
               </div>
               ${detail ? `<p class="text-[10px] text-[#ea4335] mt-0.5">${detail}</p>` : ''}
             </div>`;

@@ -12,7 +12,7 @@ Số liệu bên dưới mình tra từ [mfa.gov.mk](https://www.mfa.gov.mk/), [
 
 - **Bắc Macedonia có Digital Nomad Visa ~€1.200/tháng:** Chưa. Đề xuất từng nêu từ 2021 đến nay vẫn chưa thành luật chính thức.
 - **Hộ chiếu Việt Nam được miễn visa:** Mặc định cần xin visa loại C trước. Ngoại lệ: nếu bạn giữ **visa dán nhập cảnh nhiều lần còn hạn của Schengen (C), Mỹ, Anh hoặc Canada** (hoặc thẻ cư trú EU/Schengen, còn hạn ít nhất 5 ngày sau khi rời đi) thì được miễn visa tối đa **15 ngày/lượt** (tổng 90/180 ngày).
-- **Mua nhà €40.000 để xin cư trú:** Diện này **chỉ mở cho công dân EU và OECD**, không áp dụng cho Việt Nam và không lên PR.
+- **Mua nhà €40.000 để xin cư trú:** Diện này **chỉ áp dụng cho công dân EU và OECD**, không áp dụng cho Việt Nam và không lên PR.
 - **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Không có.
 - **Tem [Apostille](/vi/blog/apostille-vs-consular-legalization/):** Bắc Macedonia tham gia Công ước Apostille từ 1993 và không phản đối Việt Nam, nên từ sau 11/9/2026 giấy tờ hai nước dùng tem Apostille trực tiếp được luôn.
 
@@ -38,7 +38,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 Bắc Macedonia hợp với người muốn **lập công ty `DOO/DOOEL` vốn €5.000** chi phí sinh hoạt thấp để lấy **PR 5 năm**, nhưng chưa có Digital Nomad chính thức và nhập tịch vẫn hạn chế song tịch.
 
 1. Có visa dán nhiều lần của Schengen/Mỹ/Anh/Canada thì bạn được vào Bắc Macedonia khảo sát tối đa **15 ngày/lượt**.
-2. Đừng tính phương án mua nhà €40.000 vì không mở cho hộ chiếu Việt Nam.
+2. Đừng tính phương án mua nhà €40.000 vì không áp dụng cho hộ chiếu Việt Nam.
 3. Muốn giữ hộ chiếu Việt Nam thì dừng ở bậc **PR 5 năm**.
 
 Tra cứu thêm tại [mfa.gov.mk](https://www.mfa.gov.mk/) và [av.gov.mk](https://av.gov.mk/).

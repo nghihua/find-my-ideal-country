@@ -11,7 +11,7 @@ Có khi nào bạn đọc quy định thấy một nước có **Digital Nomad V
 Trong luật xuất nhập cảnh, **đối ứng** nghĩa là **nước A chỉ cấp quyền lợi X cho công dân nước B nếu nước B cũng cấp quyền lợi tương đương cho công dân nước A**.
 
 Quyền lợi này không chỉ là miễn visa du lịch mà còn áp dụng cho nhiều loại thẻ khác:
-- **Working Holiday:** Hầu như nước nào cũng ký **song phương**. Vì vậy Úc (462) hay New Zealand mở cho Việt Nam, còn Canada, Nhật, Anh, Pháp, Đức thì chưa.
+- **Working Holiday:** Hầu như nước nào cũng ký **song phương**. Vì vậy Úc (462) hay New Zealand áp dụng cho Việt Nam, còn Canada, Nhật, Anh, Pháp, Đức thì chưa.
 - **Digital Nomad Visa (một số nước):** Ví dụ sắc lệnh **EO 86** của Philippines ghi rõ muốn xin diện này thì nước gốc của bạn cũng phải có diện tương tự cho công dân Philippines. **Nhật Bản** thì giới hạn Digital Nomad cho các nước được miễn visa ngắn hạn và có hiệp định tránh đánh thuế hai lần.
 - **Thẻ thường trú (PR) kết hôn hoặc hạn ngạch:** Như ở **Philippines**, cả diện kết hôn **13(a)** lẫn **13 Quota** đều đòi đối ứng. Vì Việt Nam thường bị xếp chưa đối ứng tương đương, vợ/chồng người Việt kết hôn với công dân Philippines hay phải nhận thẻ cư trú tạm **TRV** gia hạn từng năm thay vì lên thẳng PR 13(a).
 

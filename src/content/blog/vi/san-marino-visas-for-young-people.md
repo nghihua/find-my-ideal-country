@@ -11,7 +11,7 @@ Số liệu bên dưới mình tra từ [esteri.sm](https://www.esteri.sm/), [go
 ## 1. Hiểu nhầm phổ biến
 
 - **San Marino có visa du lịch riêng:** Không. Vì nằm hoàn toàn trong lãnh thổ Ý và không có sân bay riêng, hộ chiếu Việt Nam phải xin **visa Schengen (loại C)** qua Ý để quá cảnh và nhập cảnh (ở chung đồng hồ **90/180 ngày**; ở San Marino trên 30 ngày phải đăng ký giấy phép tạm trú tại *Gendarmeria*; xem thêm [phân biệt miễn visa, e-Visa và visa tại sân bay](/vi/blog/visa-free-vs-evisa-vs-visa-on-arrival/)).
-- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Không có cho Việt Nam (chỉ mở cho một số nước như Úc, Canada, Nhật).
+- **[Working Holiday](/vi/blog/what-is-working-holiday-visa/):** Không có cho Việt Nam (chỉ áp dụng cho một số nước như Úc, Canada, Nhật).
 - **[Digital Nomad Visa](/vi/blog/what-is-digital-nomad-visa/):** Không có.
 - **Giấy tờ Việt Nam dùng được [Apostille](/vi/blog/apostille-vs-consular-legalization/) không:** Có. San Marino tham gia từ năm 1995 và không phản đối Việt Nam sau ngày 11/9/2026.
 

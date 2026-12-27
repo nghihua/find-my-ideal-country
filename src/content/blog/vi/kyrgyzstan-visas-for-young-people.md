@@ -42,7 +42,7 @@ Xem thêm phân biệt [thường trú nhân và quốc tịch](/vi/blog/permane
 
 ## Tóm gọn cho ai lười đọc
 
-Đừng nhầm thông tin trên mạng về miễn visa hay *Digital Nomad* của Kyrgyzstan vì cả hai đều chưa mở cho hộ chiếu Việt Nam. Hướng hợp pháp hiện tại là **Giấy phép thống nhất có chủ bảo lãnh** hoặc **visa đầu tư từ 10 triệu KGS**.
+Đừng nhầm thông tin trên mạng về miễn visa hay *Digital Nomad* của Kyrgyzstan vì cả hai đều chưa áp dụng cho hộ chiếu Việt Nam. Hướng hợp pháp hiện tại là **Giấy phép thống nhất có chủ bảo lãnh** hoặc **visa đầu tư từ 10 triệu KGS**.
 
 1. Xin trước **e-Visa** online trên [evisa.e-gov.kg](https://evisa.e-gov.kg/) khi đi du lịch khảo sát.
 2. Hồ sơ bằng cấp/khai sinh chỉ cần tem **Apostille** của Việt Nam.

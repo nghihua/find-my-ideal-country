@@ -1,6 +1,6 @@
 ---
 title: "Visa Peru cho người trẻ muốn định cư"
-description: "Visa Peru 2026: Rentista $1.000/tháng lên PR 3 năm miễn thi tiếng, vợ/chồng đi làm tự do; Digital Nomad chưa mở, quốc tịch sắp tăng từ 2 lên 5 năm."
+description: "Visa Peru 2026: Rentista $1.000/tháng lên PR 3 năm miễn thi tiếng, vợ/chồng đi làm tự do; Digital Nomad chưa triển khai, quốc tịch sắp tăng từ 2 lên 5 năm."
 pubDate: 2026-12-25T13:04:13+07:00
 ---
 

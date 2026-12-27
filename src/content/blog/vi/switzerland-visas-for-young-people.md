@@ -22,7 +22,7 @@ Với người ngoài EU/EFTA, toàn liên bang Thụy Sĩ chỉ cấp tổng c�
 - **4.500 thẻ B** (cư trú dài hạn).
 - **4.000 thẻ L** (cư trú ngắn hạn).
 
-Số suất này được chia về 26 bang theo từng quý. Bạn không thể tự nộp đơn xin visa lao động mà phải do **công ty Thụy Sĩ đứng ra bảo lãnh**, thường chỉ mở cho các vị trí quản lý, chuyên gia hoặc nhân sự kỹ thuật cao thật sự khó tìm trong khối EU/EFTA.
+Số suất này được chia về 26 bang theo từng quý. Bạn không thể tự nộp đơn xin visa lao động mà phải do **công ty Thụy Sĩ đứng ra bảo lãnh**, thường chỉ áp dụng cho các vị trí quản lý, chuyên gia hoặc nhân sự kỹ thuật cao thật sự khó tìm trong khối EU/EFTA.
 
 ## 3. Du học (visa Type D)
 
