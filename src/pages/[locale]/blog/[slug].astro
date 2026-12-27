@@ -133,6 +133,7 @@ const jsonLd = [
   ogType="article"
   articlePublishedTime={publishedIso}
   articleModifiedTime={modifiedIso}
+  markdownHref={`/${locale}/blog/${slug}.md`}
 >
     <GuideNav locale={locale} switchPath={hasOtherLocale ? `blog/${slug}/` : 'blog/'} />
 

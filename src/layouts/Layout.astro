@@ -28,6 +28,8 @@ interface Props {
   articlePublishedTime?: string;
   /** ISO date string for article:modified_time when ogType is 'article'. */
   articleModifiedTime?: string;
+  /** Optional relative/absolute URL of the clean Markdown mirror for AI agents. */
+  markdownHref?: string;
 }
 
 // Localized document head: <html lang>, <title>, and meta description resolve
@@ -40,6 +42,7 @@ const {
   ogType = 'website',
   articlePublishedTime,
   articleModifiedTime,
+  markdownHref,
 } = Astro.props;
 const canonicalPath = Astro.props.canonicalPath ?? `${locale}/`;
 const canonicalUrl = new URL(canonicalPath, Astro.site).href;
@@ -89,6 +92,9 @@ const jsonLd = JSON.stringify(jsonLdObjects.length === 1 ? jsonLdObjects[0] : js
       <link rel="alternate" hreflang="x-default" href={new URL(canonicalPath.replace(/^[^/]+/, 'en'), Astro.site).href}>
     )}
     <link rel="alternate" type="application/rss+xml" title={`Tui đi đâu (${locale.toUpperCase()})`} href={rssHref}>
+    {markdownHref && (
+      <link rel="alternate" type="text/markdown" href={new URL(markdownHref, Astro.site).href}>
+    )}
     <!-- Favicon set (public/): SVG mark first (modern browsers), ICO/PNG
          fallbacks, iOS icon, and the PWA manifest shared with android-chrome. -->
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">

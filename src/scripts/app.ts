@@ -21,6 +21,7 @@ import { showToast } from './toast';
 import { countrySlug } from './countrySlug';
 import { initAuthorModal } from './author';
 import { watchScrollFade } from './scrollAffordance';
+import { initWebMcp, showCompareDeepLinkModal } from './webmcp';
 import { initLocale, localeFromDocument, getLocale, t } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
 import { loadContentLocale } from '../data/content';
@@ -176,6 +177,17 @@ window.addEventListener('load', async () => {
   if (openQuizParam === '1' || openQuizParam === 'true') {
     openQuiz();
   }
+  const compareParam = params.get('compare');
+  if (compareParam) {
+    const catalog = getAllGlobalCountries(getLocale());
+    const compareCountries = compareParam
+      .split(',')
+      .map((s) => s.trim().toLowerCase())
+      .map((slug) => catalog.find((c) => countrySlug(c.name) === slug))
+      .filter((c): c is CountryData => Boolean(c));
+    if (compareCountries.length >= 2) showCompareDeepLinkModal(compareCountries);
+  }
+  initWebMcp();
 
   // Event listeners
   document.getElementById('close-panel-btn')!.addEventListener('click', closeCountryPanel);
