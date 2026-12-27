@@ -97,7 +97,7 @@ export function renderVisaSettlementCard(
   }).join('');
 
   return `
-    <section class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 space-y-3.5 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
+    <section id="dossier-visa-card" class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 space-y-3.5 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
       <div class="flex items-center justify-between gap-3 flex-wrap">
         <h3 class="font-display font-medium text-xs uppercase tracking-wider text-[#1a73e8] flex items-center gap-2">
           <i class="fa-solid fa-passport text-[#1a73e8]" aria-hidden="true"></i>

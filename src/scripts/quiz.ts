@@ -853,12 +853,13 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
 
   const practical = country.practical;
   const vp = country.visaProfile;
-  const settlementGoal = typeof activeAnswers.settlementGoal === 'string' && activeAnswers.settlementGoal !== 'no-preference'
-    ? activeAnswers.settlementGoal
-    : undefined;
-  const wantsLongTermSettlement = settlementGoal === 'pr'
-    || settlementGoal === 'citizenship-dual'
-    || settlementGoal === 'citizenship-any';
+  const settlementGoals = selectedValues('settlementGoal');
+  const wantsShortTerm = settlementGoals.includes('short-term');
+  const wantsPr = settlementGoals.includes('pr');
+  const wantsCitizenshipDual = settlementGoals.includes('citizenship-dual');
+  const wantsCitizenshipAny = settlementGoals.includes('citizenship-any');
+  const wantsCitizenship = wantsCitizenshipDual || wantsCitizenshipAny;
+  const wantsLongTermSettlement = wantsPr || wantsCitizenship;
 
   // 'residency' means the user already holds the right to live there; there is
   // no route data to score. With multiple routes selected, the best route wins.
@@ -888,15 +889,16 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       const rs: string[] = [];
       let flag: VisaFlag | undefined;
       let fallbackDifficulty: string | undefined;
+      let routeScored = false;
 
       if (vp) {
         const routeKey = ans as ProVisaRouteKey;
         const detail = vp.routes[routeKey];
         if (detail && detail.status !== 'unknown') {
           scored = true;
+          routeScored = true;
           if (detail.status === 'closed') {
             score = 0;
-            rs.push(t('reason.visa.closed'));
             flag = 'closed';
           } else {
             score = detail.status === 'available' ? 10 : 6;
@@ -909,7 +911,6 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
                 if (!scheme.partners.includes(passport)) {
                   score = 0;
                   rs.length = 0;
-                  rs.push(t('reason.visa.passportClosed'));
                   flag = 'passport';
                 } else {
                   const band = AGE_BAND_RANGES[ageBand ?? ''];
@@ -920,7 +921,6 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
                     if (tooOld || tooYoung) {
                       score = 0;
                       rs.length = 0;
-                      rs.push(t(tooOld ? 'reason.visa.tooOld' : 'reason.visa.underAge'));
                       flag = 'age';
                     }
                   }
@@ -934,16 +934,14 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
               && INCOME_BAND_FLOORS[incomeBand] < detail.incomeFloorUsd) {
               score = 1;
               rs.length = 0;
-              rs.push(t('reason.visa.incomeShort'));
               flag = 'income';
             }
 
-            // Remote route-to-goal cap: dead-end nomad visas cap at 5 when the
-            // user explicitly wants PR or citizenship.
-            if (ans === 'remote' && score > 5 && wantsLongTermSettlement && detail.countsTowardPr === false) {
+            // Remote route-to-goal cap: dead-end nomad visas cap at 5 only when
+            // the user wants long-term settlement without also keeping short-term open.
+            if (ans === 'remote' && score > 5 && wantsLongTermSettlement && !wantsShortTerm && detail.countsTowardPr === false) {
               score = 5;
               rs.length = 0;
-              rs.push(t('reason.visa.noPrAccrual'));
               flag = 'noPrAccrual';
             }
           }
@@ -963,12 +961,12 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
           score = route === 'available' ? 10 : 6;
           rs.push(route === 'available' ? t('reason.visa.available') : t('reason.visa.limited'));
           scored = true;
+          routeScored = true;
           if (ans === 'workingHoliday' && passport && passport !== 'other') {
             const scheme = WORKING_HOLIDAY_SCHEMES[country.name];
             if (scheme?.listStatus === 'official-complete' && scheme.partners && !scheme.partners.includes(passport)) {
               score = 0;
               rs.length = 0;
-              rs.push(t('reason.visa.passportClosed'));
               flag = 'passport';
             }
           }
@@ -978,7 +976,6 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
               && INCOME_BAND_FLOORS[incomeBand] < fact.incomeFloorUsd) {
               score = 1;
               rs.length = 0;
-              rs.push(t('reason.visa.incomeShort'));
               flag = 'income';
             }
           }
@@ -986,15 +983,18 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
           score = practical.visaFit === 'easy' ? 10 : practical.visaFit === 'moderate' ? 6 : 2;
           fallbackDifficulty = practical.visaFit;
           scored = true;
+          routeScored = true;
         }
       }
 
-      visaParts.push({
-        key: ans,
-        bad: score < 6,
-        fallback: fallbackDifficulty,
-        flag,
-      });
+      if (routeScored) {
+        visaParts.push({
+          key: ans,
+          bad: score < 6,
+          fallback: fallbackDifficulty,
+          flag,
+        });
+      }
       if (score > bestScore) { bestScore = score; bestReasons = rs; }
     }
     if (scored) {
@@ -1019,44 +1019,47 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       return 3;
     };
 
-    if (settlementGoal === 'pr') {
+    const candidates: { score: number; flag?: VisaFlag; reason?: string }[] = [];
+
+    if (wantsPr) {
       if (s.prFeasibility === 'closed') {
-        sScore = 0;
-        sFlag = 'closed';
+        candidates.push({ score: 0, flag: 'closed' });
       } else if (s.prFeasibility === 'selective-or-quota') {
-        sScore = 3;
-        sFlag = 'prSelective';
-        reasons.push(t('reason.visa.prSelective'));
+        candidates.push({ score: 3, flag: 'prSelective' });
       } else if (s.prFeasibility === 'clear') {
         const effYears = s.prYearsFastTrack !== undefined && s.prYearsFastTrack <= 3
           ? s.prYearsFastTrack
           : s.prYearsStandard;
-        if (effYears === undefined || effYears <= 5) sScore = 10;
-        else if (effYears <= 8) sScore = 7;
-        else sScore = 4;
-        reasons.push(t('reason.visa.prClear'));
+        const prScore = (effYears === undefined || effYears <= 5) ? 10 : effYears <= 8 ? 7 : 4;
+        candidates.push({ score: prScore, reason: prScore >= 7 ? t('reason.visa.prClear') : undefined });
       }
-    } else if (settlementGoal === 'citizenship-dual' || settlementGoal === 'citizenship-any') {
-      if (s.dualCitizenship === 'unknown' && settlementGoal === 'citizenship-dual') {
-        sScore = undefined;
-      } else if (settlementGoal === 'citizenship-dual' && s.dualCitizenship === 'not-allowed') {
-        sScore = 1;
-        sFlag = 'noDualCitizenship';
-        reasons.push(t('reason.visa.noDualCitizenship'));
-      } else if (settlementGoal === 'citizenship-dual' && s.dualCitizenship === 'restricted') {
-        sScore = Math.min(4, timelineScore(s.citizenshipYearsStandard));
-        sFlag = 'restrictedDualCitizenship';
-        reasons.push(t('reason.visa.restrictedDualCitizenship'));
+    }
+    if (wantsCitizenship) {
+      // If both dual and renouncing are selected, treat as open to renouncing.
+      const requireDual = wantsCitizenshipDual && !wantsCitizenshipAny;
+      if (s.dualCitizenship === 'unknown' && requireDual) {
+        // Skip unknown dual-citizenship candidate
+      } else if (requireDual && s.dualCitizenship === 'not-allowed') {
+        candidates.push({ score: 1, flag: 'noDualCitizenship' });
+      } else if (requireDual && s.dualCitizenship === 'restricted') {
+        candidates.push({
+          score: Math.min(4, timelineScore(s.citizenshipYearsStandard)),
+          flag: 'restrictedDualCitizenship',
+        });
       } else if (s.prFeasibility === 'selective-or-quota') {
-        sScore = 3;
-        sFlag = 'prSelective';
-        reasons.push(t('reason.visa.prSelective'));
+        candidates.push({ score: 3, flag: 'prSelective' });
       } else if (s.prFeasibility === 'closed') {
-        sScore = 0;
-        sFlag = 'closed';
+        candidates.push({ score: 0, flag: 'closed' });
       } else {
-        sScore = timelineScore(s.citizenshipYearsStandard);
+        candidates.push({ score: timelineScore(s.citizenshipYearsStandard) });
       }
+    }
+
+    if (candidates.length > 0) {
+      const best = candidates.reduce((a, b) => (b.score > a.score ? b : a));
+      sScore = best.score;
+      sFlag = best.flag;
+      if (best.reason) reasons.push(best.reason);
     }
 
     if (sScore !== undefined) {
@@ -1075,9 +1078,9 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   const visaLang = typeof activeAnswers.visaLanguage === 'string' ? activeAnswers.visaLanguage : undefined;
   if ((visaLang === 'english-only' || visaLang === 'basic-a2') && vp) {
     const s = vp.settlement;
-    const targetGate = settlementGoal === 'pr'
+    const targetGate = wantsPr && !wantsCitizenship
       ? s.prLanguageCefr
-      : (settlementGoal === 'citizenship-dual' || settlementGoal === 'citizenship-any')
+      : wantsCitizenship && !wantsPr
         ? s.citizenshipLanguageCefr
         : (s.prLanguageCefr !== 'unknown' ? s.prLanguageCefr : s.citizenshipLanguageCefr);
     if (targetGate !== 'unknown') {
@@ -1085,7 +1088,7 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       let lFlag: VisaFlag | undefined;
       if (visaLang === 'english-only') {
         if (targetGate === 'none') lScore = 8;
-        else if (targetGate === 'A1' || targetGate === 'A2') lScore = 4;
+        else if (targetGate === 'A1' || targetGate === 'A2') { lScore = 4; lFlag = 'languageGate'; }
         else { lScore = 1; lFlag = 'languageGate'; }
       } else {
         if (targetGate === 'none' || targetGate === 'A1' || targetGate === 'A2') lScore = 8;
@@ -1100,7 +1103,6 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
         max: 8,
         parts: lFlag ? [{ key: 'visaLanguage', bad: true, flag: lFlag }] : undefined,
       });
-      if (lFlag) reasons.push(t('reason.visa.languageGate'));
     }
   }
 
@@ -1118,8 +1120,6 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       parts: pFlag ? [{ key: 'partnerWork', bad: true, flag: pFlag }] : undefined,
     });
     if (sr === 'open') reasons.push(t('reason.visa.spouseOpen'));
-    else if (sr === 'conditional') reasons.push(t('reason.visa.spouseConditional'));
-    else reasons.push(t('reason.visa.spouseClosed'));
   }
   // Language comfort only discriminates when the user NEEDS day-one English
   // ("learn" accepts a barrier, and we have no local-language-learnability
@@ -1184,6 +1184,460 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
   const matchPercent = maxPossible > 0 ? Math.min(100, Math.round((totalScore / maxPossible) * 100)) : 0;
 
   return { score: totalScore, matchPercent, reasons, profileEvidence, dimensionResults };
+}
+
+export type VisaFitTone = 'ok' | 'warn' | 'bad' | 'neutral';
+
+export interface VisaFitItem {
+  tone: VisaFitTone;
+  label: string;
+  program?: string;
+  text: string;
+}
+
+function formatUsdFloor(usd: number): string {
+  return `$${Math.round(usd).toLocaleString('en-US')}`;
+}
+
+/** Builds plain-language, personalized visa & settlement lines for the dossier
+ *  "Fit vs. your quiz answers" card, evaluated against the exact same rules and
+ *  thresholds as `scoreCountry` so verdicts and scores never diverge. */
+export function describeVisaFit(country: CountryData, rawAnswers: QuizAnswers): VisaFitItem[] {
+  const answers = normalizeLegacyAnswers(rawAnswers);
+  const prevActive = activeAnswers;
+  activeAnswers = answers;
+  try {
+    const items: VisaFitItem[] = [];
+    const vp = country.visaProfile;
+    const practical = country.practical;
+    const locale = getLocale();
+
+    const rawVisa = selectedValues('visaPath');
+    const visaRoutes = rawVisa.filter((v) => v !== 'residency') as ProVisaRouteKey[];
+    const settlementGoals = selectedValues('settlementGoal');
+    const wantsShortTerm = settlementGoals.includes('short-term');
+    const wantsPr = settlementGoals.includes('pr');
+    const wantsCitizenshipDual = settlementGoals.includes('citizenship-dual');
+    const wantsCitizenshipAny = settlementGoals.includes('citizenship-any');
+    const wantsCitizenship = wantsCitizenshipDual || wantsCitizenshipAny;
+    const wantsLongTerm = wantsPr || wantsCitizenship;
+
+    // 1. Entry visa routes selected by the user
+    if (rawVisa.includes('residency') && visaRoutes.length === 0) {
+      items.push({
+        tone: 'ok',
+        label: t('fit.visa.labelResidency'),
+        text: t('fit.visa.residencyNote'),
+      });
+    } else if (visaRoutes.length > 0 && (vp || practical)) {
+      const wantsWH = visaRoutes.includes('workingHoliday');
+      const wantsRemote = visaRoutes.includes('remote');
+      const passport =
+        VISA_PERSONALIZATION_ENABLED && wantsWH && typeof answers.passportCountry === 'string'
+          ? answers.passportCountry
+          : undefined;
+      const ageBand =
+        VISA_PERSONALIZATION_ENABLED && wantsWH && typeof answers.ageBand === 'string'
+          ? answers.ageBand
+          : undefined;
+      const incomeBand =
+        VISA_PERSONALIZATION_ENABLED && wantsRemote && typeof answers.incomeBandUsd === 'string'
+          ? answers.incomeBandUsd
+          : undefined;
+
+      const routeItems: VisaFitItem[] = [];
+      for (const routeKey of visaRoutes) {
+        const label = t(`visa.route.${routeKey}` as Parameters<typeof t>[0]);
+        if (vp) {
+          const detail = vp.routes[routeKey];
+          const cleanedProg =
+            routeKey === 'workingHoliday'
+              ? detail?.programLabel?.replace(/\s*\([^)]*\)\s*/g, '').trim()
+              : detail?.programLabel?.trim();
+          const program =
+            cleanedProg &&
+            !/^(working holiday( visa)?|work (&|and) holiday)$/i.test(cleanedProg)
+              ? cleanedProg
+              : undefined;
+
+          if (!detail || detail.status === 'unknown') {
+            routeItems.push({ tone: 'neutral', label, text: t('fit.visa.route.unknown') });
+            continue;
+          }
+          if (detail.status === 'closed') {
+            routeItems.push({ tone: 'bad', label, text: t('fit.visa.route.closed') });
+            continue;
+          }
+
+          // Working Holiday personalized passport & age checks
+          if (routeKey === 'workingHoliday') {
+            const scheme = WORKING_HOLIDAY_SCHEMES[country.name];
+            if (passport && passport !== 'other' && scheme?.listStatus === 'official-complete' && scheme.partners) {
+              const passportName = getLocalizedName(passport, locale);
+              if (!scheme.partners.includes(passport)) {
+                routeItems.push({
+                  tone: 'bad',
+                  label,
+                  program,
+                  text: t('fit.visa.route.whPassportClosed', { passport: passportName }),
+                });
+                continue;
+              }
+              const band = AGE_BAND_RANGES[ageBand ?? ''];
+              if (band && (scheme.ageMin !== undefined || scheme.ageMax !== undefined)) {
+                const [bandLo, bandHi] = band;
+                if (scheme.ageMax !== undefined && bandLo > scheme.ageMax) {
+                  routeItems.push({
+                    tone: 'bad',
+                    label,
+                    program,
+                    text: t('fit.visa.route.whTooOld', { passport: passportName, max: scheme.ageMax }),
+                  });
+                  continue;
+                }
+                if (scheme.ageMin !== undefined && bandHi < scheme.ageMin) {
+                  routeItems.push({
+                    tone: 'bad',
+                    label,
+                    program,
+                    text: t('fit.visa.route.whTooYoung', { passport: passportName, min: scheme.ageMin }),
+                  });
+                  continue;
+                }
+              }
+              routeItems.push({
+                tone: detail.status === 'available' ? 'ok' : 'warn',
+                label,
+                program,
+                text: t('fit.visa.route.whPassportOpen', { passport: passportName }),
+              });
+              continue;
+            }
+            routeItems.push({
+              tone: detail.status === 'available' ? 'ok' : 'warn',
+              label,
+              program,
+              text: t('fit.visa.route.whLimited'),
+            });
+            continue;
+          }
+
+          // Remote income floor check
+          if (
+            routeKey === 'remote' &&
+            detail.incomeFloorUsd !== undefined &&
+            incomeBand &&
+            INCOME_BAND_FLOORS[incomeBand] !== undefined &&
+            INCOME_BAND_FLOORS[incomeBand] < detail.incomeFloorUsd
+          ) {
+            routeItems.push({
+              tone: 'bad',
+              label,
+              program,
+              text: t('fit.visa.route.incomeShort', { amount: formatUsdFloor(detail.incomeFloorUsd) }),
+            });
+            continue;
+          }
+
+          // Does not accrue toward PR when the user specifically wants long-term settlement
+          if (wantsLongTerm && !wantsShortTerm && detail.countsTowardPr === false) {
+            routeItems.push({
+              tone: 'warn',
+              label,
+              program,
+              text:
+                detail.incomeFloorUsd !== undefined
+                  ? t('fit.visa.route.noPrWithFloor', { amount: formatUsdFloor(detail.incomeFloorUsd) })
+                  : t('fit.visa.route.noPr'),
+            });
+            continue;
+          }
+
+          // Post-study work bridge with known months
+          if (routeKey === 'postgradBridge' && detail.postStudyMonths !== undefined) {
+            routeItems.push({
+              tone: detail.status === 'available' ? 'ok' : 'warn',
+              label,
+              program,
+              text: t(
+                detail.status === 'available'
+                  ? 'fit.visa.route.postgradAvailable'
+                  : 'fit.visa.route.postgradLimited',
+                { months: detail.postStudyMonths },
+              ),
+            });
+            continue;
+          }
+
+          // Standard available / limited route (with optional income/salary floor)
+          if (detail.incomeFloorUsd !== undefined) {
+            routeItems.push({
+              tone: detail.status === 'available' ? 'ok' : 'warn',
+              label,
+              program,
+              text: t(
+                detail.status === 'available'
+                  ? 'fit.visa.route.availableWithFloor'
+                  : 'fit.visa.route.limitedWithFloor',
+                { amount: formatUsdFloor(detail.incomeFloorUsd) },
+              ),
+            });
+          } else {
+            routeItems.push({
+              tone: detail.status === 'available' ? 'ok' : 'warn',
+              label,
+              program,
+              text: t(detail.status === 'available' ? 'fit.visa.route.available' : 'fit.visa.route.limited'),
+            });
+          }
+        } else if (practical) {
+          // Tier-B fallback (e.g. Vietnam)
+          const legacyKey =
+            routeKey === 'sponsored'
+              ? 'sponsored'
+              : routeKey === 'remote'
+                ? 'remote'
+                : routeKey === 'workingHoliday' || routeKey === 'postgradBridge'
+                  ? 'mobility'
+                  : undefined;
+          const route = legacyKey ? practical.visaRoutes?.[legacyKey] : undefined;
+          if (route === 'available' || route === 'limited') {
+            const floor = routeKey === 'remote' ? practical.visaRouteFacts?.remote?.incomeFloorUsd : undefined;
+            if (
+              floor !== undefined &&
+              incomeBand &&
+              INCOME_BAND_FLOORS[incomeBand] !== undefined &&
+              INCOME_BAND_FLOORS[incomeBand] < floor
+            ) {
+              routeItems.push({
+                tone: 'bad',
+                label,
+                text: t('fit.visa.route.incomeShort', { amount: formatUsdFloor(floor) }),
+              });
+            } else {
+              routeItems.push({
+                tone: route === 'available' ? 'ok' : 'warn',
+                label,
+                text: t(route === 'available' ? 'fit.visa.route.available' : 'fit.visa.route.limited'),
+              });
+            }
+          } else if (practical.visaFit && practical.visaFit !== 'unknown') {
+            routeItems.push({
+              tone: practical.visaFit === 'easy' ? 'ok' : practical.visaFit === 'moderate' ? 'warn' : 'bad',
+              label,
+              text: t('fit.visa.route.fallbackDifficulty', {
+                difficulty: localizedFactorLabel(practical.visaFit),
+              }),
+            });
+          } else {
+            routeItems.push({ tone: 'neutral', label, text: t('fit.visa.route.unknown') });
+          }
+        }
+      }
+
+      // Show workable routes first so the user immediately sees their best option.
+      const toneRank: Record<VisaFitTone, number> = { ok: 0, warn: 1, bad: 2, neutral: 3 };
+      routeItems.sort((a, b) => toneRank[a.tone] - toneRank[b.tone]);
+      items.push(...routeItems);
+    }
+
+    // 2. Long-term settlement & dual citizenship
+    if (wantsLongTerm && vp) {
+      const s = vp.settlement;
+      const label = t('fit.visa.labelSettlement');
+      const requireDual = wantsCitizenshipDual && !wantsCitizenshipAny;
+
+      if (s.prFeasibility === 'closed') {
+        items.push({ tone: 'bad', label, text: t('fit.visa.settle.closed') });
+      } else if (!wantsCitizenship) {
+        // PR only
+        if (s.prFeasibility === 'selective-or-quota') {
+          items.push({
+            tone: 'warn',
+            label,
+            text:
+              s.prYearsStandard !== undefined
+                ? t('fit.visa.settle.prSelectiveYears', { years: s.prYearsStandard })
+                : t('fit.visa.settle.prSelective'),
+          });
+        } else if (s.prFeasibility === 'clear') {
+          if (s.prYearsStandard !== undefined && s.prYearsFastTrack !== undefined) {
+            items.push({
+              tone: s.prYearsStandard <= 8 || s.prYearsFastTrack <= 3 ? 'ok' : 'warn',
+              label,
+              text: t('fit.visa.settle.prClearFast', {
+                years: s.prYearsStandard,
+                fast: s.prYearsFastTrack,
+              }),
+            });
+          } else if (s.prYearsStandard !== undefined) {
+            items.push({
+              tone: s.prYearsStandard <= 8 ? 'ok' : 'warn',
+              label,
+              text: t(
+                s.prYearsStandard <= 8 ? 'fit.visa.settle.prClearYears' : 'fit.visa.settle.prClearLongYears',
+                { years: s.prYearsStandard },
+              ),
+            });
+          } else {
+            items.push({ tone: 'ok', label, text: t('fit.visa.settle.prClearDirect') });
+          }
+        } else {
+          items.push({ tone: 'neutral', label, text: t('fit.visa.settle.unknown') });
+        }
+      } else {
+        // Citizenship (with or without PR)
+        const years = s.citizenshipYearsStandard;
+        if (requireDual && s.dualCitizenship === 'not-allowed') {
+          if (wantsPr && s.prFeasibility === 'clear' && s.prYearsStandard !== undefined) {
+            items.push({
+              tone: 'warn',
+              label,
+              text:
+                s.prYearsFastTrack !== undefined
+                  ? t('fit.visa.settle.prOkButNoDualFast', {
+                      years: s.prYearsStandard,
+                      fast: s.prYearsFastTrack,
+                    })
+                  : t('fit.visa.settle.prOkButNoDualYears', { years: s.prYearsStandard }),
+            });
+          } else {
+            items.push({
+              tone: 'bad',
+              label,
+              text:
+                years !== undefined
+                  ? t('fit.visa.settle.noDualYears', { years })
+                  : t('fit.visa.settle.noDual'),
+            });
+          }
+        } else if (requireDual && s.dualCitizenship === 'restricted') {
+          items.push({
+            tone: 'warn',
+            label,
+            text:
+              years !== undefined
+                ? t('fit.visa.settle.restrictedDualYears', { years })
+                : t('fit.visa.settle.restrictedDual'),
+          });
+        } else if (s.prFeasibility === 'selective-or-quota') {
+          items.push({
+            tone: 'warn',
+            label,
+            text:
+              years !== undefined && s.dualCitizenship === 'allowed'
+                ? t('fit.visa.settle.selectiveDualAllowedYears', { years })
+                : t('fit.visa.settle.selectiveGeneral'),
+          });
+        } else if (s.dualCitizenship === 'allowed') {
+          if (years !== undefined) {
+            items.push({
+              tone: years <= 8 ? 'ok' : 'warn',
+              label,
+              text: t(
+                years <= 8 ? 'fit.visa.settle.citDualOkYears' : 'fit.visa.settle.citDualLongYears',
+                { years },
+              ),
+            });
+          } else {
+            items.push({ tone: 'ok', label, text: t('fit.visa.settle.citDualOk') });
+          }
+        } else if (s.dualCitizenship === 'not-allowed') {
+          if (years !== undefined) {
+            items.push({
+              tone: years <= 8 ? 'ok' : 'warn',
+              label,
+              text: t(
+                years <= 8 ? 'fit.visa.settle.citRenounceOkYears' : 'fit.visa.settle.citRenounceLongYears',
+                { years },
+              ),
+            });
+          } else {
+            items.push({ tone: 'ok', label, text: t('fit.visa.settle.citRenounceOk') });
+          }
+        } else if (requireDual && s.dualCitizenship === 'unknown') {
+          items.push({ tone: 'neutral', label, text: t('fit.visa.settle.dualUnknown') });
+        } else if (years !== undefined) {
+          items.push({
+            tone: years <= 8 ? 'ok' : 'warn',
+            label,
+            text: t('fit.visa.settle.citYearsGeneric', { years }),
+          });
+        }
+      }
+    }
+
+    // 3. Settlement language exam requirement
+    const visaLang = typeof answers.visaLanguage === 'string' ? answers.visaLanguage : undefined;
+    if (
+      (visaLang === 'english-only' || visaLang === 'basic-a2' || visaLang === 'intermediate-b1-b2') &&
+      vp
+    ) {
+      const s = vp.settlement;
+      const targetGate =
+        wantsPr && !wantsCitizenship
+          ? s.prLanguageCefr
+          : wantsCitizenship && !wantsPr
+            ? s.citizenshipLanguageCefr
+            : s.prLanguageCefr !== 'unknown'
+              ? s.prLanguageCefr
+              : s.citizenshipLanguageCefr;
+      if (targetGate !== 'unknown') {
+        const label = t('fit.visa.labelLanguage');
+        if (targetGate === 'none') {
+          items.push({ tone: 'ok', label, text: t('fit.visa.lang.none') });
+        } else if (visaLang === 'english-only') {
+          const isBasic = targetGate === 'A1' || targetGate === 'A2';
+          items.push({
+            tone: isBasic ? 'warn' : 'bad',
+            label,
+            text: t(isBasic ? 'fit.visa.lang.needBasicForEn' : 'fit.visa.lang.needHighForEn', {
+              level: targetGate,
+            }),
+          });
+        } else if (visaLang === 'basic-a2') {
+          const fits = targetGate === 'A1' || targetGate === 'A2';
+          items.push({
+            tone: fits ? 'ok' : 'bad',
+            label,
+            text: t(fits ? 'fit.visa.lang.fitsBasic' : 'fit.visa.lang.needHighForBasic', {
+              level: targetGate,
+            }),
+          });
+        } else {
+          const fits = targetGate !== 'C1';
+          items.push({
+            tone: fits ? 'ok' : 'warn',
+            label,
+            text: fits
+              ? t('fit.visa.lang.fitsIntermediate', { level: targetGate })
+              : t('fit.visa.lang.needC1'),
+          });
+        }
+      }
+    }
+
+    // 4. Accompanying partner / spouse work rights
+    if (answers.partnerWork === 'partner-needs-work' && vp && vp.spouseWorkRights !== 'unknown') {
+      const label = t('fit.visa.labelPartner');
+      const sr = vp.spouseWorkRights;
+      items.push({
+        tone: sr === 'open' ? 'ok' : sr === 'conditional' ? 'warn' : 'bad',
+        label,
+        text: t(
+          sr === 'open'
+            ? 'fit.visa.partner.open'
+            : sr === 'conditional'
+              ? 'fit.visa.partner.conditional'
+              : 'fit.visa.partner.closed',
+        ),
+      });
+    }
+
+    return items;
+  } finally {
+    activeAnswers = prevActive;
+  }
 }
 
 /** IntersectionObserver backing the follow screen's scroll cue; disconnected
@@ -1547,11 +2001,23 @@ function renderResultsView(best: ScoredCountry, runner: ScoredCountry | undefine
   const rawVisaAnswers: string[] = Array.isArray(userAnswers.visaPath) ? userAnswers.visaPath : userAnswers.visaPath ? [userAnswers.visaPath] : [];
   const visaCell = (country: CountryData): string => {
     if (rawVisaAnswers.includes('residency') && rawVisaAnswers.length === 1) return t('quiz.visaResidency');
-    const routes = rawVisaAnswers.filter(v => v !== 'residency') as ('remote' | 'mobility' | 'sponsored')[];
-    if (!routes.length) return t('quiz.visaNotAnswered');
+    const selected = rawVisaAnswers.filter(v => v !== 'residency' && v !== 'no-preference' && v !== 'all');
+    if (!selected.length) return t('quiz.visaNotAnswered');
+    if (country.visaProfile) {
+      const vp = country.visaProfile;
+      return (selected as ProVisaRouteKey[])
+        .map((key) => {
+          const r = vp.routes[key];
+          if (!r) return '';
+          const line = `${t(`visa.route.${key}` as Parameters<typeof t>[0])}: ${t(`visa.status.${r.status}` as Parameters<typeof t>[0])}`;
+          const note = (r.status === 'available' || r.status === 'limited') ? vp.routeNotes?.[key] : undefined;
+          return note ? `${line}<br><span class="text-[10px] text-[#5f6368]">${note}</span>` : line;
+        })
+        .filter(Boolean)
+        .join('<br>');
+    }
+    const routes = selected as ('remote' | 'mobility' | 'sponsored')[];
     const practical = country.practical;
-    // Restrict to the answered paths, then keep the labeled composition for
-    // each; a path with no sourced status falls back to the general visaFit.
     const sourced = routes.filter(v => practical?.visaRoutes?.[v]);
     if (sourced.length) {
       const sliced: PracticalFactors = {

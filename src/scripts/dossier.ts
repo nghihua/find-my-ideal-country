@@ -6,7 +6,7 @@ import { socialWarmthBandLabel } from '../data/socialWarmth';
 import { getLocale, t } from '../i18n';
 import type { Locale } from '../i18n';
 import { getLocalizedName } from '../i18n/countryNames';
-import { getHardConflicts, scoreCountry } from './quiz';
+import { describeVisaFit, getHardConflicts, scoreCountry, type VisaFitTone } from './quiz';
 import { clearQuizAnswers, loadQuizAnswers } from './quizStore';
 import { showToast } from './toast';
 import { localizedRegionLabel } from './regionLabels';
@@ -65,6 +65,9 @@ export function renderCountryDossier(data: CountryData) {
       ga?.('event', 'quiz_fit_clear', { country: data.name });
       showToast(t('fit.clearedToast'));
       content.innerHTML = buildDossierHTML(data);
+    });
+    document.getElementById('fit-scroll-visa-btn')?.addEventListener('click', () => {
+      document.getElementById('dossier-visa-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   }
 
@@ -298,6 +301,23 @@ const FIT_DIM_LABELS: Record<string, Parameters<typeof t>[0]> = {
   standard: 'badge.climate.default',
 };
 
+const VISA_FIT_ICONS: Record<VisaFitTone, { icon: string; color: string }> = {
+  ok: { icon: 'fa-solid fa-circle-check', color: 'text-[#34a853]' },
+  warn: { icon: 'fa-solid fa-circle-exclamation', color: 'text-[#f29900]' },
+  bad: { icon: 'fa-solid fa-circle-xmark', color: 'text-[#ea4335]' },
+  neutral: { icon: 'fa-solid fa-circle-question', color: 'text-[#80868b]' },
+};
+
+const VISA_DIM_KEYS = new Set(['visa', 'settlement', 'visaLanguage', 'partnerWork']);
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 /** "Fit vs. your answers" card: scores the opened country against the saved
  *  quiz snapshot (quizStore) with the exact evaluator the results screen uses
  *  (scoreCountry), plus the hard-dealbreaker conflicts (getHardConflicts).
@@ -309,6 +329,7 @@ function buildFitPanelHTML(data: CountryData): string {
   const fit = scoreCountry(data, saved.answers);
   if (!fit) return '';
   const conflicts = getHardConflicts(data, saved.answers);
+  const visaItems = describeVisaFit(data, saved.answers);
 
   // Same banding spirit as the results screen: strong green, partial amber,
   // weak red.
@@ -320,9 +341,9 @@ function buildFitPanelHTML(data: CountryData): string {
         : { bg: 'bg-[#fce8e6]', text: 'text-[#c5221f]', bar: 'bg-[#ea4335]' };
 
   // Weakest dimensions only — a mismatch panel, not a full re-score table.
-  // The generic "Top priority" row is labeled with the user's actual choice
-  // (compact fit.priority.* labels); if they picked no priority, the row was
-  // never scored, so nothing shows — filter defensively anyway.
+  // When `visaItems` is rendered above, visa/settlement rows are already
+  // explained in plain language there, so filter them out here to prevent
+  // duplicate complaints and let lifestyle mismatches surface.
   const priorityAnswer =
     typeof saved.answers['priority'] === 'string'
       ? saved.answers['priority']
@@ -331,15 +352,21 @@ function buildFitPanelHTML(data: CountryData): string {
     priorityAnswer && priorityAnswer !== 'no-preference'
       ? t(`fit.priority.${priorityAnswer}` as Parameters<typeof t>[0])
       : undefined;
-  const weakest = [...fit.dimensionResults]
+  const candidateRows = visaItems.length
+    ? fit.dimensionResults.filter((row) => !VISA_DIM_KEYS.has(row.key))
+    : fit.dimensionResults;
+  const weakest = [...candidateRows]
     .filter((row) => row.max > 0 && row.score / row.max < 0.6)
     .filter((row) => row.key !== 'priority' || priorityLabel)
     // A mean can hide an individual failure (e.g. social rights averaging a
-    // must-have tier-2 LGBTQ+ record up to 6/10) — surface those too.
+    // must-have tier-2 LGBTQ+ record up to 6/10) — surface those too. Exclude
+    // 'visa' where multiple selected routes are OR-alternatives (best route wins).
     .concat(
-      [...fit.dimensionResults].filter(
+      [...candidateRows].filter(
         (row) =>
-          (row.parts ?? []).some((p) => p.bad) && row.score / row.max >= 0.6,
+          row.key !== 'visa' &&
+          (row.parts ?? []).some((p) => p.bad) &&
+          row.score / row.max >= 0.6,
       ),
     )
     .sort((a, b) => a.score / a.max - b.score / b.max)
@@ -376,11 +403,38 @@ function buildFitPanelHTML(data: CountryData): string {
       }
 
       ${
+        visaItems.length
+          ? `
+      <div class="space-y-2 rounded-xl bg-[#f8f9fa] border border-[#f1f3f4] p-3">
+        <div class="text-[10px] font-semibold uppercase tracking-wider text-[#1a73e8] flex items-center gap-1.5">
+          <i class="fa-solid fa-passport text-[#1a73e8]"></i> ${t('fit.visaSectionTitle')}
+        </div>
+        <ul class="space-y-1.5 text-xs text-[#3c4043] leading-relaxed">
+          ${visaItems
+            .map((item) => {
+              const badge = VISA_FIT_ICONS[item.tone];
+              const prog = item.program
+                ? ` <span class="text-[#5f6368] font-normal">· ${escapeHtml(item.program)}</span>`
+                : '';
+              return `<li class="flex items-start gap-2"><i class="${badge.icon} ${badge.color} text-[11px] mt-1 shrink-0" aria-hidden="true"></i><span><strong class="font-medium text-[#202124]">${escapeHtml(item.label)}${prog}:</strong> ${escapeHtml(item.text)}</span></li>`;
+            })
+            .join('')}
+        </ul>
+        ${
+          data.visaProfile
+            ? `<button type="button" id="fit-scroll-visa-btn" class="text-[11px] font-medium text-[#1a73e8] hover:underline">${t('fit.visaJumpLink')}</button>`
+            : ''
+        }
+      </div>`
+          : ''
+      }
+
+      ${
         weakest.length
           ? `
       <div class="space-y-1.5">
         <div class="text-[10px] font-semibold uppercase tracking-wider text-[#5f6368] flex items-center gap-1.5">
-          <i class="fa-solid fa-gauge-simple-high text-[#5f6368]"></i> ${t('fit.mismatchesTitle')}
+          <i class="fa-solid fa-gauge-simple-high text-[#5f6368]"></i> ${t(visaItems.length ? 'fit.mismatchesOtherTitle' : 'fit.mismatchesTitle')}
         </div>
         <div class="space-y-2">
           ${weakest
@@ -418,7 +472,7 @@ function buildFitPanelHTML(data: CountryData): string {
                       { items: items.join(' · ') },
                     ),
                   )
-                  .join(' ');
+                  .join(' · ');
                 detail =
                   causeText +
                   (difficulty
