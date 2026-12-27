@@ -12,14 +12,26 @@ type Post = CollectionEntry<'blog'>;
 export async function getStaticPaths() {
   const paths: {
     params: { locale: string; page: string };
-    props: { posts: Post[]; currentPage: number; totalPages: number };
+    props: { posts: Post[]; currentPage: number; totalPages: number; otherTotalPages: number };
   }[] = [];
 
-  for (const locale of ['en', 'vi']) {
-    const allPosts = (await getCollection('blog', ({ id }) => id.startsWith(`${locale}/`))).sort(
+  const postsByLocale: Record<'en' | 'vi', Post[]> = {
+    en: (await getCollection('blog', ({ id }) => id.startsWith('en/'))).sort(
       (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id),
-    );
-    const totalPages = Math.max(1, Math.ceil(allPosts.length / BLOG_PAGE_SIZE));
+    ),
+    vi: (await getCollection('blog', ({ id }) => id.startsWith('vi/'))).sort(
+      (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id),
+    ),
+  };
+  const totals: Record<'en' | 'vi', number> = {
+    en: Math.max(1, Math.ceil(postsByLocale.en.length / BLOG_PAGE_SIZE)),
+    vi: Math.max(1, Math.ceil(postsByLocale.vi.length / BLOG_PAGE_SIZE)),
+  };
+
+  for (const locale of ['en', 'vi'] as const) {
+    const allPosts = postsByLocale[locale];
+    const totalPages = totals[locale];
+    const otherTotalPages = totals[locale === 'en' ? 'vi' : 'en'];
     for (let page = 2; page <= totalPages; page += 1) {
       const start = (page - 1) * BLOG_PAGE_SIZE;
       paths.push({
@@ -28,6 +40,7 @@ export async function getStaticPaths() {
           posts: allPosts.slice(start, start + BLOG_PAGE_SIZE),
           currentPage: page,
           totalPages,
+          otherTotalPages,
         },
       });
     }
@@ -39,7 +52,7 @@ export async function getStaticPaths() {
 const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
 await initLocale(locale);
 
-const { posts, currentPage, totalPages } = Astro.props;
+const { posts, currentPage, totalPages, otherTotalPages } = Astro.props;
 ---
 
-<BlogListPage locale={locale} posts={posts} currentPage={currentPage} totalPages={totalPages} />
+<BlogListPage locale={locale} posts={posts} currentPage={currentPage} totalPages={totalPages} otherTotalPages={otherTotalPages} />

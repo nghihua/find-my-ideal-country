@@ -5,7 +5,8 @@
  *
  *  1. `VISA_PROFILES` in src/data/visaProfiles.ts — every key must exist in
  *     COUNTRY_DATABASE or GLOBAL_COUNTRY_METADATA; every `blogSlug` must exist
- *     in BOTH src/content/blog/vi/ and src/content/blog/en/; all 6 route keys
+ *     in src/content/blog/vi/ (country visa guides are Vietnamese-only; only
+ *     the 15 general concept explainers are bilingual); all 6 route keys
  *     must be present with valid enums and sane numeric bounds.
  *  2. `VISA_PROFILE_NOTES_EN` and `VISA_PROFILE_NOTES_VI` — 1:1 country-key and
  *     active-route (`available`/`limited`) parity, period endings, no banned
@@ -107,9 +108,6 @@ for (const [country, p] of Object.entries(profiles)) {
   } else {
     if (!existsSync(`${ROOT}src/content/blog/vi/${p.blogSlug}.md`)) {
       err(at, `missing VI blog file: src/content/blog/vi/${p.blogSlug}.md`);
-    }
-    if (!existsSync(`${ROOT}src/content/blog/en/${p.blogSlug}.md`)) {
-      err(at, `missing EN blog file: src/content/blog/en/${p.blogSlug}.md`);
     }
   }
 

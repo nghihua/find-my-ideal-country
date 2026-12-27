@@ -45,7 +45,7 @@ export function renderVisaSettlementCard(
   if (!vp) return '';
 
   const displayName = getLocalizedName(data.name, locale);
-  const blogUrl = `/${locale}/blog/${vp.blogSlug}/`;
+  const blogUrl = `/vi/blog/${vp.blogSlug}/`;
   const s = vp.settlement;
 
   const prValue = (() => {

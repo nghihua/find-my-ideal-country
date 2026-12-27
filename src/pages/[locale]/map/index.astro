@@ -23,9 +23,15 @@ const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
 // resolve it (dynamic import happens once per build/locale, and once per
 // client boot — English users never download the Vietnamese chunk).
 await initLocale(locale);
+const mapTitle = locale === 'vi'
+  ? 'Bản đồ tương tác & Quiz tìm nước định cư | Tui đi đâu'
+  : 'Interactive Relocation Map & Lifestyle Quiz — Tui đi đâu';
+const mapDescription = locale === 'vi'
+  ? 'So sánh 200 quốc gia trên bản đồ thế giới tương tác: chi phí sinh hoạt, an toàn, cân bằng công việc, khí hậu, quyền xã hội và độ hợp visa theo hộ chiếu.'
+  : 'Compare 200 countries on an interactive world map: solo cost of living, safety, work-life balance, climate, social rights, and passport-aware visa routes.';
 ---
 
-<Layout locale={locale} canonicalPath={`${locale}/map/`}>
+<Layout locale={locale} title={mapTitle} description={mapDescription} canonicalPath={`${locale}/map/`}>
     <Header />
     <MapContainer />
     <CountryPanel />

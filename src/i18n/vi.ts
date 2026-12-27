@@ -484,7 +484,7 @@ export const vi: UIStrings = {
   'about.contactTitle': 'Liên hệ',
   'home.docTitle': 'Tui đi đâu | Bản đồ sống, quiz và ghi chú visa',
   'home.docDescription':
-    'Quiz tìm nước hợp lối sống, bản đồ 200 quốc gia và ghi chú visa ngắn gọn.',
+    'Làm quiz tìm nước hợp lối sống trong 2 phút, khám phá bản đồ 200 quốc gia và so sánh chi phí sống, khí hậu, an toàn cùng thông tin visa thực tế.',
   'home.navLabel': 'Điều hướng chính',
   'home.navQuizCta': 'Làm quiz',
   'home.navMap': 'Bản đồ',

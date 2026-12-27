@@ -4,6 +4,16 @@
       "source": "/",
       "destination": "/en/",
       "permanent": true
+    },
+    {
+      "source": "/en/blog/:slug(.+-visas-for-young-people)/",
+      "destination": "/vi/blog/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/:slug(.+-visas-for-young-people)",
+      "destination": "/vi/blog/:slug/",
+      "permanent": true
     }
   ]
 }

@@ -13,9 +13,10 @@ interface Props {
   posts: CollectionEntry<'blog'>[];
   currentPage: number;
   totalPages: number;
+  otherTotalPages?: number;
 }
 
-const { locale, posts, currentPage, totalPages } = Astro.props;
+const { locale, posts, currentPage, totalPages, otherTotalPages = totalPages } = Astro.props;
 const t = tFor(locale);
 
 const title = t('blog.indexTitle');
@@ -26,8 +27,12 @@ const docTitle = `${docTitleBase}${locale === 'vi' ? ' | ' : ' — '}Tui đi đ�
 const postUrl = (id: string) => `/${locale}/blog/${id.slice(locale.length + 1)}/`;
 const pageUrl = (page: number) =>
   page <= 1 ? `/${locale}/blog/` : `/${locale}/blog/page/${page}/`;
-const switchPath = currentPage <= 1 ? 'blog/' : `blog/page/${currentPage}/`;
-const canonicalPath = `${locale}/${switchPath}`;
+const hasCounterpartPage = currentPage <= otherTotalPages;
+const switchPath = hasCounterpartPage
+  ? (currentPage <= 1 ? 'blog/' : `blog/page/${currentPage}/`)
+  : 'blog/';
+const canonicalPath = `${locale}/${currentPage <= 1 ? 'blog/' : `blog/page/${currentPage}/`}`;
+const alternates: ('en' | 'vi')[] = hasCounterpartPage ? ['en', 'vi'] : [locale];
 
 const prevUrl = currentPage > 1 ? pageUrl(currentPage - 1) : null;
 const nextUrl = currentPage < totalPages ? pageUrl(currentPage + 1) : null;
@@ -49,20 +54,36 @@ function getPageItems(current: number, total: number): PageItem[] {
 
 const pageItems = getPageItems(currentPage, totalPages);
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Blog',
-  name: docTitleBase,
-  description,
-  url: new URL(canonicalPath, Astro.site).href,
-  inLanguage: locale,
-  blogPost: posts.map((post) => ({
-    '@type': 'BlogPosting',
-    headline: post.data.title,
-    datePublished: post.data.pubDate.toISOString().slice(0, 10),
-    url: new URL(postUrl(post.id), Astro.site).href,
-  })),
-};
+const homeUrl = new URL(`${locale}/`, Astro.site).href;
+const blogIndexUrl = new URL(`${locale}/blog/`, Astro.site).href;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    name: docTitleBase,
+    description,
+    url: new URL(canonicalPath, Astro.site).href,
+    inLanguage: locale,
+    blogPost: posts.map((post) => ({
+      '@type': 'BlogPosting',
+      headline: post.data.title,
+      datePublished: post.data.pubDate.toISOString().slice(0, 10),
+      url: new URL(postUrl(post.id), Astro.site).href,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('home.footerHome'), item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: title, item: blogIndexUrl },
+      ...(currentPage > 1
+        ? [{ '@type': 'ListItem', position: 3, name: docTitleBase, item: new URL(canonicalPath, Astro.site).href }]
+        : []),
+    ],
+  },
+];
 
 const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', {
   year: 'numeric',
@@ -71,7 +92,7 @@ const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', 
 });
 ---
 
-<Layout locale={locale} appShell={false} title={docTitle} description={description} canonicalPath={canonicalPath} jsonLd={[jsonLd]}>
+<Layout locale={locale} appShell={false} title={docTitle} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd} alternates={alternates}>
     <GuideNav locale={locale} switchPath={switchPath} />
 
     <main>

@@ -52,6 +52,19 @@ const shownLocales: string[] = knownLocales.includes(current)
                 </svg>
                 <span>{t('home.navQuizCta')}</span>
             </button>
+
+            <details class="relative md:hidden">
+                <summary class="list-none w-9 h-9 rounded-full inline-flex items-center justify-center text-[#3c4043] hover:bg-[#f1f3f4] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]" aria-label={t('home.navLabel')}>
+                    <span class="material-symbols-rounded text-[22px]" aria-hidden="true">menu</span>
+                </summary>
+                <div class="absolute right-0 mt-2 w-48 rounded-2xl bg-white border border-[#dadce0] shadow-[0_8px_24px_rgba(60,64,67,0.16)] py-2 z-50 flex flex-col text-sm">
+                    <a href={`/${current}/`} class="px-4 py-2 text-[#3c4043] hover:bg-[#f1f3f4] hover:text-[#1a73e8]">{t('home.footerHome')}</a>
+                    <a href={`/${current}/map/`} class="px-4 py-2 text-[#1a73e8] font-medium bg-[#e8f0fe]/60">{t('home.navMap')}</a>
+                    <a href={`/${current}/countries/`} class="px-4 py-2 text-[#3c4043] hover:bg-[#f1f3f4] hover:text-[#1a73e8]">{t('header.countryGuides')}</a>
+                    <a href={`/${current}/blog/`} class="px-4 py-2 text-[#3c4043] hover:bg-[#f1f3f4] hover:text-[#1a73e8]">{t('header.blog')}</a>
+                    <a href={`/${current}/about/`} class="px-4 py-2 text-[#3c4043] hover:bg-[#f1f3f4] hover:text-[#1a73e8]">{t('header.about')}</a>
+                </div>
+            </details>
         </div>
     </nav>
 </header>

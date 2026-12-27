@@ -1,7 +1,9 @@
 ---
 // Prerendered country dossier pages: cartographic hero band with the 3-metric
 // scorecard, followed by a clean max-w-6xl reading layout matching the home
-// page. Built from the same getCompleteCountryProfile() assembler.
+// page. Built from the same getCompleteCountryProfile() assembler and renders
+// the full practical, lifestyle, social-rights, social-warmth, visa, and
+// source-backed dataset statically (crawlable with JS off).
 import Layout from '../../../layouts/Layout.astro';
 import GuideNav from '../../../components/GuideNav.astro';
 import GuideFooter from '../../../components/GuideFooter.astro';
@@ -9,12 +11,15 @@ import { tFor, initLocale } from '../../../i18n';
 import { getLocalizedName } from '../../../i18n/countryNames';
 import { loadContentLocale } from '../../../data/content';
 import { getAllGlobalCountries } from '../../../data/globalCountries';
-import { describeClimateProfile } from '../../../data/climateProfiles';
+import { describeClimateProfile, describeClimateProfilePoints } from '../../../data/climateProfiles';
+import { socialWarmthBandLabel } from '../../../data/socialWarmth';
+import { getSocialRightScore, type CountryData, type SocialRightsKey } from '../../../data/countries';
 import { localizedRegionLabel } from '../../../scripts/regionLabels';
 import { countrySlug } from '../../../scripts/countrySlug';
 import { renderVisaSettlementCard } from '../../../scripts/visaCard';
-import { getCountryFlagUrl } from '../../../data/countryCodes';
-import type { CountryData } from '../../../data/countries';
+import { localizedFactorLabel } from '../../../scripts/factorLabels';
+import { sourceDisplayLabel } from '../../../scripts/sourceLabel';
+import { COUNTRY_ISO_CODES, getCountryFlagUrl } from '../../../data/countryCodes';
 
 export async function getStaticPaths() {
   const paths: { params: { locale: string; slug: string }; props: { country: CountryData } }[] = [];
@@ -39,6 +44,7 @@ const country: CountryData = Astro.props.country;
 const name = country.name;
 const displayName = getLocalizedName(name, locale);
 const slug = countrySlug(name);
+const isoCode = COUNTRY_ISO_CODES[name]?.toUpperCase();
 
 const title = t('guide.docTitle', { name: displayName });
 const rawDescription = country.tagline;
@@ -48,18 +54,116 @@ const description = rawDescription.length <= 155
 
 const regionLabel = localizedRegionLabel(country.region, locale);
 const climateLine = describeClimateProfile(country.climateProfile, locale);
+const climatePoints = describeClimateProfilePoints(country.climateProfile, locale);
 
 const neighbors = getAllGlobalCountries(locale).filter(
   (c) => c.region === country.region && c.name !== name,
 );
 
 const mapUrl = `/${locale}/map/?country=${slug}`;
+const canonicalPath = `${locale}/countries/${slug}/`;
+const pageUrl = new URL(canonicalPath, Astro.site).href;
+const homeUrl = new URL(`${locale}/`, Astro.site).href;
+const countriesIndexUrl = new URL(`${locale}/countries/`, Astro.site).href;
+
+const dim = country.dimensions;
+const practical = country.practical;
+const hazardSummary = practical?.hazardTypes
+  ? Object.entries(practical.hazardTypes)
+      .map(([type, level]) => `${type}: ${level}`)
+      .join(', ')
+  : practical?.hazardLevel;
+
+const transitLabels: Record<string, string> = {
+  'walkable-rail': t('badge.transit.walkableRail'),
+  'motorbike-active': t('badge.transit.motorbikeActive'),
+  'car-dependent': t('badge.transit.carDependent'),
+};
+const transitLabel = (dim?.transit && transitLabels[dim.transit]) || t('badge.transit.default');
+
+const convenienceLabel = !dim?.convenienceScore || dim.convenienceScore >= 5
+  ? t('badge.convenience.max')
+  : dim.convenienceScore === 4
+    ? t('badge.convenience.high')
+    : dim.convenienceScore === 3
+      ? t('badge.convenience.standard')
+      : t('badge.convenience.low');
+
+const climateLabels: Record<string, string> = {
+  tropical: t('badge.climate.tropical'),
+  'warm-sun': t('badge.climate.warmSun'),
+  'four-seasons': t('badge.climate.fourSeasons'),
+  'cold-winter': t('badge.climate.coldWinter'),
+  'mild-coastal': t('badge.climate.mildCoastal'),
+};
+const climateBadgeLabel = (dim?.climate && climateLabels[dim.climate]) || t('badge.climate.default');
+
+const weekendLabel = dim?.weekendRhythm === 'vibrant-24-7'
+  ? t('badge.weekend.vibrant')
+  : dim?.weekendRhythm === 'quiet-sunday'
+    ? t('badge.weekend.quiet')
+    : t('badge.weekend.default');
+
+const RIGHTS_ORDER: SocialRightsKey[] = ['lgbtq', 'gender', 'expression', 'religious', 'racialEthnic', 'reproductive'];
+const RIGHTS_TIER_COLORS: Record<number, string> = {
+  5: 'text-[#137333]',
+  4: 'text-[#1a73e8]',
+  3: 'text-[#3c4043]',
+  2: 'text-[#b06000]',
+  1: 'text-[#c5221f]',
+};
+const rightsRows = dim
+  ? RIGHTS_ORDER
+      .map((key) => ({ key, tier: getSocialRightScore(dim, key) }))
+      .filter((r): r is { key: SocialRightsKey; tier: 1 | 2 | 3 | 4 | 5 } => r.tier !== undefined)
+  : [];
+const rightsOverall = rightsRows.length
+  ? Math.round(rightsRows.reduce((sum, r) => sum + r.tier, 0) / rightsRows.length)
+  : undefined;
 
 const faqCostAnswer = `${t('guide.faqCostA', { name: displayName, cost: country.cost })} ${country.costOfLiving}`;
-const hazardNote = country.practical?.hazardNote;
+const hazardNote = practical?.hazardNote;
 const faqSafetyAnswer = `${t('guide.faqSafetyA', { name: displayName, safety: country.safety })}${hazardNote ? ` ${hazardNote}` : ''}`;
 const faqWlbAnswer = `${t('guide.faqWlbA', { name: displayName, wlb: country.wlb })} ${country.workday}`;
 const visaCardHtml = renderVisaSettlementCard(country, locale, t);
+
+const practicalVisaSummary = !country.visaProfile && practical?.visaRoutes
+  ? (Object.entries(practical.visaRoutes) as ['remote' | 'mobility' | 'sponsored', 'available' | 'limited' | 'unknown'][])
+      .map(([route, status]) => `${t(`fit.visa.${route}` as Parameters<typeof t>[0])}: ${t(`quiz.visaStatus.${status}` as Parameters<typeof t>[0])}`)
+      .join(' · ')
+  : practical?.visaFit
+    ? localizedFactorLabel(practical.visaFit, locale)
+    : undefined;
+
+const practicalItems = [
+  ...(!country.visaProfile && practicalVisaSummary
+    ? [{ label: t('dossier.visaRoutes'), value: practicalVisaSummary }]
+    : []),
+  { label: t('dossier.healthcare'), value: localizedFactorLabel(practical?.healthcare, locale), note: practical?.healthcareNote },
+  { label: t('dossier.englishIndependence'), value: practical?.englishEase ? `${practical.englishEase}/5` : t('dossier.notSourced'), note: practical?.englishEaseNote },
+  { label: t('dossier.tapWater'), value: localizedFactorLabel(practical?.tapWater, locale), note: practical?.tapWaterNote },
+  { label: t('dossier.airQuality'), value: localizedFactorLabel(practical?.airQuality, locale), note: practical?.airQualityNote },
+  { label: t('dossier.naturalHazards'), value: localizedFactorLabel(hazardSummary, locale), note: practical?.hazardNote },
+  { label: t('dossier.taxProfile'), value: localizedFactorLabel(practical?.taxProfile, locale), note: practical?.taxProfileNote },
+];
+
+const allSources = Array.from(new Set([...(practical?.sources ?? []), ...(country.visaProfile?.sources ?? [])]));
+
+const relatedGlossary = [
+  { slug: 'permanent-residence-vs-citizenship', label: locale === 'vi' ? 'Thường trú (PR) và quốc tịch' : 'PR vs. citizenship' },
+  { slug: 'how-dual-citizenship-works', label: locale === 'vi' ? 'Song tịch hoạt động ra sao' : 'How dual citizenship works' },
+  ...(country.visaProfile?.routes.remote.status === 'available' || country.visaProfile?.routes.remote.status === 'limited'
+    ? [{ slug: 'what-is-digital-nomad-visa', label: locale === 'vi' ? 'Digital Nomad Visa là gì' : 'What is a Digital Nomad Visa?' }]
+    : []),
+  ...(country.visaProfile?.routes.workingHoliday.status === 'available' || country.visaProfile?.routes.workingHoliday.status === 'limited'
+    ? [{ slug: 'what-is-working-holiday-visa', label: locale === 'vi' ? 'Working Holiday visa là gì' : 'What is a Working Holiday visa?' }]
+    : []),
+  ...(country.visaProfile?.apostilleForVietnam && country.visaProfile.apostilleForVietnam !== 'unknown'
+    ? [{ slug: 'apostille-vs-consular-legalization', label: locale === 'vi' ? 'Apostille và hợp pháp hóa lãnh sự' : 'Apostille vs. consular legalization' }]
+    : []),
+  { slug: 'what-is-employer-sponsorship-and-lmt', label: locale === 'vi' ? 'Bảo lãnh lao động & xét thị trường' : 'Employer sponsorship & LMT' },
+];
+
 const faqEntries = [
   { q: t('guide.faqCostQ', { name: displayName }), a: faqCostAnswer },
   { q: t('guide.faqSafetyQ', { name: displayName }), a: faqSafetyAnswer },
@@ -73,10 +177,21 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'Country',
-    name,
-    url: new URL(`${locale}/countries/${slug}/`, Astro.site).href,
+    name: displayName,
+    ...(locale === 'vi' && displayName !== name ? { alternateName: name } : {}),
+    ...(isoCode ? { identifier: isoCode } : {}),
+    url: pageUrl,
     inLanguage: locale,
     containedInPlace: { '@type': 'AdministrativeArea', name: country.region },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('home.footerHome'), item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: t('guide.indexTitle'), item: countriesIndexUrl },
+      { '@type': 'ListItem', position: 3, name: displayName, item: pageUrl },
+    ],
   },
   {
     '@context': 'https://schema.org',
@@ -97,7 +212,7 @@ const metrics = [
 ];
 ---
 
-<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={`${locale}/countries/${slug}/`} jsonLd={jsonLd}>
+<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
     <GuideNav locale={locale} switchPath={`countries/${slug}/`} />
 
     <main>
@@ -145,16 +260,21 @@ const metrics = [
                         </h2>
                         <p class="text-sm sm:text-base text-[#3c4043] leading-relaxed">{country.realityCheck || t('dossier.realityCheckFallback')}</p>
                     </div>
-                    <div class="lg:col-span-4 bg-[#f8f9fa] border border-[#e8eaed] rounded-2xl p-5 sm:p-6 space-y-1.5">
+                    <div class="lg:col-span-4 bg-[#f8f9fa] border border-[#e8eaed] rounded-2xl p-5 sm:p-6 space-y-2">
                         <h2 class="font-display font-medium text-sm text-[#202124] flex items-center gap-2">
                             <i class="fa-solid fa-temperature-half text-[#b06000]" aria-hidden="true"></i>
-                            <span>{t('guide.climateTitle')}</span>
+                            <span>{t('guide.climateTitle')} · {climateBadgeLabel}</span>
                         </h2>
                         <p class="text-sm text-[#3c4043] leading-relaxed">{climateLine}</p>
+                        {climatePoints.length > 0 && (
+                            <ul class="list-disc pl-4 space-y-1 text-xs text-[#5f6368] leading-relaxed">
+                                {climatePoints.map((pt) => <li>{pt}</li>)}
+                            </ul>
+                        )}
                     </div>
                 </div>
 
-                <!-- Prose: culture, people, cost of living -->
+                <!-- Prose: culture, people (with social warmth), cost of living -->
                 <div class="grid md:grid-cols-3 gap-4">
                     <article class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-2">
                         <h2 class="font-display font-medium text-base text-[#202124]">{t('dossier.cultureTitle')}</h2>
@@ -163,6 +283,17 @@ const metrics = [
                     <article class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-2">
                         <h2 class="font-display font-medium text-base text-[#202124]">{t('dossier.peopleTitle')}</h2>
                         <p class="text-sm text-[#3c4043] leading-relaxed">{country.people}</p>
+                        {country.socialWarmth && (
+                            <div class="pt-2.5 mt-2.5 border-t border-[#f1f3f4] space-y-1">
+                                <div class="text-xs font-medium text-[#5f6368]">
+                                    {t('dossier.socialFabricLabel')}{' '}
+                                    <span class="text-[#1a73e8]">{socialWarmthBandLabel(country.socialWarmth, locale).replace(/-/g, ' ')}</span>
+                                </div>
+                                {country.socialWarmthNote && (
+                                    <p class="text-xs text-[#5f6368] leading-relaxed">{country.socialWarmthNote}</p>
+                                )}
+                            </div>
+                        )}
                     </article>
                     <article class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-2">
                         <h2 class="font-display font-medium text-base text-[#202124]">{t('dossier.costOfLivingTitle')}</h2>
@@ -208,9 +339,113 @@ const metrics = [
                     </div>
                 </div>
 
+                <!-- Lifestyle scorecard & Social Rights -->
+                <div class="grid lg:grid-cols-2 gap-4 items-start">
+                    <section class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-4">
+                        <div class="flex items-baseline justify-between gap-2 flex-wrap">
+                            <h2 class="font-display font-medium text-base text-[#202124]">{t('dossier.scorecardTitle')}</h2>
+                            <span class="text-xs text-[#5f6368]">{t('dossier.scorecardNote')}</span>
+                        </div>
+                        <dl class="divide-y divide-[#f1f3f4] text-sm">
+                            <div class="py-2.5 flex justify-between gap-4">
+                                <dt class="text-[#5f6368]">{t('dossier.mobility')}</dt>
+                                <dd class="font-medium text-[#202124] text-right">{transitLabel}</dd>
+                            </div>
+                            <div class="py-2.5 flex justify-between gap-4">
+                                <dt class="text-[#5f6368]">{t('dossier.dailyConvenience')}</dt>
+                                <dd class="font-medium text-[#202124] text-right">{convenienceLabel}</dd>
+                            </div>
+                            <div class="py-2.5 flex justify-between gap-4">
+                                <dt class="text-[#5f6368]">{t('dossier.weekendSunday')}</dt>
+                                <dd class="font-medium text-[#202124] text-right">{weekendLabel}</dd>
+                            </div>
+                        </dl>
+                    </section>
+
+                    {rightsRows.length > 0 && (
+                        <section class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-3">
+                            <div class="flex items-baseline justify-between gap-2 flex-wrap">
+                                <h2 class="font-display font-medium text-base text-[#202124]">{t('dossier.socialRights')}</h2>
+                                {rightsOverall !== undefined && (
+                                    <span class:list={['text-xs font-medium', RIGHTS_TIER_COLORS[rightsOverall]]}>
+                                        {t('dossier.rightsOverall')}: {t(`badge.rights.tier${rightsOverall}` as Parameters<typeof t>[0])}
+                                    </span>
+                                )}
+                            </div>
+                            <dl class="divide-y divide-[#f1f3f4] text-sm">
+                                {rightsRows.map(({ key, tier }) => (
+                                    <div class="py-2 flex items-center justify-between gap-4">
+                                        <dt class="text-[#5f6368]">{t(`dossier.rights.${key}` as Parameters<typeof t>[0])}</dt>
+                                        <dd class:list={['font-medium text-right', RIGHTS_TIER_COLORS[tier]]}>
+                                            {t(`badge.rights.tier${tier}` as Parameters<typeof t>[0])}
+                                        </dd>
+                                    </div>
+                                ))}
+                            </dl>
+                            <p class="text-[11px] text-[#5f6368] leading-relaxed">{t('dossier.rightsDisclaimer')}</p>
+                        </section>
+                    )}
+                </div>
+
                 {visaCardHtml && (
                     <div class="max-w-3xl" set:html={visaCardHtml} />
                 )}
+
+                <!-- Practical relocation factors (full static HTML + named sources) -->
+                <section class="bg-white border border-[#dadce0] rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div class="flex items-baseline justify-between gap-3 flex-wrap">
+                        <h2 class="font-display font-medium text-lg text-[#202124]">{t('dossier.practicalTitle')}</h2>
+                        <span class="text-xs text-[#5f6368]">
+                            {practical?.verifiedAt ? t('dossier.checked', { date: practical.verifiedAt }) : t('dossier.dataNeedsSourcing')}
+                        </span>
+                    </div>
+                    <p class="text-xs text-[#5f6368] leading-relaxed">{t('dossier.practicalDisclaimer')}</p>
+
+                    <dl class="grid md:grid-cols-2 gap-4 pt-1">
+                        {practicalItems.map((item) => (
+                            <div class="rounded-xl bg-[#f8f9fa] border border-[#e8eaed] p-4 space-y-1.5">
+                                <dt class="text-xs font-medium text-[#5f6368] uppercase tracking-wide">{item.label}</dt>
+                                <dd class="text-sm font-medium text-[#202124]">{item.value}</dd>
+                                {item.note && <dd class="text-xs text-[#3c4043] leading-relaxed">{item.note}</dd>}
+                            </div>
+                        ))}
+                    </dl>
+
+                    {!country.visaProfile && practical?.visaRouteNotes && (
+                        <div class="rounded-xl bg-[#f8f9fa] border border-[#e8eaed] p-4 space-y-1.5 text-xs text-[#3c4043] leading-relaxed">
+                            {(Object.entries(practical.visaRouteNotes) as ['remote' | 'mobility' | 'sponsored', string][]).map(([route, note]) => (
+                                <p><strong class="font-medium text-[#202124]">{t(`fit.visa.${route}` as Parameters<typeof t>[0])}:</strong> {note}</p>
+                            ))}
+                        </div>
+                    )}
+
+                    {allSources.length > 0 && (
+                        <div class="pt-3 border-t border-[#f1f3f4] flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
+                            <span class="text-[#5f6368] font-medium">{locale === 'vi' ? 'Nguồn tham khảo:' : 'Sources:'}</span>
+                            {allSources.map((source, index) => (
+                                <a class="text-[#1a73e8] hover:underline" href={source} target="_blank" rel="noopener noreferrer">
+                                    {sourceDisplayLabel(source, t('dossier.sourceN', { n: index + 1 }))}
+                                </a>
+                            ))}
+                        </div>
+                    )}
+                </section>
+
+                <!-- Related visa glossary explainers -->
+                <section class="space-y-3">
+                    <h2 class="font-display text-lg font-medium text-[#202124]">
+                        {locale === 'vi' ? 'Khái niệm visa liên quan' : 'Related visa guides'}
+                    </h2>
+                    <ul class="flex flex-wrap gap-2">
+                        {relatedGlossary.map((item) => (
+                            <li>
+                                <a href={`/${locale}/blog/${item.slug}/`} class="inline-flex items-center px-3.5 py-2 rounded-full bg-[#f8f9fa] border border-[#dadce0] hover:border-[#1a73e8] hover:text-[#1a73e8] text-xs sm:text-sm text-[#3c4043] transition-colors">
+                                    {item.label}
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                </section>
 
                 <!-- FAQ -->
                 <section class="max-w-3xl space-y-3">

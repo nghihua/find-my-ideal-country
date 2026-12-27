@@ -511,7 +511,7 @@ export const en = {
   // Landing / home page
   'home.docTitle': 'Tui đi đâu | Living map, quiz & visa notes',
   'home.docDescription':
-    'A lifestyle quiz, an interactive map of 200 countries, and short visa notes.',
+    'Take a 2-minute relocation quiz, explore an interactive map of 200 countries, and compare solo living costs, climate, safety, and sourced visa routes.',
   'home.navLabel': 'Main navigation',
   'home.navQuizCta': 'Take quiz',
   'home.navMap': 'Map',

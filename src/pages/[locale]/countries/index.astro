@@ -41,9 +41,41 @@ const regions: { region: string; label: string; countries: CountryData[] }[] = [
     regions.push({ region, label: localizedRegionLabel(region, locale), countries: list });
   }
 }
+const canonicalPath = `${locale}/countries/`;
+const pageUrl = new URL(canonicalPath, Astro.site).href;
+const homeUrl = new URL(`${locale}/`, Astro.site).href;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    description,
+    url: pageUrl,
+    inLanguage: locale,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: countries.length,
+      itemListElement: countries.map((country, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: getLocalizedName(country.name, locale),
+        url: new URL(`${locale}/countries/${countrySlug(country.name)}/`, Astro.site).href,
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('home.footerHome'), item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: title, item: pageUrl },
+    ],
+  },
+];
 ---
 
-<Layout locale={locale} appShell={false} title={`${title}${locale === 'vi' ? ' | ' : ' — '}Tui đi đâu`} description={description} canonicalPath={`${locale}/countries/`}>
+<Layout locale={locale} appShell={false} title={`${title}${locale === 'vi' ? ' | ' : ' — '}Tui đi đâu`} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
     <GuideNav locale={locale} switchPath="countries/" />
 
     <main>

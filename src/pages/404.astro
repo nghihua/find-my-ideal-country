@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GuideNav from '../components/GuideNav.astro';
+import GuideFooter from '../components/GuideFooter.astro';
+import { initLocale } from '../i18n';
+
+await initLocale('en');
+---
+
+<Layout
+  locale="en"
+  appShell={false}
+  title="Page not found — Tui đi đâu"
+  description="This page could not be found. Jump back into the relocation quiz, interactive map, 200 country guides, or visa blog."
+  canonicalPath="en/"
+  alternates={[]}
+>
+    <GuideNav locale="en" switchPath="" />
+
+    <main class="bg-[#eef3fc] border-b border-[#dadce0]">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 py-20 sm:py-24 text-center space-y-6">
+            <p class="font-mono text-sm font-medium text-[#1a73e8]">404</p>
+            <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-[-0.025em] text-[#202124]">
+                This page isn’t on the map
+            </h1>
+            <p class="text-base text-[#3c4043] leading-relaxed max-w-xl mx-auto">
+                The link may have moved or been updated (country-specific visa guides now live under Vietnamese at <code>/vi/blog/</code>).
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <a href="/en/map/?quiz=1" class="inline-flex items-center px-5 py-2.5 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] text-white text-sm font-medium transition-colors">
+                    Take the quiz
+                </a>
+                <a href="/en/map/" class="inline-flex items-center px-5 py-2.5 rounded-full bg-white hover:bg-[#f8f9fa] text-[#202124] border border-[#dadce0] text-sm font-medium transition-colors">
+                    Interactive map
+                </a>
+                <a href="/en/countries/" class="inline-flex items-center px-5 py-2.5 rounded-full bg-white hover:bg-[#f8f9fa] text-[#202124] border border-[#dadce0] text-sm font-medium transition-colors">
+                    Country guides
+                </a>
+                <a href="/vi/blog/" class="inline-flex items-center px-5 py-2.5 rounded-full bg-white hover:bg-[#f8f9fa] text-[#202124] border border-[#dadce0] text-sm font-medium transition-colors">
+                    Blog (VI)
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <GuideFooter locale="en" />
+</Layout>

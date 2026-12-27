@@ -16,13 +16,27 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 type Post = CollectionEntry<'blog'>;
 
 export async function getStaticPaths() {
-  const paths: { params: { locale: string; slug: string }; props: { post: Post } }[] = [];
-  for (const locale of ['en', 'vi']) {
-    const posts = await getCollection('blog', ({ id }) => id.startsWith(`${locale}/`));
+  const allPosts = await getCollection('blog');
+  const slugLocales = new Map<string, ('en' | 'vi')[]>();
+  for (const post of allPosts) {
+    const loc = post.id.startsWith('vi/') ? 'vi' : 'en';
+    const slug = post.id.slice(loc.length + 1);
+    const list = slugLocales.get(slug) ?? [];
+    if (!list.includes(loc)) list.push(loc);
+    slugLocales.set(slug, list);
+  }
+
+  const paths: {
+    params: { locale: string; slug: string };
+    props: { post: Post; alternates: ('en' | 'vi')[] };
+  }[] = [];
+  for (const locale of ['en', 'vi'] as const) {
+    const posts = allPosts.filter((p) => p.id.startsWith(`${locale}/`));
     for (const post of posts) {
+      const slug = post.id.slice(locale.length + 1);
       paths.push({
-        params: { locale, slug: post.id.slice(locale.length + 1) },
-        props: { post },
+        params: { locale, slug },
+        props: { post, alternates: slugLocales.get(slug) ?? [locale] },
       });
     }
   }
@@ -34,6 +48,8 @@ await initLocale(locale);
 const t = tFor(locale);
 
 const post = Astro.props.post;
+const alternates: ('en' | 'vi')[] = Astro.props.alternates ?? [locale];
+const hasOtherLocale = alternates.includes(locale === 'vi' ? 'en' : 'vi');
 const slug = post.id.slice(locale.length + 1);
 const { Content } = await render(post);
 
@@ -56,34 +72,69 @@ const dateFormat = new Intl.DateTimeFormat(locale === 'vi' ? 'vi-VN' : 'en-US', 
   month: 'long',
   day: 'numeric',
 });
+const publishedIso = post.data.pubDate.toISOString();
+const modifiedIso = (post.data.updatedDate ?? post.data.pubDate).toISOString();
 const publishedLabel = t('blog.published', { date: dateFormat.format(post.data.pubDate) });
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-  headline: title,
-  description,
-  datePublished: post.data.pubDate.toISOString().slice(0, 10),
-  dateModified: post.data.pubDate.toISOString().slice(0, 10),
-  url: pageUrl,
-  mainEntityOfPage: pageUrl,
-  inLanguage: locale,
-  image: new URL('og-image-2026-12b.png', Astro.site).href,
-  author: {
-    '@type': 'Person',
-    name: 'Nghi Hua',
-    url: 'https://www.nghihua.io.vn/',
+const relatedExplainers = [
+  { slug: 'permanent-residence-vs-citizenship', label: locale === 'vi' ? 'Thường trú (PR) và quốc tịch' : 'PR vs. citizenship' },
+  { slug: 'how-dual-citizenship-works', label: locale === 'vi' ? 'Song tịch hoạt động ra sao' : 'How dual citizenship works' },
+  { slug: 'what-is-digital-nomad-visa', label: locale === 'vi' ? 'Digital Nomad Visa là gì' : 'What is a Digital Nomad Visa?' },
+  { slug: 'what-is-employer-sponsorship-and-lmt', label: locale === 'vi' ? 'Bảo lãnh lao động & LMT' : 'Employer sponsorship & LMT' },
+  { slug: 'apostille-vs-consular-legalization', label: locale === 'vi' ? 'Apostille & hợp pháp hóa lãnh sự' : 'Apostille vs. consular legalization' },
+].filter((item) => item.slug !== slug).slice(0, 4);
+
+const homeUrl = new URL(`${locale}/`, Astro.site).href;
+const blogIndexUrl = new URL(`${locale}/blog/`, Astro.site).href;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: title,
+    description,
+    datePublished: publishedIso.slice(0, 10),
+    dateModified: modifiedIso.slice(0, 10),
+    url: pageUrl,
+    mainEntityOfPage: pageUrl,
+    inLanguage: locale,
+    image: new URL('og-image-2026-12b.png', Astro.site).href,
+    author: {
+      '@type': 'Person',
+      name: 'Nghi Hua',
+      url: 'https://www.nghihua.io.vn/',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Tui đi đâu',
+      url: new URL('/', Astro.site).href,
+    },
   },
-  publisher: {
-    '@type': 'Organization',
-    name: 'Tui đi đâu',
-    url: new URL('/', Astro.site).href,
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('home.footerHome'), item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: t('blog.indexTitle'), item: blogIndexUrl },
+      { '@type': 'ListItem', position: 3, name: title, item: pageUrl },
+    ],
   },
-};
+];
 ---
 
-<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={canonicalPath} jsonLd={[jsonLd]}>
-    <GuideNav locale={locale} switchPath={`blog/${slug}/`} />
+<Layout
+  locale={locale}
+  appShell={false}
+  title={title}
+  description={description}
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+  alternates={alternates}
+  ogType="article"
+  articlePublishedTime={publishedIso}
+  articleModifiedTime={modifiedIso}
+>
+    <GuideNav locale={locale} switchPath={hasOtherLocale ? `blog/${slug}/` : 'blog/'} />
 
     <main>
         <article>
@@ -148,6 +199,23 @@ const jsonLd = {
                                 </a>
                             </div>
                         </aside>
+                    )}
+
+                    {relatedExplainers.length > 0 && (
+                        <section class="pt-6 border-t border-[#e8eaed] space-y-3">
+                            <h2 class="font-display text-base font-medium text-[#202124]">
+                                {locale === 'vi' ? 'Bài giải thích liên quan' : 'Related explainers'}
+                            </h2>
+                            <ul class="flex flex-wrap gap-2">
+                                {relatedExplainers.map((item) => (
+                                    <li>
+                                        <a href={`/${locale}/blog/${item.slug}/`} class="inline-flex items-center px-3.5 py-2 rounded-full bg-[#f8f9fa] border border-[#dadce0] hover:border-[#1a73e8] hover:text-[#1a73e8] text-xs sm:text-sm text-[#3c4043] transition-colors">
+                                            {item.label}
+                                        </a>
+                                    </li>
+                                ))}
+                            </ul>
+                        </section>
                     )}
 
                     <nav class="flex items-center justify-between gap-3 pt-6 border-t border-[#e8eaed] text-sm" aria-label={t('blog.indexTitle')}>
