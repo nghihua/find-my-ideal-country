@@ -1,0 +1,124 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GuideNav from '../../components/GuideNav.astro';
+import GuideFooter from '../../components/GuideFooter.astro';
+import { initLocale, tFor } from '../../i18n';
+
+export function getStaticPaths() {
+  return [{ params: { locale: 'en' } }, { params: { locale: 'vi' } }];
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+const t = tFor(locale);
+const isVi = locale === 'vi';
+
+const title = isVi
+  ? 'Chính sách bảo mật | Tui đi đâu'
+  : 'Privacy Policy — Tui đi đâu';
+const description = isVi
+  ? 'Cách Tui đi đâu xử lý dữ liệu trình duyệt, phân tích truy cập (Vercel Analytics, Google Analytics), bộ nhớ đệm PWA và quảng cáo.'
+  : 'How Tui đi đâu handles browser storage, privacy-focused analytics, PWA caching, cookies, and third-party advertising.';
+const canonicalPath = `${locale}/privacy/`;
+const pageUrl = new URL(canonicalPath, Astro.site).href;
+const homeUrl = new URL(`${locale}/`, Astro.site).href;
+const updated = '2026-12-27';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: isVi ? 'Chính sách bảo mật' : 'Privacy Policy',
+    description,
+    url: pageUrl,
+    inLanguage: locale,
+    dateModified: updated,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('home.footerHome'), item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: isVi ? 'Chính sách bảo mật' : 'Privacy Policy', item: pageUrl },
+    ],
+  },
+];
+---
+
+<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+    <GuideNav locale={locale} switchPath="privacy/" />
+
+    <main>
+        <section class="relative overflow-hidden bg-[#eef3fc] border-b border-[#dadce0]">
+            <div class="pointer-events-none absolute inset-0 opacity-45" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(26,115,232,0.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(26,115,232,0.09) 1px, transparent 1px); background-size: 64px 64px;"></div>
+            <div class="relative max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-12 space-y-2.5">
+                <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-[-0.025em] text-[#202124]">
+                    {isVi ? 'Chính sách bảo mật' : 'Privacy Policy'}
+                </h1>
+                <p class="text-sm text-[#5f6368]">
+                    {isVi ? `Cập nhật lần cuối: ${updated}` : `Last updated: ${updated}`}
+                </p>
+            </div>
+        </section>
+
+        <section class="bg-white">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-12 post-prose">
+                {isVi ? (
+                    <>
+                        <p><strong>Tui đi đâu</strong> (<code>tuididau.com</code>) là một trang web tĩnh cung cấp bản đồ tương tác, bài trắc nghiệm lối sống, hồ sơ 200 quốc gia và các bài viết về visa. Chúng tôi không yêu cầu tạo tài khoản và không lưu câu trả lời quiz của bạn trên máy chủ.</p>
+
+                        <h2>1. Dữ liệu lưu trực tiếp trên trình duyệt của bạn</h2>
+                        <ul>
+                            <li><strong>Kết quả quiz (<code>localStorage</code>):</strong> Khi bạn làm bài trắc nghiệm, lựa chọn được lưu cục bộ trong trình duyệt để giữ lại kết quả khi tải lại trang và hiển thị mức độ phù hợp trên từng hồ sơ quốc gia. Bạn có thể xóa bất cứ lúc nào bằng nút xóa câu trả lời trong bảng hồ sơ hoặc xóa dữ liệu trình duyệt.</li>
+                            <li><strong>Bộ nhớ đệm ngoại tuyến (Service Worker / PWA):</strong> Trình duyệt có thể lưu tạm các tệp giao diện và trang bạn đã ghé để cải thiện tốc độ tải và hỗ trợ xem ngoại tuyến. Dữ liệu này chỉ nằm trên thiết bị của bạn.</li>
+                        </ul>
+
+                        <h2>2. Phân tích lưu lượng truy cập</h2>
+                        <ul>
+                            <li><strong>Vercel Analytics:</strong> Trang sử dụng Vercel Web Analytics để thống kê lượt xem tổng hợp (trang được xem, loại thiết bị, quốc gia ước lượng từ IP) mà không dùng cookie theo dõi cá nhân.</li>
+                            <li><strong>Google Analytics 4 (tùy chọn):</strong> Khi được bật trong bản dựng, Google Analytics 4 có thể sử dụng cookie để đo lường tương tác tổng hợp như mở hồ sơ quốc gia hoặc hoàn thành quiz.</li>
+                        </ul>
+
+                        <h2>3. Cookie và quảng cáo bên thứ ba (Google AdSense)</h2>
+                        <p>Trong tương lai, trang có thể hiển thị quảng cáo trên các bài blog thông qua <strong>Google AdSense</strong>. Các nhà cung cấp bên thứ ba, bao gồm Google, có thể sử dụng cookie để phân phát quảng cáo dựa trên các lần truy cập trước đó của người dùng vào trang này hoặc các trang khác.</p>
+                        <p>Bạn có thể tắt quảng cáo được cá nhân hóa tại <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Cài đặt quảng cáo của Google</a> hoặc quản lý cookie trong cài đặt trình duyệt.</p>
+
+                        <h2>4. Liên kết bên ngoài</h2>
+                        <p>Các trang hồ sơ và bài viết có liên kết tới nguồn chính thức bên ngoài (cơ quan di trú, WHO/CDC, ThinkHazard, IQAir, EF EPI...). Chính sách bảo mật của những trang đó nằm ngoài phạm vi kiểm soát của Tui đi đâu.</p>
+
+                        <h2>5. Quyền riêng tư và liên hệ</h2>
+                        <p>Nếu có câu hỏi về chính sách bảo mật này hoặc cách trang xử lý dữ liệu, vui lòng liên hệ: <a href="mailto:huanhatgianghi@gmail.com">huanhatgianghi@gmail.com</a>.</p>
+                    </>
+                ) : (
+                    <>
+                        <p><strong>Tui đi đâu</strong> (<code>tuididau.com</code>) is a static web application offering an interactive world map, a lifestyle relocation quiz, 200 country dossiers, and visa explainers. We do not require accounts and we do not store your quiz answers on any server.</p>
+
+                        <h2>1. Data stored locally in your browser</h2>
+                        <ul>
+                            <li><strong>Quiz answers (<code>localStorage</code>):</strong> When you complete the quiz, your preferences are saved locally in your browser so results persist across reloads and show fit scores inside country dossiers. You can clear them anytime using the clear button inside the fit card or by clearing site data in your browser.</li>
+                            <li><strong>Offline cache (Service Worker / PWA):</strong> Your browser caches app-shell assets and visited pages so the site loads faster and works offline. This data stays strictly on your device.</li>
+                        </ul>
+
+                        <h2>2. Analytics</h2>
+                        <ul>
+                            <li><strong>Vercel Analytics:</strong> We use Vercel Web Analytics to measure aggregate pageviews (such as visited paths, device type, and approximate country) without personal tracking cookies.</li>
+                            <li><strong>Google Analytics 4 (optional):</strong> When enabled at build time, Google Analytics 4 may set cookies to measure aggregate feature usage such as opening a country dossier or finishing the quiz.</li>
+                        </ul>
+
+                        <h2>3. Cookies and third-party advertising (Google AdSense)</h2>
+                        <p>This site may display ads on blog articles through <strong>Google AdSense</strong>. Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites.</p>
+                        <p>You can opt out of personalized advertising in <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a> or block cookies through your browser preferences.</p>
+
+                        <h2>4. External links</h2>
+                        <p>Country dossiers and articles link out to official external sources (immigration agencies, CDC, ThinkHazard, IQAir, EF EPI, and others). We are not responsible for the privacy practices of those external sites.</p>
+
+                        <h2>5. Contact</h2>
+                        <p>If you have questions about this Privacy Policy, email us at <a href="mailto:huanhatgianghi@gmail.com">huanhatgianghi@gmail.com</a>.</p>
+                    </>
+                )}
+            </div>
+        </section>
+    </main>
+
+    <GuideFooter locale={locale} />
+</Layout>

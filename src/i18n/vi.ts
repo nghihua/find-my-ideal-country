@@ -180,37 +180,37 @@ export const vi: UIStrings = {
     'Dễ dàng tiếp cận núi non, bờ biển và vườn quốc gia tuyệt đẹp',
   'reason.priority.warmth': 'Cộng đồng gắn bó, hàng xóm dễ trở thành bạn bè',
   'reason.visa.available':
-    'Có diện visa phù hợp với mục đích định cư này; vẫn cần đáp ứng điều kiện',
+    'Có diện visa chính thức khớp với hướng đi bạn chọn (vẫn cần đáp ứng điều kiện hồ sơ)',
   'reason.visa.limited':
-    'Visa chỉ dành cho một số đối tượng; cần kiểm tra yêu cầu về quốc tịch, tuổi, thu nhập và người bảo lãnh',
+    'Có diện visa cho hướng đi này nhưng giới hạn đối tượng, chỉ tiêu hoặc điều kiện xét duyệt',
   'reason.visa.passportClosed':
-    'Danh sách đối tác du lịch kết hợp làm việc chính thức không bao gồm quốc tịch này; hãy kiểm tra danh sách hiện tại trên trang chính thức',
+    'Chương trình Working Holiday chưa mở cho hộ chiếu bạn chọn',
   'reason.visa.tooOld':
-    'Khoảng độ tuổi này trên mức trần độ tuổi của chương trình; hãy xác nhận giới hạn hiện tại trên trang chính thức',
+    'Độ tuổi của bạn vượt mức trần của chương trình Working Holiday tại đây',
   'reason.visa.underAge':
-    'Khoảng độ tuổi này dưới độ tuổi tối thiểu của chương trình; hãy xác nhận giới hạn hiện tại trên trang chính thức',
+    'Độ tuổi của bạn chưa đủ mức tối thiểu của chương trình Working Holiday',
   'reason.visa.incomeShort':
-    'Khoảng thu nhập này dưới mức sàn đã được đối soát của diện visa; ngưỡng thay đổi theo thời gian, hãy xác nhận con số hiện tại',
+    'Thu nhập của bạn thấp hơn mức sàn yêu cầu của diện visa làm việc từ xa',
   'reason.visa.closed':
-    'Diện visa này hiện đóng hoặc không mở theo hướng dẫn chính thức',
+    'Nước này hiện không mở diện visa bạn chọn',
   'reason.visa.noPrAccrual':
-    'Visa làm việc từ xa này không cộng năm lên thường trú (PR); nếu muốn định cư lâu dài cần chuyển sang thẻ cư trú khác',
+    'Visa làm việc từ xa không được tính năm lên thường trú (PR); muốn ở lâu dài cần đổi sang diện khác',
   'reason.visa.prClear':
-    'Có lộ trình thường trú (PR) rõ ràng theo số năm hoặc hệ thống điểm',
+    'Lộ trình lên thường trú (PR) rõ ràng theo mốc năm hoặc hệ thống tính điểm',
   'reason.visa.prSelective':
-    'Lộ trình thường trú (PR) xét duyệt gắt, có hạn ngạch hoặc không công khai công thức',
+    'Lộ trình thường trú (PR) xét chọn rất gắt hoặc bị giới hạn chỉ tiêu',
   'reason.visa.noDualCitizenship':
-    'Nhập tịch tại đây yêu cầu từ bỏ quốc tịch gốc theo luật sở tại',
+    'Khi nhập tịch bắt buộc phải từ bỏ quốc tịch cũ theo luật sở tại',
   'reason.visa.restrictedDualCitizenship':
-    'Chính sách song tịch hạn chế, chỉ có một số ngoại lệ hẹp theo luật',
+    'Chính sách giữ hai quốc tịch hạn chế, chỉ áp dụng cho một vài ngoại lệ hẹp',
   'reason.visa.languageGate':
-    'Xin thường trú (PR) hoặc quốc tịch đòi mức thi ngoại ngữ cao hơn mức bạn chọn',
+    'Xin thường trú (PR) hoặc nhập tịch đòi chứng chỉ ngoại ngữ cao hơn mức bạn chọn',
   'reason.visa.spouseOpen':
-    'Vợ/chồng đi kèm diện tay nghề đủ điều kiện thường được đi làm tự do',
+    'Vợ/chồng đi kèm diện tay nghề thường được cấp quyền đi làm tự do',
   'reason.visa.spouseConditional':
-    'Vợ/chồng đi kèm phải xin giấy phép riêng, bị giới hạn giờ làm hoặc kèm điều kiện',
+    'Vợ/chồng đi kèm muốn đi làm phải xin giấy phép riêng hoặc đáp ứng điều kiện',
   'reason.visa.spouseClosed':
-    'Diện chính thường không cho bảo lãnh người phụ thuộc hoặc cấm đi làm tại chỗ',
+    'Diện chính thường không cho bảo lãnh người đi kèm hoặc không cho đi làm tại chỗ',
   'evidence.costOfLiving': 'Chi phí sinh hoạt',
   'evidence.eveningRhythm': 'Nhịp sống buổi tối',
   'evidence.people': 'Con người',
@@ -225,6 +225,9 @@ export const vi: UIStrings = {
   'fit.subtitle': 'Chấm theo lần làm quiz gần nhất',
   'fit.conflictsTitle': 'Tiêu chí không phù hợp với bạn',
   'fit.mismatchesTitle': 'Điểm thấp nhất',
+  'fit.mismatchesOtherTitle': 'Các tiêu chí khác điểm thấp',
+  'fit.visaSectionTitle': 'Visa & định cư theo lựa chọn của bạn',
+  'fit.visaJumpLink': 'Xem chi tiết các diện visa bên dưới ↓',
   'fit.clear': 'Xóa câu trả lời đã lưu',
   'fit.clearedToast': 'Đã xóa câu trả lời quiz đã lưu.',
   'fit.conflict.continent': 'Nằm ngoài các châu lục bạn chọn.',
@@ -263,12 +266,12 @@ export const vi: UIStrings = {
   'fit.visa.flag.income': 'Thu nhập dưới mức sàn của diện visa: {items}',
   'fit.visa.flag.closed': 'Không có diện visa này: {items}',
   'fit.visa.flag.noPrAccrual': 'Không tính năm lên thường trú: {items}',
-  'fit.visa.flag.prSelective': 'Thường trú xét gắt hoặc có chỉ tiêu: {items}',
-  'fit.visa.flag.noDualCitizenship': 'Phải bỏ hộ chiếu cũ khi nhập tịch: {items}',
-  'fit.visa.flag.restrictedDualCitizenship': 'Hạn chế giữ hai quốc tịch: {items}',
-  'fit.visa.flag.languageGate': 'Yêu cầu thi ngoại ngữ cao hơn: {items}',
-  'fit.visa.flag.spouseConditional': 'Vợ/chồng đi làm có điều kiện: {items}',
-  'fit.visa.flag.spouseClosed': 'Không bảo lãnh / vợ/chồng không được làm: {items}',
+  'fit.visa.flag.prSelective': 'Thường trú xét chọn gắt hoặc bị giới hạn chỉ tiêu',
+  'fit.visa.flag.noDualCitizenship': 'Phải từ bỏ quốc tịch cũ khi nhập tịch',
+  'fit.visa.flag.restrictedDualCitizenship': 'Hạn chế giữ hai quốc tịch (chỉ có ngoại lệ hẹp)',
+  'fit.visa.flag.languageGate': 'Yêu cầu chứng chỉ ngoại ngữ cao hơn mức bạn chọn',
+  'fit.visa.flag.spouseConditional': 'Vợ/chồng đi kèm muốn đi làm phải xin phép riêng hoặc kèm điều kiện',
+  'fit.visa.flag.spouseClosed': 'Diện chính không cho bảo lãnh hoặc không cho vợ/chồng đi làm',
   'fit.visa.generalDifficulty': 'mức độ khó xin: {difficulty}',
   'fit.visa.remote': 'Visa làm việc từ xa',
   'fit.visa.mobility': 'Visa du lịch kết hợp làm việc',
@@ -277,6 +280,112 @@ export const vi: UIStrings = {
   'fit.visa.postgradBridge': 'Học xong ở lại đi làm',
   'fit.visa.vocational': 'Học nghề có lương / tay nghề',
   'fit.visa.workingHoliday': 'Du lịch kết hợp làm việc',
+  'fit.visa.labelResidency': 'Quyền cư trú',
+  'fit.visa.residencyNote':
+    'Bạn đã có sẵn quốc tịch hoặc thẻ cư trú nên không chấm mục xin visa.',
+  'fit.visa.route.available':
+    'Có diện chính thức phù hợp với lựa chọn của bạn.',
+  'fit.visa.route.availableWithFloor':
+    'Có diện chính thức (yêu cầu lương/thu nhập từ ~{amount}/tháng).',
+  'fit.visa.route.limited':
+    'Có mở nhưng kèm điều kiện gắt, hạn ngạch hoặc giới hạn đối tượng.',
+  'fit.visa.route.limitedWithFloor':
+    'Có mở nhưng xét gắt hoặc giới hạn chỉ tiêu (sàn ~{amount}/tháng).',
+  'fit.visa.route.postgradAvailable':
+    'Cho ở lại tìm việc khoảng {months} tháng sau khi tốt nghiệp.',
+  'fit.visa.route.postgradLimited':
+    'Có hướng ở lại sau tốt nghiệp (~{months} tháng), kèm điều kiện hạn chế.',
+  'fit.visa.route.noPr':
+    'Có mở, nhưng thời gian ở diện này không được tính thẳng lên thường trú (PR).',
+  'fit.visa.route.noPrWithFloor':
+    'Có mở (sàn ~{amount}/tháng), nhưng thời gian ở không tính lên thường trú (PR).',
+  'fit.visa.route.incomeShort':
+    'Yêu cầu thu nhập từ ~{amount}/tháng, cao hơn mức bạn chọn.',
+  'fit.visa.route.whPassportOpen':
+    'Có mở cho hộ chiếu {passport} (cần đáp ứng chỉ tiêu và điều kiện hồ sơ).',
+  'fit.visa.route.whPassportClosed': 'Chưa mở cho hộ chiếu {passport}.',
+  'fit.visa.route.whTooOld':
+    'Mở cho hộ chiếu {passport} nhưng giới hạn tối đa {max} tuổi (thấp hơn độ tuổi bạn chọn).',
+  'fit.visa.route.whTooYoung':
+    'Mở cho hộ chiếu {passport} nhưng yêu cầu từ {min} tuổi trở lên.',
+  'fit.visa.route.whLimited':
+    'Chỉ mở cho một số quốc tịch đối tác và có giới hạn tuổi.',
+  'fit.visa.route.closed': 'Nước này hiện không có diện visa này.',
+  'fit.visa.route.unknown':
+    'Chưa có thông tin xác nhận chính thức cho diện này.',
+  'fit.visa.route.fallbackDifficulty':
+    'Chưa có dữ liệu riêng cho diện này (mức độ xin visa chung: {difficulty}).',
+  'fit.visa.labelSettlement': 'Định cư lâu dài',
+  'fit.visa.settle.closed':
+    'Hầu như không có lộ trình lên thường trú (PR) hay nhập tịch cho lao động nước ngoài.',
+  'fit.visa.settle.prClearYears':
+    'Có lộ trình lên thường trú (PR) rõ ràng sau khoảng {years} năm.',
+  'fit.visa.settle.prClearLongYears':
+    'Có lộ trình lên thường trú (PR) rõ ràng nhưng thời gian chờ khá lâu (~{years} năm).',
+  'fit.visa.settle.prClearFast':
+    'Có lộ trình lên thường trú (PR) sau ~{years} năm (diện rút ngắn còn ~{fast} năm).',
+  'fit.visa.settle.prClearDirect':
+    'Có lộ trình lên thường trú (PR) rõ ràng (tính điểm hoặc theo diện tay nghề).',
+  'fit.visa.settle.prSelective':
+    'Lộ trình thường trú (PR) xét chọn rất gắt hoặc bị giới hạn chỉ tiêu.',
+  'fit.visa.settle.prSelectiveYears':
+    'Lên thường trú (PR) mất khoảng {years} năm và xét chọn gắt hoặc giới hạn chỉ tiêu.',
+  'fit.visa.settle.prOkButNoDualYears':
+    'Có thể lên thường trú (PR) sau ~{years} năm để giữ hộ chiếu cũ, nhưng nếu nhập tịch sẽ phải bỏ quốc tịch cũ.',
+  'fit.visa.settle.prOkButNoDualFast':
+    'Có thể lên thường trú (PR) sau ~{years} năm (diện nhanh ~{fast} năm) để giữ hộ chiếu cũ, nhưng nếu nhập tịch phải bỏ quốc tịch cũ.',
+  'fit.visa.settle.noDual':
+    'Khi nhập tịch bắt buộc phải từ bỏ quốc tịch cũ (bạn chọn giữ hai quốc tịch).',
+  'fit.visa.settle.noDualYears':
+    'Nhập tịch sau ~{years} năm nhưng bắt buộc từ bỏ quốc tịch cũ (bạn chọn giữ hai quốc tịch).',
+  'fit.visa.settle.restrictedDual':
+    'Chính sách song tịch hạn chế, chỉ có một vài ngoại lệ hẹp.',
+  'fit.visa.settle.restrictedDualYears':
+    'Nhập tịch sau ~{years} năm nhưng hạn chế giữ hai quốc tịch (chỉ có ngoại lệ hẹp).',
+  'fit.visa.settle.selectiveDualAllowedYears':
+    'Thường trú xét chọn gắt/có chỉ tiêu; nhập tịch sau ~{years} năm và được giữ hai quốc tịch.',
+  'fit.visa.settle.selectiveGeneral':
+    'Lộ trình thường trú và nhập tịch xét chọn rất gắt hoặc bị giới hạn chỉ tiêu.',
+  'fit.visa.settle.citDualOk':
+    'Có lộ trình nhập tịch và cho phép giữ hai quốc tịch.',
+  'fit.visa.settle.citDualOkYears':
+    'Nhập tịch sau khoảng {years} năm và được phép giữ hai quốc tịch.',
+  'fit.visa.settle.citDualLongYears':
+    'Được giữ hai quốc tịch nhưng thời gian chờ nhập tịch khá dài (~{years} năm).',
+  'fit.visa.settle.citRenounceOk':
+    'Có lộ trình nhập tịch (yêu cầu từ bỏ quốc tịch cũ).',
+  'fit.visa.settle.citRenounceOkYears':
+    'Nhập tịch sau ~{years} năm (phải bỏ quốc tịch cũ, đúng mức bạn chấp nhận).',
+  'fit.visa.settle.citRenounceLongYears':
+    'Thời gian chờ nhập tịch khá dài (~{years} năm) và phải bỏ quốc tịch cũ.',
+  'fit.visa.settle.dualUnknown':
+    'Chưa có thông tin xác nhận rõ về quy định giữ hai quốc tịch.',
+  'fit.visa.settle.citYearsGeneric':
+    'Lộ trình nhập tịch mất khoảng {years} năm cư trú.',
+  'fit.visa.settle.unknown':
+    'Chưa có thông tin xác nhận về lộ trình định cư dài hạn.',
+  'fit.visa.labelLanguage': 'Ngoại ngữ định cư',
+  'fit.visa.lang.none':
+    'Không bắt buộc nộp chứng chỉ thi tiếng bản địa ở bước xét định cư này.',
+  'fit.visa.lang.needBasicForEn':
+    'Cần thi tiếng bản địa mức cơ bản ({level}), trong khi bạn chọn chỉ dùng tiếng Anh.',
+  'fit.visa.lang.needHighForEn':
+    'Đòi hỏi tiếng bản địa mức {level} khi xin định cư, trong khi bạn chọn chỉ dùng tiếng Anh.',
+  'fit.visa.lang.fitsBasic':
+    'Yêu cầu mức {level}, nằm trong ngưỡng cơ bản (A1–A2) bạn sẵn sàng học.',
+  'fit.visa.lang.needHighForBasic':
+    'Đòi hỏi tiếng bản địa mức {level}, cao hơn ngưỡng cơ bản (A1–A2) bạn chọn.',
+  'fit.visa.lang.fitsIntermediate':
+    'Yêu cầu mức {level}, nằm trong ngưỡng B1–B2 bạn sẵn sàng học.',
+  'fit.visa.lang.needC1':
+    'Đòi hỏi tới mức C1, cao hơn ngưỡng B1–B2 bạn chọn.',
+  'fit.visa.labelPartner': 'Vợ/chồng đi cùng',
+  'fit.visa.partner.open':
+    'Người đi kèm thường được cấp quyền đi làm tự do.',
+  'fit.visa.partner.conditional':
+    'Người đi kèm muốn đi làm phải xin giấy phép lao động riêng hoặc đáp ứng điều kiện.',
+  'fit.visa.partner.closed':
+    'Diện chính thường không cho bảo lãnh người đi kèm hoặc không cho đi làm tại chỗ.',
   'fit.priority.safety': 'An toàn (Ưu tiên hàng đầu của bạn)',
   'fit.priority.foodie': 'Ẩm thực (Ưu tiên hàng đầu của bạn)',
   'fit.priority.wlb':
@@ -524,4 +633,6 @@ export const vi: UIStrings = {
   'home.closingQuizCta': 'Làm quiz',
   'home.closingMapCta': 'Mở bản đồ',
   'home.footerHome': 'Trang chủ',
+  'home.footerPrivacy': 'Chính sách bảo mật',
+  'home.footerTerms': 'Điều khoản sử dụng',
 };

@@ -242,6 +242,9 @@ export const en = {
   'fit.subtitle': 'Scored against your last completed quiz',
   'fit.conflictsTitle': 'Fails your dealbreakers',
   'fit.mismatchesTitle': 'Weakest matches',
+  'fit.mismatchesOtherTitle': 'Other weak matches',
+  'fit.visaSectionTitle': 'Visa & settlement for your answers',
+  'fit.visaJumpLink': 'See full visa details below ↓',
   'fit.clear': 'Clear saved answers',
   'fit.clearedToast': 'Saved quiz answers cleared.',
   'fit.conflict.continent': 'Outside the continents you selected.',
@@ -279,12 +282,12 @@ export const en = {
   'fit.visa.flag.income': 'Income below the route floor: {items}',
   'fit.visa.flag.closed': 'No visa route available: {items}',
   'fit.visa.flag.noPrAccrual': 'Does not count toward permanent residence: {items}',
-  'fit.visa.flag.prSelective': 'Permanent residence is selective or quota-capped: {items}',
-  'fit.visa.flag.noDualCitizenship': 'Must renounce prior citizenship: {items}',
-  'fit.visa.flag.restrictedDualCitizenship': 'Dual citizenship restricted: {items}',
-  'fit.visa.flag.languageGate': 'Higher language exam required: {items}',
-  'fit.visa.flag.spouseConditional': 'Partner work rights are conditional: {items}',
-  'fit.visa.flag.spouseClosed': 'No dependents or partner cannot work: {items}',
+  'fit.visa.flag.prSelective': 'Permanent residence is selective or quota-capped',
+  'fit.visa.flag.noDualCitizenship': 'Must renounce prior citizenship to naturalize',
+  'fit.visa.flag.restrictedDualCitizenship': 'Dual citizenship is restricted to narrow exceptions',
+  'fit.visa.flag.languageGate': 'Requires a higher local-language exam than selected',
+  'fit.visa.flag.spouseConditional': 'Partner work rights require conditions or a separate permit',
+  'fit.visa.flag.spouseClosed': 'Main route bars dependents or partner local work',
   'fit.visa.generalDifficulty': 'general difficulty: {difficulty}',
   'fit.visa.remote': 'Remote-work visa',
   'fit.visa.mobility': 'Working holiday visa',
@@ -293,6 +296,111 @@ export const en = {
   'fit.visa.postgradBridge': 'Stay to work after studying',
   'fit.visa.vocational': 'Paid vocational / skilled trade',
   'fit.visa.workingHoliday': 'Working holiday',
+  'fit.visa.labelResidency': 'Residency status',
+  'fit.visa.residencyNote':
+    'You already hold residency or citizenship, so visa routes are not scored.',
+  'fit.visa.route.available': 'Official route available for your selection.',
+  'fit.visa.route.availableWithFloor':
+    'Official route available (~{amount}/mo minimum income or salary).',
+  'fit.visa.route.limited':
+    'Available, but restricted by quotas, narrow eligibility, or strict rules.',
+  'fit.visa.route.limitedWithFloor':
+    'Available with strict rules or quotas (~{amount}/mo floor).',
+  'fit.visa.route.postgradAvailable':
+    'Offers ~{months} months of post-study stay to look for work.',
+  'fit.visa.route.postgradLimited':
+    'Post-study stay exists (~{months} months) with restrictions.',
+  'fit.visa.route.noPr':
+    'Available, but time on this visa does not count directly toward PR.',
+  'fit.visa.route.noPrWithFloor':
+    'Available (~{amount}/mo floor), but time on this visa does not count toward PR.',
+  'fit.visa.route.incomeShort':
+    'Requires ~{amount}/mo income, higher than your selected band.',
+  'fit.visa.route.whPassportOpen':
+    'Open to {passport} passport holders (quotas and eligibility rules apply).',
+  'fit.visa.route.whPassportClosed':
+    'Not open to {passport} passport holders.',
+  'fit.visa.route.whTooOld':
+    'Open to {passport} passports, but capped at age {max} (below your age band).',
+  'fit.visa.route.whTooYoung':
+    'Open to {passport} passports, but requires age {min}+.',
+  'fit.visa.route.whLimited':
+    'Only open to select partner nationalities with age limits.',
+  'fit.visa.route.closed': 'Not offered in this country.',
+  'fit.visa.route.unknown': 'Not yet confirmed on official guidance.',
+  'fit.visa.route.fallbackDifficulty':
+    'No route-specific data yet (general visa difficulty: {difficulty}).',
+  'fit.visa.labelSettlement': 'Long-term settlement',
+  'fit.visa.settle.closed':
+    'No standard pathway to permanent residence or citizenship for foreign workers.',
+  'fit.visa.settle.prClearYears':
+    'Clear permanent-residence pathway after ~{years} years.',
+  'fit.visa.settle.prClearLongYears':
+    'Clear permanent-residence pathway, though it takes ~{years} years.',
+  'fit.visa.settle.prClearFast':
+    'Clear permanent-residence pathway after ~{years} years (~{fast} years fast-track).',
+  'fit.visa.settle.prClearDirect':
+    'Clear permanent-residence pathway via points or qualifying skilled routes.',
+  'fit.visa.settle.prSelective':
+    'Permanent residence is highly selective or quota-capped with no automatic timeline.',
+  'fit.visa.settle.prSelectiveYears':
+    'Permanent residence (~{years} years) is highly selective or quota-capped.',
+  'fit.visa.settle.prOkButNoDualYears':
+    'You can get PR (~{years} years) and keep your passport, though naturalizing requires renouncing prior citizenship.',
+  'fit.visa.settle.prOkButNoDualFast':
+    'You can get PR (~{years} years, ~{fast} yr fast-track) and keep your passport, though naturalizing requires renouncing prior citizenship.',
+  'fit.visa.settle.noDual':
+    'Naturalization requires renouncing your prior citizenship.',
+  'fit.visa.settle.noDualYears':
+    'Naturalization (~{years} years) requires renouncing your prior citizenship.',
+  'fit.visa.settle.restrictedDual':
+    'Dual citizenship is restricted to narrow legal exceptions.',
+  'fit.visa.settle.restrictedDualYears':
+    'Naturalization takes ~{years} years, with dual citizenship restricted to narrow exceptions.',
+  'fit.visa.settle.selectiveDualAllowedYears':
+    'PR is selective or quota-capped; naturalization takes ~{years} years and allows dual citizenship.',
+  'fit.visa.settle.selectiveGeneral':
+    'Permanent residence and naturalization are highly selective or quota-capped.',
+  'fit.visa.settle.citDualOk':
+    'Offers a naturalization pathway and allows dual citizenship.',
+  'fit.visa.settle.citDualOkYears':
+    'Naturalization after ~{years} years, with dual citizenship allowed.',
+  'fit.visa.settle.citDualLongYears':
+    'Allows dual citizenship, though naturalization takes ~{years} years.',
+  'fit.visa.settle.citRenounceOk':
+    'Naturalization pathway available (requires renouncing prior citizenship).',
+  'fit.visa.settle.citRenounceOkYears':
+    'Naturalization after ~{years} years (requires renouncing prior citizenship, as you accepted).',
+  'fit.visa.settle.citRenounceLongYears':
+    'Long naturalization timeline (~{years} years) and requires renouncing prior citizenship.',
+  'fit.visa.settle.dualUnknown':
+    'Dual-citizenship rules are not yet confirmed.',
+  'fit.visa.settle.citYearsGeneric':
+    'Naturalization takes ~{years} years of residence.',
+  'fit.visa.settle.unknown':
+    'Long-term settlement rules are not yet confirmed.',
+  'fit.visa.labelLanguage': 'Settlement language',
+  'fit.visa.lang.none':
+    'No formal local-language exam certificate required for this settlement stage.',
+  'fit.visa.lang.needBasicForEn':
+    'Requires a basic {level} local-language exam (you selected English only).',
+  'fit.visa.lang.needHighForEn':
+    'Requires {level} local language for PR/citizenship (you selected English only).',
+  'fit.visa.lang.fitsBasic':
+    'Requires {level}, within the basic A1–A2 level you are comfortable learning.',
+  'fit.visa.lang.needHighForBasic':
+    'Requires {level} local language, above the A1–A2 level you selected.',
+  'fit.visa.lang.fitsIntermediate':
+    'Requires {level}, within the B1–B2 level you are willing to study.',
+  'fit.visa.lang.needC1':
+    'Requires C1 proficiency, above your selected B1–B2 level.',
+  'fit.visa.labelPartner': 'Partner work rights',
+  'fit.visa.partner.open':
+    'Accompanying partners generally receive open work rights.',
+  'fit.visa.partner.conditional':
+    'Accompanying partners need a separate work permit or must meet conditions to work.',
+  'fit.visa.partner.closed':
+    'Main routes generally bar dependents or do not allow accompanying partners to work.',
   'fit.priority.safety': 'Safety (Your top priority)',
   'fit.priority.foodie': 'Food scene (Your top priority)',
   'fit.priority.wlb': 'Work-life balance (Your top priority)',
@@ -551,6 +659,8 @@ export const en = {
   'home.closingQuizCta': 'Take the quiz',
   'home.closingMapCta': 'Open the map',
   'home.footerHome': 'Home',
+  'home.footerPrivacy': 'Privacy Policy',
+  'home.footerTerms': 'Terms of Service',
 } as const;
 
 export type UIStrings = typeof en;

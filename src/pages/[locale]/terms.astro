@@ -1,0 +1,116 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GuideNav from '../../components/GuideNav.astro';
+import GuideFooter from '../../components/GuideFooter.astro';
+import { initLocale, tFor } from '../../i18n';
+
+export function getStaticPaths() {
+  return [{ params: { locale: 'en' } }, { params: { locale: 'vi' } }];
+}
+
+const locale = Astro.params.locale === 'vi' ? 'vi' : 'en';
+await initLocale(locale);
+const t = tFor(locale);
+const isVi = locale === 'vi';
+
+const title = isVi
+  ? 'Điều khoản sử dụng | Tui đi đâu'
+  : 'Terms of Service — Tui đi đâu';
+const description = isVi
+  ? 'Điều khoản sử dụng và miễn trừ trách nhiệm thông tin cho Tui đi đâu (tuididau.com).'
+  : 'Terms of Service and informational disclaimers for Tui đi đâu (tuididau.com).';
+const canonicalPath = `${locale}/terms/`;
+const pageUrl = new URL(canonicalPath, Astro.site).href;
+const homeUrl = new URL(`${locale}/`, Astro.site).href;
+const updated = '2026-12-27';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: isVi ? 'Điều khoản sử dụng' : 'Terms of Service',
+    description,
+    url: pageUrl,
+    inLanguage: locale,
+    dateModified: updated,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('home.footerHome'), item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: isVi ? 'Điều khoản sử dụng' : 'Terms of Service', item: pageUrl },
+    ],
+  },
+];
+---
+
+<Layout locale={locale} appShell={false} title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+    <GuideNav locale={locale} switchPath="terms/" />
+
+    <main>
+        <section class="relative overflow-hidden bg-[#eef3fc] border-b border-[#dadce0]">
+            <div class="pointer-events-none absolute inset-0 opacity-45" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(26,115,232,0.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(26,115,232,0.09) 1px, transparent 1px); background-size: 64px 64px;"></div>
+            <div class="relative max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-12 space-y-2.5">
+                <h1 class="font-display text-3xl sm:text-4xl font-medium tracking-[-0.025em] text-[#202124]">
+                    {isVi ? 'Điều khoản sử dụng' : 'Terms of Service'}
+                </h1>
+                <p class="text-sm text-[#5f6368]">
+                    {isVi ? `Cập nhật lần cuối: ${updated}` : `Last updated: ${updated}`}
+                </p>
+            </div>
+        </section>
+
+        <section class="bg-white">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-12 post-prose">
+                {isVi ? (
+                    <>
+                        <p>Khi truy cập và sử dụng <strong>Tui đi đâu</strong> (<code>tuididau.com</code>), bạn đồng ý với các điều khoản cơ bản dưới đây.</p>
+
+                        <h2>1. Chỉ mang tính tham khảo</h2>
+                        <p>Toàn bộ nội dung về chi phí sinh hoạt, điểm an toàn, cân bằng công việc, khí hậu, quyền xã hội, thuế, y tế và lộ trình visa trên trang chỉ nhằm mục đích tham khảo thông tin chung. Nội dung này <strong>không phải</strong> là tư vấn pháp lý, di trú, thuế, tài chính hay y tế cá nhân.</p>
+
+                        <h2>2. Tính cập nhật của số liệu và luật định</h2>
+                        <p>Chính sách visa, mức lương tối thiểu, yêu cầu ngoại ngữ, lệ phí và tỷ giá thay đổi thường xuyên. Dù mỗi hồ sơ đều cố gắng trích dẫn nguồn công khai và ghi ngày kiểm tra, bạn luôn cần xác nhận lại điều kiện mới nhất trực tiếp trên trang của cơ quan di trú hoặc chính phủ nước đến trước khi nộp hồ sơ hoặc chi tiền.</p>
+
+                        <h2>3. Thang điểm biên tập</h2>
+                        <p>Các thang điểm như <strong>An toàn</strong> và <strong>Cân bằng công việc – cuộc sống</strong> là thang tham khảo do trang xây dựng để tiện so sánh tương đối giữa các quốc gia, không phải bảng xếp hạng chính thức của chính phủ hay tổ chức quốc tế.</p>
+
+                        <h2>4. Bản quyền nội dung và sử dụng hợp lý</h2>
+                        <p>Phần văn bản gốc, cấu trúc hồ sơ và các bài viết blog trên Tui đi đâu thuộc quyền tác giả của dự án. Bạn có thể chia sẻ liên kết hoặc trích dẫn ngắn kèm ghi nguồn rõ ràng về <code>tuididau.com</code>; vui lòng không sao chép hàng loạt toàn bộ nội dung để đăng lại như sản phẩm riêng.</p>
+
+                        <h2>5. Giới hạn trách nhiệm</h2>
+                        <p>Tui đi đâu được cung cấp theo hiện trạng (“as is”). Chúng tôi không chịu trách nhiệm đối với bất kỳ tổn thất hoặc quyết định nào phát sinh từ việc sử dụng thông tin trên trang hoặc từ các trang web bên thứ ba được liên kết.</p>
+
+                        <h2>6. Liên hệ</h2>
+                        <p>Mọi thắc mắc hoặc đề xuất chỉnh sửa dữ liệu, vui lòng gửi về <a href="mailto:huanhatgianghi@gmail.com">huanhatgianghi@gmail.com</a>.</p>
+                    </>
+                ) : (
+                    <>
+                        <p>By accessing and using <strong>Tui đi đâu</strong> (<code>tuididau.com</code>), you agree to the terms below.</p>
+
+                        <h2>1. Informational purposes only</h2>
+                        <p>All content covering living costs, safety, work-life balance, climate, social rights, taxes, healthcare, and visa pathways is provided for general informational reference only. Nothing on this site constitutes personal legal, immigration, tax, financial, or medical advice.</p>
+
+                        <h2>2. Accuracy and changing rules</h2>
+                        <p>Immigration laws, salary thresholds, language rules, fees, and exchange rates change frequently. While dossiers include verification dates and links to public sources, always verify current requirements directly with the relevant government or immigration authority before applying or relocating.</p>
+
+                        <h2>3. Editorial reference scales</h2>
+                        <p>Scores such as <strong>Safety</strong> and <strong>Work-Life Balance</strong> are simple editorial reference scales designed for relative comparison across destinations — not official government or institutional rankings.</p>
+
+                        <h2>4. Content ownership and fair use</h2>
+                        <p>Original writing, dossier summaries, and blog articles on Tui đi đâu belong to the project. You are welcome to link to pages or quote short excerpts with clear attribution to <code>tuididau.com</code>; please do not republish the site’s full content as a competing clone.</p>
+
+                        <h2>5. Limitation of liability</h2>
+                        <p>This site is provided “as is” without warranties of any kind. We are not liable for any losses or decisions arising from reliance on content published here or on linked external websites.</p>
+
+                        <h2>6. Contact</h2>
+                        <p>For questions or data corrections, email <a href="mailto:huanhatgianghi@gmail.com">huanhatgianghi@gmail.com</a>.</p>
+                    </>
+                )}
+            </div>
+        </section>
+    </main>
+
+    <GuideFooter locale={locale} />
+</Layout>
