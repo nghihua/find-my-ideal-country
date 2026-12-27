@@ -72,7 +72,7 @@ Trung Quốc **không** có visa ở lại tìm việc mở kiểu 9 tháng đ�
 
 ## Tóm gọn cho ai lười đọc
 
-- **Chi phí 1 năm (tự túc):** Học phí phổ biến **20.000 đến 40.000 CNY** (~78 đến 156 triệu đồng) với Cử nhân/Thạc sĩ, cộng sinh hoạt **24.000 đến 42.000 CNY/năm** (~94 đến 164 triệu đồng) ở thành phố hạng 2 (Bắc Kinh, Thượng Hải cao hơn).
+- **Chi phí 1 năm (tự túc):** Học phí thường dao động **20.000 đến 40.000 CNY** (~78 đến 156 triệu đồng) với Cử nhân/Thạc sĩ, cộng sinh hoạt **24.000 đến 42.000 CNY/năm** (~94 đến 164 triệu đồng) ở thành phố hạng 2 (Bắc Kinh, Thượng Hải cao hơn).
 - **Học bổng theo bậc:** Cả Cử nhân lẫn sau đại học đều có cơ hội toàn phần qua **CSC** (trợ cấp **2.500 / 3.000 / 3.500 CNY/tháng**) và **CIS**, bao học phí, ký túc xá và bảo hiểm.
 - **Ở lại làm sau tốt nghiệp:** Không có visa tìm việc mở chung toàn quốc; phải có công ty bảo lãnh chuyển sang **visa Z** (một số thành phố lớn như Thượng Hải, Bắc Kinh có miễn điều kiện 2 năm kinh nghiệm cho sinh viên mới ra trường).
 

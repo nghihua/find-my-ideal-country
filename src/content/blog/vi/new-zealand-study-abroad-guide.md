@@ -68,7 +68,7 @@ Hoàn tất bằng cấp đủ điều kiện tại New Zealand (thường là N
 
 ## Tóm gọn cho ai lười đọc
 
-- **Chi phí 1 năm (tự túc):** Học phí phổ biến **30.000 đến 50.000 NZD** (~419 đến 698 triệu đồng), riêng PhD chỉ tầm **7.000 đến 10.000 NZD** (~98 đến 140 triệu đồng); cộng chứng minh sinh hoạt tối thiểu **20.000 NZD/năm** (~279 triệu đồng).
+- **Chi phí 1 năm (tự túc):** Học phí thường dao động **30.000 đến 50.000 NZD** (~419 đến 698 triệu đồng), riêng PhD chỉ tầm **7.000 đến 10.000 NZD** (~98 đến 140 triệu đồng); cộng chứng minh sinh hoạt tối thiểu **20.000 NZD/năm** (~279 triệu đồng).
 - **Học bổng theo bậc:** Bậc Cử nhân hiếm suất toàn phần; Thạc sĩ có học bổng chính phủ **Manaaki** bao trọn gói cho công dân Việt Nam (thường mở quanh tháng 3 đến 4); PhD lợi thế nhờ học phí ngang sinh viên bản địa.
 - **Ở lại làm sau tốt nghiệp:** Sinh viên tốt nghiệp bằng Level 7+ đủ điều kiện xin được **Post-Study Work Visa tối đa 3 năm**; đang học được làm thêm tới **25 giờ/tuần** (áp dụng từ 3/11/2025).
 
