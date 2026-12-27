@@ -319,7 +319,7 @@ export const VI_ASIA_A: Record<string, CountryDossierProse> = {
   },
   Kazakhstan: {
     tagline:
-      'Thảo nguyên rộng mênh mông, Almaty xanh và mát, mùa đông lạnh sâu và mọi thứ đều cách nhau rất xa.',
+      'Thảo nguyên rộng mênh mông, Almaty xanh và mát, mùa đông rét buốt và mọi thứ đều cách nhau rất xa.',
     realityCheck:
       'Khoảng cách địa lý rất lớn và nhiệt độ thay đổi khắc nghiệt theo mùa ảnh hưởng đáng kể đến việc đi lại lẫn sinh hoạt thường ngày.',
     culture:

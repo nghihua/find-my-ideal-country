@@ -371,7 +371,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Iceland: {
     tagline:
-      'Mùa hè trời sáng cả đêm, ngâm suối nóng quanh năm nhưng gió giật mạnh và giá cả rất chát.',
+      'Mùa hè trời sáng suốt đêm, mùa đông có cực quang và suối nước nóng, đổi lại gió mạnh quanh năm và chi phí rất đắt.',
     realityCheck:
       'Chi phí thực phẩm, đi chợ và ăn uống bên ngoài thuộc hàng đắt đỏ nhất thế giới, thời tiết gió giật mạnh khó lường, và cuộc sống phụ thuộc nhiều vào ô tô.',
     culture:
@@ -527,7 +527,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Luxembourg: {
     tagline:
-      'Xe buýt và tàu miễn phí toàn quốc, lương cao và đa ngôn ngữ nhưng tiền thuê nhà rất nặng.',
+      'Xe buýt và tàu miễn phí toàn quốc, lương cao nhưng tiền thuê nhà rất đắt.',
     realityCheck:
       'Nhà ở khan hiếm và đắt đỏ, trong khi phần lớn người lao động đi làm từ bên kia biên giới Pháp, Bỉ hoặc Đức.',
     culture:

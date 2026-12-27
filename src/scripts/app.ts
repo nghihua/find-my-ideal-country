@@ -214,6 +214,7 @@ window.addEventListener('load', async () => {
 
   // Scroll affordance: faded edges stand in for mobile auto-hiding scrollbars.
   watchScrollFade(document.getElementById('quiz-body')!);
+  watchScrollFade(document.getElementById('panel-scroll')!);
   watchScrollFade(document.getElementById('panel-content')!);
   watchScrollFade(document.getElementById('author-body')!);
 

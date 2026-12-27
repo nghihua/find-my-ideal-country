@@ -722,7 +722,7 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     options: [
       {
         label: 'Rất lạnh (dưới 10°C)',
-        desc: 'Mình chịu được lạnh sâu và mùa đông kéo dài.',
+        desc: 'Mình chịu được lạnh buốt và mùa đông kéo dài.',
         value: 'very-cold',
         icon: 'fa-solid fa-temperature-low',
       },

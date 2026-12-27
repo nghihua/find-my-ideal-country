@@ -49,7 +49,9 @@ export function renderCountryDossier(data: CountryData) {
   document.getElementById('metric-safety')!.textContent = data.safety;
 
   const content = document.getElementById('panel-content')!;
+  const scroller = document.getElementById('panel-scroll');
   content.scrollTop = 0;
+  if (scroller) scroller.scrollTop = 0;
   content.innerHTML = buildDossierHTML(data);
 
   // Fit panel: GA view event + "clear saved answers" escape hatch (re-renders

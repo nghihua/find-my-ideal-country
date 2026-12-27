@@ -372,7 +372,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Taiwan: {
     tagline:
-      'Chợ đêm mở tới khuya, đường phố an toàn, tàu điện tiện lợi và người dân hay giúp đỡ tự nhiên.',
+      'Chợ đêm mở tới khuya, đường phố an toàn, tàu điện tiện lợi và người dân rất nhiệt tình.',
     realityCheck:
       'Mùa hè nóng ẩm gay gắt kèm nguy cơ bão theo mùa, nhiều nhà ở cũ thiếu hệ thống cách nhiệt hiện đại và vị thế địa chính trị phức tạp.',
     culture:

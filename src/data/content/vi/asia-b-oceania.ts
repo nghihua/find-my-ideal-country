@@ -137,7 +137,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Mongolia: {
     tagline:
-      'Thảo nguyên mênh mông, người dân thẳng tính, nhưng mùa đông thủ đô rét sâu và không khí ô nhiễm.',
+      'Thảo nguyên mênh mông, người dân thẳng tính, nhưng mùa đông thủ đô rét buốt và không khí ô nhiễm.',
     realityCheck:
       'Không khí mùa đông ở Ulaanbaatar thuộc hàng ô nhiễm nhất thế giới, còn khoảng cách giữa các dịch vụ rất lớn.',
     culture:
@@ -157,7 +157,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
     ],
     downsides: [
       'Không khí mùa đông ở Ulaanbaatar thuộc hàng ô nhiễm nhất thế giới, còn khoảng cách giữa các dịch vụ rất lớn.',
-      'Cái lạnh khắc nghiệt của khí hậu lục địa đòi hỏi chuẩn bị kỹ: mặc nhiều lớp khi ra ngoài và dùng thiết bị sưởi động cơ trong những đợt rét sâu.',
+      'Cái lạnh khắc nghiệt của khí hậu lục địa đòi hỏi chuẩn bị kỹ: mặc nhiều lớp khi ra ngoài và dùng thiết bị sưởi động cơ trong những đợt rét đậm.',
       'Việc thanh toán bằng thẻ giảm nhanh khi ra khỏi thủ đô, nên chuẩn bị tiền mặt là điều cần thiết cho những chuyến đi đường dài.',
     ],
   },
