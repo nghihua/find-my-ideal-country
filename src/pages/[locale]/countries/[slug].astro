@@ -17,6 +17,7 @@ import { getSocialRightScore, type CountryData, type SocialRightsKey } from '../
 import { localizedRegionLabel } from '../../../scripts/regionLabels';
 import { countrySlug } from '../../../scripts/countrySlug';
 import { renderVisaSettlementCard } from '../../../scripts/visaCard';
+import { renderStudyAbroadCard } from '../../../scripts/studyCard';
 import { localizedFactorLabel } from '../../../scripts/factorLabels';
 import { sourceDisplayLabel } from '../../../scripts/sourceLabel';
 import { COUNTRY_ISO_CODES, getCountryFlagUrl } from '../../../data/countryCodes';
@@ -126,6 +127,7 @@ const hazardNote = practical?.hazardNote;
 const faqSafetyAnswer = `${t('guide.faqSafetyA', { name: displayName, safety: country.safety })}${hazardNote ? ` ${hazardNote}` : ''}`;
 const faqWlbAnswer = `${t('guide.faqWlbA', { name: displayName, wlb: country.wlb })} ${country.workday}`;
 const visaCardHtml = renderVisaSettlementCard(country, locale, t);
+const studyCardHtml = renderStudyAbroadCard(country, locale, t);
 
 const practicalVisaSummary = !country.visaProfile && practical?.visaRoutes
   ? (Object.entries(practical.visaRoutes) as ['remote' | 'mobility' | 'sponsored', 'available' | 'limited' | 'unknown'][])
@@ -389,6 +391,10 @@ const metrics = [
 
                 {visaCardHtml && (
                     <div class="max-w-3xl" set:html={visaCardHtml} />
+                )}
+
+                {studyCardHtml && (
+                    <div class="max-w-3xl" set:html={studyCardHtml} />
                 )}
 
                 <!-- Practical relocation factors (full static HTML + named sources) -->

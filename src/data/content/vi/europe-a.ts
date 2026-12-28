@@ -215,7 +215,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Cyprus: {
     tagline:
-      'Nói tiếng Anh đi đâu cũng được, tắm biển tới tận cuối thu nhưng không có xe riêng thì rất bất tiện.',
+      'Bạn có thể dùng tiếng Anh ở nhiều nơi, tắm biển tới tận cuối thu nhưng không có xe riêng thì rất bất tiện.',
     realityCheck:
       'Một hòn đảo chia đôi: dịch vụ, bất động sản và di chuyển khác nhau giữa nam và bắc; mùa hè dữ dội.',
     culture:
@@ -319,7 +319,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Finland: {
     tagline:
-      'Tắm sauna đều như cơm bữa, sống gần rừng hồ yên tĩnh nhưng mùa đông tối gần như cả ngày.',
+      'Người dân hay tắm sauna, sống gần rừng và hồ yên tĩnh nhưng mùa đông tối gần như cả ngày.',
     realityCheck:
       'Những mùa đông Bắc Âu dài và giá lạnh, giao tiếp hướng nội với small talk hiếm hoi, và thuế rượu cao.',
     culture:
@@ -345,7 +345,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Hungary: {
     tagline:
-      'Tắm khoáng nóng ngay giữa thủ đô, chi phí dễ chịu hơn Tây Âu nhưng tiếng bản địa khó học.',
+      'Ngay giữa thủ đô có nhiều bể tắm khoáng nóng, chi phí dễ chịu hơn Tây Âu nhưng tiếng bản địa khó học.',
     realityCheck:
       'Một số quyền tự do dân sự và tự do báo chí bị chính sách chính phủ làm nguội lạnh; muốn xử lý giấy tờ thì tiếng Hungary là bắt buộc.',
     culture:
@@ -397,7 +397,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Ireland: {
     tagline:
-      'Chuyện trò rôm rả ở quán pub, nhiều hãng công nghệ lớn nhưng mưa gió suốt và tiền nhà quá cao.',
+      'Người dân hay trò chuyện rôm rả ở quán pub, có nhiều hãng công nghệ lớn nhưng mưa gió suốt và tiền nhà quá cao.',
     realityCheck:
       'Khủng hoảng nhà ở nghiêm trọng tại Dublin và Cork với giá thuê cực đắt, cộng thêm mưa phùn dai dẳng và trời âm u triền miên.',
     culture:
@@ -501,7 +501,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Lithuania: {
     tagline:
-      'Phố cổ Vilnius gọn gàng, ngành công nghệ phát triển nhanh và cuối tuần người dân hay đi nghỉ ở vùng rừng hồ.',
+      'Phố cổ Vilnius gọn gàng, ngành công nghệ phát triển nhanh và cuối tuần người dân hay về vùng có nhiều rừng và hồ.',
     realityCheck:
       'Đông lạnh và tối kéo dài, nông thôn co rút; dịch vụ và việc làm tụ về Vilnius và Kaunas.',
     culture:
@@ -787,7 +787,7 @@ export const VI_EUROPE_A: Record<string, CountryDossierProse> = {
   },
   Serbia: {
     tagline:
-      'Tiệc đêm ngay trên sà lan ven sông, đồ ăn nhiều thịt và chi phí sống ở Belgrade khá mềm.',
+      'Ở Belgrade có tiệc đêm ngay trên sà lan ven sông, đồ ăn nhiều thịt và chi phí sống khá mềm.',
     realityCheck:
       'Khói bụi mùa đông có thể bao phủ Belgrade, còn những bất ổn xoay quanh tiến trình hội nhập EU khiến một số kế hoạch dài hạn trở nên khó lường.',
     culture:

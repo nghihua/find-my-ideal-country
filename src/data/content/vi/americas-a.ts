@@ -7,7 +7,7 @@ import type { CountryDossierProse } from '../../countries';
 export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   Argentina: {
     tagline:
-      'Ăn tối sau 10 giờ đêm, cuối tuần nướng thịt, ai cũng mê bóng đá và quen tính tiền theo tỷ giá đô.',
+      'Người dân ăn tối sau 10 giờ đêm, cuối tuần hay nướng thịt, ai cũng mê bóng đá và quen tính tiền theo tỷ giá đô.',
     realityCheck:
       'Kinh tế biến động và tỷ giá thay đổi liên tục khiến việc quản lý tiền mặt và theo dõi tỷ giá chợ đen (dólar blue) trở thành điều cần thiết.',
     culture:
@@ -33,7 +33,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Belize: {
     tagline:
-      'Nói tiếng Anh kiểu Caribbean, nhịp sống chậm rì, ra rạn san hô dễ hơn đi trung tâm thương mại.',
+      'Người dân nói tiếng Anh kiểu Caribbean, nhịp sống chậm rãi và ra rạn san hô còn dễ hơn đi trung tâm thương mại.',
     realityCheck:
       'Nguy cơ bão nhiệt đới, đường sá xuống cấp trong mùa mưa và dịch vụ y tế chuyên sâu còn hạn chế bên ngoài Belize City.',
     culture:
@@ -85,7 +85,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Brazil: {
     tagline:
-      'Dân tình dễ bắt chuyện, cuối tuần tụ tập quán góc phố nhưng sống ở đô thị lớn phải cảnh giác.',
+      'Dân tình dễ bắt chuyện, cuối tuần hay tụ tập ở quán góc phố nhưng sống ở đô thị lớn phải cảnh giác.',
     realityCheck:
       'Sống an toàn đòi hỏi sự cảnh giác và hiểu biết về từng địa bàn tại các đô thị lớn; thành thạo tiếng Bồ Đào Nha cũng gần như là điều bắt buộc.',
     culture:
@@ -111,7 +111,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Chile: {
     tagline:
-      'Xếp hàng trật tự, tàu điện và dịch vụ làm việc khá bài bản nhưng dân địa phương nói tiếng Tây Ban Nha cực nhanh.',
+      'Người dân xếp hàng trật tự, tàu điện và dịch vụ làm việc khá bài bản nhưng tiếng Tây Ban Nha ở đây nói cực nhanh.',
     realityCheck:
       'Tiếng Tây Ban Nha Chile có tốc độ nói nhanh và nhiều biến thể khẩu ngữ, cần thời gian để làm quen; sương mù ô nhiễm mùa đông tại thung lũng Santiago cũng có thể kéo dài.',
     culture:
@@ -163,7 +163,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   'El Salvador': {
     tagline:
-      'Đất nước nhỏ gọn, xài đô la Mỹ, sáng đi làm chiều lướt sóng và tối xếp hàng mua bánh pupusa.',
+      'Đất nước nhỏ gọn, dùng đô la Mỹ, sáng đi làm chiều người dân ra biển lướt sóng, tối xếp hàng mua bánh pupusa.',
     realityCheck:
       'Hãy cập nhật hướng dẫn an toàn tại địa phương và tình hình thời tiết theo mùa trước khi quyết định nơi sinh sống.',
     culture:
@@ -267,7 +267,7 @@ export const VI_AMERICAS_A: Record<string, CountryDossierProse> = {
   },
   Nicaragua: {
     tagline:
-      'Chi phí sống thấp, thành phố cổ dưới chân núi lửa và chiều mát ngồi ghế bập bênh trước hiên.',
+      'Chi phí sống thấp, phố cổ nằm dưới chân núi lửa và chiều mát người dân hay ngồi ghế bập bênh trước hiên.',
     realityCheck:
       'Nắng nóng, bão theo mùa và điều kiện sinh hoạt khác biệt tùy từng vùng.',
     culture:

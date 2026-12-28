@@ -153,6 +153,7 @@ for (const [f, name] of keyOrder) {
     // House style bans curly single quotes in EN; VI permits typographic
     // apostrophes (docs/i18n-plan.md §4 quote rules).
     if (locale === 'en' && /[‘’]/.test(v)) err(where, `${fld} contains curly single quotes (house style is straight)`);
+    if (locale === 'vi' && /—/.test(v)) err(where, `${fld} contains an em dash (VI house style forbids it)`);
     const len = v.length;
     if (len < ranges[fld][0]) err(where, `${fld} too short (${len} < ${ranges[fld][0]})`);
     if (len > ranges[fld][1]) err(where, `${fld} too long (${len} > ${ranges[fld][1]})`);
@@ -184,6 +185,7 @@ for (const [f, name] of keyOrder) {
       if (b.includes('"')) err(where, `${label} ${i + 1} contains a double-quote character`);
       if (/[“”]/.test(b)) err(where, `${label} ${i + 1} contains curly double quotes`);
       if (locale === 'en' && /[‘’]/.test(b)) err(where, `${label} ${i + 1} contains curly single quotes (house style is straight)`);
+      if (locale === 'vi' && /—/.test(b)) err(where, `${label} ${i + 1} contains an em dash (VI house style forbids it)`);
       const len = b.length;
       if (len < BULLET_RANGE[0]) err(where, `${label} ${i + 1} too short (${len})`);
       if (len > BULLET_RANGE[1]) err(where, `${label} ${i + 1} too long (${len})`);

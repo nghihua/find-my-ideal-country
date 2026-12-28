@@ -122,6 +122,65 @@ export interface VisaSettlementLocalizedNotes {
   spouseNote: string;
 }
 
+export type StudyEntryPath =
+  | 'direct'
+  | 'prep-year'
+  | 'one-year-vn-uni'
+  | 'language-bridge'
+  | 'mixed'
+  | 'unknown';
+
+export type StudyEnglishAvailability = 'wide' | 'limited' | 'rare' | 'unknown';
+export type StudyScholarshipTier = 'available' | 'competitive' | 'limited' | 'unknown';
+export type StudyVocationalStatus = 'available' | 'limited' | 'closed' | 'unknown';
+
+export interface StudyAbroadProfile {
+  /** Slug under src/content/blog/vi/<blogSlug>.md — verified on disk by QC. */
+  blogSlug: string;
+  /** Compact annual tuition bands in USD (approx.; [0, 0] for tuition-free public degrees). */
+  tuitionLocalUsd?: [number, number];
+  tuitionEnglishUsd?: [number, number];
+  /** Estimated total annual budget (tuition + living) in USD (approx.). */
+  totalAnnualUsd?: [number, number];
+  /** Year-1 proof of funds in USD (approx.). */
+  proofOfFundsUsd?: number;
+  /** Short format tag, e.g. 'Sperrkonto', 'GIC', 'Bank statement'. */
+  proofOfFundsFormat?: string;
+  /** Max legal part-time hours per week during academic term (0 if banned; omit if unknown/unlimited). */
+  partTimeHoursPerWeek?: number;
+  /** Post-study open work permit duration in months (0 if none / immediate sponsorship required). */
+  postStudyMonths?: number;
+
+  entryPath: StudyEntryPath;
+  englishAvailability: StudyEnglishAvailability;
+  scholarships: {
+    status: StudyScholarshipTier;
+    /** Flagship named scheme(s) for compact display, e.g. 'MEXT', 'GKS', 'MOE Tuition Grant'. */
+    flagshipLabel?: string;
+  };
+  vocational: {
+    status: StudyVocationalStatus;
+    /** Short program label, e.g. 'Ausbildung', 'TAFE', 'Senmon', 'Polytechnic'. */
+    programLabel?: string;
+  };
+
+  /** Optional links to deeper spoke posts once published (Phase 5). */
+  spokeSlugs?: string[];
+  sources: string[];
+  verifiedAt: string; // YYYY-MM-DD
+}
+
+export interface StudyAbroadLocalizedNotes {
+  headline: string;
+  tuitionNote?: string;
+  entryNote?: string;
+  englishNote?: string;
+  scholarshipNote?: string;
+  partTimeNote?: string;
+  vocationalNote?: string;
+  proofOfFundsNote?: string;
+}
+
 /** Practical relocation indicators. Missing values remain unknown instead of being regionally inferred. */
 export interface PracticalFactors {
   visaFit?: 'easy' | 'moderate' | 'difficult' | 'unknown';
@@ -174,6 +233,7 @@ export interface CountryData {
   socialWarmthNote?: string;
   practical?: PracticalFactors;
   visaProfile?: VisaSettlementProfile & VisaSettlementLocalizedNotes;
+  studyProfile?: StudyAbroadProfile & StudyAbroadLocalizedNotes;
   realityCheck: string;
   highlights?: string[];
 }

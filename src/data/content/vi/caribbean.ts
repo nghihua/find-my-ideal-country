@@ -137,7 +137,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Dominican Republic': {
     tagline:
-      'Nhộn nhịp đúng chất đảo lớn, tối tụ tập bàn domino trước tạp hóa và cuối tuần kẹt xe đổ ra bãi biển.',
+      'Phố xá nhộn nhịp, tối đến người dân hay ngồi chơi domino trước tiệm tạp hóa và cuối tuần kéo nhau ra biển đông nghịt.',
     realityCheck:
       'Nắng nóng, mùa bão và khả năng tiếp cận dịch vụ khác nhau tùy từng khu vực.',
     culture:
@@ -215,7 +215,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   Jamaica: {
     tagline:
-      'Quê hương nhạc reggae, ăn nói lém lỉnh, đồ nướng jerk cay nồng nhưng cần chọn kỹ khu phố để ở.',
+      'Quê hương nhạc reggae, người dân ăn nói lém lỉnh, đồ nướng jerk cay nồng nhưng cần chọn kỹ khu phố để ở.',
     realityCheck:
       'Tình hình tội phạm khác biệt rõ rệt giữa các khu phố; cần chú ý đến an ninh nơi ở và tham khảo hướng dẫn địa phương mới nhất.',
     culture:
@@ -267,7 +267,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Saint Lucia': {
     tagline:
-      'Đường đèo quanh co sát núi lửa, nói xen tiếng Anh với Kwéyòl và tối thứ Sáu tiệc đường phố ồn ã.',
+      'Đường đèo quanh co sát núi lửa, người dân nói xen tiếng Anh với Kwéyòl và tối thứ Sáu có tiệc đường phố ồn ã.',
     realityCheck:
       'Giá hàng nhập khẩu cao, nguy cơ bão và những con đường quanh co khiến việc đi lại, mua sắm và giải quyết công việc hằng ngày mất nhiều thời gian.',
     culture:
@@ -345,7 +345,7 @@ export const VI_CARIBBEAN: Record<string, CountryDossierProse> = {
   },
   'Puerto Rico': {
     tagline:
-      'Dùng đô la Mỹ nhưng sống kiểu Latinh, cuối tuần nhảy salsa ngoài quảng trường nhưng điện hay cúp.',
+      'Dùng đô la Mỹ nhưng nhịp sống kiểu Latinh, cuối tuần người dân nhảy salsa ngoài quảng trường nhưng điện hay cúp.',
     realityCheck:
       'Tình trạng mất điện tái diễn, mùa bão vào mỗi mùa thu và tỷ lệ tội phạm ở các khu đô thị cao hơn đáng kể so với đất liền Mỹ.',
     culture:

@@ -91,6 +91,7 @@ if (PVI) {
       if (len > RANGE.practical[1]) err(where, `too long (${len} > ${RANGE.practical[1]})`);
       if (!/\.\s*$/.test(vi)) err(where, 'does not end with a period');
       if (vi.includes('"') || /[“”]/.test(vi)) err(where, 'contains a double-quote character');
+      if (/—/.test(vi)) err(where, 'contains an em dash (house style forbids it)');
       if (vi.includes("'")) err(where, "contains a straight apostrophe (house style is typographic ’ or none)");
       if (vi === en) err(where, 'untranslated (identical to English)');
       const esc = k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -139,6 +140,7 @@ if (PVI) {
       if (len > RANGE.practical[1]) err(at, `too long (${len} > ${RANGE.practical[1]})`);
       if (!/\.\s*$/.test(note)) err(at, 'does not end with a period');
       if (note.includes('"') || /[“”]/.test(note)) err(at, 'contains a double-quote character');
+      if (/—/.test(note)) err(at, 'contains an em dash (house style forbids it)');
       if (note.includes("'")) err(at, "contains a straight apostrophe (house style is typographic ’ or none)");
       if (note === en[route]) err(at, 'untranslated (identical to English)');
       for (const b of BANNED) {
@@ -170,6 +172,7 @@ if (SVI) {
     if (len > RANGE.social[1]) err(where, `too long (${len} > ${RANGE.social[1]})`);
     if (!/\.\s*$/.test(vi)) err(where, 'does not end with a period');
     if (vi.includes('"') || /[“”]/.test(vi)) err(where, 'contains a double-quote character');
+    if (/—/.test(vi)) err(where, 'contains an em dash (house style forbids it)');
     if (vi.includes("'")) err(where, "contains a straight apostrophe (house style is typographic ’ or none)");
     if (vi === en) err(where, 'untranslated (identical to English)');
     for (const b of BANNED) {

@@ -8,7 +8,7 @@
 // Per-field fallback ("Mixed Content Fallback", §7): a vi entry may translate
 // only some countries/fields yet; callers always merge localized ?? english.
 
-import type { CountryDossierProse, PracticalFactors, RegionalTemplate, VisaSettlementLocalizedNotes } from '../countries';
+import type { CountryDossierProse, PracticalFactors, RegionalTemplate, StudyAbroadLocalizedNotes, VisaSettlementLocalizedNotes } from '../countries';
 import type { FALLBACK_SENTENCES_VI } from './vi/templates';
 import { REGIONAL_TEMPLATES } from '../countries';
 import { CONTENT_EN } from './en';
@@ -44,6 +44,9 @@ type NotePick = Partial<Pick<PracticalFactors, 'englishEaseNote' | 'airQualityNo
 const PRACTICAL_NOTES: Record<string, Record<string, NotePick>> = {};
 const SOCIAL_NOTES: Record<string, Record<string, { newcomerNote: string }>> = {};
 const VISA_PROFILE_NOTES: Record<string, Record<string, VisaSettlementLocalizedNotes>> = { en: VISA_PROFILE_NOTES_EN };
+// Study-abroad notes ship as lazy chunks for BOTH locales (~260-300 KB each);
+// a static import would push the main app bundle past the 2 MiB PWA precache cap.
+const STUDY_PROFILE_NOTES: Record<string, Record<string, StudyAbroadLocalizedNotes>> = {};
 
 export function getLocalizedPracticalNotes(locale: string): Record<string, NotePick> | undefined {
   return PRACTICAL_NOTES[locale];
@@ -57,17 +60,26 @@ export function getLocalizedVisaProfileNotes(locale: string): Record<string, Vis
   return VISA_PROFILE_NOTES[locale];
 }
 
+export function getLocalizedStudyProfileNotes(locale: string): Record<string, StudyAbroadLocalizedNotes> | undefined {
+  return STUDY_PROFILE_NOTES[locale];
+}
+
 export async function loadContentLocale(locale: string): Promise<void> {
+  if (!STUDY_PROFILE_NOTES.en) {
+    const { STUDY_PROFILE_NOTES_EN } = await import('./en/studyProfileNotes');
+    STUDY_PROFILE_NOTES.en = STUDY_PROFILE_NOTES_EN;
+  }
   if (locale === 'en' || REGISTRY[locale]) return;
   // Runtime-selected locale chunk (docs/i18n-plan.md §3.4): a static import
   // would bundle Vietnamese prose into the bundle every English user downloads.
   if (locale === 'vi') {
-    const [{ CONTENT_VI }, { REGIONAL_TEMPLATES_VI, FALLBACK_SENTENCES_VI }, { PRACTICAL_NOTES_VI }, { SOCIAL_NOTES_VI }, { VISA_PROFILE_NOTES_VI }] = await Promise.all([
+    const [{ CONTENT_VI }, { REGIONAL_TEMPLATES_VI, FALLBACK_SENTENCES_VI }, { PRACTICAL_NOTES_VI }, { SOCIAL_NOTES_VI }, { VISA_PROFILE_NOTES_VI }, { STUDY_PROFILE_NOTES_VI }] = await Promise.all([
       import('./vi'),
       import('./vi/templates'),
       import('./vi/practicalNotes'),
       import('./vi/socialNotes'),
       import('./vi/visaProfileNotes'),
+      import('./vi/studyProfileNotes'),
     ]);
     REGISTRY.vi = CONTENT_VI;
     TEMPLATE_REGISTRY.vi = REGIONAL_TEMPLATES_VI;
@@ -75,5 +87,6 @@ export async function loadContentLocale(locale: string): Promise<void> {
     PRACTICAL_NOTES.vi = PRACTICAL_NOTES_VI as Record<string, NotePick>;
     SOCIAL_NOTES.vi = SOCIAL_NOTES_VI as Record<string, { newcomerNote: string }>;
     VISA_PROFILE_NOTES.vi = VISA_PROFILE_NOTES_VI;
+    STUDY_PROFILE_NOTES.vi = STUDY_PROFILE_NOTES_VI;
   }
 }

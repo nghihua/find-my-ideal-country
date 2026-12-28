@@ -4,7 +4,7 @@
 **Scope:** English + Vietnamese first; other languages later
 **Updated:** 2026-11-27
 
-This document defines the architecture, content storage, and phased execution plan for multi-language support in Find My Ideal Country.
+This document defines the architecture, content storage, and phased execution plan for multi-language support in Tui đi đâu.
 
 ---
 

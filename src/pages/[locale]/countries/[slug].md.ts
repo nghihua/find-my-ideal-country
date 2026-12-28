@@ -98,6 +98,19 @@ export const GET: APIRoute = async ({ params, props, site }) => {
     if (vp.settlementNote) lines.push('', vp.settlementNote);
   }
 
+  const sp = country.studyProfile;
+  if (sp) {
+    const usd = (r?: [number, number]) => (r ? `~$${r[0].toLocaleString('en-US')}–$${r[1].toLocaleString('en-US')} USD` : t('study.unknown'));
+    lines.push('', `## ${t('study.cardTitle')}`, sp.headline, '');
+    lines.push(`- **${t('study.metricCost')}:** ${usd(sp.totalAnnualUsd)}`);
+    if (sp.proofOfFundsUsd !== undefined) lines.push(`- **${t('study.metricProof')}:** ~$${sp.proofOfFundsUsd.toLocaleString('en-US')} USD${sp.proofOfFundsFormat ? ` (${sp.proofOfFundsFormat})` : ''}`);
+    if (sp.partTimeHoursPerWeek !== undefined) lines.push(`- **${t('study.metricWork')}:** ${sp.partTimeHoursPerWeek === 0 ? t('study.noWork') : t('study.hoursPerWeek', { n: sp.partTimeHoursPerWeek })}`);
+    if (sp.postStudyMonths !== undefined) lines.push(`- **${t('study.metricStay')}:** ${sp.postStudyMonths === 0 ? t('study.noStay') : t('study.months', { n: sp.postStudyMonths })}`);
+    lines.push(`- **${t('study.row.entry')}:** ${t(`study.entry.${sp.entryPath}` as Parameters<typeof t>[0])}`);
+    lines.push(`- **${t('study.row.scholarships')}:** ${t(`study.scholarship.${sp.scholarships.status}` as Parameters<typeof t>[0])}${sp.scholarships.flagshipLabel ? ` (${sp.scholarships.flagshipLabel})` : ''}`);
+    lines.push(`- **${locale === 'vi' ? 'Bài du học chi tiết' : 'Full study guide (Vietnamese)'}:** ${base}/vi/blog/${sp.blogSlug}/`);
+  }
+
   const hazardSummary = practical?.hazardTypes
     ? Object.entries(practical.hazardTypes).map(([type, level]) => `${type}: ${level}`).join(', ')
     : practical?.hazardLevel;
@@ -109,7 +122,7 @@ export const GET: APIRoute = async ({ params, props, site }) => {
   lines.push(`- **${t('dossier.naturalHazards')}:** ${localizedFactorLabel(hazardSummary, locale)}${practical?.hazardNote ? ` — ${practical.hazardNote}` : ''}`);
   lines.push(`- **${t('dossier.taxProfile')}:** ${localizedFactorLabel(practical?.taxProfile, locale)}${practical?.taxProfileNote ? ` — ${practical.taxProfileNote}` : ''}`);
 
-  const allSources = Array.from(new Set([...(practical?.sources ?? []), ...(vp?.sources ?? [])]));
+  const allSources = Array.from(new Set([...(practical?.sources ?? []), ...(vp?.sources ?? []), ...(sp?.sources ?? [])]));
   if (allSources.length > 0) {
     lines.push('', '## Sources');
     for (const s of allSources) lines.push(`- [${sourceDisplayLabel(s, s)}](${s})`);

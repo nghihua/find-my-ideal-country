@@ -61,6 +61,7 @@ for (const key of enKeys) {
   }
   const enVars = varsOf(en[key]);
   const viVars = varsOf(vi[key]);
+  if (key in vi && /—/.test(vi[key])) fail(`'${key}': vi.ts contains an em dash (house style forbids it)`);
   if (enVars !== viVars) {
     fail(`'${key}': interpolation vars differ (en: {${enVars}} vs vi: {${viVars}})`);
   }

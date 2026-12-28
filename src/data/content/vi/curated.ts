@@ -10,7 +10,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
     tagline:
       'Nắng quanh năm ven bờ Đại Tây Dương, nhịp sống thong thả và người dân nói tiếng Anh khá tốt.',
     realityCheck:
-      'Các thủ tục hành chính (nhập cư AIMA, điện nước, ngân hàng) có thể kéo dài đến mức nản lòng. Nhiều căn hộ cũ không có hệ thống sưởi trung tâm, khiến mùa đông ẩm thấp càng khó chịu.',
+      'Làm giấy tờ bên này rất lâu và mệt, từ xin thẻ cư trú (AIMA), lắp điện nước cho tới mở tài khoản ngân hàng. Nhiều căn hộ cũ còn không có máy sưởi nên mùa đông ẩm lạnh càng khó chịu.',
     culture:
       "Văn hóa Bồ Đào Nha gắn liền với 'saudade' (nỗi hoài niệm man mác khó diễn tả) cùng truyền thống đánh cá ven biển và những quán cà phê có bàn ngoài trời, nơi người ta nhâm nhi espresso (bica) và bánh trứng pastéis de nata. Cuộc sống diễn ra chậm rãi, coi trọng những điều bình dị: giờ nghỉ trưa thực sự được tôn trọng. Những con đường lát đá calçada, gạch men azulejo và thói quen cuối tuần về quê thăm gia đình vẫn gìn giữ nhịp sống truyền thống giữa nền kinh tế công nghệ và du lịch đang phát triển.",
     people:
@@ -27,7 +27,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
       'Người dân sử dụng tiếng Anh thành thạo và môi trường xã hội rất thân thiện với người nước ngoài.',
     ],
     downsides: [
-      'Các thủ tục hành chính (nhập cư AIMA, điện nước, ngân hàng) có thể kéo dài đến mức nản lòng. Nhiều căn hộ cũ không có hệ thống sưởi trung tâm, khiến mùa đông ẩm thấp càng khó chịu.',
+      'Làm giấy tờ bên này rất lâu và mệt, từ xin thẻ cư trú (AIMA), lắp điện nước cho tới mở tài khoản ngân hàng. Nhiều căn hộ cũ còn không có máy sưởi nên mùa đông ẩm lạnh càng khó chịu.',
       'Mức lương trong nước khá thấp so với giá nhà đang tăng nhanh tại khu vực trung tâm Lisbon.',
       'Các vùng nội địa thường xuyên đối mặt với nguy cơ cháy rừng và thiếu nước vào mùa hè.',
     ],
@@ -86,7 +86,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Spain: {
     tagline:
-      'Tối 9 giờ mới ăn cơm, quảng trường lúc nào cũng đông người và mùa hè nóng hầm hập.',
+      'Tối 9 giờ người dân mới ăn cơm, quảng trường lúc nào cũng đông người và mùa hè nóng hầm hập.',
     realityCheck:
       'Tỷ lệ thất nghiệp trong nước vẫn cao, khiến việc tìm việc tại địa phương không dễ dàng. Các vùng nội địa phải hứng chịu những đợt nắng nóng cực đoan vào mùa hè, còn thủ tục hành chính nổi tiếng là chậm chạp.',
     culture:
@@ -190,7 +190,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   'United Kingdom': {
     tagline:
-      'Trời âm u gần nửa năm, cuối tuần rủ nhau ra pub và cách nói chuyện lúc nào cũng nửa đùa nửa thật.',
+      'Trời âm u gần nửa năm, cuối tuần người dân hay ra pub và nói chuyện lúc nào cũng nửa đùa nửa thật.',
     realityCheck:
       'Thời tiết xám xịt, âm u kéo dài suốt mùa thu và mùa đông; chi phí tàu hỏa và nhà ở cao; thời gian chờ khám chữa bệnh trong hệ thống y tế công thường rất lâu.',
     culture:
@@ -242,7 +242,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   Greece: {
     tagline:
-      'Ăn tối muộn bên bàn taverna ngoài trời, biển xanh quanh đảo nhưng thủ tục giấy tờ rất chậm.',
+      'Người dân hay ăn tối muộn ngoài trời ở các quán taverna, biển đảo xanh trong nhưng thủ tục giấy tờ rất chậm.',
     realityCheck:
       'Thủ tục hành chính nhà nước chậm chạp và phức tạp, mùa hè nắng nóng gay gắt cùng tình trạng quá tải khách du lịch vào mùa cao điểm, trong khi mức lương trong nước khá khiêm tốn.',
     culture:
@@ -320,7 +320,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   'South Korea': {
     tagline:
-      'Làm gì cũng nhanh gọn, quán xá sáng đèn tới khuya nhưng áp lực cạnh tranh rất căng.',
+      'Người dân quen làm mọi thứ nhanh gọn, quán xá sáng đèn tới khuya nhưng áp lực cạnh tranh rất căng.',
     realityCheck:
       'Áp lực phải tuân theo các chuẩn mực xã hội rất lớn, quan điểm pháp lý còn bảo thủ đối với quyền LGBTQ+, cùng mùa hè nóng ẩm nối tiếp những tháng mùa đông có nhiệt độ xuống dưới 0°C.',
     culture:
@@ -554,7 +554,7 @@ export const VI_CURATED: Record<string, CountryDossierProse> = {
   },
   'New Zealand': {
     tagline:
-      'Đường phố yên tĩnh, đi chút xíu là tới rừng biển và nhịp sống chậm hơn hẳn các thành phố lớn.',
+      'Đường phố yên tĩnh, đi một đoạn là ra biển hoặc lên núi và nhịp sống chậm hơn hẳn các đô thị lớn.',
     realityCheck:
       'Vị trí địa lý biệt lập khiến các chuyến bay về châu Âu và châu Á rất đắt đỏ, đời sống phụ thuộc nhiều vào ô tô và mức độ phơi nhiễm tia UV cao.',
     culture:

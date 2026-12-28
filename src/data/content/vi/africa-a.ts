@@ -85,7 +85,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   'Cabo Verde': {
     tagline:
-      'Mười đảo gió lộng giữa biển, sống chậm rãi cùng tiếng nhạc morna, đồ nhập khẩu khá đắt và khan nước.',
+      'Mười đảo gió lộng giữa biển, người dân sống chậm rãi bên tiếng nhạc morna nhưng đồ nhập khẩu đắt và hay thiếu nước.',
     realityCheck:
       'Hàng nhập khẩu đắt đỏ, nguồn nước khan hiếm, còn việc đi lại giữa các đảo phụ thuộc vào lịch bay và lịch phà.',
     culture:
@@ -111,7 +111,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   "Côte d'Ivoire": {
     tagline:
-      'Đường phố Abidjan nhộn nhịp, tối đến tụ tập ở quán maquis, thuê nhà khá cao và mùa mưa hay ngập.',
+      'Đường phố Abidjan nhộn nhịp, tối đến người dân hay tụ tập ở quán maquis, thuê nhà khá cao và mùa mưa hay ngập.',
     realityCheck:
       'Tiếng Pháp gần như không thể thiếu khi sử dụng các dịch vụ; điều kiện sinh sống cũng khác biệt đáng kể giữa các thành phố lớn và những khu vực còn lại.',
     culture:
@@ -189,7 +189,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Ghana: {
     tagline:
-      'Dùng tiếng Anh dễ hòa nhập, phố ăn uống đông vui tối thứ Sáu, song thuê nhà ở Accra khá đắt.',
+      'Dùng tiếng Anh dễ hòa nhập, tối thứ Sáu quán ăn đông vui nhưng tiền thuê nhà ở Accra khá đắt.',
     realityCheck:
       'Thời tiết nắng nóng, mùa mưa và chất lượng cơ sở hạ tầng khác nhau tùy từng khu vực.',
     culture:
@@ -449,7 +449,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Senegal: {
     tagline:
-      'Nhạc sống và đấu vật đường phố sôi nổi ở Dakar, sống cởi mở dễ kết bạn, tiếng Pháp gần như bắt buộc.',
+      'Dakar sôi nổi với nhạc sống và đấu vật đường phố, người dân cởi mở dễ kết bạn nhưng gần như phải biết tiếng Pháp.',
     realityCheck:
       'Tiếng Pháp đóng vai trò quan trọng khi sử dụng các dịch vụ; khí hậu nóng và điều kiện mùa mưa khác nhau tùy vùng.',
     culture:
@@ -527,7 +527,7 @@ export const VI_AFRICA_A: Record<string, CountryDossierProse> = {
   },
   Tunisia: {
     tagline:
-      'Cà phê vỉa hè ngồi kín người từ sáng, sống khá dễ chịu ven biển, chi phí mềm hơn nhiều nước châu Âu.',
+      'Từ sáng các quán cà phê vỉa hè đã ngồi kín người, sống ven biển khá dễ chịu và chi phí mềm hơn nhiều nước châu Âu.',
     realityCheck:
       'Tiếng Ả Rập và tiếng Pháp hữu ích trong đời sống thường ngày; nắng nóng và tình trạng thiếu nước thay đổi theo mùa.',
     culture:

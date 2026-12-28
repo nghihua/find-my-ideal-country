@@ -30,7 +30,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "sponsored": "Làm thuê cho công ty bản địa cần ở ít nhất 183 ngày/năm, đóng bảo hiểm CASS và chờ xét theo từng đợt hạn ngạch.",
       "unsponsored": "Mở công ty phải giữ trên 34% cổ phần cộng phí AFA €50.000; diện thụ động đầu tư €1.000.000 (€400.000 quỹ nhà ở) cộng €50.000.",
       "remote": "D.3 Digital Nomad miễn phí €50.000, chỉ cần ở 90 ngày/năm nhưng suất rất ít, Bộ Kinh tế duyệt trước và lương từ €4.706/tháng (300% lương sàn).",
-      "workingHoliday": "Andorra chỉ có Youth Mobility cho một số nước đối tác, chưa mở Working Holiday cho người Việt."
+      "workingHoliday": "Andorra chỉ có Youth Mobility cho một số nước đối tác, chưa áp dụng Working Holiday cho người Việt."
     },
     "settlementNote": "Gia hạn theo nấc 1+2+2+3 năm (dân Tây Ban Nha, Pháp, Bồ Đào Nha còn 5 năm) để lên thẻ 10 năm kèm tiếng Catalan từ A1. Quốc tịch cần 20 năm ở liên tục (10 năm nếu học hoặc sinh tại đây có cha mẹ ở 10 năm), thi Catalan và phải bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng theo diện cư trú chủ động (thường nộp sau 3 tháng) được đi làm nếu đăng ký hợp đồng đúng hạn ngạch; diện thụ động bị cấm làm hưởng lương tại chỗ."
@@ -49,9 +49,9 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Trabajador Migrante cần hợp đồng với công ty đăng ký ARCA và RENURE; cấp thẻ 1 năm gia hạn được và tính vào PR 3 năm.",
       "unsponsored": "Rentista cần thu nhập thụ động từ nước ngoài tối thiểu ~2.032.000 ARS/tháng (~1.228 USD) chuyển qua ngân hàng, tính lên PR.",
-      "remote": "Digital Nomad chỉ ở tạm 180+180 ngày, không cấp DNI, không tính PR và chỉ mở cho nước được miễn visa du lịch.",
+      "remote": "Digital Nomad chỉ ở tạm 180+180 ngày, không cấp DNI, không tính PR và chỉ áp dụng cho nước được miễn visa du lịch.",
       "postgradBridge": "Thẻ sinh viên được đi làm hợp pháp (Điều 51) và tính vào PR 3 năm, nhưng không có visa ở lại tìm việc riêng sau tốt nghiệp.",
-      "workingHoliday": "Argentina có Working Holiday với Úc, New Zealand, Pháp, Đức, Hàn Quốc… nhưng chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Argentina có Working Holiday với Úc, New Zealand, Pháp, Đức, Hàn Quốc… nhưng chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Người ngoài Mercosur xin PR sau 3 năm tạm trú (ở trên 50% thời gian), không cần thi tiếng Tây Ban Nha. Quốc tịch xét sau 2 năm cư trú liên tục và giữ được song tịch, nhưng theo DNU 366/2025 nộp qua Di trú sẽ bị đếm lại nếu rời nước dù chỉ 1 ngày.",
     "spouseNote": "Vợ/chồng hoặc bạn đời đăng ký hợp pháp đi kèm được cấp thẻ đoàn tụ và đi làm tự do ngay từ giấy tạm precaria."
@@ -167,7 +167,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng theo diện Temporary Employment Permit hoặc QRP không được làm việc hưởng lương tại chỗ nếu chưa có giấy phép lao động riêng."
   },
   "Bhutan": {
-    "headline": "Không có thường trú chuẩn từ lao động; đặc khu GMC năm 2026 mở visa làm từ xa (cọc 10.000 USD, phí 2.800 USD/năm), chưa dùng Apostille và cấm song tịch.",
+    "headline": "Không có thường trú chuẩn từ lao động; đặc khu GMC năm 2026 có visa làm từ xa (cọc 10.000 USD, phí 2.800 USD/năm), chưa dùng Apostille và cấm song tịch.",
     "routeNotes": {
       "sponsored": "Chủ bảo lãnh qua Bộ Lao động và Cục Nhập cư, kiểm tra kỹ nhân lực bản địa; giấy phép 1 năm gia hạn được, không tính thường trú.",
       "unsponsored": "Không có visa tìm việc chung; đặc khu GMC nhận nhà đầu tư lập doanh nghiệp theo lộ trình riêng, không dẫn tới thường trú.",
@@ -186,7 +186,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng cần xin tạm trú diện gia đình và thẻ CIE riêng tại SEGIP trước khi đi làm hợp pháp; được hưởng quyền lao động bình đẳng theo Luật 370."
   },
   "Bosnia and Herzegovina": {
-    "headline": "Không có Digital Nomad hay Working Holiday; đi làm theo hạn ngạch vùng 7.427 suất/năm, PR 5 năm và quốc tịch 8 năm bắt bỏ tịch cũ.",
+    "headline": "Không có Digital Nomad hay Working Holiday; đi làm theo hạn ngạch vùng 7.427 suất/năm, PR 5 năm, quốc tịch 8 năm và phải bỏ quốc tịch cũ.",
     "routeNotes": {
       "sponsored": "Chủ doanh nghiệp xin giấy phép lao động theo hạn ngạch 7.427 suất (FBiH, RS, Brčko), gia hạn hằng năm và tính đủ 5 năm xét thường trú.",
       "unsponsored": "Mở công ty d.o.o. vốn tối thiểu 1.000 BAM (FBiH) hoặc 1 BAM (RS) để xin cư trú. Mua nhà cá nhân cần hiệp định có đi có lại.",
@@ -242,7 +242,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Cần chủ bảo lãnh, hợp đồng được DGT phê duyệt; thẻ tạm trú gia hạn theo chu kỳ và tính vào mốc 5 năm thường trú.",
       "unsponsored": "Thẻ xanh mua bất động sản từ 80.000 EUR (vùng GDP thấp) hoặc 120.000 EUR (vùng trung bình trở lên), không đòi lưu trú tối thiểu.",
-      "remote": "Hạn 6+6 tháng, số dư TB 1.500 EUR/người (2.700 EUR/gia đình); chỉ mở cho công dân/cư dân châu Âu, Bắc Mỹ, CPLP, ECOWAS, không tính PR."
+      "remote": "Hạn 6+6 tháng, số dư TB 1.500 EUR/người (2.700 EUR/gia đình); chỉ áp dụng cho công dân/cư dân châu Âu, Bắc Mỹ, CPLP, ECOWAS, không tính PR."
     },
     "settlementNote": "Thường trú và quốc tịch đều cần 5 năm cư trú hợp pháp; nhập tịch cần tiếng Bồ Đào Nha và cho phép song tịch.",
     "spouseNote": "Vợ/chồng theo diện đoàn tụ gia đình không tự động được đi làm tại chỗ, cần xin giấy phép lao động riêng."
@@ -261,11 +261,11 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Closed Work Permit có luồng xin LMIA (TFWP), Global Talent Stream duyệt khoảng 2 tuần, hoặc Francophone Mobility miễn LMIA ngoài Quebec nếu đạt Pháp NCLC 5.",
       "unsponsored": "Express Entry tính thang 1.200 điểm CRS, vòng chung thường 500+; đi đường ưu tiên tiếng Pháp hoặc đề cử tỉnh bang PNP (+600 điểm) dễ trúng mời hơn.",
-      "postgradBridge": "Từ 1/9/2026 chứng minh 23.448 CAD/năm ngoài Quebec (hết SDS), làm thêm 24 giờ/tuần; PGWP mở cho đại học (CLB/NCLC 7) và cao đẳng thiếu nhân lực (CLB/NCLC 5).",
+      "postgradBridge": "Từ 1/9/2026 chứng minh 23.448 CAD/năm ngoài Quebec (hết SDS), làm thêm 24 giờ/tuần; PGWP áp dụng cho đại học (CLB/NCLC 7) và cao đẳng thiếu nhân lực (CLB/NCLC 5).",
       "workingHoliday": "Canada có Working Holiday (IEC) nhưng hộ chiếu Việt Nam chưa có trong danh sách."
     },
     "settlementNote": "Lên PR qua đợt rút Express Entry hoặc chỉ tiêu tỉnh bang PNP. Có PR rồi thì ở thực tế đủ 1.095 ngày (3 năm) trong 5 năm gần nhất, đạt ngôn ngữ cơ bản, đỗ bài thi công dân là xin quốc tịch và giữ được song tịch.",
-    "spouseNote": "Vợ/chồng người giữ Closed Work Permit hoặc PGWP chỉ xin được giấy phép mở nếu người chính làm nghề TEER 0/1 hoặc TEER 2/3 thiếu nhân lực còn hạn từ 16 tháng; du học sinh chỉ mở cho thạc sĩ từ 16 tháng hoặc tiến sĩ."
+    "spouseNote": "Vợ/chồng người giữ Closed Work Permit hoặc PGWP chỉ xin được giấy phép mở nếu người chính làm nghề TEER 0/1 hoặc TEER 2/3 thiếu nhân lực còn hạn từ 16 tháng; du học sinh chỉ áp dụng cho thạc sĩ từ 16 tháng hoặc tiến sĩ."
   },
   "Chile": {
     "headline": "PR sau 2 năm, quốc tịch 5 năm và cho giữ song tịch, nhưng không có visa Digital Nomad, không có Working Holiday cho Việt Nam và phải xin từ nước ngoài.",
@@ -273,7 +273,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "sponsored": "Actividades Lícitas Remuneradas nộp online từ nước ngoài, lương từ 553.553 CLP/tháng (~14,2 triệu VND), hợp đồng ≥3 tháng ký công chứng và lãnh sự.",
       "unsponsored": "Không có visa tìm việc. Diện Rentista cần thu nhập thụ động; Start-Up Chile cấp 15–75 triệu CLP; Investor từ 500.000 USD (~13 tỷ VND) qua InvestChile.",
       "postgradBridge": "Thẻ sinh viên được làm 30 giờ/tuần không cần phép riêng và tính vào PR 2 năm, nhưng không có visa tìm việc sau tốt nghiệp, phải đổi diện tại chỗ.",
-      "workingHoliday": "Chile có Working Holiday với 21 nước đối tác (Úc, Canada, New Zealand, Nhật, Hàn), nhưng chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Chile có Working Holiday với 21 nước đối tác (Úc, Canada, New Zealand, Nhật, Hàn), nhưng chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Lên PR sau 24 tháng (vắng ≤2 tháng; tăng 30–48 tháng nếu vắng nhiều). Quốc tịch 5 năm từ thẻ tạm trú đầu, không thi tiếng, giữ song tịch, nhận Apostille.",
     "spouseNote": "Vợ/chồng theo diện Dependiente hoặc Reunificación Familiar đều được đi làm tự do tại Chile không cần xin giấy phép lao động riêng."
@@ -318,7 +318,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "remote": "Digital Nomad cần €3.622,50/tháng (hoặc €43.470/12 tháng, €65.205/18 tháng), ở tối đa 18 tháng, chờ 6 tháng mới nộp lại, không tính PR.",
       "postgradBridge": "Chứng minh €362,25/tháng cộng €869,40 vé về, làm thêm 20 giờ/tuần; tốt nghiệp ở lại 12 tháng tìm việc, năm học tính 50% vào PR.",
       "vocational": "Ngành thiếu hụt (xây dựng, du lịch, sản xuất) miễn test HZZ nhưng vẫn cần ý kiến HZZ, lương sàn từ €1.050/tháng và hạn tới 3 năm.",
-      "workingHoliday": "Croatia có chương trình Working Holiday với một số nước đối tác nhưng chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Croatia có chương trình Working Holiday với một số nước đối tác nhưng chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Thường trú dài hạn sau 5 năm ở liên tục (học tính 50%, Digital Nomad không tính) kèm tiếng Croatia B1. Quốc tịch cần 8 năm, tiếng B1, thi văn hóa và thường phải bỏ quốc tịch gốc.",
     "spouseNote": "Vợ/chồng theo EU Blue Card sang ngay và đi làm tự do; diện thẻ lao động thường chờ 1–2 năm; diện Digital Nomad không được làm cho chủ tại Croatia."
@@ -340,7 +340,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Employee Card (tối đa 2 năm) cần đăng tuyển hợp lệ, lương từ 22.400 CZK/tháng; Blue Card 2026 (tối đa 3 năm) cần đại học ≥3 năm và lương từ 73.823 CZK/tháng.",
       "unsponsored": "Diện tự do xin visa kinh doanh dài hạn qua giấy phép Živnostenský list, cần tối thiểu 156.500 CZK, chỗ ở và lý lịch tư pháp.",
-      "workingHoliday": "Séc chỉ có Working Holiday với một số nước đối tác, chưa mở cho Việt Nam."
+      "workingHoliday": "Séc chỉ có Working Holiday với một số nước đối tác, chưa áp dụng cho Việt Nam."
     },
     "settlementNote": "Thẻ PR xét sau 5 năm ở liên tục (thời gian học chỉ tính 50%) kèm tiếng Séc A2. Quốc tịch cần thêm 5 năm giữ PR (tổng ~10 năm), tiếng Séc B1, thi kiến thức và được giữ song tịch.",
     "spouseNote": "Vợ/chồng theo diện đoàn tụ dài hạn của người giữ Employee Card hoặc Blue Card được đi làm thoải mái tại Séc, không cần giấy phép lao động riêng."
@@ -494,7 +494,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "sponsored": "EU Blue Card cần hợp đồng từ 6 tháng, bằng đại học (hoặc 5 năm kinh nghiệm, IT 3 năm), lương từ ~€31.919/năm (~892 triệu VND), giảm 50% thuế suốt 7 năm.",
       "remote": "Digital Nomad cần thu nhập ngoài Hy Lạp sau thuế từ €3.500/tháng (~97,8 triệu VND, +20% vợ/chồng, +15% mỗi con). Xin visa D 12 tháng rồi sang đổi thẻ 2 năm.",
       "postgradBridge": "Đi học được làm thêm 20 giờ/tuần, tốt nghiệp đại học ở lại 12 tháng tìm việc. Năm học tính 50% vào PR 5 năm nhưng gần như không tính vào 7 năm quốc tịch.",
-      "workingHoliday": "Hy Lạp có diện Work and Holiday nhưng chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Hy Lạp có diện Work and Holiday nhưng chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Lên PR EU mất 5 năm ở liên tục (năm học tính 50%), còn quốc tịch cần 7 năm (ở ít nhất 183 ngày/năm), đóng thuế đầy đủ và đỗ thi tiếng Hy Lạp B1 (PEGP). Hy Lạp cho giữ song tịch và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
     "spouseNote": "Vợ/chồng đi theo người giữ Blue Card hoặc thẻ lao động đủ chuẩn được tự do đi làm, tự kinh doanh ngay. Riêng vợ/chồng diện Digital Nomad không được làm cho chủ tại Hy Lạp."
@@ -510,7 +510,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng theo diện phụ thuộc không tự động đi làm mà phải xin giấy phép lao động riêng qua công ty bảo lãnh tại địa phương."
   },
   "Guatemala": {
-    "headline": "Visa du lịch diện C, nhưng từ 10/2025 mở cư trú làm từ xa (2.000 USD/tháng, tính PR) và Rentista 1.250 USD/tháng lên thẳng thường trú.",
+    "headline": "Visa du lịch diện C, nhưng từ 10/2025 có diện cư trú làm từ xa (2.000 USD/tháng, tính PR) và Rentista 1.250 USD/tháng lên thẳng thường trú.",
     "routeNotes": {
       "sponsored": "Cần doanh nghiệp bảo lãnh và giấy phép MINTRAB, vướng hạn ngạch tối đa 10% lao động nước ngoài và 15% quỹ lương.",
       "unsponsored": "Diện Rentista cần 1.250 USD/tháng thu nhập thụ động và lên thẳng thường trú. Diện đầu tư cần tối thiểu 100.000 USD.",
@@ -534,7 +534,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "sponsored": "EU Blue Card cần hợp đồng 6+ tháng, bằng đại học 3+ năm (hoặc 5+ năm kinh nghiệm), lương 1.001.048 HUF/tháng (~76,1 triệu VND; y tế/thiếu hụt 800.838 HUF).",
       "remote": "White Card cần thu nhập ròng €3.000/tháng (~83,9 triệu VND) đều 6 tháng trước khi nộp. Ở tối đa 2 năm (1+1), không bảo lãnh gia đình, không tính vào PR.",
       "vocational": "Diện Guest Worker (nhà máy, thời vụ) giới hạn 35.000 suất/năm, không bảo lãnh gia đình diện thường và không lên được PR.",
-      "workingHoliday": "Hungary có chương trình Working Holiday nhưng không mở cho người Việt."
+      "workingHoliday": "Hungary có chương trình Working Holiday nhưng không áp dụng cho người Việt."
     },
     "settlementNote": "Thẻ PR quốc gia cần ở liên tục 3 năm trên thẻ đủ chuẩn như EU Blue Card. Muốn vào quốc tịch phải giữ PR đủ 8 năm và đỗ thi Hiến pháp (nói và viết bằng tiếng Hungary, tầm B1 đến B2). Hungary cho giữ song tịch và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
     "spouseNote": "Vợ/chồng đi cùng người giữ EU Blue Card được nộp gộp trên Enter Hungary để đi làm luôn, không cần xét duyệt thị trường lao động. Còn diện White Card và Guest Worker không bảo lãnh gia đình diện thường được."
@@ -545,7 +545,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "sponsored": "Diện chuyên gia trả lương công đoàn 900.000–1.200.000+ ISK/tháng (~185–247 triệu VND; IT/y tế 1,1–1,4 triệu+), số ít chỉ tính thuế 75% thu nhập lúc đầu.",
       "remote": "Iceland có visa remote dài ngày nhưng thực chất chỉ để ở ngắn hạn, không tính năm lên PR hay định cư.",
       "postgradBridge": "Sinh viên được làm thêm 15 giờ/tuần (cần xin phép kèm thẻ học), tốt nghiệp đại học được ở lại tới 18 tháng tìm việc. Năm học tính tối đa ~2 năm vào PR.",
-      "workingHoliday": "Iceland có diện Working Holiday nhưng không mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Iceland có diện Working Holiday nhưng không áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Muốn lên PR phải giữ thẻ đủ chuẩn liên tục (năm học chỉ tính tối đa ~2 năm) và tự lo được tài chính. Quốc tịch cần 7 năm liên tục (vắng không quá 90 ngày/năm) kèm thi tiếng Iceland tầm A2. Cho giữ song tịch từ 2003 và nhận tem Apostille Việt Nam từ sau 11/9/2026.",
     "spouseNote": "Vợ/chồng theo diện chuyên gia có thẻ cư trú là đi làm thoải mái không cần giấy phép riêng. Nhưng nếu theo diện lao động thiếu hụt hay phổ thông, vợ/chồng phải có hợp đồng và tự xin giấy phép lao động."
@@ -613,7 +613,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Diện Gijinkoku cho người bằng đại học/senmon có offer Nhật; đạt HSP (lương từ ~3 triệu JPY/năm) rút vĩnh trú còn 3 năm (70 điểm) hoặc 1 năm (80+ điểm).",
       "unsponsored": "J-Find cho người tốt nghiệp trong 5 năm từ trường top 100 (2+ bảng xếp hạng) sang Nhật 2 năm tìm việc hay khởi nghiệp, cần 200.000 JPY (~32,3 triệu VND).",
-      "remote": "Digital Nomad 6 tháng (10 triệu JPY/năm, không gia hạn/tính PR) chỉ mở cho nước được miễn visa ngắn hạn có hiệp định thuế, nên hộ chiếu Việt không xin được.",
+      "remote": "Digital Nomad 6 tháng (10 triệu JPY/năm, không gia hạn/tính PR) chỉ áp dụng cho nước được miễn visa ngắn hạn có hiệp định thuế, nên hộ chiếu Việt không xin được.",
       "postgradBridge": "Du học chứng minh 1,5–2 triệu+ JPY (~242–323+ triệu VND), được làm thêm 28 giờ/tuần (40 giờ kỳ nghỉ dài) và chuyển sang Gijinkoku khi có công ty nhận.",
       "vocational": "Từ 1/4/2027, Ikusei Shuro 3 năm (N5/A1, đổi chỗ sau 1–2 năm) nối lên Tokutei Ginou 1 (tối đa 5 năm, chưa bảo lãnh vợ/chồng) rồi loại 2 để ở lâu dài và lên PR.",
       "workingHoliday": "Nhật Bản có diện Working Holiday với nhiều nước nhưng chưa ký với Việt Nam."
@@ -685,7 +685,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Từ 1/4/2026, Blue Card cần lương gộp €2.723/tháng (~76,1 triệu VND) hoặc €2.178/tháng (~60,9 triệu VND) cho IT/kỹ thuật/y tế, xét ~10 ngày và tính năm lên PR.",
       "remote": "Digital Nomad cần thu nhập €4.538/tháng (~126,8 triệu VND), hợp đồng 6+ tháng với công ty ở nước OECD, ở tối đa 2 năm và không tính năm lên PR.",
-      "workingHoliday": "Latvia có diện Working Holiday nhưng không mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Latvia có diện Working Holiday nhưng không áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Thẻ PR cần ở liên tục 5 năm trên thẻ tạm trú đủ chuẩn như EU Blue Card kèm tiếng Latvia A2. Quốc tịch thường mất tổng 5–10 năm tùy diện, phải thi tiếng Latvia, Hiến pháp, lịch sử, quốc ca, hạn chế song tịch với người ngoài EU và nhận tem Apostille.",
     "spouseNote": "Vợ/chồng đi theo diện Blue Card hoặc thẻ lao động được đi làm hợp pháp luôn, không cần xét thị trường lao động. Còn người đi kèm Digital Nomad không tự động được đi làm tại Latvia."
@@ -700,12 +700,12 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng nhận thẻ cư trú phụ thuộc, không tự động được làm việc và phải tự xin giấy phép lao động riêng tại Bộ Lao động."
   },
   "Liechtenstein": {
-    "headline": "Không có Digital Nomad hay Working Holiday; vào bằng Permit B diện chuyên gia bị siết hạn ngạch, PR 5 năm (A2) và quốc tịch 30 năm bắt bỏ tịch cũ.",
+    "headline": "Không có Digital Nomad hay Working Holiday; vào bằng Permit B diện chuyên gia bị siết hạn ngạch, PR 5 năm (A2), quốc tịch 30 năm và phải bỏ quốc tịch cũ.",
     "routeNotes": {
       "sponsored": "Chủ bảo lãnh xin Permit B diện chuyên gia/quản lý theo hạn ngạch rất hẹp, phải chứng minh không tuyển được người bản địa/EEA; tính PR.",
       "postgradBridge": "Sinh viên hệ L được làm thêm tối đa 35% giờ học nếu đúng ngành và được duyệt; không có visa tìm việc sau tốt nghiệp, không tính PR."
     },
-    "settlementNote": "Permit C cần 5 năm giữ Permit B liên tục, tiếng Đức A2 và thi công dân. Quốc tịch cần 30 năm (hoặc 10 năm qua bầu cử xã), Đức B1, bắt bỏ tịch cũ.",
+    "settlementNote": "Permit C cần 5 năm giữ Permit B liên tục, tiếng Đức A2 và thi công dân. Quốc tịch cần 30 năm (hoặc 10 năm qua bầu cử xã), Đức B1, phải bỏ quốc tịch cũ.",
     "spouseNote": "Bảo lãnh vợ/chồng xét duyệt chặt theo thu nhập, nhà ở và bảo hiểm; quyền đi làm phụ thuộc loại thẻ của người bảo lãnh và sự chấp thuận từ APA."
   },
   "Lithuania": {
@@ -714,7 +714,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "sponsored": "Blue Card miễn hạn ngạch từ €3.617,10/tháng (1,5x BDU) hoặc €2.893,68/tháng (1,2x BDU) cho ngành thiếu hụt; thẻ thường chịu hạn ngạch 24.706 suất.",
       "unsponsored": "Startup Visa qua thẩm định Startup Lithuania cấp TRP 2 năm (gia hạn tới 5 năm), chứng minh €13.836/năm (1x MMA 2026) và tính thẳng vào PR.",
       "postgradBridge": "Sinh viên chính quy được làm 40 giờ/tuần, chứng minh €6.918/năm; tốt nghiệp xin thẻ 12 tháng tìm việc và năm học tính 100% vào PR khi có bằng.",
-      "workingHoliday": "Lithuania có thỏa thuận trao đổi thanh niên với Canada, New Zealand và Nhật Bản, chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Lithuania có thỏa thuận trao đổi thanh niên với Canada, New Zealand và Nhật Bản, chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "PR mở sau 5 năm ở liên tục kèm thi tiếng Lithuania A2 (€57) và Hiến pháp (€21). Quốc tịch cần 10 năm liên tục, đỗ hai bài thi trên và thường phải bỏ quốc tịch gốc; Lithuania nhận tem Apostille của Việt Nam.",
     "spouseNote": "Người giữ EU Blue Card hoặc Startup Visa được bảo lãnh vợ/chồng ngay không phải đợi 2 năm, và vợ/chồng có thẻ đoàn tụ được đi làm tự do không cần giấy phép lao động riêng."
@@ -725,7 +725,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "sponsored": "Blue Card 2026 sàn €65.652/năm (miễn xét ADEM, bỏ mức giảm IT); lao động thường qua ADEM 3 tuần, lương từ €2.771,33/tháng (có nghề €3.325,59).",
       "unsponsored": "Không có visa tìm việc từ nước ngoài; diện tự doanh (travailleur indépendant) đòi kế hoạch kinh doanh, giấy phép Bộ Kinh tế và chứng minh lợi ích.",
       "postgradBridge": "Chứng minh 80% REVIS (€1.555,52/tháng), làm thêm 15 giờ/tuần; xong thạc sĩ/tiến sĩ được ở 12 tháng tìm việc (năm học tính 50% vào PR, 100% quốc tịch).",
-      "workingHoliday": "Luxembourg có Working Holiday 12 tháng cho 7 nước/vùng (Úc, Canada, Chile, Nhật, New Zealand, Hàn, Đài Loan), chưa mở cho Việt Nam."
+      "workingHoliday": "Luxembourg có Working Holiday 12 tháng cho 7 nước/vùng (Úc, Canada, Chile, Nhật, New Zealand, Hàn, Đài Loan), chưa áp dụng cho Việt Nam."
     },
     "settlementNote": "PR EU sau 5 năm (năm học tính 50%), không thi ngôn ngữ, phí €80. Quốc tịch sau 5 năm (tính cả năm học), miễn phí hồ sơ, thi nghe B1/nói A2 tiếng Luxembourg, khóa Vivre ensemble và giữ được song tịch.",
     "spouseNote": "Vợ/chồng hoặc bạn đời hợp pháp theo diện đoàn tụ của người giữ Blue Card hoặc giấy phép lao động được tự do đi làm thuê hay tự doanh không cần giấy phép riêng."
@@ -764,7 +764,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "unsponsored": "Không có visa tìm việc nếu chưa học tại chỗ. Startup Residence cho founder cần vốn €25.000 (~695 triệu VND) và ở >183 ngày/năm.",
       "remote": "Nomad Residence Permit cần thu nhập €42.000/năm (~1,17 tỷ VND), ở ít nhất 5 tháng/năm để gia hạn (tối đa 4 năm) và không tính PR.",
       "postgradBridge": "Chứng minh ~€9.000/năm (~250 triệu VND), làm thêm 20 giờ/tuần sau 90 ngày; tốt nghiệp được ở lại 9 tháng tìm việc, năm học không tính PR.",
-      "workingHoliday": "Malta chỉ ký Working Holiday với Úc, New Zealand, Nhật Bản và Andorra, chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Malta chỉ ký Working Holiday với Úc, New Zealand, Nhật Bản và Andorra, chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Thường trú dài hạn EU mất 5 năm liên tục trên thẻ đi làm (trừ sinh viên và Nomad), học khóa I Belong và thi tiếng Maltese MQF Level 2 (A2). Quốc tịch theo luật là 5 năm trong 7 năm (tiếng Anh hoặc Maltese), cho giữ song tịch, nhưng xét duyệt tùy nghi nên thực tế thường lâu hơn.",
     "spouseNote": "Single Permit thường đợi 1 năm và đạt lương ròng ~€22.728/năm (hoặc luồng nhanh KEI/SEI từ €50.000/năm gộp) để bảo lãnh vợ/chồng, nhưng vợ/chồng vẫn phải xin giấy phép lao động riêng. Thẻ phụ thuộc Nomad không được làm cho chủ Malta."
@@ -817,13 +817,13 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Visa lao động HG (nhóm C) gia hạn hàng năm; công ty đăng tuyển nội địa 14 ngày và đóng phí 1.584.000 MNT/tháng (gấp đôi lương sàn), có tính thường trú.",
       "unsponsored": "Không có visa tìm việc. Diện đầu tư (T/B1) yêu cầu vốn 100.000 USD (từ 25% cổ phần), thẻ đầu 1 năm, gia hạn tới 3 năm, có tính thường trú.",
-      "workingHoliday": "Mông Cổ có thỏa thuận Working Holiday song phương với Úc (giới hạn suất, 18-30 tuổi), nhưng chưa mở chương trình này cho công dân Việt Nam."
+      "workingHoliday": "Mông Cổ có thỏa thuận Working Holiday song phương với Úc (giới hạn suất, 18-30 tuổi), nhưng chưa áp dụng chương trình này cho công dân Việt Nam."
     },
     "settlementNote": "Thường trú cần 5 năm cư trú hợp pháp nhưng bị khống chế 0,5% dân số (mỗi nước tối đa 0,17%). Nhập tịch cần 5 năm, thi tiếng Mông Cổ và phải bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng theo thẻ gia đình (nhóm F) được cư trú hợp pháp nhưng không tự động có quyền đi làm; muốn làm việc tại chỗ phải xin giấy phép riêng."
   },
   "Montenegro": {
-    "headline": "Chưa vào EU/Schengen, bắt bỏ quốc tịch cũ khi nhập tịch; có Digital Nomad 2+2 năm và mua nhà €150.000 nhưng đều không tính PR.",
+    "headline": "Chưa vào EU/Schengen, phải bỏ quốc tịch cũ khi nhập tịch; có Digital Nomad 2+2 năm và mua nhà €150.000 nhưng đều không tính PR.",
     "routeNotes": {
       "sponsored": "Cần công ty bảo lãnh hoặc mở d.o.o. (chủ nắm trên 51% phải đóng tối thiểu €5.000 thuế/năm từ 1/2026); cộng đủ 5 năm tính PR.",
       "unsponsored": "Mua bất động sản từ €150.000 (theo giá tính thuế từ 17/01/2026) để xin thẻ cư trú tạm thời, không được đi làm và không tính PR.",
@@ -842,7 +842,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ chồng người lao động nước ngoài phải tự xin CTE qua ANAPEC để đi làm; vợ chồng công dân Morocco được miễn ANAPEC và làm việc tự do."
   },
   "Namibia": {
-    "headline": "Namibia mở visa làm từ xa 6 tháng nhưng không tính định cư, nhập tịch cần 10 năm và phải bỏ quốc tịch cũ.",
+    "headline": "Namibia có visa làm từ xa 6 tháng nhưng không tính định cư, nhập tịch cần 10 năm và phải bỏ quốc tịch cũ.",
     "routeNotes": {
       "sponsored": "Chủ lao động phải chứng minh không có công dân Namibia phù hợp, kèm kế hoạch đào tạo người bản địa; giấy phép 1 đến 2 năm và có thể gia hạn.",
       "unsponsored": "Giấy phép kinh doanh qua NIPDB tối đa 5 năm, không có mức vốn cứng nhưng xét theo tạo việc làm, chuyển giao kỹ năng và ngành ưu tiên.",
@@ -948,7 +948,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng theo diện phụ thuộc được đi cùng nhưng không tự động đi làm; muốn làm việc tại chỗ phải xin giấy phép lao động riêng."
   },
   "Panama": {
-    "headline": "Việt Nam không có diện Friendly Nations hay Working Holiday; Digital Nomad cần 36.000 USD/năm (9+9 tháng, không tính PR) và nhập tịch bắt bỏ quốc tịch cũ.",
+    "headline": "Việt Nam không có diện Friendly Nations hay Working Holiday; Digital Nomad cần 36.000 USD/năm (9+9 tháng, không tính PR) và nhập tịch phải bỏ quốc tịch cũ.",
     "routeNotes": {
       "sponsored": "Cần giấy phép lao động MITRADEL riêng. Doanh nghiệp bị giới hạn 10% lao động ngoại (15% chuyên gia) và nhiều nghề chỉ dành cho công dân.",
       "unsponsored": "Nhà đầu tư đủ chuẩn lên thẳng PR: 300.000 USD nhà mới, 500.000 USD nhà cũ/chứng khoán hoặc 750.000 USD tiền gửi; trồng rừng từ 100.000 USD.",
@@ -979,7 +979,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ hoặc chồng đi kèm khi hoàn tất cư trú và nhận thẻ căn cước Paraguay sẽ có toàn quyền làm việc tại địa phương."
   },
   "Peru": {
-    "headline": "Peru yêu cầu visa du lịch với hộ chiếu Việt, nhưng diện lao động, thu nhập thụ động và đầu tư đều mở hướng thường trú 3 năm.",
+    "headline": "Peru yêu cầu visa du lịch với hộ chiếu Việt, nhưng diện lao động, thu nhập thụ động và đầu tư đều lên được thường trú sau 3 năm.",
     "routeNotes": {
       "sponsored": "Diện Trabajador Residente cần hợp đồng duyệt bởi MTPE (trần 20% nhân sự, 30% quỹ lương nước ngoài), cấp 1 năm và tính vào 3 năm thường trú.",
       "unsponsored": "Rentista cần thu nhập thụ động 1.000 USD/tháng (+500 USD/người phụ thuộc). Inversionista cần góp 500.000 PEN (143.184 USD) và thuê 5 lao động nội.",
@@ -990,7 +990,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ hoặc chồng giữ diện Familiar de Residente được phép đi làm thuê hoặc tự doanh tại Peru sau khi đăng ký mã số thuế RUC với cơ quan SUNAT."
   },
   "Philippines": {
-    "headline": "Miễn visa 30 ngày và gia hạn du lịch đến 36 tháng nhưng không được làm tại chỗ; Digital Nomad (EO 86) chưa mở, xin định cư rất gắt và đòi đối ứng.",
+    "headline": "Miễn visa 30 ngày và gia hạn du lịch đến 36 tháng nhưng không được làm tại chỗ; Digital Nomad (EO 86) chưa triển khai, xin định cư rất gắt và đòi đối ứng.",
     "routeNotes": {
       "sponsored": "Visa 9(g) cần DOLE cấp AEP trước, đăng tuyển trên PhilJobNet/PESO (bỏ bắt buộc báo giấy) và lập kế hoạch đào tạo nhân sự bản địa (UTP).",
       "unsponsored": "SIRV đòi đầu tư 75.000 USD vào cổ phiếu/ngành ưu tiên (từ 21 tuổi); SRRV hạ tuổi xuống 40 từ 9/2025 (ký quỹ 50.000 USD, hoặc 25.000 USD nếu có lương hưu).",
@@ -1004,7 +1004,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Blue Card 2026 cần từ 13.355,34 PLN/tháng (~84 triệu VND), hợp đồng 6+ tháng, bằng đại học (hoặc 3 năm IT/5 năm khác); thấp hơn xin Karta Pobytu thường.",
       "postgradBridge": "Sinh viên chính quy ở trường đại học được Bộ Nội vụ duyệt mới được làm thêm không cần giấy phép; tốt nghiệp được xin thẻ tạm trú tìm việc hay mở công ty.",
-      "workingHoliday": "Ba Lan có diện Working Holiday nhưng không mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Ba Lan có diện Working Holiday nhưng không áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Dân đi làm thường nhắm thẻ PR dài hạn EU sau 5 năm ở liên tục (vì Karta Stałego Pobytu dành cho gốc Ba Lan hoặc kết hôn). Xin quốc tịch qua tỉnh trưởng cần thêm 2–3 năm giữ PR và bằng tiếng Ba Lan B1; cho giữ song tịch và nhận tem Apostille từ sau 11/9/2026.",
     "spouseNote": "Vợ/chồng sang đoàn tụ theo người giữ Blue Card hoặc thẻ cư trú đủ chuẩn (từ 2 năm hoặc nghiên cứu) được đi làm thoải mái mà không cần giấy phép lao động riêng."
@@ -1016,7 +1016,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "unsponsored": "Visa tìm việc đại trà đã đóng từ 10/2025 (chỉ còn nhánh chuyên môn cao rất vướng), còn D7 thu nhập thụ động vẫn mở từ 920 EUR/tháng.",
       "remote": "Visa D8 Digital Nomad cần thu nhập remote từ ngoài Bồ Đào Nha tối thiểu 3.680 EUR/tháng trước thuế (4x lương sàn 2026), tính trung bình 3 tháng.",
       "postgradBridge": "Du học D4 học phí công 1.500–3.500 EUR/năm, chứng minh 11.040 EUR/năm, được làm thêm; ra trường phải kiếm công ty bảo lãnh.",
-      "workingHoliday": "Bồ Đào Nha có chương trình trao đổi kỳ nghỉ cho vài nước đối tác, chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Bồ Đào Nha có chương trình trao đổi kỳ nghỉ cho vài nước đối tác, chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Thẻ thường trú vẫn xét sau 5 năm ở hợp pháp kèm tiếng Bồ Đào Nha A2 và thu nhập ổn. Từ 19/5/2026, quốc tịch tăng lên 10 năm tính từ ngày cấp thẻ cư trú, vẫn cho giữ song tịch.",
     "spouseNote": "Vợ/chồng theo diện D8, D7, D1, D3 hay Blue Card được tự do đi làm hoặc tự kinh doanh sau khi có thẻ AIMA, nhưng chờ lịch hẹn đoàn tụ khá lâu."
@@ -1039,7 +1039,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "remote": "Digital Nomad (D/AS) đòi 27.576 RON/tháng đều 6 tháng (3 lần lương trung bình), công ty ngoài ≥3 năm, không tính PR.",
       "postgradBridge": "Chứng minh 4.325 RON/tháng (≥6 tháng), làm thêm tới 6 giờ/ngày; tốt nghiệp ở 9 tháng tìm việc, năm học tính 50% lên PR.",
       "vocational": "Diện D/AM2 (nộp online workinromania.gov.ro) hạn ngạch 90.000/năm, chỉ ngành thiếu người, lương từ 4.325 RON/tháng.",
-      "workingHoliday": "Romania có Working Holiday với vài nước như Hàn Quốc, chưa mở cho Việt Nam."
+      "workingHoliday": "Romania có Working Holiday với vài nước như Hàn Quốc, chưa áp dụng cho Việt Nam."
     },
     "settlementNote": "PR xét sau 5 năm ở liên tục (học tính 50%, Digital Nomad không tính); từ 1/1/2027 bắt buộc tiếng Romania A2. Quốc tịch cần 8 năm (5 năm nếu kết hôn công dân Romania), tiếng Romania B1 và được giữ song tịch.",
     "spouseNote": "Vợ/chồng theo EU Blue Card sang cùng ngay và đi làm tự do; diện lao động thường phải chờ 1 năm mới bảo lãnh, còn Digital Nomad không tự động được đi làm."
@@ -1065,7 +1065,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ hoặc chồng nhận thẻ phụ thuộc M2 theo thời hạn người chính; muốn đi làm hưởng lương tại chỗ bắt buộc xin giấy phép lao động riêng."
   },
   "Saint Kitts and Nevis": {
-    "headline": "Chưa có visa làm từ xa đang mở; Work Permit xét từng năm, PR khoảng 7 năm, quốc tịch 14 năm hoặc đầu tư CBI từ 250.000 USD, giữ song tịch.",
+    "headline": "Chưa có visa làm từ xa; Work Permit xét từng năm, PR khoảng 7 năm, quốc tịch 14 năm hoặc đầu tư CBI từ 250.000 USD, giữ song tịch.",
     "routeNotes": {
       "sponsored": "Work Permit qua Bộ Lao động phải đăng tuyển trong nước tối thiểu 3 tuần, gia hạn từng năm và được tính vào thời gian xét thường trú.",
       "unsponsored": "Chương trình CBI cấp quốc tịch trực tiếp: đóng góp SISC 250.000 USD, bất động sản dự án 325.000 USD hoặc nhà riêng 600.000 USD."
@@ -1111,7 +1111,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng có thể xin đoàn tụ nếu đủ thu nhập và nhà ở; quyền đi làm phụ thuộc chấp thuận và đăng ký với Sở Lao động."
   },
   "Saudi Arabia": {
-    "headline": "Thuế thu nhập lương 0%, không có visa làm từ xa hay tìm việc sau tốt nghiệp; thường trú rõ nhất là Premium Residency trả phí.",
+    "headline": "Thuế thu nhập lương 0%, không có visa làm từ xa hay tìm việc sau tốt nghiệp; muốn xin thường trú thì chủ yếu qua diện Premium Residency (có thu phí).",
     "routeNotes": {
       "sponsored": "Iqama do công ty bảo lãnh qua Qiwa, thuế lương 0%. Có thể chuyển việc sau 12 tháng, nhưng bị giới hạn bởi hạn ngạch tuyển người bản địa Nitaqat.",
       "unsponsored": "Premium Residency gồm 7 diện: Đặc biệt (14k-80k SAR/tháng), Khởi nghiệp 400k SAR, Đầu tư 7M SAR, BĐS 4M SAR, có hạn 100k SAR/năm, vĩnh viễn 800k SAR.",
@@ -1168,7 +1168,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "vocational": "Ngành thiếu người (tài xế, nhà máy) miễn bước chờ 20 ngày hoặc đi visa D tối đa 1 năm qua hạn ngạch ĐSQ.",
       "workingHoliday": "Slovakia chỉ ký Working Holiday với Úc, Canada, Nhật, New Zealand, Đài Loan và Argentina, chưa có Việt Nam."
     },
-    "settlementNote": "Đủ 5 năm ở hợp pháp (học tính 50%) xin PR dài hạn EU kèm chứng chỉ tiếng Slovak A2 (từ 7/2025). Quốc tịch cần 8 năm thường trú (hoặc 10 năm tổng cộng đang giữ PR), thi đọc báo và viết tóm tắt tiếng Slovak; luật không bắt bỏ quốc tịch cũ.",
+    "settlementNote": "Đủ 5 năm ở hợp pháp (học tính 50%) xin PR dài hạn EU kèm chứng chỉ tiếng Slovak A2 (từ 7/2025). Quốc tịch cần 8 năm thường trú (hoặc 10 năm tổng cộng đang giữ PR), thi đọc báo và viết tóm tắt tiếng Slovak; luật không buộc bỏ quốc tịch cũ.",
     "spouseNote": "Vợ/chồng theo EU Blue Card được đi làm ngay không cần giấy phép riêng; diện Single Permit hay kinh doanh thường phải đợi đủ 9 tháng cư trú."
   },
   "Slovenia": {
@@ -1185,7 +1185,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Blue Card hoặc Digital Nomad được đoàn tụ ngay (thẻ thường chờ 1 năm). Vợ/chồng đi làm qua giấy ZRSZ informativni list; đi kèm Digital Nomad cấm làm tại chỗ."
   },
   "South Africa": {
-    "headline": "Nam Phi mở visa làm việc từ xa (3 năm) và thang 100 điểm cho lao động tay nghề cao, nhưng không có Working Holiday.",
+    "headline": "Nam Phi có visa làm việc từ xa (3 năm) và thang 100 điểm cho lao động tay nghề cao, nhưng không có Working Holiday.",
     "routeNotes": {
       "sponsored": "General Work xét theo thang 100 điểm (tối thiểu từ R650.976/năm để có 20 điểm lương); Critical Skills tự đạt 100 điểm và tính thẳng vào PR.",
       "unsponsored": "Visa kinh doanh đòi vốn tối thiểu R5 triệu (~282.000 USD) và tuyển 60% nhân sự bản địa; diện tìm việc Critical Skills không thư mời bị siết chặt.",
@@ -1203,7 +1203,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "remote": "Visa F-1-D tối đa 3 năm cần 1 năm kinh nghiệm, bảo hiểm 100 triệu KRW và thu nhập ~52,4–104,8 triệu KRW/năm (1x–2x GNI), không tính năm lên F-5.",
       "postgradBridge": "Tốt nghiệp cao đẳng trở lên diện D-2 được chuyển sang D-10 tìm việc tối đa 3 năm, lần chuyển đầu được miễn xét điểm và chứng minh tài chính.",
       "vocational": "Diện EPS E-9 thi EPS-TOPIK qua COLAB đi sản xuất, xây dựng, nông ngư tối đa 4 năm 10 tháng, đủ điều kiện sẽ lên được E-7-4.",
-      "workingHoliday": "Hàn Quốc có Working Holiday H-1 với nhiều nước nhưng chưa mở cho hộ chiếu Việt Nam."
+      "workingHoliday": "Hàn Quốc có Working Holiday H-1 với nhiều nước nhưng chưa áp dụng cho hộ chiếu Việt Nam."
     },
     "settlementNote": "Từ F-2-7 lên vĩnh trú F-5-16 cần giữ F-2-7 liên tục 3 năm, xong KIIP bậc 5 và thu nhập tầm 2x GNI (~104 triệu KRW/năm); nhập tịch thường hạn chế song tịch.",
     "spouseNote": "Diện E-9 không bảo lãnh được gia đình. Vợ/chồng F-3 theo E-7 không tự được đi làm mà phải xin phép riêng hoặc tự đổi sang E-7, còn theo F-2-7 dễ thở hơn nhiều."
@@ -1222,9 +1222,9 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Vợ/chồng theo diện Digital Nomad hay EU Blue Card được cấp thẻ cho phép đi làm thuê, tự doanh hoặc làm remote thoải mái mà không cần giấy phép riêng."
   },
   "Sri Lanka": {
-    "headline": "Khó ở lại lâu dài: visa làm việc từ xa đã mở nhưng không tính thâm niên định cư, đi làm thuê cần bảo lãnh và không có lộ trình thường trú chuẩn.",
+    "headline": "Khó ở lại lâu dài: đã có visa làm việc từ xa nhưng không tính năm định cư, đi làm thuê cần bảo lãnh và không có lộ trình thường trú chuẩn.",
     "routeNotes": {
-      "sponsored": "Doanh nghiệp xin thư giới thiệu từ bộ chủ quản hoặc BOI, cấp từng năm và gia hạn được, nhưng không mở quyền thường trú chuẩn.",
+      "sponsored": "Doanh nghiệp xin thư giới thiệu từ bộ chủ quản hoặc BOI, cấp từng năm và gia hạn được, nhưng không có lộ trình thường trú chuẩn.",
       "unsponsored": "Visa nhà đầu tư mới cần 100.000 USD cho 5 năm hoặc 200.000 USD cho 10 năm; gói nghỉ hưu từ 55 tuổi yêu cầu gửi 15.000 USD và 1.500 USD mỗi tháng.",
       "remote": "Thị thực làm việc từ xa đã vận hành, yêu cầu thu nhập nước ngoài 2.000 USD mỗi tháng, phí 500 USD mỗi năm, cấm làm việc nội địa và không tính định cư."
     },
@@ -1257,7 +1257,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "routeNotes": {
       "sponsored": "Diện văn phòng cần chủ bảo lãnh từ 47.971 TWD/tháng, cử nhân + 2 năm kinh nghiệm (miễn nếu có thạc sĩ); tốt nghiệp tại Đài có thêm thang điểm.",
       "unsponsored": "Thẻ Vàng (Gold Card) gộp sẵn visa, thẻ cư trú và quyền làm việc tự do không cần chủ bảo lãnh, phổ biến nhất là chứng minh lương từ 160.000 TWD/tháng.",
-      "remote": "Visa Digital Nomad tới 2 năm (20.000 USD/năm tuổi 20–29; 40.000 USD từ 30+ và 10.000 USD dự phòng) chỉ mở cho nước miễn visa, Việt Nam chưa xin được.",
+      "remote": "Visa Digital Nomad tới 2 năm (20.000 USD/năm tuổi 20–29; 40.000 USD từ 30+ và 10.000 USD dự phòng) chỉ áp dụng cho nước miễn visa, Việt Nam chưa xin được.",
       "postgradBridge": "Tốt nghiệp tại Đài được ở lại tới 2 năm tìm việc tự do và trừ thẳng 1 năm (cao đẳng/cử nhân), 2 năm (thạc sĩ) hay 3 năm (tiến sĩ) vào mốc 5 năm APRC.",
       "workingHoliday": "Đài Loan có Working Holiday với nhiều nước nhưng chưa ký với Việt Nam."
     },
@@ -1274,7 +1274,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
     "spouseNote": "Thẻ phụ thuộc Dependent Pass không cấp quyền đi làm; vợ/chồng muốn làm việc phải tự xin giấy phép lao động và cư trú riêng."
   },
   "Thailand": {
-    "headline": "Thái Lan cực dễ ở dài qua visa DTV 5 năm (chỉ cần 500.000 THB tiền mặt), nhưng cả DTV lẫn LTR đều không lên thẳng PR và quota PR chỉ 100 suất/nước/năm.",
+    "headline": "Thái Lan rất dễ ở lâu dài qua visa DTV 5 năm (chỉ cần 500.000 THB tiền mặt), nhưng cả DTV lẫn LTR đều không lên thẳng PR và chỉ tiêu PR chỉ 100 suất/nước/năm.",
     "routeNotes": {
       "sponsored": "Non-B công ty thường phải có vốn 2 triệu THB, tỷ lệ 4 Thái/1 ngoại (lương châu Á tầm 25.000–35.000+ THB/tháng); công ty BOI miễn 4:1, sàn 35.000–75.000+ THB.",
       "unsponsored": "Visa LTR 10 năm của BOI cho nhóm thu nhập từ 80.000 USD/năm hoặc chuyên gia cấp cao kèm ưu đãi thuế, nhưng vẫn không tính năm lên PR.",
@@ -1355,7 +1355,7 @@ export const VISA_PROFILE_NOTES_VI: Record<string, VisaSettlementLocalizedNotes>
       "remote": "Virtual Work Visa 1 năm (ICP hoặc GDRFA Dubai) cần việc ngoài UAE, lương từ 3.500 USD/tháng, bảo hiểm y tế UAE và không tính vào định cư.",
       "postgradBridge": "Không có visa tìm việc tự động sau tốt nghiệp; ra trường cần chủ bảo lãnh, xin Job-Seeker 60–120 ngày hoặc Golden Visa nếu GPA đạt chuẩn."
     },
-    "settlementNote": "UAE không có hệ thống thường trú nhân (PR) truyền thống; kể cả Golden Visa 10 năm vẫn là visa có thời hạn phải gia hạn. Quốc tịch chỉ cấp rất hiếm qua đề cử đặc biệt (cho giữ song tịch), còn nhập tịch diện thường gần như không mở.",
+    "settlementNote": "UAE không có hệ thống thường trú nhân (PR) truyền thống; kể cả Golden Visa 10 năm vẫn là visa có thời hạn phải gia hạn. Quốc tịch chỉ cấp rất hiếm qua đề cử đặc biệt (cho giữ song tịch), còn nhập tịch diện thường gần như không có.",
     "spouseNote": "Lương từ 4.000 AED/tháng (hoặc 3.000 AED kèm chỗ ở) được bảo lãnh vợ/chồng, nhưng người đi kèm phải có Relative Work Permit của MOHRE và NOC mới được đi làm."
   },
   "United Kingdom": {

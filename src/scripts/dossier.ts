@@ -13,6 +13,7 @@ import { localizedRegionLabel } from './regionLabels';
 import { countrySlug } from './countrySlug';
 import { renderCountryFlagImg } from '../data/countryCodes';
 import { renderVisaSettlementCard } from './visaCard';
+import { renderStudyAbroadCard } from './studyCard';
 import { sourceDisplayLabel } from './sourceLabel';
 import { localizedFactorLabel } from './factorLabels';
 
@@ -72,6 +73,11 @@ export function renderCountryDossier(data: CountryData) {
       document.getElementById('dossier-visa-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   }
+
+  document.getElementById('study-scroll-visa-btn')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    document.getElementById('dossier-visa-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
 
   document
     .getElementById('country-panel')!
@@ -610,6 +616,8 @@ function buildDossierHTML(data: CountryData): string {
     </section>
 
     ${renderVisaSettlementCard(data, getLocale(), t)}
+
+    ${renderStudyAbroadCard(data, getLocale(), t)}
 
     <section class="bg-white border border-[#dadce0] rounded-2xl p-4 sm:p-5 space-y-3 shadow-[0_1px_2px_rgba(60,64,67,0.1)]">
       <div class="flex items-center justify-between gap-3">

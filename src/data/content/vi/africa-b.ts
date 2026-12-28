@@ -85,7 +85,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
   },
   Cameroon: {
     tagline:
-      'Nói cả tiếng Pháp lẫn tiếng Anh, đồ ăn nhiều vùng khá ngon, nhưng mưa gây ngập và một số nơi bất ổn.',
+      'Người dân nói cả tiếng Pháp lẫn tiếng Anh, đồ ăn nhiều vùng ngon nhưng mùa mưa hay ngập và vài nơi còn bất ổn.',
     realityCheck:
       'Tiếng Pháp và tiếng Anh là ngôn ngữ chính thức, nhưng mức độ phổ biến và khả năng sử dụng mỗi thứ tiếng khác nhau tùy vùng.',
     culture:
@@ -423,7 +423,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
   },
   Madagascar: {
     tagline:
-      'Đảo lớn có nhịp sống chậm và cảnh quan rất riêng, đi lại đường bộ gian nan, hạ tầng ngoài thủ đô còn yếu.',
+      'Hòn đảo lớn với nhiều loài động thực vật chỉ có ở đây, nhưng đường sá khó đi và hạ tầng ngoài thủ đô còn yếu.',
     realityCheck:
       'Hạ tầng và dịch vụ y tế còn hạn chế ở nhiều khu vực; mùa bão có thể ảnh hưởng đáng kể đến việc đi lại.',
     culture:
@@ -449,7 +449,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
   },
   Malawi: {
     tagline:
-      'Sống chậm bên hồ lớn, chi phí thấp và cộng đồng gắn bó, nhưng điện lưới yếu và ít việc làm chuyên môn.',
+      'Cuộc sống chậm rãi bên hồ lớn, chi phí thấp và cộng đồng gắn bó nhưng điện lưới yếu và ít việc làm chuyên môn.',
     realityCheck:
       'Dịch vụ y tế và các lựa chọn đi lại hạn chế hơn đáng kể khi ra khỏi những trung tâm đô thị.',
     culture:
@@ -605,7 +605,7 @@ export const VI_AFRICA_B: Record<string, CountryDossierProse> = {
   },
   'Sao Tome and Principe': {
     tagline:
-      'Hai đảo nhỏ thơm mùi ca cao, sống chậm và an toàn, bù lại hàng hóa phụ thuộc tàu biển nên ít lựa chọn.',
+      'Hai đảo nhỏ thơm mùi ca cao, nhịp sống chậm và an toàn nhưng hàng hóa phụ thuộc tàu biển nên ít lựa chọn.',
     realityCheck:
       'Chuyến bay hạn chế, hàng nhập khẩu đắt đỏ và dịch vụ chậm; tiếng Bồ Đào Nha là ngôn ngữ làm việc chính.',
     culture:

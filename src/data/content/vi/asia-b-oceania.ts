@@ -449,7 +449,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'Papua New Guinea': {
     tagline:
-      'Hơn 800 ngôn ngữ khác nhau, văn hóa bản địa rất riêng nhưng đi lại khó và an ninh ở thành phố còn rủi ro.',
+      'Hơn 800 ngôn ngữ và nhiều bộ tộc còn giữ nếp sống truyền thống, nhưng đi lại khó và an ninh ở thành phố còn rủi ro.',
     realityCheck:
       'Cần chủ động lên kế hoạch để đảm bảo an toàn cá nhân. Tập quán sở hữu đất truyền thống ảnh hưởng đến việc tìm chỗ ở, còn chất lượng dịch vụ khác biệt đáng kể giữa các tỉnh.',
     culture:
@@ -475,7 +475,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   Samoa: {
     tagline:
-      'Sống chậm theo nếp làng gia đình, Chủ nhật gần như nghỉ hết và ai cũng quen mặt hàng xóm.',
+      'Người dân sống chậm theo nếp làng gia đình, Chủ nhật hàng quán nghỉ gần hết và hàng xóm quen mặt nhau.',
     realityCheck:
       'Ngày Chủ nhật gần như dành trọn cho nhà thờ và gia đình, còn mùa bão kéo dài từ tháng 11 đến tháng 4.',
     culture:
@@ -501,7 +501,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'Solomon Islands': {
     tagline:
-      'Rừng biển còn hoang sơ, đất đai theo tập tục bản địa, nhưng đường sá và y tế ngoài thủ đô còn hạn chế.',
+      'Rừng và biển còn hoang sơ, đất đai quản lý theo tập tục bản địa nhưng đường sá và y tế ngoài thủ đô còn hạn chế.',
     realityCheck:
       'Đi lại giữa các đảo và dịch vụ cơ bản còn nhiều hạn chế; tại Honiara, cần chú ý đến mức độ an toàn của từng khu vực.',
     culture:
@@ -605,7 +605,7 @@ export const VI_ASIA_B_OCEANIA: Record<string, CountryDossierProse> = {
   },
   'New Caledonia': {
     tagline:
-      'Sáng uống cà phê bánh mì kiểu Pháp bên biển xanh, chi phí khá cao vì gần như mọi thứ đều nhập về.',
+      'Người dân uống cà phê ăn bánh mì kiểu Pháp bên biển xanh, nhưng chi phí khá cao vì phần lớn hàng hóa phải nhập về.',
     realityCheck:
       'Giá hàng nhập khẩu ngang mặt bằng Australia, tiếng Pháp gần như bắt buộc ngoài ngành du lịch, và các cuộc bạo loạn năm 2024 cho thấy căng thẳng chính trị có thể khiến đường phố tê liệt nhanh đến mức nào.',
     culture:
