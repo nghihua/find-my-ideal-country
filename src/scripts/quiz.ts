@@ -94,9 +94,11 @@ export function getVisibleQuestions(questions: QuizQuestion[], answers: QuizAnsw
       : [];
   const wantsWH = vp.includes('workingHoliday');
   const wantsRemote = vp.includes('remote');
+  const wantsStudy = vp.includes('postgradBridge');
   return questions.filter((q) => {
     if (q.id === 'passportCountry' || q.id === 'ageBand') return wantsWH;
     if (q.id === 'incomeBandUsd') return wantsRemote;
+    if (q.id === 'studyBudgetAnnual' || q.id === 'studyLanguage' || q.id === 'studyEntryProfile' || q.id === 'studyPostGradStay') return wantsStudy;
     return true;
   });
 }
@@ -1120,6 +1122,57 @@ export function scoreCountry(country: CountryData, answers: QuizAnswers): Countr
       parts: pFlag ? [{ key: 'partnerWork', bad: true, flag: pFlag }] : undefined,
     });
     if (sr === 'open') reasons.push(t('reason.visa.spouseOpen'));
+  }
+
+  // Study-abroad scoring (activates only when postgradBridge is selected and
+  // the country has a sourced studyProfile; missing fields skip cleanly).
+  const sp = country.studyProfile;
+  if (visaAnswers.includes('postgradBridge') && sp) {
+    const studyBudget = typeof activeAnswers.studyBudgetAnnual === 'string' ? activeAnswers.studyBudgetAnnual : undefined;
+    if (studyBudget && studyBudget !== 'no-preference') {
+      const annualMin = sp.totalAnnualUsd?.[0];
+      const freePublic = sp.tuitionLocalUsd?.[0] === 0 && sp.tuitionLocalUsd?.[1] === 0;
+      let sbScore: number | undefined;
+      if (studyBudget === 'scholarship-needed') {
+        if (sp.scholarships.status === 'available' || freePublic) sbScore = 10;
+        else if (sp.scholarships.status === 'competitive') sbScore = 6;
+        else if (sp.scholarships.status === 'limited') sbScore = 2;
+      } else if (annualMin !== undefined) {
+        const cap = studyBudget === 'under-10k' ? 10000 : studyBudget === '10k-20k' ? 20000 : studyBudget === '20k-35k' ? 35000 : Infinity;
+        if (annualMin <= cap) sbScore = 10;
+        else if (annualMin <= cap * 1.25) sbScore = 5;
+        else sbScore = 1;
+      }
+      if (sbScore !== undefined) {
+        maxPossible += 10;
+        totalScore += sbScore;
+        dimensionResults.push({ key: 'studyBudget', score: sbScore, max: 10 });
+      }
+    }
+
+    const studyLang = typeof activeAnswers.studyLanguage === 'string' ? activeAnswers.studyLanguage : undefined;
+    if (studyLang === 'english-only' && sp.englishAvailability !== 'unknown') {
+      const slScore = sp.englishAvailability === 'wide' ? 8 : sp.englishAvailability === 'limited' ? 4 : 1;
+      maxPossible += 8;
+      totalScore += slScore;
+      dimensionResults.push({ key: 'studyLanguage', score: slScore, max: 8 });
+    }
+
+    const studyEntry = typeof activeAnswers.studyEntryProfile === 'string' ? activeAnswers.studyEntryProfile : undefined;
+    if (studyEntry === 'high-school' && sp.entryPath !== 'unknown') {
+      const seScore = sp.entryPath === 'direct' ? 6 : sp.entryPath === 'mixed' ? 4 : 3;
+      maxPossible += 6;
+      totalScore += seScore;
+      dimensionResults.push({ key: 'studyEntry', score: seScore, max: 6 });
+    }
+
+    const studyStay = typeof activeAnswers.studyPostGradStay === 'string' ? activeAnswers.studyPostGradStay : undefined;
+    if (studyStay === 'needs-stay' && sp.postStudyMonths !== undefined) {
+      const ssScore = sp.postStudyMonths >= 24 ? 8 : sp.postStudyMonths >= 12 ? 6 : sp.postStudyMonths >= 6 ? 4 : 0;
+      maxPossible += 8;
+      totalScore += ssScore;
+      dimensionResults.push({ key: 'studyStay', score: ssScore, max: 8 });
+    }
   }
   // Language comfort only discriminates when the user NEEDS day-one English
   // ("learn" accepts a barrier, and we have no local-language-learnability

@@ -457,6 +457,144 @@ export const QUIZ_QUESTIONS_VI: QuizQuestion[] = [
     ],
   },
   {
+    id: 'studyBudgetAnnual',
+    stage: 1,
+    stageName: 'Điều kiện bắt buộc',
+    question: 'Ngân sách du học mỗi năm của bạn khoảng bao nhiêu (học phí + sinh hoạt)?',
+    subtitle:
+      'Chỉ hiện vì bạn chọn hướng du học. Giúp ưu tiên đúng nước vừa túi tiền thay vì so khập khiễng với khối Anh, Mỹ, Úc.',
+    category: 'budget',
+    options: [
+      {
+        label: 'Dưới 260 triệu/năm (~$10k)',
+        desc: 'Ưu tiên nước miễn hoặc học phí rất thấp kèm sinh hoạt dễ chịu.',
+        value: 'under-10k',
+        icon: 'fa-solid fa-piggy-bank',
+      },
+      {
+        label: '260 – 520 triệu/năm (~$10k–$20k)',
+        desc: 'Đủ cho nhiều trường công châu Âu và Đông Á.',
+        value: '10k-20k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '520 – 910 triệu/năm (~$20k–$35k)',
+        desc: 'Mở được phần lớn chương trình tiếng Anh ở châu Âu và một số nước nói tiếng Anh.',
+        value: '20k-35k',
+        icon: 'fa-solid fa-coins',
+      },
+      {
+        label: 'Trên 910 triệu/năm (~$35k+)',
+        desc: 'Không bị bó hẹp ngân sách ở các nước du học phổ biến.',
+        value: '35k-plus',
+        icon: 'fa-solid fa-sack-dollar',
+      },
+      {
+        label: 'Cần săn học bổng là chính',
+        desc: 'Ưu tiên nơi có học bổng chính phủ rộng hoặc học phí công lập miễn phí.',
+        value: 'scholarship-needed',
+        icon: 'fa-solid fa-award',
+      },
+      {
+        label: 'Sao cũng được',
+        desc: 'Không chấm điểm ngân sách du học.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'studyLanguage',
+    stage: 1,
+    stageName: 'Điều kiện bắt buộc',
+    question: 'Bạn sẵn sàng học bằng ngôn ngữ nào?',
+    subtitle:
+      'Nhiều chương trình miễn hoặc rẻ học phí chỉ dạy bằng tiếng bản địa thay vì tiếng Anh.',
+    category: 'openness',
+    options: [
+      {
+        label: 'Chỉ học chương trình tiếng Anh',
+        desc: 'Ưu tiên nước có nhiều lựa chọn dạy hoàn toàn bằng tiếng Anh.',
+        value: 'english-only',
+        icon: 'fa-solid fa-globe',
+      },
+      {
+        label: 'Sẵn sàng học tiếng bản địa',
+        desc: 'Chịu khó đầu tư 1 năm học tiếng Đức, Nhật, Hàn, Pháp... để tiết kiệm học phí.',
+        value: 'local-ok',
+        icon: 'fa-solid fa-book-open',
+      },
+      {
+        label: 'Sao cũng được',
+        desc: 'Không chấm điểm ngôn ngữ học tập.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'studyEntryProfile',
+    stage: 1,
+    stageName: 'Điều kiện bắt buộc',
+    question: 'Bạn dự định đi học từ bậc nào?',
+    subtitle:
+      'Bằng THPT Việt Nam đôi khi phải qua năm dự bị (Studienkolleg / Foundation), còn tốt nghiệp ĐH thường nộp thẳng.',
+    category: 'aboutYou',
+    options: [
+      {
+        label: 'Tốt nghiệp THPT (đi học Cử nhân)',
+        desc: 'Xét xem có được vào thẳng năm nhất hay phải qua năm dự bị.',
+        value: 'high-school',
+        icon: 'fa-solid fa-school',
+      },
+      {
+        label: 'Đã tốt nghiệp ĐH (Thạc sĩ / Tiến sĩ)',
+        desc: 'Bỏ qua bước xét năm dự bị THPT.',
+        value: 'university-grad',
+        icon: 'fa-solid fa-user-graduate',
+      },
+      {
+        label: 'Sao cũng được',
+        desc: 'Không chấm điểm điều kiện đầu vào.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'studyPostGradStay',
+    stage: 1,
+    stageName: 'Điều kiện bắt buộc',
+    question: 'Học xong bạn có cần visa ở lại tìm việc không?',
+    subtitle:
+      'Giúp tách nhóm nước cho ở lại 1–3 năm với nơi bắt buộc có công ty bảo lãnh ngay khi ra trường.',
+    category: 'career',
+    options: [
+      {
+        label: 'Có, mình muốn ở lại tìm việc sau tốt nghiệp',
+        desc: 'Ưu tiên nước có visa tìm việc sau tốt nghiệp dài.',
+        value: 'needs-stay',
+        icon: 'fa-solid fa-briefcase',
+      },
+      {
+        label: 'Không bắt buộc (linh hoạt / về nước)',
+        desc: 'Không chấm điểm thời gian ở lại sau tốt nghiệp.',
+        value: 'flexible',
+        icon: 'fa-solid fa-plane-departure',
+      },
+      {
+        label: 'Sao cũng được',
+        desc: 'Không chấm điểm thời gian ở lại sau tốt nghiệp.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
     id: 'languageComfort',
     stage: 1,
     stageName: 'Điều kiện bắt buộc',

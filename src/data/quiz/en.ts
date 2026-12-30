@@ -449,6 +449,144 @@ export const QUIZ_QUESTIONS_EN: QuizQuestion[] = [
     ],
   },
   {
+    id: 'studyBudgetAnnual',
+    stage: 1,
+    stageName: 'Essentials & Dealbreakers',
+    question: 'What is your total annual study budget (tuition + living, USD)?',
+    subtitle:
+      'Shown because you selected the study route. Helps compare low/free-tuition destinations against Anglosphere costs.',
+    category: 'budget',
+    options: [
+      {
+        label: 'Under $10,000 / year',
+        desc: 'Very tight budget — favor free/low-tuition public systems and low living costs.',
+        value: 'under-10k',
+        icon: 'fa-solid fa-piggy-bank',
+      },
+      {
+        label: '$10,000 – $20,000 / year',
+        desc: 'Covers many European and East Asian public university routes.',
+        value: '10k-20k',
+        icon: 'fa-solid fa-wallet',
+      },
+      {
+        label: '$20,000 – $35,000 / year',
+        desc: 'Opens most European English-taught programs and select Anglosphere colleges.',
+        value: '20k-35k',
+        icon: 'fa-solid fa-coins',
+      },
+      {
+        label: '$35,000+ / year',
+        desc: 'No tight budget cap across major study destinations.',
+        value: '35k-plus',
+        icon: 'fa-solid fa-sack-dollar',
+      },
+      {
+        label: 'Strongly scholarship-dependent',
+        desc: 'Prioritize countries with open government scholarships or free public tuition.',
+        value: 'scholarship-needed',
+        icon: 'fa-solid fa-award',
+      },
+      {
+        label: 'No preference',
+        desc: 'Skip study-budget scoring.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'studyLanguage',
+    stage: 1,
+    stageName: 'Essentials & Dealbreakers',
+    question: 'What language are you willing to study in?',
+    subtitle:
+      'Many free/low-tuition degrees are taught in the local language rather than English.',
+    category: 'openness',
+    options: [
+      {
+        label: 'English-taught programs only',
+        desc: 'Favor countries with a wide selection of English-taught degrees.',
+        value: 'english-only',
+        icon: 'fa-solid fa-globe',
+      },
+      {
+        label: 'Willing to learn a local language',
+        desc: 'Open to spending a year on German, Japanese, Korean, French, etc. to cut tuition.',
+        value: 'local-ok',
+        icon: 'fa-solid fa-book-open',
+      },
+      {
+        label: 'No preference',
+        desc: 'Skip study-language scoring.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'studyEntryProfile',
+    stage: 1,
+    stageName: 'Essentials & Dealbreakers',
+    question: 'What is your current education level for applying?',
+    subtitle:
+      'High-school diplomas sometimes need a prep year (Studienkolleg / Foundation), while postgrads usually apply directly.',
+    category: 'aboutYou',
+    options: [
+      {
+        label: 'High-school diploma (applying for Bachelor’s)',
+        desc: 'Account for whether direct Year-1 entry or a prep year is required.',
+        value: 'high-school',
+        icon: 'fa-solid fa-school',
+      },
+      {
+        label: 'University graduate (Master’s / PhD)',
+        desc: 'Skip high-school prep-year checks.',
+        value: 'university-grad',
+        icon: 'fa-solid fa-user-graduate',
+      },
+      {
+        label: 'No preference',
+        desc: 'Skip diploma-entry scoring.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
+    id: 'studyPostGradStay',
+    stage: 1,
+    stageName: 'Essentials & Dealbreakers',
+    question: 'Do you want an open work permit right after graduating?',
+    subtitle:
+      'Separates countries offering 1–3 year post-study stays from those requiring immediate employer sponsorship.',
+    category: 'career',
+    options: [
+      {
+        label: 'Yes, I want time to stay and find work',
+        desc: 'Favor longer open post-study job-search or work permits.',
+        value: 'needs-stay',
+        icon: 'fa-solid fa-briefcase',
+      },
+      {
+        label: 'Not essential (flexible / returning home)',
+        desc: 'Skip post-study stay duration scoring.',
+        value: 'flexible',
+        icon: 'fa-solid fa-plane-departure',
+      },
+      {
+        label: 'No preference',
+        desc: 'Skip post-study stay scoring.',
+        value: 'no-preference',
+        icon: 'fa-solid fa-asterisk',
+        isNoPreference: true,
+      },
+    ],
+  },
+  {
     id: 'languageComfort',
     stage: 1,
     stageName: 'Essentials & Dealbreakers',
