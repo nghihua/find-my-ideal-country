@@ -389,12 +389,11 @@ const metrics = [
                     )}
                 </div>
 
-                {visaCardHtml && (
-                    <div class="max-w-3xl" set:html={visaCardHtml} />
-                )}
-
-                {studyCardHtml && (
-                    <div class="max-w-3xl" set:html={studyCardHtml} />
+                {(visaCardHtml || studyCardHtml) && (
+                    <div class:list={['grid gap-5 items-start', visaCardHtml && studyCardHtml ? 'lg:grid-cols-2' : '']}>
+                        {visaCardHtml && <div set:html={visaCardHtml} />}
+                        {studyCardHtml && <div set:html={studyCardHtml} />}
+                    </div>
                 )}
 
                 <!-- Practical relocation factors (full static HTML + named sources) -->

@@ -7,6 +7,7 @@ import GuideFooter from '../../../components/GuideFooter.astro';
 import { tFor, initLocale } from '../../../i18n';
 import { getLocalizedName } from '../../../i18n/countryNames';
 import { VISA_PROFILES } from '../../../data/visaProfiles';
+import { STUDY_PROFILES } from '../../../data/studyProfiles';
 import { loadContentLocale } from '../../../data/content';
 import { getCompleteCountryProfile } from '../../../data/globalCountries';
 import { getCountryFlagUrl } from '../../../data/countryCodes';
@@ -53,7 +54,9 @@ const hasOtherLocale = alternates.includes(locale === 'vi' ? 'en' : 'vi');
 const slug = post.id.slice(locale.length + 1);
 const { Content } = await render(post);
 
-const matchedCountryName = Object.entries(VISA_PROFILES).find(([, vp]) => vp.blogSlug === slug)?.[0];
+const matchedCountryName =
+  Object.entries(VISA_PROFILES).find(([, vp]) => vp.blogSlug === slug)?.[0] ??
+  Object.entries(STUDY_PROFILES).find(([, sp]) => sp.blogSlug === slug)?.[0];
 let linkedCountry: ReturnType<typeof getCompleteCountryProfile> | undefined;
 if (matchedCountryName) {
   await loadContentLocale(locale);

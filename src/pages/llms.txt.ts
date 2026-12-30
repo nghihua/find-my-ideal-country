@@ -15,6 +15,8 @@ export const GET: APIRoute = async ({ site }) => {
     .sort((a, b) => a.id.localeCompare(b.id));
   const viCountryGuides = (await getCollection('blog', ({ id }) => id.startsWith('vi/') && id.endsWith('-visas-for-young-people')))
     .sort((a, b) => a.id.localeCompare(b.id));
+  const viStudyGuides = (await getCollection('blog', ({ id }) => id.startsWith('vi/') && id.endsWith('-study-abroad-guide')))
+    .sort((a, b) => a.id.localeCompare(b.id));
 
   const lines: string[] = [
     '# Tui đi đâu',
@@ -42,7 +44,7 @@ export const GET: APIRoute = async ({ site }) => {
     `- Country dossiers (EN): \`${base}/en/countries/{slug}.md\``,
     `- Country dossiers (VI): \`${base}/vi/countries/{slug}.md\``,
     `- Bilingual concept explainers (EN / VI): \`${base}/en/blog/{slug}.md\` and \`${base}/vi/blog/{slug}.md\``,
-    `- Vietnamese-passport visa guides (VI only): \`${base}/vi/blog/{slug}.md\``,
+    `- Vietnamese-passport visa & study-abroad guides (VI only): \`${base}/vi/blog/{slug}.md\``,
     '',
     `## Concept explainers (English, ${enPosts.length} posts)`,
   ];
@@ -63,6 +65,9 @@ export const GET: APIRoute = async ({ site }) => {
   lines.push('');
   lines.push(`## Country visa guides for Vietnamese passports (Vietnamese only, ${viCountryGuides.length} posts)`);
   lines.push(`All ${viCountryGuides.length} guides live under \`${base}/vi/blog/{slug}-visas-for-young-people/\` (and \`.md\`), covering employer-sponsored work, unsponsored talent/job-seeker routes, digital nomad visas, post-study work bridges, spouse work rights, Apostille status for Vietnam, PR timelines, citizenship, and dual nationality.`);
+  lines.push('');
+  lines.push(`## Country study-abroad guides for Vietnamese students (Vietnamese only, ${viStudyGuides.length} posts)`);
+  lines.push(`All ${viStudyGuides.length} guides live under \`${base}/vi/blog/{slug}-study-abroad-guide/\` (and \`.md\`), covering Bachelor's (high-school entry), Master's/PhD, vocational routes, annual tuition + living costs, Year-1 proof of funds, scholarships, part-time work caps, and post-study work stays.`);
   lines.push(`- Full blog index (VI): ${base}/vi/blog/`);
 
   return new Response(lines.join('\n') + '\n', {
